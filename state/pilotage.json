@@ -1,6 +1,6 @@
 {
-  "genereLe": "2026-11-29T22:20:41.253Z",
-  "jour": "2026-11-29",
+  "genereLe": "2026-11-29T23:00:38.588Z",
+  "jour": "2026-11-30",
   "reseaux": {
     "instagram": {
       "actif": true,
@@ -24,7 +24,7 @@
         "end": 7
       },
       "formats": null,
-      "aujourdhui": 2,
+      "aujourdhui": 0,
       "semaine": 14,
       "total": 107,
       "dernier": "2026-11-29T18:26:13.390Z",
@@ -60,7 +60,7 @@
         "image",
         "reply"
       ],
-      "aujourdhui": 1,
+      "aujourdhui": 0,
       "semaine": 13,
       "total": 106,
       "dernier": "2026-11-29T08:05:11.013Z",
@@ -88,7 +88,7 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 2,
+      "aujourdhui": 0,
       "semaine": 14,
       "total": 104,
       "dernier": "2026-11-29T20:30:30.370Z",
@@ -122,7 +122,7 @@
       "formats": [
         "reponse"
       ],
-      "aujourdhui": 1,
+      "aujourdhui": 0,
       "semaine": 13,
       "total": 103,
       "dernier": "2026-11-29T07:31:36.232Z",
@@ -156,7 +156,7 @@
       "formats": [
         "reponse"
       ],
-      "aujourdhui": 1,
+      "aujourdhui": 0,
       "semaine": 13,
       "total": 106,
       "dernier": "2026-11-29T08:00:41.040Z",
@@ -586,7 +586,7 @@
   ],
   "jetons": {
     "v": 2,
-    "verifieLe": "2026-11-28T23:00:36.837Z",
+    "verifieLe": "2026-11-29T23:00:38.588Z",
     "meta": {
       "expireLe": null,
       "restant": null,
@@ -610,7 +610,7 @@
     },
     "threads": {
       "expireLe": "2027-01-15T13:45:26.000Z",
-      "restant": 48,
+      "restant": 47,
       "renouvellement": "automatique",
       "valide": true,
       "type": "USER",
@@ -682,46 +682,46 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-11-29T21:20:42.539Z"
+    "derniere": "2026-11-29T23:00:38.588Z"
   },
   "abonnes": {
     "instagram": {
-      "debut": 10124,
+      "debut": 10120,
       "fin": 10128,
-      "gain": 4,
-      "pct": 0,
-      "depuis": "2026-11-22",
-      "au": "2026-11-29"
+      "gain": 8,
+      "pct": 0.1,
+      "depuis": "2026-11-23",
+      "au": "2026-11-30"
     },
     "facebook": {
-      "debut": 42527,
-      "fin": 42543,
-      "gain": 16,
+      "debut": 42524,
+      "fin": 42542,
+      "gain": 18,
       "pct": 0,
-      "depuis": "2026-11-22",
-      "au": "2026-11-29"
+      "depuis": "2026-11-23",
+      "au": "2026-11-30"
     },
     "bluesky": {
       "debut": 13,
       "fin": 16,
       "gain": 3,
       "pct": 23.1,
-      "depuis": "2026-11-22",
-      "au": "2026-11-29"
+      "depuis": "2026-11-23",
+      "au": "2026-11-30"
     },
     "threads": {
       "debut": 1173,
-      "fin": 1180,
-      "gain": 7,
-      "pct": 0.6,
-      "depuis": "2026-11-22",
-      "au": "2026-11-29"
+      "fin": 1181,
+      "gain": 8,
+      "pct": 0.7,
+      "depuis": "2026-11-23",
+      "au": "2026-11-30"
     },
     "x": null
   },
   "rapportEnCours": {
     "mois": "2026-11",
-    "genereLe": "2026-11-29T22:20:46.066Z",
+    "genereLe": "2026-11-29T23:00:46.696Z",
     "posts": 165,
     "parReseau": {
       "threads": {
@@ -907,15 +907,15 @@
         "gain": -7,
         "pct": -0.1,
         "depuis": "2026-11-01",
-        "au": "2026-11-29"
+        "au": "2026-11-30"
       },
       "facebook": {
         "debut": 42567,
-        "fin": 42543,
-        "gain": -24,
+        "fin": 42542,
+        "gain": -25,
         "pct": -0.1,
         "depuis": "2026-11-01",
-        "au": "2026-11-29"
+        "au": "2026-11-30"
       },
       "bluesky": {
         "debut": 10,
@@ -923,15 +923,15 @@
         "gain": 6,
         "pct": 60,
         "depuis": "2026-11-01",
-        "au": "2026-11-29"
+        "au": "2026-11-30"
       },
       "threads": {
         "debut": 1156,
-        "fin": 1180,
-        "gain": 24,
-        "pct": 2.1,
+        "fin": 1181,
+        "gain": 25,
+        "pct": 2.2,
         "depuis": "2026-11-01",
-        "au": "2026-11-29"
+        "au": "2026-11-30"
       },
       "x": null
     },
@@ -944,22 +944,22 @@
       "Threads : le créneau 7 h – 8 h 30 fait 2,5 fois mieux que 10 h – 11 h 30 (18.4 contre 7.3 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Instagram : le créneau 12 h – 13 h 30 fait 2,1 fois mieux que 18 h – 19 h 30 (10.7 contre 5 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Le format « reponse » fait 135 fois mieux que « reply » (13.5 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « reply » de la rotation dans config/channels.json.",
-      "Abonnés : Threads progresse le plus (+24, +2,1 %) ; Facebook recule (−24), à surveiller."
+      "Abonnés : Threads progresse le plus (+25, +2,2 %) ; Facebook recule (−25), à surveiller."
     ]
   },
   "couts": {
     "jour": {
-      "appels": 1,
-      "entree": 8004,
-      "sortie": 890,
-      "cout": 0.049816,
-      "cle": "2026-11-29"
+      "appels": 0,
+      "entree": 0,
+      "sortie": 0,
+      "cout": 0,
+      "cle": "2026-11-30"
     },
     "semaine": {
-      "appels": 23,
-      "entree": 184979,
-      "sortie": 21453,
-      "cout": 1.168976
+      "appels": 21,
+      "entree": 168876,
+      "sortie": 19713,
+      "cout": 1.069764
     },
     "mois": {
       "appels": 101,
@@ -968,16 +968,12 @@
       "cout": 5.078931999999999,
       "cle": "2026-11"
     },
-    "projection": 5.25,
+    "projection": 5.08,
     "moyenneAppel": 0.0503,
     "parModele": {
       "claude-opus-5-5": 101
     },
     "serie": [
-      [
-        "2026-11-16",
-        0.0496
-      ],
       [
         "2026-11-17",
         0.0498
@@ -1029,6 +1025,10 @@
       [
         "2026-11-29",
         0.0498
+      ],
+      [
+        "2026-11-30",
+        0
       ]
     ],
     "depuis": "2026-09-23"

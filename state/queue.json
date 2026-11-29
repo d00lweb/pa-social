@@ -509,5 +509,765 @@
       }
     },
     "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36351",
+    "channel": "instagram",
+    "dueAt": 1796037802354,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "À Limoges, une arène romaine géante repose sous un jardin public",
+      "link": "https://passion-aquitaine.ouest-france.fr/amphitheatre-romain-limoges-jardin-orsay/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36351",
+      "pubDate": "Sun, 29 Nov 2026 06:30:28 +0000",
+      "date": 1795933828000,
+      "categories": [
+        "Actus",
+        "Culture",
+        "Haute-Vienne",
+        "Limoges",
+        "Patrimoine & histoire"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/11/orsay-jardin-limoges.jpg",
+      "description": "Le 4e plus grand amphithéâtre de Gaule romaine dort sous le jardin d’Orsay, à Limoges. Enterré en 1718, il va réapparaître grâce aux travaux."
+    },
+    "dossier": {
+      "nature": "evergreen",
+      "sensible": false,
+      "rubrique": "Limoges",
+      "visuel": {
+        "titre": "Une arène romaine géante repose sous un jardin public",
+        "surlignage": "arène romaine géante",
+        "description": "Le 4e plus grand amphithéâtre de Gaule romaine dort sous le jardin d’Orsay. Enterré en 1718, il va réapparaître grâce aux travaux.",
+        "texte_alternatif": "Le jardin d’Orsay, à Limoges, recouvre les vestiges d’un immense amphithéâtre romain enterré en 1718, que des travaux vont faire réapparaître."
+      },
+      "entites": [
+        {
+          "nom": "Jardin d’Orsay",
+          "role": "sujet",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "archéologie",
+        "patrimoine"
+      ],
+      "lieu": {
+        "id": "111518152200515",
+        "nom": "Limoges",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "Sous vos pas au jardin d’Orsay, à Limoges, dort l’un des plus grands amphithéâtres de Gaule romaine\nEnterré en 1718, ce géant de pierre va réapparaître grâce aux travaux. Une occasion rare de voir le patrimoine antique de Limoges refaire surface 🏛️",
+        "hashtags": [
+          "#Limoges",
+          "#ArchéologieRomaine",
+          "#Patrimoine"
+        ]
+      },
+      "facebook": {
+        "texte": "Les promeneurs du jardin d’Orsay marchent sur le 4e plus grand amphithéâtre de Gaule romaine, enfoui depuis 1718 🏟️"
+      },
+      "bluesky": {
+        "texte": "Des gradins antiques sous les pelouses d’un jardin public de Limoges 🌳 Le jardin d’Orsay cache le 4e plus grand amphithéâtre de Gaule romaine, enseveli en 1718. Les travaux vont le ramener au jour.",
+        "hashtag": "#Limoges"
+      },
+      "threads": {
+        "texte": "Et si un jardin public cachait une arène entière ? À Limoges, c’est le cas : sous le jardin d’Orsay, ⛏️ le 4e plus grand amphithéâtre de Gaule romaine attend depuis 1718. Les travaux vont le faire réapparaître. Vous imaginiez ce géant sous les allées ?",
+        "sujet": "Limoges"
+      },
+      "x": {
+        "texte": "4e plus grand amphithéâtre de Gaule romaine, enterré en 1718 sous le jardin d’Orsay à Limoges : il va réapparaître grâce aux travaux 🏺"
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 8004,
+        "output": 890
+      },
+      "angles": {
+        "instagram": "bénéfice pour le lecteur",
+        "facebook": "détail méconnu",
+        "bluesky": "image évocatrice",
+        "threads": "question intrigante",
+        "x": "chiffre ou fait marquant en tête"
+      },
+      "lieuSource": {
+        "precis": "Jardin d’Orsay",
+        "ville": "Limoges",
+        "departement": "Haute-Vienne"
+      },
+      "lieuNom": "Jardin d’Orsay",
+      "commune": "Limoges",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Ville de Limoges",
+            "handle": "ville_de_limoges",
+            "abonnes": 46661,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          },
+          {
+            "nom": "Limoges Tourisme",
+            "handle": "limogestourisme",
+            "abonnes": 23419,
+            "preuve": 2,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "tourisme"
+          },
+          {
+            "nom": "Département de la Haute-Vienne",
+            "handle": "hautevienne_dep",
+            "abonnes": 14205,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true
+          }
+        ],
+        "x": [
+          {
+            "nom": "Limoges",
+            "handle": "VilleLimoges87",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          }
+        ],
+        "bluesky": [],
+        "threads": [
+          {
+            "nom": "Ville de Limoges",
+            "handle": "ville_de_limoges",
+            "abonnes": 46661,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          }
+        ],
+        "facebook": []
+      }
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36351",
+    "channel": "bluesky",
+    "dueAt": 1795939509061,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "À Limoges, une arène romaine géante repose sous un jardin public",
+      "link": "https://passion-aquitaine.ouest-france.fr/amphitheatre-romain-limoges-jardin-orsay/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36351",
+      "pubDate": "Sun, 29 Nov 2026 06:30:28 +0000",
+      "date": 1795933828000,
+      "categories": [
+        "Actus",
+        "Culture",
+        "Haute-Vienne",
+        "Limoges",
+        "Patrimoine & histoire"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/11/orsay-jardin-limoges.jpg",
+      "description": "Le 4e plus grand amphithéâtre de Gaule romaine dort sous le jardin d’Orsay, à Limoges. Enterré en 1718, il va réapparaître grâce aux travaux."
+    },
+    "dossier": {
+      "nature": "evergreen",
+      "sensible": false,
+      "rubrique": "Limoges",
+      "visuel": {
+        "titre": "Une arène romaine géante repose sous un jardin public",
+        "surlignage": "arène romaine géante",
+        "description": "Le 4e plus grand amphithéâtre de Gaule romaine dort sous le jardin d’Orsay. Enterré en 1718, il va réapparaître grâce aux travaux.",
+        "texte_alternatif": "Le jardin d’Orsay, à Limoges, recouvre les vestiges d’un immense amphithéâtre romain enterré en 1718, que des travaux vont faire réapparaître."
+      },
+      "entites": [
+        {
+          "nom": "Jardin d’Orsay",
+          "role": "sujet",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "archéologie",
+        "patrimoine"
+      ],
+      "lieu": {
+        "id": "111518152200515",
+        "nom": "Limoges",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "Sous vos pas au jardin d’Orsay, à Limoges, dort l’un des plus grands amphithéâtres de Gaule romaine\nEnterré en 1718, ce géant de pierre va réapparaître grâce aux travaux. Une occasion rare de voir le patrimoine antique de Limoges refaire surface 🏛️",
+        "hashtags": [
+          "#Limoges",
+          "#ArchéologieRomaine",
+          "#Patrimoine"
+        ]
+      },
+      "facebook": {
+        "texte": "Les promeneurs du jardin d’Orsay marchent sur le 4e plus grand amphithéâtre de Gaule romaine, enfoui depuis 1718 🏟️"
+      },
+      "bluesky": {
+        "texte": "Des gradins antiques sous les pelouses d’un jardin public de Limoges 🌳 Le jardin d’Orsay cache le 4e plus grand amphithéâtre de Gaule romaine, enseveli en 1718. Les travaux vont le ramener au jour.",
+        "hashtag": "#Limoges"
+      },
+      "threads": {
+        "texte": "Et si un jardin public cachait une arène entière ? À Limoges, c’est le cas : sous le jardin d’Orsay, ⛏️ le 4e plus grand amphithéâtre de Gaule romaine attend depuis 1718. Les travaux vont le faire réapparaître. Vous imaginiez ce géant sous les allées ?",
+        "sujet": "Limoges"
+      },
+      "x": {
+        "texte": "4e plus grand amphithéâtre de Gaule romaine, enterré en 1718 sous le jardin d’Orsay à Limoges : il va réapparaître grâce aux travaux 🏺"
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 8004,
+        "output": 890
+      },
+      "angles": {
+        "instagram": "bénéfice pour le lecteur",
+        "facebook": "détail méconnu",
+        "bluesky": "image évocatrice",
+        "threads": "question intrigante",
+        "x": "chiffre ou fait marquant en tête"
+      },
+      "lieuSource": {
+        "precis": "Jardin d’Orsay",
+        "ville": "Limoges",
+        "departement": "Haute-Vienne"
+      },
+      "lieuNom": "Jardin d’Orsay",
+      "commune": "Limoges",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Ville de Limoges",
+            "handle": "ville_de_limoges",
+            "abonnes": 46661,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          },
+          {
+            "nom": "Limoges Tourisme",
+            "handle": "limogestourisme",
+            "abonnes": 23419,
+            "preuve": 2,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "tourisme"
+          },
+          {
+            "nom": "Département de la Haute-Vienne",
+            "handle": "hautevienne_dep",
+            "abonnes": 14205,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true
+          }
+        ],
+        "x": [
+          {
+            "nom": "Limoges",
+            "handle": "VilleLimoges87",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          }
+        ],
+        "bluesky": [],
+        "threads": [
+          {
+            "nom": "Ville de Limoges",
+            "handle": "ville_de_limoges",
+            "abonnes": 46661,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          }
+        ],
+        "facebook": []
+      }
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36351",
+    "channel": "facebook",
+    "dueAt": 1795984067921,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "À Limoges, une arène romaine géante repose sous un jardin public",
+      "link": "https://passion-aquitaine.ouest-france.fr/amphitheatre-romain-limoges-jardin-orsay/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36351",
+      "pubDate": "Sun, 29 Nov 2026 06:30:28 +0000",
+      "date": 1795933828000,
+      "categories": [
+        "Actus",
+        "Culture",
+        "Haute-Vienne",
+        "Limoges",
+        "Patrimoine & histoire"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/11/orsay-jardin-limoges.jpg",
+      "description": "Le 4e plus grand amphithéâtre de Gaule romaine dort sous le jardin d’Orsay, à Limoges. Enterré en 1718, il va réapparaître grâce aux travaux."
+    },
+    "dossier": {
+      "nature": "evergreen",
+      "sensible": false,
+      "rubrique": "Limoges",
+      "visuel": {
+        "titre": "Une arène romaine géante repose sous un jardin public",
+        "surlignage": "arène romaine géante",
+        "description": "Le 4e plus grand amphithéâtre de Gaule romaine dort sous le jardin d’Orsay. Enterré en 1718, il va réapparaître grâce aux travaux.",
+        "texte_alternatif": "Le jardin d’Orsay, à Limoges, recouvre les vestiges d’un immense amphithéâtre romain enterré en 1718, que des travaux vont faire réapparaître."
+      },
+      "entites": [
+        {
+          "nom": "Jardin d’Orsay",
+          "role": "sujet",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "archéologie",
+        "patrimoine"
+      ],
+      "lieu": {
+        "id": "111518152200515",
+        "nom": "Limoges",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "Sous vos pas au jardin d’Orsay, à Limoges, dort l’un des plus grands amphithéâtres de Gaule romaine\nEnterré en 1718, ce géant de pierre va réapparaître grâce aux travaux. Une occasion rare de voir le patrimoine antique de Limoges refaire surface 🏛️",
+        "hashtags": [
+          "#Limoges",
+          "#ArchéologieRomaine",
+          "#Patrimoine"
+        ]
+      },
+      "facebook": {
+        "texte": "Les promeneurs du jardin d’Orsay marchent sur le 4e plus grand amphithéâtre de Gaule romaine, enfoui depuis 1718 🏟️"
+      },
+      "bluesky": {
+        "texte": "Des gradins antiques sous les pelouses d’un jardin public de Limoges 🌳 Le jardin d’Orsay cache le 4e plus grand amphithéâtre de Gaule romaine, enseveli en 1718. Les travaux vont le ramener au jour.",
+        "hashtag": "#Limoges"
+      },
+      "threads": {
+        "texte": "Et si un jardin public cachait une arène entière ? À Limoges, c’est le cas : sous le jardin d’Orsay, ⛏️ le 4e plus grand amphithéâtre de Gaule romaine attend depuis 1718. Les travaux vont le faire réapparaître. Vous imaginiez ce géant sous les allées ?",
+        "sujet": "Limoges"
+      },
+      "x": {
+        "texte": "4e plus grand amphithéâtre de Gaule romaine, enterré en 1718 sous le jardin d’Orsay à Limoges : il va réapparaître grâce aux travaux 🏺"
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 8004,
+        "output": 890
+      },
+      "angles": {
+        "instagram": "bénéfice pour le lecteur",
+        "facebook": "détail méconnu",
+        "bluesky": "image évocatrice",
+        "threads": "question intrigante",
+        "x": "chiffre ou fait marquant en tête"
+      },
+      "lieuSource": {
+        "precis": "Jardin d’Orsay",
+        "ville": "Limoges",
+        "departement": "Haute-Vienne"
+      },
+      "lieuNom": "Jardin d’Orsay",
+      "commune": "Limoges",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Ville de Limoges",
+            "handle": "ville_de_limoges",
+            "abonnes": 46661,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          },
+          {
+            "nom": "Limoges Tourisme",
+            "handle": "limogestourisme",
+            "abonnes": 23419,
+            "preuve": 2,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "tourisme"
+          },
+          {
+            "nom": "Département de la Haute-Vienne",
+            "handle": "hautevienne_dep",
+            "abonnes": 14205,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true
+          }
+        ],
+        "x": [
+          {
+            "nom": "Limoges",
+            "handle": "VilleLimoges87",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          }
+        ],
+        "bluesky": [],
+        "threads": [
+          {
+            "nom": "Ville de Limoges",
+            "handle": "ville_de_limoges",
+            "abonnes": 46661,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          }
+        ],
+        "facebook": []
+      }
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36351",
+    "channel": "threads",
+    "dueAt": 1795937344804,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "À Limoges, une arène romaine géante repose sous un jardin public",
+      "link": "https://passion-aquitaine.ouest-france.fr/amphitheatre-romain-limoges-jardin-orsay/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36351",
+      "pubDate": "Sun, 29 Nov 2026 06:30:28 +0000",
+      "date": 1795933828000,
+      "categories": [
+        "Actus",
+        "Culture",
+        "Haute-Vienne",
+        "Limoges",
+        "Patrimoine & histoire"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/11/orsay-jardin-limoges.jpg",
+      "description": "Le 4e plus grand amphithéâtre de Gaule romaine dort sous le jardin d’Orsay, à Limoges. Enterré en 1718, il va réapparaître grâce aux travaux."
+    },
+    "dossier": {
+      "nature": "evergreen",
+      "sensible": false,
+      "rubrique": "Limoges",
+      "visuel": {
+        "titre": "Une arène romaine géante repose sous un jardin public",
+        "surlignage": "arène romaine géante",
+        "description": "Le 4e plus grand amphithéâtre de Gaule romaine dort sous le jardin d’Orsay. Enterré en 1718, il va réapparaître grâce aux travaux.",
+        "texte_alternatif": "Le jardin d’Orsay, à Limoges, recouvre les vestiges d’un immense amphithéâtre romain enterré en 1718, que des travaux vont faire réapparaître."
+      },
+      "entites": [
+        {
+          "nom": "Jardin d’Orsay",
+          "role": "sujet",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "archéologie",
+        "patrimoine"
+      ],
+      "lieu": {
+        "id": "111518152200515",
+        "nom": "Limoges",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "Sous vos pas au jardin d’Orsay, à Limoges, dort l’un des plus grands amphithéâtres de Gaule romaine\nEnterré en 1718, ce géant de pierre va réapparaître grâce aux travaux. Une occasion rare de voir le patrimoine antique de Limoges refaire surface 🏛️",
+        "hashtags": [
+          "#Limoges",
+          "#ArchéologieRomaine",
+          "#Patrimoine"
+        ]
+      },
+      "facebook": {
+        "texte": "Les promeneurs du jardin d’Orsay marchent sur le 4e plus grand amphithéâtre de Gaule romaine, enfoui depuis 1718 🏟️"
+      },
+      "bluesky": {
+        "texte": "Des gradins antiques sous les pelouses d’un jardin public de Limoges 🌳 Le jardin d’Orsay cache le 4e plus grand amphithéâtre de Gaule romaine, enseveli en 1718. Les travaux vont le ramener au jour.",
+        "hashtag": "#Limoges"
+      },
+      "threads": {
+        "texte": "Et si un jardin public cachait une arène entière ? À Limoges, c’est le cas : sous le jardin d’Orsay, ⛏️ le 4e plus grand amphithéâtre de Gaule romaine attend depuis 1718. Les travaux vont le faire réapparaître. Vous imaginiez ce géant sous les allées ?",
+        "sujet": "Limoges"
+      },
+      "x": {
+        "texte": "4e plus grand amphithéâtre de Gaule romaine, enterré en 1718 sous le jardin d’Orsay à Limoges : il va réapparaître grâce aux travaux 🏺"
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 8004,
+        "output": 890
+      },
+      "angles": {
+        "instagram": "bénéfice pour le lecteur",
+        "facebook": "détail méconnu",
+        "bluesky": "image évocatrice",
+        "threads": "question intrigante",
+        "x": "chiffre ou fait marquant en tête"
+      },
+      "lieuSource": {
+        "precis": "Jardin d’Orsay",
+        "ville": "Limoges",
+        "departement": "Haute-Vienne"
+      },
+      "lieuNom": "Jardin d’Orsay",
+      "commune": "Limoges",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Ville de Limoges",
+            "handle": "ville_de_limoges",
+            "abonnes": 46661,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          },
+          {
+            "nom": "Limoges Tourisme",
+            "handle": "limogestourisme",
+            "abonnes": 23419,
+            "preuve": 2,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "tourisme"
+          },
+          {
+            "nom": "Département de la Haute-Vienne",
+            "handle": "hautevienne_dep",
+            "abonnes": 14205,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true
+          }
+        ],
+        "x": [
+          {
+            "nom": "Limoges",
+            "handle": "VilleLimoges87",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          }
+        ],
+        "bluesky": [],
+        "threads": [
+          {
+            "nom": "Ville de Limoges",
+            "handle": "ville_de_limoges",
+            "abonnes": 46661,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          }
+        ],
+        "facebook": []
+      }
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36351",
+    "channel": "x",
+    "dueAt": 1795939200000,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "À Limoges, une arène romaine géante repose sous un jardin public",
+      "link": "https://passion-aquitaine.ouest-france.fr/amphitheatre-romain-limoges-jardin-orsay/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36351",
+      "pubDate": "Sun, 29 Nov 2026 06:30:28 +0000",
+      "date": 1795933828000,
+      "categories": [
+        "Actus",
+        "Culture",
+        "Haute-Vienne",
+        "Limoges",
+        "Patrimoine & histoire"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/11/orsay-jardin-limoges.jpg",
+      "description": "Le 4e plus grand amphithéâtre de Gaule romaine dort sous le jardin d’Orsay, à Limoges. Enterré en 1718, il va réapparaître grâce aux travaux."
+    },
+    "dossier": {
+      "nature": "evergreen",
+      "sensible": false,
+      "rubrique": "Limoges",
+      "visuel": {
+        "titre": "Une arène romaine géante repose sous un jardin public",
+        "surlignage": "arène romaine géante",
+        "description": "Le 4e plus grand amphithéâtre de Gaule romaine dort sous le jardin d’Orsay. Enterré en 1718, il va réapparaître grâce aux travaux.",
+        "texte_alternatif": "Le jardin d’Orsay, à Limoges, recouvre les vestiges d’un immense amphithéâtre romain enterré en 1718, que des travaux vont faire réapparaître."
+      },
+      "entites": [
+        {
+          "nom": "Jardin d’Orsay",
+          "role": "sujet",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "archéologie",
+        "patrimoine"
+      ],
+      "lieu": {
+        "id": "111518152200515",
+        "nom": "Limoges",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "Sous vos pas au jardin d’Orsay, à Limoges, dort l’un des plus grands amphithéâtres de Gaule romaine\nEnterré en 1718, ce géant de pierre va réapparaître grâce aux travaux. Une occasion rare de voir le patrimoine antique de Limoges refaire surface 🏛️",
+        "hashtags": [
+          "#Limoges",
+          "#ArchéologieRomaine",
+          "#Patrimoine"
+        ]
+      },
+      "facebook": {
+        "texte": "Les promeneurs du jardin d’Orsay marchent sur le 4e plus grand amphithéâtre de Gaule romaine, enfoui depuis 1718 🏟️"
+      },
+      "bluesky": {
+        "texte": "Des gradins antiques sous les pelouses d’un jardin public de Limoges 🌳 Le jardin d’Orsay cache le 4e plus grand amphithéâtre de Gaule romaine, enseveli en 1718. Les travaux vont le ramener au jour.",
+        "hashtag": "#Limoges"
+      },
+      "threads": {
+        "texte": "Et si un jardin public cachait une arène entière ? À Limoges, c’est le cas : sous le jardin d’Orsay, ⛏️ le 4e plus grand amphithéâtre de Gaule romaine attend depuis 1718. Les travaux vont le faire réapparaître. Vous imaginiez ce géant sous les allées ?",
+        "sujet": "Limoges"
+      },
+      "x": {
+        "texte": "4e plus grand amphithéâtre de Gaule romaine, enterré en 1718 sous le jardin d’Orsay à Limoges : il va réapparaître grâce aux travaux 🏺"
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 8004,
+        "output": 890
+      },
+      "angles": {
+        "instagram": "bénéfice pour le lecteur",
+        "facebook": "détail méconnu",
+        "bluesky": "image évocatrice",
+        "threads": "question intrigante",
+        "x": "chiffre ou fait marquant en tête"
+      },
+      "lieuSource": {
+        "precis": "Jardin d’Orsay",
+        "ville": "Limoges",
+        "departement": "Haute-Vienne"
+      },
+      "lieuNom": "Jardin d’Orsay",
+      "commune": "Limoges",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Ville de Limoges",
+            "handle": "ville_de_limoges",
+            "abonnes": 46661,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          },
+          {
+            "nom": "Limoges Tourisme",
+            "handle": "limogestourisme",
+            "abonnes": 23419,
+            "preuve": 2,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "tourisme"
+          },
+          {
+            "nom": "Département de la Haute-Vienne",
+            "handle": "hautevienne_dep",
+            "abonnes": 14205,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true
+          }
+        ],
+        "x": [
+          {
+            "nom": "Limoges",
+            "handle": "VilleLimoges87",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          }
+        ],
+        "bluesky": [],
+        "threads": [
+          {
+            "nom": "Ville de Limoges",
+            "handle": "ville_de_limoges",
+            "abonnes": 46661,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          }
+        ],
+        "facebook": []
+      }
+    },
+    "previewSent": false
   }
 ]

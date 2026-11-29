@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-11-29T07:20:36.152Z",
+  "genereLe": "2026-11-29T08:00:34.640Z",
   "jour": "2026-11-29",
   "reseaux": {
     "instagram": {
@@ -60,11 +60,11 @@
         "image",
         "reply"
       ],
-      "aujourdhui": 0,
-      "semaine": 14,
-      "total": 105,
-      "dernier": "2026-11-28T08:05:45.001Z",
-      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3eamg2fys2i"
+      "aujourdhui": 1,
+      "semaine": 15,
+      "total": 106,
+      "dernier": "2026-11-29T08:05:11.013Z",
+      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3gr2cufxg2v"
     },
     "facebook": {
       "actif": true,
@@ -156,10 +156,10 @@
       "formats": [
         "reponse"
       ],
-      "aujourdhui": 0,
-      "semaine": 14,
-      "total": 105,
-      "dernier": "2026-11-28T09:20:39.843Z",
+      "aujourdhui": 1,
+      "semaine": 15,
+      "total": 106,
+      "dernier": "2026-11-29T08:00:41.040Z",
       "lienDernier": null
     }
   },
@@ -168,7 +168,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36351",
       "titre": "À Limoges, une arène romaine géante repose sous un jardin public",
       "lien": "https://passion-aquitaine.ouest-france.fr/amphitheatre-romain-limoges-jardin-orsay/",
-      "at": "2026-11-29T07:31:36.232Z",
+      "at": "2026-11-29T08:05:11.013Z",
       "reseaux": {
         "threads": {
           "texte": "Et si un jardin public cachait une arène entière ? À Limoges, c’est le cas : sous le jardin d’Orsay, ⛏️ le 4e plus grand amphithéâtre de Gaule romaine attend depuis 1718. Les travaux vont le faire réapparaître. Vous imaginiez ce géant sous les allées ?\n@ville_de_limoges",
@@ -177,6 +177,22 @@
           "reponse": "📍 L'histoire complète : https://passion-aquitaine.ouest-france.fr/amphitheatre-romain-limoges-jardin-orsay/",
           "sujet": "Limoges",
           "publieLe": "2026-11-29T07:31:36.232Z"
+        },
+        "x": {
+          "texte": "4e plus grand amphithéâtre de Gaule romaine, enterré en 1718 sous le jardin d’Orsay à #Limoges : il va réapparaître grâce aux travaux 🏺",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261129-a5c32f1c-x.jpg",
+          "mode": "reponse",
+          "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/amphitheatre-romain-limoges-jardin-orsay/",
+          "sujet": null,
+          "publieLe": "2026-11-29T08:00:41.040Z"
+        },
+        "bluesky": {
+          "texte": "Des gradins antiques sous les pelouses d’un jardin public de #Limoges 🌳 Le jardin d’Orsay cache le 4e plus grand amphithéâtre de Gaule romaine, enseveli en 1718. Les travaux vont le ramener au jour.",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261129-a5c32f1c-bsky.jpg",
+          "mode": "card",
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-11-29T08:05:11.013Z"
         }
       }
     },
@@ -399,6 +415,26 @@
   ],
   "publications": [
     {
+      "channel": "bluesky",
+      "at": "2026-11-29T08:05:11.013Z",
+      "titre": "À Limoges, une arène romaine géante repose sous un jardin public",
+      "lien": "https://passion-aquitaine.ouest-france.fr/amphitheatre-romain-limoges-jardin-orsay/",
+      "lienPost": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3gr2cufxg2v",
+      "format": "card",
+      "texte": "Des gradins antiques sous les pelouses d’un jardin public de #Limoges 🌳 Le jardin d’Orsay cache le 4e plus grand amphithéâtre de Gaule romaine, enseveli en 1718. Les travaux vont le ramener au jour.",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261129-a5c32f1c-bsky.jpg"
+    },
+    {
+      "channel": "x",
+      "at": "2026-11-29T08:00:41.040Z",
+      "titre": "À Limoges, une arène romaine géante repose sous un jardin public",
+      "lien": "https://passion-aquitaine.ouest-france.fr/amphitheatre-romain-limoges-jardin-orsay/",
+      "lienPost": null,
+      "format": "reponse",
+      "texte": "4e plus grand amphithéâtre de Gaule romaine, enterré en 1718 sous le jardin d’Orsay à #Limoges : il va réapparaître grâce aux travaux 🏺",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261129-a5c32f1c-x.jpg"
+    },
+    {
       "channel": "threads",
       "at": "2026-11-29T07:31:36.232Z",
       "titre": "À Limoges, une arène romaine géante repose sous un jardin public",
@@ -477,47 +513,9 @@
       "format": "reponse",
       "texte": "Imaginez une vitrine de gâteaux sans beurre ni œufs, puis un camion-cuisine garé à Talence. Ce sont deux des 12 adresses que les Bordelais ont choisies pour le Prix du Bon 2026. Un palmarès voté par les habitants eux-mêmes, de quoi remplir l’agenda gourmand de l’hiver 🍰\n@villedebordeaux @visitbordeaux",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261128-6a7caa7a-th.jpg"
-    },
-    {
-      "channel": "x",
-      "at": "2026-11-27T12:00:45.517Z",
-      "titre": "Gironde : au milieu des pins, ce laser recrée le cœur des étoiles",
-      "lien": "https://passion-aquitaine.ouest-france.fr/laser-megajoule-le-barp-gironde/",
-      "lienPost": null,
-      "format": "reponse",
-      "texte": "Caché au milieu des pins du Barp, en #Gironde, le Laser Mégajoule du CEA aligne 💥 176 faisceaux pour recréer le cœur des étoiles. Un pilier discret de la stratégie fusion.",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261127-f331e4ad-x.jpg"
-    },
-    {
-      "channel": "facebook",
-      "at": "2026-11-27T11:30:37.925Z",
-      "titre": "Nitrates : dans six villages charentais, les biberons passent à l’eau en bouteille",
-      "lien": "https://passion-aquitaine.ouest-france.fr/nitrates-eau-robinet-charente-nanteuil-en-vallee/",
-      "lienPost": "https://www.facebook.com/1720946116697936/posts/1804998021626078",
-      "format": "photo",
-      "texte": "Dans six communes de Charente, les biberons ne se préparent plus avec l’eau du robinet, trop chargée en nitrates 📰\nL’article est en premier commentaire.",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261127-2d7159d9-1.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "x",
-      "dueAt": "2026-11-29T08:00:00.000Z",
-      "prochainPassage": "2026-11-29T08:00:00.000Z",
-      "nature": "evergreen",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "À Limoges, une arène romaine géante repose sous un jardin public"
-    },
-    {
-      "channel": "bluesky",
-      "dueAt": "2026-11-29T08:05:09.061Z",
-      "prochainPassage": "2026-11-29T08:20:00.000Z",
-      "nature": "evergreen",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "À Limoges, une arène romaine géante repose sous un jardin public"
-    },
     {
       "channel": "facebook",
       "dueAt": "2026-11-29T08:25:05.552Z",
@@ -566,7 +564,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 768,
+    "releves": 769,
     "parReseau": {
       "instagram": {
         "posts": 91,
@@ -727,12 +725,12 @@
   },
   "rapportEnCours": {
     "mois": "2026-11",
-    "genereLe": "2026-11-29T07:31:39.891Z",
-    "posts": 159,
+    "genereLe": "2026-11-29T08:05:17.455Z",
+    "posts": 160,
     "parReseau": {
       "threads": {
-        "posts": 41,
-        "moyenne": 13.8
+        "posts": 42,
+        "moyenne": 13.5
       },
       "instagram": {
         "posts": 38,
@@ -749,8 +747,8 @@
     },
     "parFormat": {
       "reponse": {
-        "posts": 41,
-        "moyenne": 13.8
+        "posts": 42,
+        "moyenne": 13.5
       },
       "card": {
         "posts": 11,
@@ -767,8 +765,8 @@
     },
     "parCreneau": {
       "matin": {
-        "posts": 84,
-        "moyenne": 7.1
+        "posts": 85,
+        "moyenne": 7
       },
       "après-midi": {
         "posts": 46,
@@ -782,8 +780,8 @@
     "parCreneauReseau": {
       "threads": {
         "7 h – 8 h 30": {
-          "posts": 21,
-          "moyenne": 19.3
+          "posts": 22,
+          "moyenne": 18.4
         },
         "13 h – 14 h 30": {
           "posts": 4,
@@ -867,32 +865,29 @@
       "creneauReseau": "7 h – 8 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36349",
-      "channel": "facebook",
-      "mediaId": "227437307428711_1804998021626078",
-      "publieLe": "2026-11-27T11:30:37.925Z",
-      "format": null,
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36356",
+      "channel": "threads",
+      "mediaId": "17912275605571648",
+      "publieLe": "2026-11-28T07:32:57.044Z",
+      "format": "reponse",
       "jalon": 1,
-      "releveLe": "2026-11-28T12:00:54.329Z",
+      "releveLe": "2026-11-29T08:00:34.640Z",
       "likes": 0,
       "commentairesBruts": 1,
       "partages": 0,
-      "vues": 1577,
-      "reactions": 0,
-      "portee": 0,
-      "clics": 27,
+      "vues": 569,
       "commentaires": 0,
       "v": 2,
-      "titre": "Nitrates : dans six villages charentais, les biberons passent à l’eau en bouteille",
-      "lien": "https://www.facebook.com/1720946116697936/posts/1804998021626078",
-      "mention": false,
-      "creneau": "après-midi",
-      "creneauReseau": "hors créneau"
+      "titre": "Prix du Bon : les 12 adresses préférées des Bordelais dévoilées",
+      "lien": "https://www.threads.com/@lovaquitaine/post/DgRuJEokZUv",
+      "mention": true,
+      "creneau": "matin",
+      "creneauReseau": "7 h – 8 h 30"
     },
     "mentions": {
       "avec": {
-        "posts": 64,
-        "moyenne": 6.5
+        "posts": 65,
+        "moyenne": 6.4
       },
       "sans": {
         "posts": 95,
@@ -902,8 +897,8 @@
     "publies": {
       "threads": 43,
       "facebook": 42,
-      "bluesky": 42,
-      "x": 42,
+      "bluesky": 43,
+      "x": 43,
       "instagram": 40
     },
     "abonnes": {
@@ -942,14 +937,14 @@
       "x": null
     },
     "engagement": {
-      "threads": 1.17,
+      "threads": 1.14,
       "instagram": 0.08,
       "facebook": 0.01
     },
     "conseils": [
-      "Threads : le créneau 7 h – 8 h 30 fait 2,6 fois mieux que 10 h – 11 h 30 (19.3 contre 7.3 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Threads : le créneau 7 h – 8 h 30 fait 2,5 fois mieux que 10 h – 11 h 30 (18.4 contre 7.3 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Instagram : le créneau 12 h – 13 h 30 fait 2,1 fois mieux que 18 h – 19 h 30 (11 contre 5.2 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Le format « reponse » fait 138 fois mieux que « reply » (13.8 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « reply » de la rotation dans config/channels.json.",
+      "Le format « reponse » fait 135 fois mieux que « reply » (13.5 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « reply » de la rotation dans config/channels.json.",
       "Abonnés : Threads progresse le plus (+24, +2,1 %) ; Facebook recule (−24), à surveiller."
     ]
   },

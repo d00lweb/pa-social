@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-11-30T19:20:44.628Z",
+  "genereLe": "2026-11-30T20:00:41.047Z",
   "jour": "2026-11-30",
   "reseaux": {
     "instagram": {
@@ -550,6 +550,42 @@
       "titre": "Rachat promis à 180%, appartements jamais livrés : le scandale du château de la Cazine secoue la Creuse"
     },
     {
+      "channel": "threads",
+      "dueAt": "2026-12-01T06:23:20.275Z",
+      "prochainPassage": "2026-12-01T07:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Sous la Dune du Pilat, des outils de pêche de l’âge du fer menacés par l’océan"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-01T07:33:11.687Z",
+      "prochainPassage": "2026-12-01T08:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Sous la Dune du Pilat, des outils de pêche de l’âge du fer menacés par l’océan"
+    },
+    {
+      "channel": "x",
+      "dueAt": "2026-12-01T08:00:00.000Z",
+      "prochainPassage": "2026-12-01T08:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Sous la Dune du Pilat, des outils de pêche de l’âge du fer menacés par l’océan"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-01T08:29:32.400Z",
+      "prochainPassage": "2026-12-01T09:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Sous la Dune du Pilat, des outils de pêche de l’âge du fer menacés par l’océan"
+    },
+    {
       "channel": "instagram",
       "dueAt": "2026-12-01T11:09:42.287Z",
       "prochainPassage": "2026-12-01T11:20:00.000Z",
@@ -557,6 +593,15 @@
       "prevuInitialement": null,
       "raison": null,
       "titre": "Rachat promis à 180%, appartements jamais livrés : le scandale du château de la Cazine secoue la Creuse"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-01T17:33:10.372Z",
+      "prochainPassage": "2026-12-01T18:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Sous la Dune du Pilat, des outils de pêche de l’âge du fer menacés par l’océan"
     }
   ],
   "alertes": [],
@@ -683,7 +728,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-11-30T18:21:10.440Z"
+    "derniere": "2026-11-30T20:00:41.047Z"
   },
   "abonnes": {
     "instagram": {
@@ -722,7 +767,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-11",
-    "genereLe": "2026-11-30T19:20:58.469Z",
+    "genereLe": "2026-11-30T20:01:00.642Z",
     "posts": 170,
     "parReseau": {
       "threads": {
@@ -947,29 +992,29 @@
   },
   "couts": {
     "jour": {
-      "appels": 5,
-      "entree": 40076,
-      "sortie": 4343,
-      "cout": 0.247164,
+      "appels": 6,
+      "entree": 48124,
+      "sortie": 5279,
+      "cout": 0.298076,
       "cle": "2026-11-30"
     },
     "semaine": {
-      "appels": 26,
-      "entree": 208952,
-      "sortie": 24056,
-      "cout": 1.316928
+      "appels": 27,
+      "entree": 217000,
+      "sortie": 24992,
+      "cout": 1.3678400000000002
     },
     "mois": {
-      "appels": 106,
-      "entree": 849209,
-      "sortie": 96463,
-      "cout": 5.326095999999999,
+      "appels": 107,
+      "entree": 857257,
+      "sortie": 97399,
+      "cout": 5.377007999999999,
       "cle": "2026-11"
     },
-    "projection": 5.33,
-    "moyenneAppel": 0.0502,
+    "projection": 5.38,
+    "moyenneAppel": 0.0503,
     "parModele": {
-      "claude-opus-5-5": 106
+      "claude-opus-5-5": 107
     },
     "serie": [
       [
@@ -1026,7 +1071,7 @@
       ],
       [
         "2026-11-30",
-        0.2472
+        0.2981
       ]
     ],
     "depuis": "2026-09-23"

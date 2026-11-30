@@ -1331,22 +1331,22 @@
     }
   },
   "2026-11-30": {
-    "appels": 5,
-    "entree": 40076,
-    "sortie": 4343,
+    "appels": 6,
+    "entree": 48124,
+    "sortie": 5279,
     "cacheLu": 0,
     "cacheEcrit": 0,
-    "cout": 0.247164,
+    "cout": 0.298076,
     "parModele": {
-      "claude-opus-5-5": 5
+      "claude-opus-5-5": 6
     },
     "parUsage": {
-      "dossier": 5
+      "dossier": 6
     },
     "parOrigine": {
       "robot": {
-        "appels": 5,
-        "cout": 0.247164
+        "appels": 6,
+        "cout": 0.298076
       }
     }
   }

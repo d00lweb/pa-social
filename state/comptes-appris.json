@@ -2345,5 +2345,49 @@
     "instagram": [],
     "threads": [],
     "bluesky": []
+  },
+  "territoire:creuse:departement_creuse,tourismecreuse": {
+    "v": 3,
+    "cherche": "2026-11-30T07:01:28.406Z",
+    "conseil": {
+      "instagram": [
+        {
+          "handle": "departement_creuse",
+          "nom": "Conseil départemental de La Creuse",
+          "abonnes": 3915,
+          "preuve": 3
+        }
+      ],
+      "threads": [],
+      "bluesky": [],
+      "x": [
+        {
+          "handle": "Departement_23",
+          "nom": "",
+          "abonnes": null,
+          "preuve": 3
+        }
+      ]
+    },
+    "tourisme": {
+      "instagram": [
+        {
+          "handle": "tourismecreuse",
+          "nom": "Tourisme en Creuse",
+          "abonnes": 13132,
+          "preuve": 3
+        }
+      ],
+      "threads": [
+        {
+          "handle": "tourismecreuse",
+          "nom": "Tourisme en Creuse",
+          "abonnes": 13132,
+          "preuve": 3
+        }
+      ],
+      "bluesky": [],
+      "x": []
+    }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-11-30T20:21:12.958Z",
+  "genereLe": "2026-11-30T21:01:18.239Z",
   "jour": "2026-11-30",
   "reseaux": {
     "instagram": {
@@ -605,7 +605,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 794,
+    "releves": 795,
     "parReseau": {
       "instagram": {
         "posts": 95,
@@ -676,9 +676,9 @@
     },
     "facebook": {
       "publications": 5,
-      "vues": 38911,
+      "vues": 5123,
       "invisible": false,
-      "depuis": "2026-11-27T08:14:42.737Z"
+      "depuis": "2026-11-27T11:30:37.925Z"
     },
     "alertes": {
       "threads": "2026-11-S3",
@@ -727,7 +727,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-11-30T20:00:41.047Z"
+    "derniere": "2026-11-30T21:01:18.239Z"
   },
   "abonnes": {
     "instagram": {
@@ -766,8 +766,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-11",
-    "genereLe": "2026-11-30T20:27:46.355Z",
-    "posts": 170,
+    "genereLe": "2026-11-30T21:01:25.928Z",
+    "posts": 171,
     "parReseau": {
       "threads": {
         "posts": 43,
@@ -778,7 +778,7 @@
         "moyenne": 8.1
       },
       "facebook": {
-        "posts": 42,
+        "posts": 43,
         "moyenne": 4.1
       },
       "bluesky": {
@@ -814,7 +814,7 @@
         "moyenne": 6.8
       },
       "soir": {
-        "posts": 32,
+        "posts": 33,
         "moyenne": 4.8
       }
     },
@@ -839,8 +839,8 @@
       },
       "facebook": {
         "20 h – 21 h 30": {
-          "posts": 14,
-          "moyenne": 6.8
+          "posts": 15,
+          "moyenne": 6.6
         },
         "8 h – 9 h 30": {
           "posts": 25,
@@ -884,7 +884,7 @@
         }
       }
     },
-    "interactionsTotal": 1094,
+    "interactionsTotal": 1098,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36189",
       "channel": "threads",
@@ -931,7 +931,7 @@
         "moyenne": 6.2
       },
       "sans": {
-        "posts": 99,
+        "posts": 100,
         "moyenne": 6.6
       }
     },
@@ -984,7 +984,7 @@
     },
     "conseils": [
       "Threads : le créneau 7 h – 8 h 30 fait 2,5 fois mieux que 10 h – 11 h 30 (18 contre 7.3 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Facebook : le créneau 20 h – 21 h 30 fait 2,2 fois mieux que 8 h – 9 h 30 (6.8 contre 3.1 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Facebook : le créneau 20 h – 21 h 30 fait 2,1 fois mieux que 8 h – 9 h 30 (6.6 contre 3.1 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Instagram : le créneau 12 h – 13 h 30 fait 2,2 fois mieux que 18 h – 19 h 30 (10.5 contre 4.8 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Le format « reponse » fait 134 fois mieux que « reply » (13.4 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « reply » de la rotation dans config/channels.json."
     ]

@@ -1,6 +1,6 @@
 {
-  "genereLe": "2026-11-30T22:20:35.194Z",
-  "jour": "2026-11-30",
+  "genereLe": "2026-11-30T23:00:48.207Z",
+  "jour": "2026-12-01",
   "reseaux": {
     "instagram": {
       "actif": true,
@@ -24,7 +24,7 @@
         "end": 7
       },
       "formats": null,
-      "aujourdhui": 2,
+      "aujourdhui": 0,
       "semaine": 14,
       "total": 109,
       "dernier": "2026-11-30T17:08:27.589Z",
@@ -60,7 +60,7 @@
         "image",
         "reply"
       ],
-      "aujourdhui": 2,
+      "aujourdhui": 0,
       "semaine": 12,
       "total": 108,
       "dernier": "2026-11-30T12:24:43.843Z",
@@ -88,7 +88,7 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 2,
+      "aujourdhui": 0,
       "semaine": 14,
       "total": 106,
       "dernier": "2026-11-30T20:27:43.831Z",
@@ -122,7 +122,7 @@
       "formats": [
         "reponse"
       ],
-      "aujourdhui": 2,
+      "aujourdhui": 0,
       "semaine": 13,
       "total": 105,
       "dernier": "2026-11-30T09:27:14.436Z",
@@ -156,7 +156,7 @@
       "formats": [
         "reponse"
       ],
-      "aujourdhui": 2,
+      "aujourdhui": 0,
       "semaine": 12,
       "total": 108,
       "dernier": "2026-11-30T12:00:41.270Z",
@@ -626,12 +626,13 @@
     }
   },
   "rapports": [
+    "2026-11",
     "2026-10",
     "2026-09"
   ],
   "jetons": {
     "v": 2,
-    "verifieLe": "2026-11-29T23:00:38.588Z",
+    "verifieLe": "2026-11-30T23:00:48.207Z",
     "meta": {
       "expireLe": null,
       "restant": null,
@@ -655,7 +656,7 @@
     },
     "threads": {
       "expireLe": "2027-01-15T13:45:26.000Z",
-      "restant": 47,
+      "restant": 46,
       "renouvellement": "automatique",
       "valide": true,
       "type": "USER",
@@ -732,294 +733,125 @@
   "abonnes": {
     "instagram": {
       "debut": 10120,
-      "fin": 10128,
-      "gain": 8,
+      "fin": 10127,
+      "gain": 7,
       "pct": 0.1,
-      "depuis": "2026-11-23",
-      "au": "2026-11-30"
+      "depuis": "2026-11-24",
+      "au": "2026-12-01"
     },
     "facebook": {
       "debut": 42524,
       "fin": 42542,
       "gain": 18,
       "pct": 0,
-      "depuis": "2026-11-23",
-      "au": "2026-11-30"
+      "depuis": "2026-11-24",
+      "au": "2026-12-01"
     },
     "bluesky": {
-      "debut": 13,
+      "debut": 14,
       "fin": 16,
-      "gain": 3,
-      "pct": 23.1,
-      "depuis": "2026-11-23",
-      "au": "2026-11-30"
+      "gain": 2,
+      "pct": 14.3,
+      "depuis": "2026-11-24",
+      "au": "2026-12-01"
     },
     "threads": {
       "debut": 1173,
-      "fin": 1181,
-      "gain": 8,
-      "pct": 0.7,
-      "depuis": "2026-11-23",
-      "au": "2026-11-30"
+      "fin": 1179,
+      "gain": 6,
+      "pct": 0.5,
+      "depuis": "2026-11-24",
+      "au": "2026-12-01"
     },
     "x": null
   },
   "rapportEnCours": {
-    "mois": "2026-11",
-    "genereLe": "2026-11-30T22:20:39.131Z",
-    "posts": 171,
-    "parReseau": {
-      "threads": {
-        "posts": 43,
-        "moyenne": 13.4
-      },
-      "instagram": {
-        "posts": 42,
-        "moyenne": 8.1
-      },
-      "facebook": {
-        "posts": 43,
-        "moyenne": 4.1
-      },
-      "bluesky": {
-        "posts": 43,
-        "moyenne": 0
-      }
-    },
-    "parFormat": {
-      "reponse": {
-        "posts": 43,
-        "moyenne": 13.4
-      },
-      "card": {
-        "posts": 13,
-        "moyenne": 0.2
-      },
-      "image": {
-        "posts": 18,
-        "moyenne": 0
-      },
-      "reply": {
-        "posts": 12,
-        "moyenne": 0
-      }
-    },
-    "parCreneau": {
-      "après-midi": {
-        "posts": 48,
-        "moyenne": 6.9
-      },
-      "matin": {
-        "posts": 90,
-        "moyenne": 6.8
-      },
-      "soir": {
-        "posts": 33,
-        "moyenne": 4.8
-      }
-    },
-    "parCreneauReseau": {
-      "threads": {
-        "7 h – 8 h 30": {
-          "posts": 23,
-          "moyenne": 18
-        },
-        "13 h – 14 h 30": {
-          "posts": 4,
-          "moyenne": 12.5
-        },
-        "10 h – 11 h 30": {
-          "posts": 15,
-          "moyenne": 7.3
-        },
-        "hors créneau": {
-          "posts": 1,
-          "moyenne": 2
-        }
-      },
-      "facebook": {
-        "20 h – 21 h 30": {
-          "posts": 15,
-          "moyenne": 6.6
-        },
-        "8 h – 9 h 30": {
-          "posts": 25,
-          "moyenne": 3.1
-        },
-        "hors créneau": {
-          "posts": 3,
-          "moyenne": 0
-        }
-      },
-      "bluesky": {
-        "8 h – 9 h 30": {
-          "posts": 24,
-          "moyenne": 0.1
-        },
-        "hors créneau": {
-          "posts": 3,
-          "moyenne": 0
-        },
-        "12 h – 13 h 30": {
-          "posts": 12,
-          "moyenne": 0
-        },
-        "18 h – 19 h 30": {
-          "posts": 4,
-          "moyenne": 0
-        }
-      },
-      "instagram": {
-        "12 h – 13 h 30": {
-          "posts": 26,
-          "moyenne": 10.5
-        },
-        "18 h – 19 h 30": {
-          "posts": 11,
-          "moyenne": 4.8
-        },
-        "hors créneau": {
-          "posts": 5,
-          "moyenne": 3.2
-        }
-      }
-    },
-    "interactionsTotal": 1098,
-    "meilleur": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36189",
-      "channel": "threads",
-      "mediaId": "18031459883876591",
-      "publieLe": "2026-11-15T07:29:58.543Z",
-      "jalon": 7,
-      "releveLe": "2026-11-22T08:00:43.336Z",
-      "likes": 108,
-      "commentairesBruts": 4,
-      "partages": 4,
-      "vues": 3824,
-      "commentaires": 3,
-      "v": 2,
-      "titre": "Déjà 20 200 grues cendrées à Arjuzanx, 2,6 fois plus qu’en 2025",
-      "lien": "https://www.threads.com/@lovaquitaine/post/DfwPXx-nK7V",
-      "format": "reponse",
-      "mention": false,
-      "creneau": "matin",
-      "creneauReseau": "7 h – 8 h 30"
-    },
-    "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36351",
-      "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n3gr2cufxg2v",
-      "publieLe": "2026-11-29T08:05:11.013Z",
-      "format": "card",
-      "jalon": 1,
-      "releveLe": "2026-11-30T08:20:40.732Z",
-      "likes": 0,
-      "commentairesBruts": 0,
-      "partages": 0,
-      "vues": null,
-      "commentaires": 0,
-      "v": 2,
-      "titre": "À Limoges, une arène romaine géante repose sous un jardin public",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3gr2cufxg2v",
-      "mention": false,
-      "creneau": "matin",
-      "creneauReseau": "8 h – 9 h 30"
-    },
+    "mois": "2026-12",
+    "genereLe": "2026-11-30T23:00:55.035Z",
+    "posts": 0,
+    "parReseau": {},
+    "parFormat": {},
+    "parCreneau": {},
+    "parCreneauReseau": {},
+    "interactionsTotal": 0,
+    "meilleur": null,
+    "moinsBon": null,
     "mentions": {
       "avec": {
-        "posts": 71,
-        "moyenne": 6.2
+        "posts": 0,
+        "moyenne": 0
       },
       "sans": {
-        "posts": 100,
-        "moyenne": 6.6
+        "posts": 0,
+        "moyenne": 0
       }
     },
-    "publies": {
-      "threads": 45,
-      "facebook": 46,
-      "bluesky": 45,
-      "x": 45,
-      "instagram": 44
-    },
+    "publies": {},
     "abonnes": {
       "instagram": {
-        "debut": 10135,
-        "fin": 10128,
-        "gain": -7,
-        "pct": -0.1,
-        "depuis": "2026-11-01",
-        "au": "2026-11-30"
+        "debut": 10127,
+        "fin": 10127,
+        "gain": 0,
+        "pct": 0,
+        "depuis": "2026-12-01",
+        "au": "2026-12-01"
       },
       "facebook": {
-        "debut": 42567,
+        "debut": 42542,
         "fin": 42542,
-        "gain": -25,
-        "pct": -0.1,
-        "depuis": "2026-11-01",
-        "au": "2026-11-30"
+        "gain": 0,
+        "pct": 0,
+        "depuis": "2026-12-01",
+        "au": "2026-12-01"
       },
       "bluesky": {
-        "debut": 10,
+        "debut": 16,
         "fin": 16,
-        "gain": 6,
-        "pct": 60,
-        "depuis": "2026-11-01",
-        "au": "2026-11-30"
+        "gain": 0,
+        "pct": 0,
+        "depuis": "2026-12-01",
+        "au": "2026-12-01"
       },
       "threads": {
-        "debut": 1156,
-        "fin": 1181,
-        "gain": 25,
-        "pct": 2.2,
-        "depuis": "2026-11-01",
-        "au": "2026-11-30"
+        "debut": 1179,
+        "fin": 1179,
+        "gain": 0,
+        "pct": 0,
+        "depuis": "2026-12-01",
+        "au": "2026-12-01"
       },
       "x": null
     },
-    "engagement": {
-      "threads": 1.13,
-      "instagram": 0.08,
-      "facebook": 0.01
-    },
+    "engagement": {},
     "conseils": [
-      "Threads : le créneau 7 h – 8 h 30 fait 2,5 fois mieux que 10 h – 11 h 30 (18 contre 7.3 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Facebook : le créneau 20 h – 21 h 30 fait 2,1 fois mieux que 8 h – 9 h 30 (6.6 contre 3.1 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Instagram : le créneau 12 h – 13 h 30 fait 2,2 fois mieux que 18 h – 19 h 30 (10.5 contre 4.8 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Le format « reponse » fait 134 fois mieux que « reply » (13.4 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « reply » de la rotation dans config/channels.json."
+      "Trop peu de recul pour conseiller quoi que ce soit : il faut une dizaine de posts mesurés."
     ]
   },
   "couts": {
     "jour": {
-      "appels": 6,
-      "entree": 48124,
-      "sortie": 5279,
-      "cout": 0.298076,
-      "cle": "2026-11-30"
+      "appels": 0,
+      "entree": 0,
+      "sortie": 0,
+      "cout": 0,
+      "cle": "2026-12-01"
     },
     "semaine": {
-      "appels": 27,
-      "entree": 217000,
-      "sortie": 24992,
-      "cout": 1.3678400000000002
+      "appels": 21,
+      "entree": 168596,
+      "sortie": 18792,
+      "cout": 1.050224
     },
     "mois": {
-      "appels": 107,
-      "entree": 857257,
-      "sortie": 97399,
-      "cout": 5.377007999999999,
-      "cle": "2026-11"
+      "appels": 0,
+      "entree": 0,
+      "sortie": 0,
+      "cout": 0,
+      "cle": "2026-12"
     },
-    "projection": 5.38,
-    "moyenneAppel": 0.0503,
-    "parModele": {
-      "claude-opus-5-5": 107
-    },
+    "projection": 0,
+    "moyenneAppel": 0,
+    "parModele": {},
     "serie": [
-      [
-        "2026-11-17",
-        0.0498
-      ],
       [
         "2026-11-18",
         0.2899
@@ -1071,6 +903,10 @@
       [
         "2026-11-30",
         0.2981
+      ],
+      [
+        "2026-12-01",
+        0
       ]
     ],
     "depuis": "2026-09-23"

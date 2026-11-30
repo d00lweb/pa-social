@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-11-30T07:21:06.621Z",
+  "genereLe": "2026-11-30T08:00:43.743Z",
   "jour": "2026-11-30",
   "reseaux": {
     "instagram": {
@@ -88,11 +88,11 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 0,
-      "semaine": 14,
-      "total": 104,
-      "dernier": "2026-11-29T20:30:30.370Z",
-      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1807956067996940"
+      "aujourdhui": 1,
+      "semaine": 15,
+      "total": 105,
+      "dernier": "2026-11-30T08:09:12.026Z",
+      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1808508151275065"
     },
     "threads": {
       "actif": true,
@@ -168,7 +168,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36366",
       "titre": "Kiwi de l’Adour : la récolte divisée par deux dans les Landes",
       "lien": "https://passion-aquitaine.ouest-france.fr/kiwi-adour-landes-trop-eau-replantation/",
-      "at": "2026-11-30T07:28:10.707Z",
+      "at": "2026-11-30T08:09:12.026Z",
       "reseaux": {
         "threads": {
           "texte": "Une récolte divisée par deux 📉 C’est le bilan 2026 du kiwi de l’Adour, le seul kiwi Label Rouge de France, cultivé dans les Landes. En cause : beaucoup trop d’eau. Pour tenir le coup, la filière peut compter sur un plan de 1,2 M€. Vous saviez qu’un kiwi landais portait ce label ?",
@@ -177,6 +177,14 @@
           "reponse": "👉 Tous les détails : https://passion-aquitaine.ouest-france.fr/kiwi-adour-landes-trop-eau-replantation/",
           "sujet": "Landes",
           "publieLe": "2026-11-30T07:28:10.707Z"
+        },
+        "facebook": {
+          "texte": "Dans les vergers landais, trop d’eau a fait tomber de moitié la récolte du seul kiwi Label Rouge de France 🌧️",
+          "image": null,
+          "mode": "lien",
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-11-30T08:09:12.026Z"
         }
       }
     },
@@ -415,6 +423,16 @@
   ],
   "publications": [
     {
+      "channel": "facebook",
+      "at": "2026-11-30T08:09:12.026Z",
+      "titre": "Kiwi de l’Adour : la récolte divisée par deux dans les Landes",
+      "lien": "https://passion-aquitaine.ouest-france.fr/kiwi-adour-landes-trop-eau-replantation/",
+      "lienPost": "https://www.facebook.com/1720946116697936/posts/1808508151275065",
+      "format": "lien",
+      "texte": "Dans les vergers landais, trop d’eau a fait tomber de moitié la récolte du seul kiwi Label Rouge de France 🌧️",
+      "image": null
+    },
+    {
       "channel": "threads",
       "at": "2026-11-30T07:28:10.707Z",
       "titre": "Kiwi de l’Adour : la récolte divisée par deux dans les Landes",
@@ -503,28 +521,9 @@
       "format": "lien",
       "texte": "Au Barp, en pleine forêt girondine, le Laser Mégajoule du CEA dirige 176 faisceaux pour recréer le cœur d’une étoile 🌟",
       "image": null
-    },
-    {
-      "channel": "instagram",
-      "at": "2026-11-28T17:34:14.284Z",
-      "titre": "En 2070, la Charente-Maritime ressemblera à Royan : pourquoi la station balnéaire vit déjà dans le futur",
-      "lien": "https://passion-aquitaine.ouest-france.fr/charente-maritime-seniors-royan-2070/",
-      "lienPost": "https://www.instagram.com/p/DgSzURPDWl-/",
-      "format": null,
-      "texte": "Et si Royan montrait déjà à quoi ressemblera toute la Charente-Maritime en 2070 ?\n⠀\nLes seniors y représentent 49,2 % des habitants, quand l’Insee en projette 44,4 % pour le département en 2070. Un défi concret : les logements adaptés manquent 🏠\n⠀\n➡️ Article complet sur le site Passion Aquitaine\n⠀\n#Royan #CharenteMaritime #Seniors",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261126-7ee6e2d3-1.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "facebook",
-      "dueAt": "2026-11-30T08:09:02.538Z",
-      "prochainPassage": "2026-11-30T08:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Kiwi de l’Adour : la récolte divisée par deux dans les Landes"
-    },
     {
       "channel": "x",
       "dueAt": "2026-11-30T08:20:00.000Z",
@@ -609,7 +608,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 781,
+    "releves": 782,
     "parReseau": {
       "instagram": {
         "posts": 93,
@@ -731,7 +730,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-11-30T07:00:42.045Z"
+    "derniere": "2026-11-30T08:00:43.743Z"
   },
   "abonnes": {
     "instagram": {
@@ -770,12 +769,12 @@
   },
   "rapportEnCours": {
     "mois": "2026-11",
-    "genereLe": "2026-11-30T07:28:12.744Z",
-    "posts": 165,
+    "genereLe": "2026-11-30T08:09:14.924Z",
+    "posts": 166,
     "parReseau": {
       "threads": {
-        "posts": 42,
-        "moyenne": 13.5
+        "posts": 43,
+        "moyenne": 13.4
       },
       "instagram": {
         "posts": 40,
@@ -792,8 +791,8 @@
     },
     "parFormat": {
       "reponse": {
-        "posts": 42,
-        "moyenne": 13.5
+        "posts": 43,
+        "moyenne": 13.4
       },
       "card": {
         "posts": 12,
@@ -809,13 +808,13 @@
       }
     },
     "parCreneau": {
+      "matin": {
+        "posts": 88,
+        "moyenne": 6.9
+      },
       "après-midi": {
         "posts": 47,
         "moyenne": 6.9
-      },
-      "matin": {
-        "posts": 87,
-        "moyenne": 6.8
       },
       "soir": {
         "posts": 31,
@@ -825,8 +824,8 @@
     "parCreneauReseau": {
       "threads": {
         "7 h – 8 h 30": {
-          "posts": 22,
-          "moyenne": 18.4
+          "posts": 23,
+          "moyenne": 18
         },
         "13 h – 14 h 30": {
           "posts": 4,
@@ -888,7 +887,7 @@
         }
       }
     },
-    "interactionsTotal": 1026,
+    "interactionsTotal": 1036,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36189",
       "channel": "threads",
@@ -934,8 +933,8 @@
     },
     "mentions": {
       "avec": {
-        "posts": 68,
-        "moyenne": 6.2
+        "posts": 69,
+        "moyenne": 6.3
       },
       "sans": {
         "posts": 97,
@@ -944,7 +943,7 @@
     },
     "publies": {
       "threads": 44,
-      "facebook": 44,
+      "facebook": 45,
       "bluesky": 43,
       "x": 43,
       "instagram": 42
@@ -985,14 +984,14 @@
       "x": null
     },
     "engagement": {
-      "threads": 1.14,
+      "threads": 1.13,
       "instagram": 0.08,
       "facebook": 0.01
     },
     "conseils": [
-      "Threads : le créneau 7 h – 8 h 30 fait 2,5 fois mieux que 10 h – 11 h 30 (18.4 contre 7.3 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Threads : le créneau 7 h – 8 h 30 fait 2,5 fois mieux que 10 h – 11 h 30 (18 contre 7.3 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Instagram : le créneau 12 h – 13 h 30 fait 2,1 fois mieux que 18 h – 19 h 30 (10.7 contre 5 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Le format « reponse » fait 135 fois mieux que « reply » (13.5 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « reply » de la rotation dans config/channels.json.",
+      "Le format « reponse » fait 134 fois mieux que « reply » (13.4 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « reply » de la rotation dans config/channels.json.",
       "Abonnés : Threads progresse le plus (+25, +2,2 %) ; Facebook recule (−25), à surveiller."
     ]
   },

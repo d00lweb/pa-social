@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-01T18:24:02.613Z",
+  "genereLe": "2026-12-01T19:00:39.323Z",
   "jour": "2026-12-01",
   "reseaux": {
     "instagram": {
@@ -561,6 +561,15 @@
       "titre": "Né de son grand-père : le premier ourson de la vallée d’Aspe depuis 2004"
     },
     {
+      "channel": "threads",
+      "dueAt": "2026-12-02T09:08:49.075Z",
+      "prochainPassage": "2026-12-02T09:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Marion Wagon : l’ADN de la fillette tiré d’un cahier de poésie après sa disparition à Agen"
+    },
+    {
       "channel": "x",
       "dueAt": "2026-12-02T09:20:00.000Z",
       "prochainPassage": "2026-12-02T09:20:00.000Z",
@@ -570,6 +579,15 @@
       "titre": "Né de son grand-père : le premier ourson de la vallée d’Aspe depuis 2004"
     },
     {
+      "channel": "x",
+      "dueAt": "2026-12-02T11:20:00.000Z",
+      "prochainPassage": "2026-12-02T11:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Marion Wagon : l’ADN de la fillette tiré d’un cahier de poésie après sa disparition à Agen"
+    },
+    {
       "channel": "instagram",
       "dueAt": "2026-12-02T11:30:47.314Z",
       "prochainPassage": "2026-12-02T12:00:00.000Z",
@@ -577,6 +595,15 @@
       "prevuInitialement": "2026-12-01T17:33:10.372Z",
       "raison": "le nombre de posts du jour était atteint",
       "titre": "Sous la Dune du Pilat, des outils de pêche de l’âge du fer menacés par l’océan"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-02T12:27:33.265Z",
+      "prochainPassage": "2026-12-02T13:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Marion Wagon : l’ADN de la fillette tiré d’un cahier de poésie après sa disparition à Agen"
     },
     {
       "channel": "instagram",
@@ -597,6 +624,15 @@
       "titre": "Né de son grand-père : le premier ourson de la vallée d’Aspe depuis 2004"
     },
     {
+      "channel": "facebook",
+      "dueAt": "2026-12-03T08:08:04.499Z",
+      "prochainPassage": "2026-12-03T08:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Marion Wagon : l’ADN de la fillette tiré d’un cahier de poésie après sa disparition à Agen"
+    },
+    {
       "channel": "instagram",
       "dueAt": "2026-12-03T12:07:39.991Z",
       "prochainPassage": "2026-12-03T12:20:00.000Z",
@@ -604,6 +640,15 @@
       "prevuInitialement": null,
       "raison": null,
       "titre": "Né de son grand-père : le premier ourson de la vallée d’Aspe depuis 2004"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-03T18:25:13.088Z",
+      "prochainPassage": "2026-12-03T19:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Marion Wagon : l’ADN de la fillette tiré d’un cahier de poésie après sa disparition à Agen"
     }
   ],
   "alertes": [],
@@ -770,7 +815,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-01T18:28:38.934Z",
+    "genereLe": "2026-12-01T19:00:53.528Z",
     "posts": 0,
     "parReseau": {},
     "parFormat": {},
@@ -838,29 +883,29 @@
   },
   "couts": {
     "jour": {
-      "appels": 4,
-      "entree": 32050,
-      "sortie": 3680,
-      "cout": 0.2018,
+      "appels": 5,
+      "entree": 40057,
+      "sortie": 4516,
+      "cout": 0.250548,
       "cle": "2026-12-01"
     },
     "semaine": {
-      "appels": 25,
-      "entree": 200646,
-      "sortie": 22472,
-      "cout": 1.252024
+      "appels": 26,
+      "entree": 208653,
+      "sortie": 23308,
+      "cout": 1.3007719999999998
     },
     "mois": {
-      "appels": 4,
-      "entree": 32050,
-      "sortie": 3680,
-      "cout": 0.2018,
+      "appels": 5,
+      "entree": 40057,
+      "sortie": 4516,
+      "cout": 0.250548,
       "cle": "2026-12"
     },
-    "projection": 6.26,
-    "moyenneAppel": 0.0505,
+    "projection": 7.77,
+    "moyenneAppel": 0.0501,
     "parModele": {
-      "claude-opus-5-5": 4
+      "claude-opus-5-5": 5
     },
     "serie": [
       [
@@ -917,7 +962,7 @@
       ],
       [
         "2026-12-01",
-        0.2018
+        0.2505
       ]
     ],
     "depuis": "2026-09-23"

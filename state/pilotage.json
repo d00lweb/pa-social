@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-02T20:00:56.266Z",
+  "genereLe": "2026-12-02T20:20:36.232Z",
   "jour": "2026-12-02",
   "reseaux": {
     "instagram": {
@@ -654,7 +654,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 829,
+    "releves": 830,
     "parReseau": {
       "instagram": {
         "posts": 99,
@@ -726,9 +726,9 @@
     },
     "facebook": {
       "publications": 5,
-      "vues": 6320,
+      "vues": 18768,
       "invisible": false,
-      "depuis": "2026-11-29T08:27:17.822Z"
+      "depuis": "2026-11-29T20:30:30.370Z"
     },
     "alertes": {
       "threads": "2026-11-S3",
@@ -816,9 +816,13 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-02T20:01:00.610Z",
-    "posts": 9,
+    "genereLe": "2026-12-02T20:20:40.868Z",
+    "posts": 10,
     "parReseau": {
+      "facebook": {
+        "posts": 2,
+        "moyenne": 8.5
+      },
       "threads": {
         "posts": 3,
         "moyenne": 6.7
@@ -826,10 +830,6 @@
       "instagram": {
         "posts": 2,
         "moyenne": 3.5
-      },
-      "facebook": {
-        "posts": 1,
-        "moyenne": 3
       },
       "bluesky": {
         "posts": 3,
@@ -851,6 +851,10 @@
       }
     },
     "parCreneau": {
+      "soir": {
+        "posts": 2,
+        "moyenne": 7
+      },
       "matin": {
         "posts": 6,
         "moyenne": 4.8
@@ -858,10 +862,6 @@
       "après-midi": {
         "posts": 2,
         "moyenne": 0.5
-      },
-      "soir": {
-        "posts": 1,
-        "moyenne": 0
       }
     },
     "parCreneauReseau": {
@@ -890,6 +890,10 @@
         }
       },
       "facebook": {
+        "20 h – 21 h 30": {
+          "posts": 1,
+          "moyenne": 14
+        },
         "8 h – 9 h 30": {
           "posts": 1,
           "moyenne": 3
@@ -910,26 +914,29 @@
         }
       }
     },
-    "interactionsTotal": 30,
+    "interactionsTotal": 44,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36403",
-      "channel": "threads",
-      "mediaId": "18025315544745232",
-      "publieLe": "2026-12-01T06:27:11.555Z",
-      "format": "reponse",
+      "channel": "facebook",
+      "mediaId": "227437307428711_1810469521078928",
+      "publieLe": "2026-12-01T20:16:47.115Z",
+      "format": null,
       "jalon": 1,
-      "releveLe": "2026-12-02T07:00:52.020Z",
-      "likes": 9,
+      "releveLe": "2026-12-02T20:20:36.232Z",
+      "likes": 11,
       "commentairesBruts": 1,
-      "partages": 0,
-      "vues": 1176,
+      "partages": 3,
+      "vues": 14400,
+      "reactions": 11,
+      "portee": 0,
+      "clics": 211,
       "commentaires": 0,
       "v": 2,
       "titre": "Sous la Dune du Pilat, des outils de pêche de l’âge du fer menacés par l’océan",
-      "lien": "https://www.threads.com/@lovaquitaine/post/DgZU9WQlokY",
+      "lien": "https://www.facebook.com/1720946116697936/posts/1810469521078928",
       "mention": false,
-      "creneau": "matin",
-      "creneauReseau": "7 h – 8 h 30"
+      "creneau": "soir",
+      "creneauReseau": "20 h – 21 h 30"
     },
     "moinsBon": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36396",
@@ -957,8 +964,8 @@
         "moyenne": 3.6
       },
       "sans": {
-        "posts": 4,
-        "moyenne": 3
+        "posts": 5,
+        "moyenne": 5.2
       }
     },
     "publies": {
@@ -1004,15 +1011,15 @@
       "x": null
     },
     "engagement": {
+      "facebook": 0.02,
       "threads": 0.57,
-      "instagram": 0.03,
-      "facebook": 0.01
+      "instagram": 0.03
     },
     "conseils": [
       "Le format « reponse » fait 67 fois mieux que « reply » (6.7 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « reply » de la rotation dans config/channels.json.",
       "Abonnés : Instagram progresse le plus (+8, +0,1 %).",
-      "Rapporté aux abonnés, Threads engage 57 fois plus que Facebook (0,57 % contre 0,01 %) : c’est là que chaque post compte le plus.",
-      "Les posts avec mention font 0.6 interactions de plus en moyenne : le mécanisme mérite d'être étendu."
+      "Rapporté aux abonnés, Threads engage 28,5 fois plus que Facebook (0,57 % contre 0,02 %) : c’est là que chaque post compte le plus.",
+      "Les mentions n'apportent rien de mesurable pour l'instant (3.6 contre 5.2). À laisser tourner encore un mois avant de conclure."
     ]
   },
   "couts": {

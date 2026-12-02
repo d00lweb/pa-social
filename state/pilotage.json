@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-02T10:03:39.173Z",
+  "genereLe": "2026-12-02T10:20:46.774Z",
   "jour": "2026-12-02",
   "reseaux": {
     "instagram": {
@@ -123,7 +123,7 @@
         "reponse"
       ],
       "aujourdhui": 2,
-      "semaine": 14,
+      "semaine": 13,
       "total": 110,
       "dernier": "2026-12-02T10:10:03.090Z",
       "lienDernier": "https://www.threads.com/@lovaquitaine/post/DgcTQhMGwIb"
@@ -657,7 +657,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 821,
+    "releves": 823,
     "parReseau": {
       "instagram": {
         "posts": 97,
@@ -672,8 +672,8 @@
         "interactionsMoyennes": 1.4
       },
       "threads": {
-        "posts": 96,
-        "interactionsMoyennes": 11.7
+        "posts": 97,
+        "interactionsMoyennes": 11.6
       }
     }
   },
@@ -819,12 +819,12 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-02T10:10:05.518Z",
-    "posts": 5,
+    "genereLe": "2026-12-02T10:20:52.944Z",
+    "posts": 6,
     "parReseau": {
       "threads": {
-        "posts": 2,
-        "moyenne": 6
+        "posts": 3,
+        "moyenne": 6.7
       },
       "instagram": {
         "posts": 1,
@@ -841,8 +841,8 @@
     },
     "parFormat": {
       "reponse": {
-        "posts": 2,
-        "moyenne": 6
+        "posts": 3,
+        "moyenne": 6.7
       },
       "card": {
         "posts": 1,
@@ -851,8 +851,8 @@
     },
     "parCreneau": {
       "matin": {
-        "posts": 5,
-        "moyenne": 4.2
+        "posts": 6,
+        "moyenne": 4.8
       }
     },
     "parCreneauReseau": {
@@ -860,6 +860,10 @@
         "7 h – 8 h 30": {
           "posts": 1,
           "moyenne": 9
+        },
+        "10 h – 11 h 30": {
+          "posts": 1,
+          "moyenne": 8
         },
         "hors créneau": {
           "posts": 1,
@@ -885,7 +889,7 @@
         }
       }
     },
-    "interactionsTotal": 21,
+    "interactionsTotal": 29,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36403",
       "channel": "threads",
@@ -928,8 +932,8 @@
     },
     "mentions": {
       "avec": {
-        "posts": 3,
-        "moyenne": 3
+        "posts": 4,
+        "moyenne": 4.3
       },
       "sans": {
         "posts": 2,
@@ -979,14 +983,14 @@
       "x": null
     },
     "engagement": {
-      "threads": 0.51,
+      "threads": 0.57,
       "instagram": 0.06,
       "facebook": 0.01
     },
     "conseils": [
-      "Le format « reponse » fait 60 fois mieux que « card » (6 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « card » de la rotation dans config/channels.json.",
+      "Le format « reponse » fait 67 fois mieux que « card » (6.7 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « card » de la rotation dans config/channels.json.",
       "Abonnés : Instagram progresse le plus (+8, +0,1 %).",
-      "Rapporté aux abonnés, Threads engage 51 fois plus que Facebook (0,51 % contre 0,01 %) : c’est là que chaque post compte le plus."
+      "Rapporté aux abonnés, Threads engage 57 fois plus que Facebook (0,57 % contre 0,01 %) : c’est là que chaque post compte le plus."
     ]
   },
   "couts": {

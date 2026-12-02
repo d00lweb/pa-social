@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-02T11:00:44.586Z",
+  "genereLe": "2026-12-02T11:20:38.999Z",
   "jour": "2026-12-02",
   "reseaux": {
     "instagram": {
@@ -24,11 +24,11 @@
         "end": 7
       },
       "formats": null,
-      "aujourdhui": 0,
+      "aujourdhui": 1,
       "semaine": 14,
-      "total": 111,
-      "dernier": "2026-12-01T11:10:10.703Z",
-      "lienDernier": "https://www.instagram.com/p/DgZ1wWWDswu/"
+      "total": 112,
+      "dernier": "2026-12-02T11:31:21.083Z",
+      "lienDernier": "https://www.instagram.com/p/Dgcc9aRkTYE/"
     },
     "bluesky": {
       "actif": true,
@@ -156,19 +156,67 @@
       "formats": [
         "reponse"
       ],
-      "aujourdhui": 1,
-      "semaine": 12,
-      "total": 112,
-      "dernier": "2026-12-02T09:24:42.673Z",
+      "aujourdhui": 2,
+      "semaine": 13,
+      "total": 113,
+      "dernier": "2026-12-02T11:20:43.815Z",
       "lienDernier": null
     }
   },
   "articles": [
     {
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36403",
+      "titre": "Sous la Dune du Pilat, des outils de pêche de l’âge du fer menacés par l’océan",
+      "lien": "https://passion-aquitaine.ouest-france.fr/dune-pilat-outils-peche-age-fer/",
+      "at": "2026-12-02T11:31:21.083Z",
+      "reseaux": {
+        "threads": {
+          "texte": "On imagine la dune du Pilat comme un décor de vacances. Pourtant, à son pied, 🏺 des archéologues ont trouvé les premiers indices de pêche de l’âge du fer : un flotteur et un galet-lest. Problème, l’océan menace ces vestiges, et le musée qu’on leur avait promis ne figure pas parmi les priorités.",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261130-390238ee-th.jpg",
+          "mode": "reponse",
+          "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/dune-pilat-outils-peche-age-fer/",
+          "sujet": "Bassin d'Arcachon",
+          "publieLe": "2026-12-01T06:27:11.555Z"
+        },
+        "x": {
+          "texte": "Flotteur, galet-lest : la dune du Pilat révèle comment on pêchait à l’âge du fer. Des vestiges menacés par l’océan, en attente d’un musée promis 🏺",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261130-390238ee-x.jpg",
+          "mode": "reponse",
+          "reponse": "👉 Tous les détails : https://passion-aquitaine.ouest-france.fr/dune-pilat-outils-peche-age-fer/",
+          "sujet": null,
+          "publieLe": "2026-12-01T09:00:44.087Z"
+        },
+        "bluesky": {
+          "texte": "Au pied de la #DuneDuPilat, l’océan grignote un trésor archéologique 🌊 Un flotteur et un galet-lest y témoignent des premières traces de pêche de l’âge du fer sur le Bassin d’Arcachon. Le musée promis, lui, n’est pas une priorité.",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261130-390238ee-bsky.jpg",
+          "mode": "reply",
+          "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/dune-pilat-outils-peche-age-fer/",
+          "sujet": null,
+          "publieLe": "2026-12-01T11:26:23.439Z"
+        },
+        "facebook": {
+          "texte": "Un simple galet-lest et un flotteur racontent comment on pêchait déjà à l’âge du fer au pied de la dune du Pilat 🎣\nL’article est en premier commentaire.",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261130-390238ee-fb.jpg",
+          "mode": "photo",
+          "reponse": "📖 L'article complet : https://passion-aquitaine.ouest-france.fr/dune-pilat-outils-peche-age-fer/?at_medium=social&at_campaign=fb-photo",
+          "sujet": null,
+          "publieLe": "2026-12-01T20:16:47.115Z"
+        },
+        "instagram": {
+          "texte": "Et si les pêcheurs de l’âge du fer avaient laissé leurs outils au pied de la dune du Pilat ?\n⠀\nUn flotteur et un galet-lest y livrent les premiers indices de pêche de cette époque sur le Bassin d’Arcachon. L’océan les menace, et le musée promis attend toujours 🎣\n⠀\n➡️ Article complet sur le site Passion Aquitaine\n⠀\n#BassinDArcachon #DuneDuPilat #Archeologie",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261130-390238ee-1.jpg",
+          "mode": null,
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-12-02T11:31:21.083Z"
+        }
+      }
+    },
+    {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36422",
       "titre": "Marion Wagon : l’ADN de la fillette tiré d’un cahier de poésie après sa disparition à Agen",
       "lien": "https://passion-aquitaine.ouest-france.fr/marion-wagon-adn-fichier-decret/",
-      "at": "2026-12-02T10:10:03.090Z",
+      "at": "2026-12-02T11:20:43.815Z",
       "reseaux": {
         "threads": {
           "texte": "Dans l’affaire Marion Wagon, fillette disparue à Agen, l’ADN a été tiré d’un cahier de poésie 🗞️ Mi-novembre, il n’était pourtant pas inscrit au fichier national : une loi de 2021 attendait encore son décret d’application.",
@@ -177,6 +225,14 @@
           "reponse": "📍 L'histoire complète : https://passion-aquitaine.ouest-france.fr/marion-wagon-adn-fichier-decret/",
           "sujet": "Agen",
           "publieLe": "2026-12-02T10:10:03.090Z"
+        },
+        "x": {
+          "texte": "Une loi de 2021 sans décret : l’ADN de Marion Wagon, disparue à #Agen et tiré d’un cahier de poésie, n’était pas au fichier national mi-novembre 📰",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261201-250b6600-x.jpg",
+          "mode": "reponse",
+          "reponse": "📍 L'histoire complète : https://passion-aquitaine.ouest-france.fr/marion-wagon-adn-fichier-decret/",
+          "sujet": null,
+          "publieLe": "2026-12-02T11:20:43.815Z"
         }
       }
     },
@@ -249,46 +305,6 @@
           "reponse": null,
           "sujet": null,
           "publieLe": "2026-12-02T07:25:14.853Z"
-        }
-      }
-    },
-    {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36403",
-      "titre": "Sous la Dune du Pilat, des outils de pêche de l’âge du fer menacés par l’océan",
-      "lien": "https://passion-aquitaine.ouest-france.fr/dune-pilat-outils-peche-age-fer/",
-      "at": "2026-12-01T20:16:47.115Z",
-      "reseaux": {
-        "threads": {
-          "texte": "On imagine la dune du Pilat comme un décor de vacances. Pourtant, à son pied, 🏺 des archéologues ont trouvé les premiers indices de pêche de l’âge du fer : un flotteur et un galet-lest. Problème, l’océan menace ces vestiges, et le musée qu’on leur avait promis ne figure pas parmi les priorités.",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261130-390238ee-th.jpg",
-          "mode": "reponse",
-          "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/dune-pilat-outils-peche-age-fer/",
-          "sujet": "Bassin d'Arcachon",
-          "publieLe": "2026-12-01T06:27:11.555Z"
-        },
-        "x": {
-          "texte": "Flotteur, galet-lest : la dune du Pilat révèle comment on pêchait à l’âge du fer. Des vestiges menacés par l’océan, en attente d’un musée promis 🏺",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261130-390238ee-x.jpg",
-          "mode": "reponse",
-          "reponse": "👉 Tous les détails : https://passion-aquitaine.ouest-france.fr/dune-pilat-outils-peche-age-fer/",
-          "sujet": null,
-          "publieLe": "2026-12-01T09:00:44.087Z"
-        },
-        "bluesky": {
-          "texte": "Au pied de la #DuneDuPilat, l’océan grignote un trésor archéologique 🌊 Un flotteur et un galet-lest y témoignent des premières traces de pêche de l’âge du fer sur le Bassin d’Arcachon. Le musée promis, lui, n’est pas une priorité.",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261130-390238ee-bsky.jpg",
-          "mode": "reply",
-          "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/dune-pilat-outils-peche-age-fer/",
-          "sujet": null,
-          "publieLe": "2026-12-01T11:26:23.439Z"
-        },
-        "facebook": {
-          "texte": "Un simple galet-lest et un flotteur racontent comment on pêchait déjà à l’âge du fer au pied de la dune du Pilat 🎣\nL’article est en premier commentaire.",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261130-390238ee-fb.jpg",
-          "mode": "photo",
-          "reponse": "📖 L'article complet : https://passion-aquitaine.ouest-france.fr/dune-pilat-outils-peche-age-fer/?at_medium=social&at_campaign=fb-photo",
-          "sujet": null,
-          "publieLe": "2026-12-01T20:16:47.115Z"
         }
       }
     },
@@ -391,6 +407,26 @@
   ],
   "publications": [
     {
+      "channel": "instagram",
+      "at": "2026-12-02T11:31:21.083Z",
+      "titre": "Sous la Dune du Pilat, des outils de pêche de l’âge du fer menacés par l’océan",
+      "lien": "https://passion-aquitaine.ouest-france.fr/dune-pilat-outils-peche-age-fer/",
+      "lienPost": "https://www.instagram.com/p/Dgcc9aRkTYE/",
+      "format": null,
+      "texte": "Et si les pêcheurs de l’âge du fer avaient laissé leurs outils au pied de la dune du Pilat ?\n⠀\nUn flotteur et un galet-lest y livrent les premiers indices de pêche de cette époque sur le Bassin d’Arcachon. L’océan les menace, et le musée promis attend toujours 🎣\n⠀\n➡️ Article complet sur le site Passion Aquitaine\n⠀\n#BassinDArcachon #DuneDuPilat #Archeologie",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261130-390238ee-1.jpg"
+    },
+    {
+      "channel": "x",
+      "at": "2026-12-02T11:20:43.815Z",
+      "titre": "Marion Wagon : l’ADN de la fillette tiré d’un cahier de poésie après sa disparition à Agen",
+      "lien": "https://passion-aquitaine.ouest-france.fr/marion-wagon-adn-fichier-decret/",
+      "lienPost": null,
+      "format": "reponse",
+      "texte": "Une loi de 2021 sans décret : l’ADN de Marion Wagon, disparue à #Agen et tiré d’un cahier de poésie, n’était pas au fichier national mi-novembre 📰",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261201-250b6600-x.jpg"
+    },
+    {
       "channel": "threads",
       "at": "2026-12-02T10:10:03.090Z",
       "titre": "Marion Wagon : l’ADN de la fillette tiré d’un cahier de poésie après sa disparition à Agen",
@@ -469,47 +505,9 @@
       "format": "reply",
       "texte": "Au pied de la #DuneDuPilat, l’océan grignote un trésor archéologique 🌊 Un flotteur et un galet-lest y témoignent des premières traces de pêche de l’âge du fer sur le Bassin d’Arcachon. Le musée promis, lui, n’est pas une priorité.",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261130-390238ee-bsky.jpg"
-    },
-    {
-      "channel": "x",
-      "at": "2026-12-01T11:20:40.688Z",
-      "titre": "-24 % de vétérinaires ruraux en 10 ans : pourquoi Limoges veut inverser la tendance",
-      "lien": "https://passion-aquitaine.ouest-france.fr/veterinaire-rural-limoges-formation/",
-      "lienPost": null,
-      "format": "reponse",
-      "texte": "Des étables qui attendent un soignant qui ne vient plus 🐄 Les campagnes ont perdu 24 % de leurs vétérinaires en dix ans. #Limoges lance une formation spécialisée pour contrer la pénurie.",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261201-cd882fcb-x.jpg"
-    },
-    {
-      "channel": "instagram",
-      "at": "2026-12-01T11:10:10.703Z",
-      "titre": "Rachat promis à 180%, appartements jamais livrés : le scandale du château de la Cazine secoue la Creuse",
-      "lien": "https://passion-aquitaine.ouest-france.fr/chateau-de-la-cazine-escroquerie-creuse/",
-      "lienPost": "https://www.instagram.com/p/DgZ1wWWDswu/",
-      "format": null,
-      "texte": "Un château creusois, des appartements promis aux investisseurs, jamais livrés 📰\n⠀\nAu château de la Cazine, dans la Creuse, une décision britannique montre un rachat promis à 180 % et des alertes dès 2013. Les investisseurs ont un dernier recours en janvier.\n⠀\n➡️ Article complet sur le site Passion Aquitaine\n⠀\n#Creuse #ChateauDeLaCazine #Investissement",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261130-9d0fdba6-1.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "x",
-      "dueAt": "2026-12-02T11:20:00.000Z",
-      "prochainPassage": "2026-12-02T11:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Marion Wagon : l’ADN de la fillette tiré d’un cahier de poésie après sa disparition à Agen"
-    },
-    {
-      "channel": "instagram",
-      "dueAt": "2026-12-02T11:30:47.314Z",
-      "prochainPassage": "2026-12-02T12:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-01T17:33:10.372Z",
-      "raison": "le nombre de posts du jour était atteint",
-      "titre": "Sous la Dune du Pilat, des outils de pêche de l’âge du fer menacés par l’océan"
-    },
     {
       "channel": "threads",
       "dueAt": "2026-12-02T12:11:54.860Z",
@@ -657,11 +655,11 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 823,
+    "releves": 825,
     "parReseau": {
       "instagram": {
-        "posts": 97,
-        "interactionsMoyennes": 11.8
+        "posts": 98,
+        "interactionsMoyennes": 11.7
       },
       "bluesky": {
         "posts": 100,
@@ -819,16 +817,16 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-02T11:00:49.695Z",
-    "posts": 6,
+    "genereLe": "2026-12-02T11:31:25.831Z",
+    "posts": 7,
     "parReseau": {
       "threads": {
         "posts": 3,
         "moyenne": 6.7
       },
       "instagram": {
-        "posts": 1,
-        "moyenne": 6
+        "posts": 2,
+        "moyenne": 3.5
       },
       "facebook": {
         "posts": 1,
@@ -853,6 +851,10 @@
       "matin": {
         "posts": 6,
         "moyenne": 4.8
+      },
+      "après-midi": {
+        "posts": 1,
+        "moyenne": 1
       }
     },
     "parCreneauReseau": {
@@ -874,6 +876,10 @@
         "hors créneau": {
           "posts": 1,
           "moyenne": 6
+        },
+        "12 h – 13 h 30": {
+          "posts": 1,
+          "moyenne": 1
         }
       },
       "facebook": {
@@ -889,7 +895,7 @@
         }
       }
     },
-    "interactionsTotal": 29,
+    "interactionsTotal": 30,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36403",
       "channel": "threads",
@@ -932,8 +938,8 @@
     },
     "mentions": {
       "avec": {
-        "posts": 4,
-        "moyenne": 4.3
+        "posts": 5,
+        "moyenne": 3.6
       },
       "sans": {
         "posts": 2,
@@ -942,8 +948,8 @@
     },
     "publies": {
       "threads": 5,
-      "x": 4,
-      "instagram": 2,
+      "x": 5,
+      "instagram": 3,
       "facebook": 3,
       "bluesky": 4
     },
@@ -984,7 +990,7 @@
     },
     "engagement": {
       "threads": 0.57,
-      "instagram": 0.06,
+      "instagram": 0.03,
       "facebook": 0.01
     },
     "conseils": [

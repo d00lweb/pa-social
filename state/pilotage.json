@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-02T08:00:44.170Z",
+  "genereLe": "2026-12-02T08:20:50.212Z",
   "jour": "2026-12-02",
   "reseaux": {
     "instagram": {
@@ -654,7 +654,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 819,
+    "releves": 820,
     "parReseau": {
       "instagram": {
         "posts": 97,
@@ -777,7 +777,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-02T07:00:52.020Z"
+    "derniere": "2026-12-02T08:20:50.212Z"
   },
   "abonnes": {
     "instagram": {
@@ -816,12 +816,12 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-02T08:07:04.948Z",
-    "posts": 4,
+    "genereLe": "2026-12-02T08:20:57.060Z",
+    "posts": 5,
     "parReseau": {
       "threads": {
-        "posts": 1,
-        "moyenne": 9
+        "posts": 2,
+        "moyenne": 6
       },
       "instagram": {
         "posts": 1,
@@ -838,8 +838,8 @@
     },
     "parFormat": {
       "reponse": {
-        "posts": 1,
-        "moyenne": 9
+        "posts": 2,
+        "moyenne": 6
       },
       "card": {
         "posts": 1,
@@ -848,8 +848,8 @@
     },
     "parCreneau": {
       "matin": {
-        "posts": 4,
-        "moyenne": 4.5
+        "posts": 5,
+        "moyenne": 4.2
       }
     },
     "parCreneauReseau": {
@@ -857,6 +857,10 @@
         "7 h – 8 h 30": {
           "posts": 1,
           "moyenne": 9
+        },
+        "hors créneau": {
+          "posts": 1,
+          "moyenne": 3
         }
       },
       "instagram": {
@@ -878,7 +882,7 @@
         }
       }
     },
-    "interactionsTotal": 18,
+    "interactionsTotal": 21,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36403",
       "channel": "threads",
@@ -921,7 +925,7 @@
     },
     "mentions": {
       "avec": {
-        "posts": 2,
+        "posts": 3,
         "moyenne": 3
       },
       "sans": {
@@ -972,13 +976,14 @@
       "x": null
     },
     "engagement": {
-      "threads": 0.76,
+      "threads": 0.51,
       "instagram": 0.06,
       "facebook": 0.01
     },
     "conseils": [
+      "Le format « reponse » fait 60 fois mieux que « card » (6 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « card » de la rotation dans config/channels.json.",
       "Abonnés : Instagram progresse le plus (+8, +0,1 %).",
-      "Rapporté aux abonnés, Threads engage 76 fois plus que Facebook (0,76 % contre 0,01 %) : c’est là que chaque post compte le plus."
+      "Rapporté aux abonnés, Threads engage 51 fois plus que Facebook (0,51 % contre 0,01 %) : c’est là que chaque post compte le plus."
     ]
   },
   "couts": {

@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-02T18:20:50.391Z",
+  "genereLe": "2026-12-02T19:01:12.953Z",
   "jour": "2026-12-02",
   "reseaux": {
     "instagram": {
@@ -655,7 +655,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 827,
+    "releves": 828,
     "parReseau": {
       "instagram": {
         "posts": 99,
@@ -817,8 +817,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-02T18:21:00.752Z",
-    "posts": 8,
+    "genereLe": "2026-12-02T19:01:17.573Z",
+    "posts": 9,
     "parReseau": {
       "threads": {
         "posts": 3,
@@ -833,7 +833,7 @@
         "moyenne": 3
       },
       "bluesky": {
-        "posts": 2,
+        "posts": 3,
         "moyenne": 0
       }
     },
@@ -843,7 +843,7 @@
         "moyenne": 6.7
       },
       "card": {
-        "posts": 1,
+        "posts": 2,
         "moyenne": 0
       },
       "reply": {
@@ -859,6 +859,10 @@
       "après-midi": {
         "posts": 2,
         "moyenne": 0.5
+      },
+      "soir": {
+        "posts": 1,
+        "moyenne": 0
       }
     },
     "parCreneauReseau": {
@@ -900,6 +904,10 @@
         "12 h – 13 h 30": {
           "posts": 1,
           "moyenne": 0
+        },
+        "18 h – 19 h 30": {
+          "posts": 1,
+          "moyenne": 0
         }
       }
     },
@@ -925,24 +933,24 @@
       "creneauReseau": "7 h – 8 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36403",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36396",
       "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n3m57wpf6q2t",
-      "publieLe": "2026-12-01T11:26:23.439Z",
-      "format": "reply",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n3musrkgup2g",
+      "publieLe": "2026-12-01T18:28:31.279Z",
+      "format": "card",
       "jalon": 1,
-      "releveLe": "2026-12-02T12:06:40.026Z",
+      "releveLe": "2026-12-02T19:01:12.953Z",
       "likes": 0,
-      "commentairesBruts": 1,
+      "commentairesBruts": 0,
       "partages": 0,
       "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Sous la Dune du Pilat, des outils de pêche de l’âge du fer menacés par l’océan",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3m57wpf6q2t",
+      "titre": "-24 % de vétérinaires ruraux en 10 ans : pourquoi Limoges veut inverser la tendance",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3musrkgup2g",
       "mention": false,
-      "creneau": "après-midi",
-      "creneauReseau": "12 h – 13 h 30"
+      "creneau": "soir",
+      "creneauReseau": "18 h – 19 h 30"
     },
     "mentions": {
       "avec": {
@@ -950,8 +958,8 @@
         "moyenne": 3.6
       },
       "sans": {
-        "posts": 3,
-        "moyenne": 4
+        "posts": 4,
+        "moyenne": 3
       }
     },
     "publies": {
@@ -1005,7 +1013,7 @@
       "Le format « reponse » fait 67 fois mieux que « reply » (6.7 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « reply » de la rotation dans config/channels.json.",
       "Abonnés : Instagram progresse le plus (+8, +0,1 %).",
       "Rapporté aux abonnés, Threads engage 57 fois plus que Facebook (0,57 % contre 0,01 %) : c’est là que chaque post compte le plus.",
-      "Les mentions n'apportent rien de mesurable pour l'instant (3.6 contre 4). À laisser tourner encore un mois avant de conclure."
+      "Les posts avec mention font 0.6 interactions de plus en moyenne : le mécanisme mérite d'être étendu."
     ]
   },
   "couts": {

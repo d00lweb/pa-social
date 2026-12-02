@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-02T07:20:46.231Z",
+  "genereLe": "2026-12-02T08:00:44.170Z",
   "jour": "2026-12-02",
   "reseaux": {
     "instagram": {
@@ -60,11 +60,11 @@
         "image",
         "reply"
       ],
-      "aujourdhui": 0,
-      "semaine": 12,
-      "total": 111,
-      "dernier": "2026-12-01T18:28:31.279Z",
-      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3musrkgup2g"
+      "aujourdhui": 1,
+      "semaine": 13,
+      "total": 112,
+      "dernier": "2026-12-02T08:06:55.593Z",
+      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3ock6mbbj2k"
     },
     "facebook": {
       "actif": true,
@@ -165,6 +165,30 @@
   },
   "articles": [
     {
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36411",
+      "titre": "Né de son grand-père : le premier ourson de la vallée d’Aspe depuis 2004",
+      "lien": "https://passion-aquitaine.ouest-france.fr/oursons-bearn-vallee-aspe-consanguinite/",
+      "at": "2026-12-02T08:06:55.593Z",
+      "reseaux": {
+        "threads": {
+          "texte": "Dans les forêts de la vallée d’Aspe, un ourson fait ses premiers pas. C’est le premier depuis 2004 dans cette vallée du Béarn. Sa particularité : il est né de son grand-père. Le petit d’Arriu compte parmi les seize oursons nés cette année dans les Pyrénées, et il pose une vraie question sur la consanguinité de la population d’ours 🐻",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261201-70cddad4-th.jpg",
+          "mode": "reponse",
+          "reponse": "📍 L'histoire complète : https://passion-aquitaine.ouest-france.fr/oursons-bearn-vallee-aspe-consanguinite/",
+          "sujet": "Béarn",
+          "publieLe": "2026-12-02T07:11:28.333Z"
+        },
+        "bluesky": {
+          "texte": "Seize oursons nés en 2026 dans les Pyrénées, trois en #Béarn 🧬 Mais celui d’Arriu, premier de la vallée d’Aspe depuis 2004, a pour père son propre grand-père, signe d’une consanguinité qui interroge.",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261201-70cddad4-bsky.jpg",
+          "mode": "card",
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-12-02T08:06:55.593Z"
+        }
+      }
+    },
+    {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36396",
       "titre": "-24 % de vétérinaires ruraux en 10 ans : pourquoi Limoges veut inverser la tendance",
       "lien": "https://passion-aquitaine.ouest-france.fr/veterinaire-rural-limoges-formation/",
@@ -201,22 +225,6 @@
           "reponse": null,
           "sujet": null,
           "publieLe": "2026-12-02T07:25:14.853Z"
-        }
-      }
-    },
-    {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36411",
-      "titre": "Né de son grand-père : le premier ourson de la vallée d’Aspe depuis 2004",
-      "lien": "https://passion-aquitaine.ouest-france.fr/oursons-bearn-vallee-aspe-consanguinite/",
-      "at": "2026-12-02T07:11:28.333Z",
-      "reseaux": {
-        "threads": {
-          "texte": "Dans les forêts de la vallée d’Aspe, un ourson fait ses premiers pas. C’est le premier depuis 2004 dans cette vallée du Béarn. Sa particularité : il est né de son grand-père. Le petit d’Arriu compte parmi les seize oursons nés cette année dans les Pyrénées, et il pose une vraie question sur la consanguinité de la population d’ours 🐻",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261201-70cddad4-th.jpg",
-          "mode": "reponse",
-          "reponse": "📍 L'histoire complète : https://passion-aquitaine.ouest-france.fr/oursons-bearn-vallee-aspe-consanguinite/",
-          "sujet": "Béarn",
-          "publieLe": "2026-12-02T07:11:28.333Z"
         }
       }
     },
@@ -407,6 +415,16 @@
   ],
   "publications": [
     {
+      "channel": "bluesky",
+      "at": "2026-12-02T08:06:55.593Z",
+      "titre": "Né de son grand-père : le premier ourson de la vallée d’Aspe depuis 2004",
+      "lien": "https://passion-aquitaine.ouest-france.fr/oursons-bearn-vallee-aspe-consanguinite/",
+      "lienPost": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3ock6mbbj2k",
+      "format": "card",
+      "texte": "Seize oursons nés en 2026 dans les Pyrénées, trois en #Béarn 🧬 Mais celui d’Arriu, premier de la vallée d’Aspe depuis 2004, a pour père son propre grand-père, signe d’une consanguinité qui interroge.",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261201-70cddad4-bsky.jpg"
+    },
+    {
       "channel": "facebook",
       "at": "2026-12-02T07:25:14.853Z",
       "titre": "-24 % de vétérinaires ruraux en 10 ans : pourquoi Limoges veut inverser la tendance",
@@ -495,28 +513,9 @@
       "format": "reponse",
       "texte": "Flotteur, galet-lest : la dune du Pilat révèle comment on pêchait à l’âge du fer. Des vestiges menacés par l’océan, en attente d’un musée promis 🏺",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261130-390238ee-x.jpg"
-    },
-    {
-      "channel": "threads",
-      "at": "2026-12-01T08:16:55.824Z",
-      "titre": "Elvis à Bordeaux, une soirée rock’n’roll dans un chai de 1870",
-      "lien": "https://passion-aquitaine.ouest-france.fr/elvis-presley-alcazar-bordeaux-rock-n-roll/",
-      "lienPost": "https://www.threads.com/@lovaquitaine/post/DgZhljDlYZQ",
-      "format": "reponse",
-      "texte": "Une soirée rock’n’roll se profile aux Chartrons 🎶 Le 4 décembre, l’Alcazar accueille The Froggyz pour un hommage à Elvis. L’occasion de vibrer sur ses classiques dans un cadre rare : un chai bordelais de 1870. De quoi rattraper un peu le concert européen qu’Elvis n’a jamais donné.\n@villedebordeaux @visitbordeaux",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261201-a5aa0b47-th.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "bluesky",
-      "dueAt": "2026-12-02T08:06:53.174Z",
-      "prochainPassage": "2026-12-02T08:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Né de son grand-père : le premier ourson de la vallée d’Aspe depuis 2004"
-    },
     {
       "channel": "threads",
       "dueAt": "2026-12-02T09:08:49.075Z",
@@ -655,7 +654,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 816,
+    "releves": 819,
     "parReseau": {
       "instagram": {
         "posts": 97,
@@ -727,9 +726,9 @@
     },
     "facebook": {
       "publications": 5,
-      "vues": 3773,
+      "vues": 6320,
       "invisible": false,
-      "depuis": "2026-11-28T20:29:59.162Z"
+      "depuis": "2026-11-29T08:27:17.822Z"
     },
     "alertes": {
       "threads": "2026-11-S3",
@@ -817,24 +816,40 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-02T07:25:22.524Z",
-    "posts": 1,
+    "genereLe": "2026-12-02T08:07:04.948Z",
+    "posts": 4,
     "parReseau": {
       "threads": {
         "posts": 1,
         "moyenne": 9
+      },
+      "instagram": {
+        "posts": 1,
+        "moyenne": 6
+      },
+      "facebook": {
+        "posts": 1,
+        "moyenne": 3
+      },
+      "bluesky": {
+        "posts": 1,
+        "moyenne": 0
       }
     },
     "parFormat": {
       "reponse": {
         "posts": 1,
         "moyenne": 9
+      },
+      "card": {
+        "posts": 1,
+        "moyenne": 0
       }
     },
     "parCreneau": {
       "matin": {
-        "posts": 1,
-        "moyenne": 9
+        "posts": 4,
+        "moyenne": 4.5
       }
     },
     "parCreneauReseau": {
@@ -843,9 +858,27 @@
           "posts": 1,
           "moyenne": 9
         }
+      },
+      "instagram": {
+        "hors créneau": {
+          "posts": 1,
+          "moyenne": 6
+        }
+      },
+      "facebook": {
+        "8 h – 9 h 30": {
+          "posts": 1,
+          "moyenne": 3
+        }
+      },
+      "bluesky": {
+        "8 h – 9 h 30": {
+          "posts": 1,
+          "moyenne": 0
+        }
       }
     },
-    "interactionsTotal": 9,
+    "interactionsTotal": 18,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36403",
       "channel": "threads",
@@ -867,33 +900,33 @@
       "creneauReseau": "7 h – 8 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36403",
-      "channel": "threads",
-      "mediaId": "18025315544745232",
-      "publieLe": "2026-12-01T06:27:11.555Z",
-      "format": "reponse",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36405",
+      "channel": "bluesky",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n3lq3dlw6s2s",
+      "publieLe": "2026-12-01T07:31:10.532Z",
+      "format": "card",
       "jalon": 1,
-      "releveLe": "2026-12-02T07:00:52.020Z",
-      "likes": 9,
-      "commentairesBruts": 1,
+      "releveLe": "2026-12-02T08:00:44.170Z",
+      "likes": 0,
+      "commentairesBruts": 0,
       "partages": 0,
-      "vues": 1176,
+      "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Sous la Dune du Pilat, des outils de pêche de l’âge du fer menacés par l’océan",
-      "lien": "https://www.threads.com/@lovaquitaine/post/DgZU9WQlokY",
-      "mention": false,
+      "titre": "Elvis à Bordeaux, une soirée rock’n’roll dans un chai de 1870",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3lq3dlw6s2s",
+      "mention": true,
       "creneau": "matin",
-      "creneauReseau": "7 h – 8 h 30"
+      "creneauReseau": "8 h – 9 h 30"
     },
     "mentions": {
       "avec": {
-        "posts": 0,
-        "moyenne": 0
+        "posts": 2,
+        "moyenne": 3
       },
       "sans": {
-        "posts": 1,
-        "moyenne": 9
+        "posts": 2,
+        "moyenne": 6
       }
     },
     "publies": {
@@ -901,7 +934,7 @@
       "x": 3,
       "instagram": 2,
       "facebook": 3,
-      "bluesky": 3
+      "bluesky": 4
     },
     "abonnes": {
       "instagram": {
@@ -939,10 +972,13 @@
       "x": null
     },
     "engagement": {
-      "threads": 0.76
+      "threads": 0.76,
+      "instagram": 0.06,
+      "facebook": 0.01
     },
     "conseils": [
-      "Abonnés : Instagram progresse le plus (+8, +0,1 %)."
+      "Abonnés : Instagram progresse le plus (+8, +0,1 %).",
+      "Rapporté aux abonnés, Threads engage 76 fois plus que Facebook (0,76 % contre 0,01 %) : c’est là que chaque post compte le plus."
     ]
   },
   "couts": {

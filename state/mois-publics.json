@@ -1,15 +1,15 @@
 {
   "2026-12": {
     "cle": "2026-12",
-    "publications": 15,
+    "publications": 16,
     "articles": 5,
-    "interactions": 9,
+    "interactions": 18,
     "parReseau": {
       "facebook": 3,
       "instagram": 2,
       "x": 3,
       "threads": 4,
-      "bluesky": 3
+      "bluesky": 4
     },
     "gains": {
       "facebook": 3,
@@ -25,6 +25,20 @@
         "lien": "https://www.threads.com/@lovaquitaine/post/DgZU9WQlokY",
         "image": "https://passion-aquitaine.ouest-france.fr/social/20261130-390238ee-fb-vignette.jpg",
         "interactions": 9
+      },
+      {
+        "reseau": "instagram",
+        "titre": "Elvis à Bordeaux, une soirée rock’n’roll dans un chai de 1870",
+        "lien": "https://www.instagram.com/p/DgZb93qIG1A/",
+        "image": "https://passion-aquitaine.ouest-france.fr/social/20261201-a5aa0b47-1-vignette.jpg",
+        "interactions": 6
+      },
+      {
+        "reseau": "facebook",
+        "titre": "Elvis à Bordeaux, une soirée rock’n’roll dans un chai de 1870",
+        "lien": "https://www.facebook.com/1720946116697936/posts/1809687034490510",
+        "image": "https://passion-aquitaine.ouest-france.fr/social/20261201-a5aa0b47-1-vignette.jpg",
+        "interactions": 3
       }
     ]
   },

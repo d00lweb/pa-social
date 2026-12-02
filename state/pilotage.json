@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-02T13:01:07.087Z",
+  "genereLe": "2026-12-02T13:21:12.213Z",
   "jour": "2026-12-02",
   "reseaux": {
     "instagram": {
@@ -557,6 +557,15 @@
       "titre": "Pop-corn aux girafes : 13 500 personnes réclament l’interdiction au zoo de La Palmyre"
     },
     {
+      "channel": "threads",
+      "dueAt": "2026-12-03T09:14:57.597Z",
+      "prochainPassage": "2026-12-03T09:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Chevreuils et rats taupiers ravagent la moitié des 500 théiers d’un couple en Dordogne"
+    },
+    {
       "channel": "instagram",
       "dueAt": "2026-12-03T12:07:39.991Z",
       "prochainPassage": "2026-12-03T12:20:00.000Z",
@@ -564,6 +573,24 @@
       "prevuInitialement": null,
       "raison": null,
       "titre": "Né de son grand-père : le premier ourson de la vallée d’Aspe depuis 2004"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-03T12:14:51.990Z",
+      "prochainPassage": "2026-12-03T12:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Chevreuils et rats taupiers ravagent la moitié des 500 théiers d’un couple en Dordogne"
+    },
+    {
+      "channel": "x",
+      "dueAt": "2026-12-03T12:20:00.000Z",
+      "prochainPassage": "2026-12-03T12:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Chevreuils et rats taupiers ravagent la moitié des 500 théiers d’un couple en Dordogne"
     },
     {
       "channel": "instagram",
@@ -609,6 +636,24 @@
       "prevuInitialement": null,
       "raison": null,
       "titre": "Pop-corn aux girafes : 13 500 personnes réclament l’interdiction au zoo de La Palmyre"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-04T19:24:54.473Z",
+      "prochainPassage": "2026-12-04T20:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Chevreuils et rats taupiers ravagent la moitié des 500 théiers d’un couple en Dordogne"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-05T11:06:18.501Z",
+      "prochainPassage": "2026-12-05T11:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Chevreuils et rats taupiers ravagent la moitié des 500 théiers d’un couple en Dordogne"
     }
   ],
   "alertes": [],
@@ -736,7 +781,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-02T12:06:40.026Z"
+    "derniere": "2026-12-02T13:21:12.213Z"
   },
   "abonnes": {
     "instagram": {
@@ -775,7 +820,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-02T13:01:10.876Z",
+    "genereLe": "2026-12-02T13:21:27.703Z",
     "posts": 8,
     "parReseau": {
       "threads": {
@@ -968,29 +1013,29 @@
   },
   "couts": {
     "jour": {
-      "appels": 2,
-      "entree": 15952,
-      "sortie": 1794,
-      "cout": 0.099688,
+      "appels": 3,
+      "entree": 23951,
+      "sortie": 2705,
+      "cout": 0.149904,
       "cle": "2026-12-02"
     },
     "semaine": {
-      "appels": 27,
-      "entree": 216569,
-      "sortie": 24206,
-      "cout": 1.350396
+      "appels": 28,
+      "entree": 224568,
+      "sortie": 25117,
+      "cout": 1.400612
     },
     "mois": {
-      "appels": 7,
-      "entree": 56009,
-      "sortie": 6310,
-      "cout": 0.350236,
+      "appels": 8,
+      "entree": 64008,
+      "sortie": 7221,
+      "cout": 0.40045200000000003,
       "cle": "2026-12"
     },
-    "projection": 5.43,
-    "moyenneAppel": 0.05,
+    "projection": 6.21,
+    "moyenneAppel": 0.0501,
     "parModele": {
-      "claude-opus-5-5": 7
+      "claude-opus-5-5": 8
     },
     "serie": [
       [
@@ -1047,7 +1092,7 @@
       ],
       [
         "2026-12-02",
-        0.0997
+        0.1499
       ]
     ],
     "depuis": "2026-09-23"

@@ -749,118 +749,6 @@
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36411",
-    "channel": "threads",
-    "dueAt": 1796195229308,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "Né de son grand-père : le premier ourson de la vallée d’Aspe depuis 2004",
-      "link": "https://passion-aquitaine.ouest-france.fr/oursons-bearn-vallee-aspe-consanguinite/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36411",
-      "pubDate": "Tue, 01 Dec 2026 06:54:08 +0000",
-      "date": 1796108048000,
-      "categories": [
-        "Actus",
-        "Animaux",
-        "Béarn",
-        "Nature",
-        "Pyrénées",
-        "Pyrénées-Atlantiques"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/11/ours-brun-courant-vallee.jpg",
-      "description": "Seize oursons nés en 2026 dans les Pyrénées, dont trois en Béarn. En vallée d’Aspe, celui d’Arriu pose la question de la consanguinité des ours."
-    },
-    "dossier": {
-      "nature": "actu",
-      "sensible": false,
-      "rubrique": "Béarn",
-      "visuel": {
-        "titre": "Né de son grand-père : le premier ourson de la vallée d’Aspe depuis 2004",
-        "surlignage": "premier ourson",
-        "description": "Seize oursons sont nés en 2026 dans les Pyrénées, dont trois en Béarn. Celui d’Arriu, en vallée d’Aspe, relance la question de la consanguinité des ours.",
-        "texte_alternatif": "Un ourson est né en vallée d’Aspe, en Béarn, le premier depuis 2004, issu de son grand-père, ce qui interroge sur la consanguinité des ours des Pyrénées."
-      },
-      "entites": [],
-      "domaines": [
-        "ours",
-        "biodiversité",
-        "montagne"
-      ],
-      "lieu": null,
-      "instagram": {
-        "texte": "🐻 Son père est aussi son grand-père : en vallée d’Aspe, un ourson naît pour la première fois depuis 2004\nLe petit d’Arriu fait partie des seize oursons nés en 2026 dans les Pyrénées, dont trois en Béarn. Une bonne nouvelle qui soulève la question de la consanguinité des ours.",
-        "hashtags": [
-          "#Béarn",
-          "#OursDesPyrénées",
-          "#ValléeDAspe"
-        ]
-      },
-      "facebook": {
-        "texte": "Trois des seize oursons nés cette année dans les Pyrénées ont vu le jour en Béarn, dont un en vallée d’Aspe 🐾"
-      },
-      "bluesky": {
-        "texte": "Seize oursons nés en 2026 dans les Pyrénées, trois en Béarn 🧬 Mais celui d’Arriu, premier de la vallée d’Aspe depuis 2004, a pour père son propre grand-père, signe d’une consanguinité qui interroge.",
-        "hashtag": "#Béarn"
-      },
-      "threads": {
-        "texte": "Dans les forêts de la vallée d’Aspe, un ourson fait ses premiers pas. C’est le premier depuis 2004 dans cette vallée du Béarn. Sa particularité : il est né de son grand-père. Le petit d’Arriu compte parmi les seize oursons nés cette année dans les Pyrénées, et il pose une vraie question sur la consanguinité de la population d’ours 🐻",
-        "sujet": "Béarn"
-      },
-      "x": {
-        "texte": "🧬 Un ourson peut-il naître de son propre grand-père ? C’est le cas en vallée d’Aspe, où le petit d’Arriu est le premier né depuis 2004. La consanguinité des ours pyrénéens interroge."
-      },
-      "source": "ia",
-      "model": "claude-opus-5-5",
-      "usage": {
-        "input": 8019,
-        "output": 924
-      },
-      "angles": {
-        "instagram": "effet de surprise",
-        "facebook": "bénéfice pour le lecteur",
-        "bluesky": "détail méconnu",
-        "threads": "image évocatrice",
-        "x": "question intrigante"
-      },
-      "lieuSource": {
-        "precis": "Vallée d’Aspe",
-        "ville": "",
-        "departement": "Pyrénées-Atlantiques"
-      },
-      "lieuNom": "Vallée d’Aspe",
-      "commune": null,
-      "comptes": {
-        "instagram": [
-          {
-            "nom": "Département 64",
-            "handle": "departement64",
-            "abonnes": 10385,
-            "preuve": 3,
-            "role": "territoire",
-            "echelon": "territoire",
-            "thematique": true
-          }
-        ],
-        "x": [
-          {
-            "nom": "Pyrénées-Atlantiques",
-            "handle": "departement64",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "territoire",
-            "echelon": "territoire",
-            "thematique": true
-          }
-        ],
-        "bluesky": [],
-        "threads": [],
-        "facebook": []
-      }
-    },
-    "previewSent": false
-  },
-  {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36411",
     "channel": "x",
     "dueAt": 1796203200000,
     "status": "pending",
@@ -1551,6 +1439,811 @@
         ],
         "bluesky": [],
         "threads": [],
+        "facebook": []
+      }
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36362",
+    "channel": "instagram",
+    "dueAt": 1796382445274,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Bordeaux : la créatine des culturistes vendue pour bien vieillir",
+      "link": "https://passion-aquitaine.ouest-france.fr/humble-boutique-bordeaux-bien-vieillir/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36362",
+      "pubDate": "Wed, 02 Dec 2026 06:30:56 +0000",
+      "date": 1796193056000,
+      "categories": [
+        "Actus",
+        "Bordeaux",
+        "Gironde"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/11/humble-bordeaux.jpg",
+      "description": "À Bordeaux, Humble+ vend de la créatine pour bien vieillir, adossée à une allégation européenne pour les plus de 55 ans."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Bordeaux",
+      "visuel": {
+        "titre": "La créatine des culturistes vendue pour bien vieillir",
+        "surlignage": "créatine",
+        "description": "Une entreprise bordelaise, Humble+, mise sur ce complément connu des salles de sport. Son argument : une allégation européenne qui vise les plus de 55 ans.",
+        "texte_alternatif": "De la créatine, complément prisé des culturistes, que l’entreprise bordelaise Humble+ vend pour bien vieillir, à Bordeaux."
+      },
+      "entites": [
+        {
+          "nom": "Humble+",
+          "role": "sujet",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "nutrition",
+        "vieillissement",
+        "santé"
+      ],
+      "lieu": {
+        "id": "115838035093755",
+        "nom": "Bordeaux",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "Longtemps réservée aux culturistes, la 💪 créatine vise désormais les plus de 55 ans à Bordeaux\nL’entreprise bordelaise Humble+ la vend pour bien vieillir. Elle s’appuie sur une allégation européenne destinée aux seniors.",
+        "hashtags": [
+          "#Bordeaux",
+          "#Creatine",
+          "#BienVieillir"
+        ]
+      },
+      "facebook": {
+        "texte": "Le complément star des salles de musculation se retrouve dans le placard des plus de 55 ans, grâce à une marque de Bordeaux 🏋️"
+      },
+      "bluesky": {
+        "texte": "👵 Et si la créatine des culturistes devenait l’alliée des seniors ? À Bordeaux, Humble+ la vend pour bien vieillir, en s’appuyant sur une allégation européenne réservée aux plus de 55 ans.",
+        "hashtag": "#Bordeaux"
+      },
+      "threads": {
+        "texte": "Plus de 55 ans : c’est le public visé par une allégation européenne sur la créatine 🧓 Ce complément, on l’associe d’habitude aux culturistes et aux salles de sport. À Bordeaux, l’entreprise Humble+ en a fait un produit pour bien vieillir. Vous auriez imaginé ce complément dans la routine de vos parents ?",
+        "sujet": "Bordeaux"
+      },
+      "x": {
+        "texte": "À Bordeaux, Humble+ vend la créatine des culturistes comme un produit pour bien vieillir, 💊 adossé à une allégation européenne pour les plus de 55 ans."
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 7961,
+        "output": 835
+      },
+      "angles": {
+        "instagram": "détail méconnu",
+        "facebook": "image évocatrice",
+        "bluesky": "question intrigante",
+        "threads": "chiffre ou fait marquant en tête",
+        "x": "lieu en tête"
+      },
+      "lieuSource": {
+        "precis": "Humble+",
+        "ville": "Bordeaux",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Humble+",
+      "commune": "Bordeaux",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 205360,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          },
+          {
+            "nom": "Département de la Gironde",
+            "handle": "departementgironde",
+            "abonnes": 29189,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true
+          }
+        ],
+        "x": [
+          {
+            "nom": "Bordeaux",
+            "handle": "Bordeaux",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          },
+          {
+            "nom": "Gironde",
+            "handle": "gironde",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Ville de Bordeaux",
+            "handle": "villedebordeaux.bsky.social",
+            "abonnes": 1011,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 205360,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          }
+        ],
+        "facebook": []
+      }
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36362",
+    "channel": "bluesky",
+    "dueAt": 1796231126774,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Bordeaux : la créatine des culturistes vendue pour bien vieillir",
+      "link": "https://passion-aquitaine.ouest-france.fr/humble-boutique-bordeaux-bien-vieillir/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36362",
+      "pubDate": "Wed, 02 Dec 2026 06:30:56 +0000",
+      "date": 1796193056000,
+      "categories": [
+        "Actus",
+        "Bordeaux",
+        "Gironde"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/11/humble-bordeaux.jpg",
+      "description": "À Bordeaux, Humble+ vend de la créatine pour bien vieillir, adossée à une allégation européenne pour les plus de 55 ans."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Bordeaux",
+      "visuel": {
+        "titre": "La créatine des culturistes vendue pour bien vieillir",
+        "surlignage": "créatine",
+        "description": "Une entreprise bordelaise, Humble+, mise sur ce complément connu des salles de sport. Son argument : une allégation européenne qui vise les plus de 55 ans.",
+        "texte_alternatif": "De la créatine, complément prisé des culturistes, que l’entreprise bordelaise Humble+ vend pour bien vieillir, à Bordeaux."
+      },
+      "entites": [
+        {
+          "nom": "Humble+",
+          "role": "sujet",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "nutrition",
+        "vieillissement",
+        "santé"
+      ],
+      "lieu": {
+        "id": "115838035093755",
+        "nom": "Bordeaux",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "Longtemps réservée aux culturistes, la 💪 créatine vise désormais les plus de 55 ans à Bordeaux\nL’entreprise bordelaise Humble+ la vend pour bien vieillir. Elle s’appuie sur une allégation européenne destinée aux seniors.",
+        "hashtags": [
+          "#Bordeaux",
+          "#Creatine",
+          "#BienVieillir"
+        ]
+      },
+      "facebook": {
+        "texte": "Le complément star des salles de musculation se retrouve dans le placard des plus de 55 ans, grâce à une marque de Bordeaux 🏋️"
+      },
+      "bluesky": {
+        "texte": "👵 Et si la créatine des culturistes devenait l’alliée des seniors ? À Bordeaux, Humble+ la vend pour bien vieillir, en s’appuyant sur une allégation européenne réservée aux plus de 55 ans.",
+        "hashtag": "#Bordeaux"
+      },
+      "threads": {
+        "texte": "Plus de 55 ans : c’est le public visé par une allégation européenne sur la créatine 🧓 Ce complément, on l’associe d’habitude aux culturistes et aux salles de sport. À Bordeaux, l’entreprise Humble+ en a fait un produit pour bien vieillir. Vous auriez imaginé ce complément dans la routine de vos parents ?",
+        "sujet": "Bordeaux"
+      },
+      "x": {
+        "texte": "À Bordeaux, Humble+ vend la créatine des culturistes comme un produit pour bien vieillir, 💊 adossé à une allégation européenne pour les plus de 55 ans."
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 7961,
+        "output": 835
+      },
+      "angles": {
+        "instagram": "détail méconnu",
+        "facebook": "image évocatrice",
+        "bluesky": "question intrigante",
+        "threads": "chiffre ou fait marquant en tête",
+        "x": "lieu en tête"
+      },
+      "lieuSource": {
+        "precis": "Humble+",
+        "ville": "Bordeaux",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Humble+",
+      "commune": "Bordeaux",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 205360,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          },
+          {
+            "nom": "Département de la Gironde",
+            "handle": "departementgironde",
+            "abonnes": 29189,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true
+          }
+        ],
+        "x": [
+          {
+            "nom": "Bordeaux",
+            "handle": "Bordeaux",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          },
+          {
+            "nom": "Gironde",
+            "handle": "gironde",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Ville de Bordeaux",
+            "handle": "villedebordeaux.bsky.social",
+            "abonnes": 1011,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 205360,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          }
+        ],
+        "facebook": []
+      }
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36362",
+    "channel": "facebook",
+    "dueAt": 1796329402169,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Bordeaux : la créatine des culturistes vendue pour bien vieillir",
+      "link": "https://passion-aquitaine.ouest-france.fr/humble-boutique-bordeaux-bien-vieillir/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36362",
+      "pubDate": "Wed, 02 Dec 2026 06:30:56 +0000",
+      "date": 1796193056000,
+      "categories": [
+        "Actus",
+        "Bordeaux",
+        "Gironde"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/11/humble-bordeaux.jpg",
+      "description": "À Bordeaux, Humble+ vend de la créatine pour bien vieillir, adossée à une allégation européenne pour les plus de 55 ans."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Bordeaux",
+      "visuel": {
+        "titre": "La créatine des culturistes vendue pour bien vieillir",
+        "surlignage": "créatine",
+        "description": "Une entreprise bordelaise, Humble+, mise sur ce complément connu des salles de sport. Son argument : une allégation européenne qui vise les plus de 55 ans.",
+        "texte_alternatif": "De la créatine, complément prisé des culturistes, que l’entreprise bordelaise Humble+ vend pour bien vieillir, à Bordeaux."
+      },
+      "entites": [
+        {
+          "nom": "Humble+",
+          "role": "sujet",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "nutrition",
+        "vieillissement",
+        "santé"
+      ],
+      "lieu": {
+        "id": "115838035093755",
+        "nom": "Bordeaux",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "Longtemps réservée aux culturistes, la 💪 créatine vise désormais les plus de 55 ans à Bordeaux\nL’entreprise bordelaise Humble+ la vend pour bien vieillir. Elle s’appuie sur une allégation européenne destinée aux seniors.",
+        "hashtags": [
+          "#Bordeaux",
+          "#Creatine",
+          "#BienVieillir"
+        ]
+      },
+      "facebook": {
+        "texte": "Le complément star des salles de musculation se retrouve dans le placard des plus de 55 ans, grâce à une marque de Bordeaux 🏋️"
+      },
+      "bluesky": {
+        "texte": "👵 Et si la créatine des culturistes devenait l’alliée des seniors ? À Bordeaux, Humble+ la vend pour bien vieillir, en s’appuyant sur une allégation européenne réservée aux plus de 55 ans.",
+        "hashtag": "#Bordeaux"
+      },
+      "threads": {
+        "texte": "Plus de 55 ans : c’est le public visé par une allégation européenne sur la créatine 🧓 Ce complément, on l’associe d’habitude aux culturistes et aux salles de sport. À Bordeaux, l’entreprise Humble+ en a fait un produit pour bien vieillir. Vous auriez imaginé ce complément dans la routine de vos parents ?",
+        "sujet": "Bordeaux"
+      },
+      "x": {
+        "texte": "À Bordeaux, Humble+ vend la créatine des culturistes comme un produit pour bien vieillir, 💊 adossé à une allégation européenne pour les plus de 55 ans."
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 7961,
+        "output": 835
+      },
+      "angles": {
+        "instagram": "détail méconnu",
+        "facebook": "image évocatrice",
+        "bluesky": "question intrigante",
+        "threads": "chiffre ou fait marquant en tête",
+        "x": "lieu en tête"
+      },
+      "lieuSource": {
+        "precis": "Humble+",
+        "ville": "Bordeaux",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Humble+",
+      "commune": "Bordeaux",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 205360,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          },
+          {
+            "nom": "Département de la Gironde",
+            "handle": "departementgironde",
+            "abonnes": 29189,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true
+          }
+        ],
+        "x": [
+          {
+            "nom": "Bordeaux",
+            "handle": "Bordeaux",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          },
+          {
+            "nom": "Gironde",
+            "handle": "gironde",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Ville de Bordeaux",
+            "handle": "villedebordeaux.bsky.social",
+            "abonnes": 1011,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 205360,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          }
+        ],
+        "facebook": []
+      }
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36362",
+    "channel": "threads",
+    "dueAt": 1796213514860,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Bordeaux : la créatine des culturistes vendue pour bien vieillir",
+      "link": "https://passion-aquitaine.ouest-france.fr/humble-boutique-bordeaux-bien-vieillir/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36362",
+      "pubDate": "Wed, 02 Dec 2026 06:30:56 +0000",
+      "date": 1796193056000,
+      "categories": [
+        "Actus",
+        "Bordeaux",
+        "Gironde"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/11/humble-bordeaux.jpg",
+      "description": "À Bordeaux, Humble+ vend de la créatine pour bien vieillir, adossée à une allégation européenne pour les plus de 55 ans."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Bordeaux",
+      "visuel": {
+        "titre": "La créatine des culturistes vendue pour bien vieillir",
+        "surlignage": "créatine",
+        "description": "Une entreprise bordelaise, Humble+, mise sur ce complément connu des salles de sport. Son argument : une allégation européenne qui vise les plus de 55 ans.",
+        "texte_alternatif": "De la créatine, complément prisé des culturistes, que l’entreprise bordelaise Humble+ vend pour bien vieillir, à Bordeaux."
+      },
+      "entites": [
+        {
+          "nom": "Humble+",
+          "role": "sujet",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "nutrition",
+        "vieillissement",
+        "santé"
+      ],
+      "lieu": {
+        "id": "115838035093755",
+        "nom": "Bordeaux",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "Longtemps réservée aux culturistes, la 💪 créatine vise désormais les plus de 55 ans à Bordeaux\nL’entreprise bordelaise Humble+ la vend pour bien vieillir. Elle s’appuie sur une allégation européenne destinée aux seniors.",
+        "hashtags": [
+          "#Bordeaux",
+          "#Creatine",
+          "#BienVieillir"
+        ]
+      },
+      "facebook": {
+        "texte": "Le complément star des salles de musculation se retrouve dans le placard des plus de 55 ans, grâce à une marque de Bordeaux 🏋️"
+      },
+      "bluesky": {
+        "texte": "👵 Et si la créatine des culturistes devenait l’alliée des seniors ? À Bordeaux, Humble+ la vend pour bien vieillir, en s’appuyant sur une allégation européenne réservée aux plus de 55 ans.",
+        "hashtag": "#Bordeaux"
+      },
+      "threads": {
+        "texte": "Plus de 55 ans : c’est le public visé par une allégation européenne sur la créatine 🧓 Ce complément, on l’associe d’habitude aux culturistes et aux salles de sport. À Bordeaux, l’entreprise Humble+ en a fait un produit pour bien vieillir. Vous auriez imaginé ce complément dans la routine de vos parents ?",
+        "sujet": "Bordeaux"
+      },
+      "x": {
+        "texte": "À Bordeaux, Humble+ vend la créatine des culturistes comme un produit pour bien vieillir, 💊 adossé à une allégation européenne pour les plus de 55 ans."
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 7961,
+        "output": 835
+      },
+      "angles": {
+        "instagram": "détail méconnu",
+        "facebook": "image évocatrice",
+        "bluesky": "question intrigante",
+        "threads": "chiffre ou fait marquant en tête",
+        "x": "lieu en tête"
+      },
+      "lieuSource": {
+        "precis": "Humble+",
+        "ville": "Bordeaux",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Humble+",
+      "commune": "Bordeaux",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 205360,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          },
+          {
+            "nom": "Département de la Gironde",
+            "handle": "departementgironde",
+            "abonnes": 29189,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true
+          }
+        ],
+        "x": [
+          {
+            "nom": "Bordeaux",
+            "handle": "Bordeaux",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          },
+          {
+            "nom": "Gironde",
+            "handle": "gironde",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Ville de Bordeaux",
+            "handle": "villedebordeaux.bsky.social",
+            "abonnes": 1011,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 205360,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          }
+        ],
+        "facebook": []
+      }
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36362",
+    "channel": "x",
+    "dueAt": 1796223600000,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Bordeaux : la créatine des culturistes vendue pour bien vieillir",
+      "link": "https://passion-aquitaine.ouest-france.fr/humble-boutique-bordeaux-bien-vieillir/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36362",
+      "pubDate": "Wed, 02 Dec 2026 06:30:56 +0000",
+      "date": 1796193056000,
+      "categories": [
+        "Actus",
+        "Bordeaux",
+        "Gironde"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/11/humble-bordeaux.jpg",
+      "description": "À Bordeaux, Humble+ vend de la créatine pour bien vieillir, adossée à une allégation européenne pour les plus de 55 ans."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Bordeaux",
+      "visuel": {
+        "titre": "La créatine des culturistes vendue pour bien vieillir",
+        "surlignage": "créatine",
+        "description": "Une entreprise bordelaise, Humble+, mise sur ce complément connu des salles de sport. Son argument : une allégation européenne qui vise les plus de 55 ans.",
+        "texte_alternatif": "De la créatine, complément prisé des culturistes, que l’entreprise bordelaise Humble+ vend pour bien vieillir, à Bordeaux."
+      },
+      "entites": [
+        {
+          "nom": "Humble+",
+          "role": "sujet",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "nutrition",
+        "vieillissement",
+        "santé"
+      ],
+      "lieu": {
+        "id": "115838035093755",
+        "nom": "Bordeaux",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "Longtemps réservée aux culturistes, la 💪 créatine vise désormais les plus de 55 ans à Bordeaux\nL’entreprise bordelaise Humble+ la vend pour bien vieillir. Elle s’appuie sur une allégation européenne destinée aux seniors.",
+        "hashtags": [
+          "#Bordeaux",
+          "#Creatine",
+          "#BienVieillir"
+        ]
+      },
+      "facebook": {
+        "texte": "Le complément star des salles de musculation se retrouve dans le placard des plus de 55 ans, grâce à une marque de Bordeaux 🏋️"
+      },
+      "bluesky": {
+        "texte": "👵 Et si la créatine des culturistes devenait l’alliée des seniors ? À Bordeaux, Humble+ la vend pour bien vieillir, en s’appuyant sur une allégation européenne réservée aux plus de 55 ans.",
+        "hashtag": "#Bordeaux"
+      },
+      "threads": {
+        "texte": "Plus de 55 ans : c’est le public visé par une allégation européenne sur la créatine 🧓 Ce complément, on l’associe d’habitude aux culturistes et aux salles de sport. À Bordeaux, l’entreprise Humble+ en a fait un produit pour bien vieillir. Vous auriez imaginé ce complément dans la routine de vos parents ?",
+        "sujet": "Bordeaux"
+      },
+      "x": {
+        "texte": "À Bordeaux, Humble+ vend la créatine des culturistes comme un produit pour bien vieillir, 💊 adossé à une allégation européenne pour les plus de 55 ans."
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 7961,
+        "output": 835
+      },
+      "angles": {
+        "instagram": "détail méconnu",
+        "facebook": "image évocatrice",
+        "bluesky": "question intrigante",
+        "threads": "chiffre ou fait marquant en tête",
+        "x": "lieu en tête"
+      },
+      "lieuSource": {
+        "precis": "Humble+",
+        "ville": "Bordeaux",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Humble+",
+      "commune": "Bordeaux",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 205360,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          },
+          {
+            "nom": "Département de la Gironde",
+            "handle": "departementgironde",
+            "abonnes": 29189,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true
+          }
+        ],
+        "x": [
+          {
+            "nom": "Bordeaux",
+            "handle": "Bordeaux",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          },
+          {
+            "nom": "Gironde",
+            "handle": "gironde",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Ville de Bordeaux",
+            "handle": "villedebordeaux.bsky.social",
+            "abonnes": 1011,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 205360,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie"
+          }
+        ],
         "facebook": []
       }
     },

@@ -1,6 +1,6 @@
 {
-  "genereLe": "2026-12-02T22:21:01.840Z",
-  "jour": "2026-12-02",
+  "genereLe": "2026-12-02T23:00:45.796Z",
+  "jour": "2026-12-03",
   "reseaux": {
     "instagram": {
       "actif": true,
@@ -24,7 +24,7 @@
         "end": 7
       },
       "formats": null,
-      "aujourdhui": 2,
+      "aujourdhui": 0,
       "semaine": 14,
       "total": 113,
       "dernier": "2026-12-02T17:09:06.601Z",
@@ -60,7 +60,7 @@
         "image",
         "reply"
       ],
-      "aujourdhui": 3,
+      "aujourdhui": 0,
       "semaine": 14,
       "total": 114,
       "dernier": "2026-12-02T17:05:29.288Z",
@@ -88,7 +88,7 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 2,
+      "aujourdhui": 0,
       "semaine": 14,
       "total": 110,
       "dernier": "2026-12-02T19:33:55.936Z",
@@ -122,7 +122,7 @@
       "formats": [
         "reponse"
       ],
-      "aujourdhui": 3,
+      "aujourdhui": 0,
       "semaine": 14,
       "total": 111,
       "dernier": "2026-12-02T12:16:14.684Z",
@@ -156,7 +156,7 @@
       "formats": [
         "reponse"
       ],
-      "aujourdhui": 3,
+      "aujourdhui": 0,
       "semaine": 14,
       "total": 114,
       "dernier": "2026-12-02T15:03:48.510Z",
@@ -681,7 +681,7 @@
   ],
   "jetons": {
     "v": 2,
-    "verifieLe": "2026-12-01T23:03:16.821Z",
+    "verifieLe": "2026-12-02T23:00:45.796Z",
     "meta": {
       "expireLe": null,
       "restant": null,
@@ -704,8 +704,8 @@
       "emisLe": "2026-09-23T07:22:45.000Z"
     },
     "threads": {
-      "expireLe": "2027-01-15T13:45:26.000Z",
-      "restant": 45,
+      "expireLe": "2027-01-30T23:58:32.000Z",
+      "restant": 59,
       "renouvellement": "automatique",
       "valide": true,
       "type": "USER",
@@ -722,7 +722,7 @@
         "threads_profile_discovery",
         "threads_share_to_instagram"
       ],
-      "emisLe": "2026-11-16T13:45:26.000Z"
+      "emisLe": "2026-12-01T23:58:32.000Z"
     },
     "facebook": {
       "publications": 5,
@@ -781,42 +781,42 @@
   },
   "abonnes": {
     "instagram": {
-      "debut": 10119,
-      "fin": 10135,
-      "gain": 16,
-      "pct": 0.2,
-      "depuis": "2026-11-25",
-      "au": "2026-12-02"
+      "debut": 10122,
+      "fin": 10134,
+      "gain": 12,
+      "pct": 0.1,
+      "depuis": "2026-11-26",
+      "au": "2026-12-03"
     },
     "facebook": {
-      "debut": 42529,
+      "debut": 42536,
       "fin": 42545,
-      "gain": 16,
+      "gain": 9,
       "pct": 0,
-      "depuis": "2026-11-25",
-      "au": "2026-12-02"
+      "depuis": "2026-11-26",
+      "au": "2026-12-03"
     },
     "bluesky": {
       "debut": 15,
-      "fin": 16,
-      "gain": 1,
-      "pct": 6.7,
-      "depuis": "2026-11-25",
-      "au": "2026-12-02"
+      "fin": 18,
+      "gain": 3,
+      "pct": 20,
+      "depuis": "2026-11-26",
+      "au": "2026-12-03"
     },
     "threads": {
-      "debut": 1173,
-      "fin": 1179,
-      "gain": 6,
-      "pct": 0.5,
-      "depuis": "2026-11-25",
-      "au": "2026-12-02"
+      "debut": 1176,
+      "fin": 1180,
+      "gain": 4,
+      "pct": 0.3,
+      "depuis": "2026-11-26",
+      "au": "2026-12-03"
     },
     "x": null
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-02T22:21:07.433Z",
+    "genereLe": "2026-12-02T23:00:53.039Z",
     "posts": 10,
     "parReseau": {
       "facebook": {
@@ -978,11 +978,11 @@
     "abonnes": {
       "instagram": {
         "debut": 10127,
-        "fin": 10135,
-        "gain": 8,
+        "fin": 10134,
+        "gain": 7,
         "pct": 0.1,
         "depuis": "2026-12-01",
-        "au": "2026-12-02"
+        "au": "2026-12-03"
       },
       "facebook": {
         "debut": 42542,
@@ -990,23 +990,23 @@
         "gain": 3,
         "pct": 0,
         "depuis": "2026-12-01",
-        "au": "2026-12-02"
+        "au": "2026-12-03"
       },
       "bluesky": {
         "debut": 16,
-        "fin": 16,
-        "gain": 0,
-        "pct": 0,
+        "fin": 18,
+        "gain": 2,
+        "pct": 12.5,
         "depuis": "2026-12-01",
-        "au": "2026-12-02"
+        "au": "2026-12-03"
       },
       "threads": {
         "debut": 1179,
-        "fin": 1179,
-        "gain": 0,
-        "pct": 0,
+        "fin": 1180,
+        "gain": 1,
+        "pct": 0.1,
         "depuis": "2026-12-01",
-        "au": "2026-12-02"
+        "au": "2026-12-03"
       },
       "x": null
     },
@@ -1017,24 +1017,24 @@
     },
     "conseils": [
       "Le format « reponse » fait 67 fois mieux que « reply » (6.7 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « reply » de la rotation dans config/channels.json.",
-      "Abonnés : Instagram progresse le plus (+8, +0,1 %).",
+      "Abonnés : Instagram progresse le plus (+7, +0,1 %).",
       "Rapporté aux abonnés, Threads engage 28,5 fois plus que Facebook (0,57 % contre 0,02 %) : c’est là que chaque post compte le plus.",
       "Les mentions n'apportent rien de mesurable pour l'instant (3.6 contre 5.2). À laisser tourner encore un mois avant de conclure."
     ]
   },
   "couts": {
     "jour": {
-      "appels": 3,
-      "entree": 23951,
-      "sortie": 2705,
-      "cout": 0.149904,
-      "cle": "2026-12-02"
+      "appels": 0,
+      "entree": 0,
+      "sortie": 0,
+      "cout": 0,
+      "cle": "2026-12-03"
     },
     "semaine": {
-      "appels": 28,
-      "entree": 224568,
-      "sortie": 25117,
-      "cout": 1.400612
+      "appels": 18,
+      "entree": 143968,
+      "sortie": 16032,
+      "cout": 0.896512
     },
     "mois": {
       "appels": 8,
@@ -1043,16 +1043,12 @@
       "cout": 0.40045200000000003,
       "cle": "2026-12"
     },
-    "projection": 6.21,
+    "projection": 4.14,
     "moyenneAppel": 0.0501,
     "parModele": {
       "claude-opus-5-5": 8
     },
     "serie": [
-      [
-        "2026-11-19",
-        0.0485
-      ],
       [
         "2026-11-20",
         0.3747
@@ -1104,6 +1100,10 @@
       [
         "2026-12-02",
         0.1499
+      ],
+      [
+        "2026-12-03",
+        0
       ]
     ],
     "depuis": "2026-09-23"

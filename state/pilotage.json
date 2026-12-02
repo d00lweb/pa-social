@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-02T09:00:58.476Z",
+  "genereLe": "2026-12-02T09:24:14.757Z",
   "jour": "2026-12-02",
   "reseaux": {
     "instagram": {
@@ -156,10 +156,10 @@
       "formats": [
         "reponse"
       ],
-      "aujourdhui": 0,
-      "semaine": 11,
-      "total": 111,
-      "dernier": "2026-12-01T11:20:40.688Z",
+      "aujourdhui": 1,
+      "semaine": 12,
+      "total": 112,
+      "dernier": "2026-12-02T09:24:42.673Z",
       "lienDernier": null
     }
   },
@@ -168,7 +168,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36411",
       "titre": "Né de son grand-père : le premier ourson de la vallée d’Aspe depuis 2004",
       "lien": "https://passion-aquitaine.ouest-france.fr/oursons-bearn-vallee-aspe-consanguinite/",
-      "at": "2026-12-02T08:06:55.593Z",
+      "at": "2026-12-02T09:24:42.673Z",
       "reseaux": {
         "threads": {
           "texte": "Dans les forêts de la vallée d’Aspe, un ourson fait ses premiers pas. C’est le premier depuis 2004 dans cette vallée du Béarn. Sa particularité : il est né de son grand-père. Le petit d’Arriu compte parmi les seize oursons nés cette année dans les Pyrénées, et il pose une vraie question sur la consanguinité de la population d’ours 🐻",
@@ -185,6 +185,14 @@
           "reponse": null,
           "sujet": null,
           "publieLe": "2026-12-02T08:06:55.593Z"
+        },
+        "x": {
+          "texte": "🧬 Un ourson peut-il naître de son propre grand-père ? C’est le cas en vallée d’Aspe, où le petit d’Arriu est le premier né depuis 2004. La consanguinité des ours pyrénéens interroge.",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261201-70cddad4-x.jpg",
+          "mode": "reponse",
+          "reponse": "📖 L'article complet : https://passion-aquitaine.ouest-france.fr/oursons-bearn-vallee-aspe-consanguinite/",
+          "sujet": null,
+          "publieLe": "2026-12-02T09:24:42.673Z"
         }
       }
     },
@@ -415,6 +423,16 @@
   ],
   "publications": [
     {
+      "channel": "x",
+      "at": "2026-12-02T09:24:42.673Z",
+      "titre": "Né de son grand-père : le premier ourson de la vallée d’Aspe depuis 2004",
+      "lien": "https://passion-aquitaine.ouest-france.fr/oursons-bearn-vallee-aspe-consanguinite/",
+      "lienPost": null,
+      "format": "reponse",
+      "texte": "🧬 Un ourson peut-il naître de son propre grand-père ? C’est le cas en vallée d’Aspe, où le petit d’Arriu est le premier né depuis 2004. La consanguinité des ours pyrénéens interroge.",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261201-70cddad4-x.jpg"
+    },
+    {
       "channel": "bluesky",
       "at": "2026-12-02T08:06:55.593Z",
       "titre": "Né de son grand-père : le premier ourson de la vallée d’Aspe depuis 2004",
@@ -503,36 +521,17 @@
       "format": "reponse",
       "texte": "🐑 On parle souvent des déserts médicaux pour les humains, beaucoup moins pour les animaux. Pourtant, les campagnes ont perdu 24 % de leurs vétérinaires en dix ans. À Limoges, la réponse passe par une formation spécialisée, conçue pour contrer cette pénurie. Vous aviez remarqué ce manque autour de chez vous ?\n@ville_de_limoges",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261201-cd882fcb-th.jpg"
-    },
-    {
-      "channel": "x",
-      "at": "2026-12-01T09:00:44.087Z",
-      "titre": "Sous la Dune du Pilat, des outils de pêche de l’âge du fer menacés par l’océan",
-      "lien": "https://passion-aquitaine.ouest-france.fr/dune-pilat-outils-peche-age-fer/",
-      "lienPost": null,
-      "format": "reponse",
-      "texte": "Flotteur, galet-lest : la dune du Pilat révèle comment on pêchait à l’âge du fer. Des vestiges menacés par l’océan, en attente d’un musée promis 🏺",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261130-390238ee-x.jpg"
     }
   ],
   "file": [
     {
       "channel": "threads",
-      "dueAt": "2026-12-02T09:08:49.075Z",
-      "prochainPassage": "2026-12-02T09:20:00.000Z",
+      "dueAt": "2026-12-02T10:06:11.491Z",
+      "prochainPassage": "2026-12-02T10:20:00.000Z",
       "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
+      "prevuInitialement": "2026-12-02T09:08:49.075Z",
+      "raison": "son créneau était passé",
       "titre": "Marion Wagon : l’ADN de la fillette tiré d’un cahier de poésie après sa disparition à Agen"
-    },
-    {
-      "channel": "x",
-      "dueAt": "2026-12-02T09:20:00.000Z",
-      "prochainPassage": "2026-12-02T09:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Né de son grand-père : le premier ourson de la vallée d’Aspe depuis 2004"
     },
     {
       "channel": "x",
@@ -607,6 +606,15 @@
       "titre": "Né de son grand-père : le premier ourson de la vallée d’Aspe depuis 2004"
     },
     {
+      "channel": "threads",
+      "dueAt": "2026-12-03T07:27:23.036Z",
+      "prochainPassage": "2026-12-03T08:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Pop-corn aux girafes : 13 500 personnes réclament l’interdiction au zoo de La Palmyre"
+    },
+    {
       "channel": "facebook",
       "dueAt": "2026-12-03T08:08:04.499Z",
       "prochainPassage": "2026-12-03T08:20:00.000Z",
@@ -614,6 +622,24 @@
       "prevuInitialement": null,
       "raison": null,
       "titre": "Marion Wagon : l’ADN de la fillette tiré d’un cahier de poésie après sa disparition à Agen"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-03T08:11:48.618Z",
+      "prochainPassage": "2026-12-03T08:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Pop-corn aux girafes : 13 500 personnes réclament l’interdiction au zoo de La Palmyre"
+    },
+    {
+      "channel": "x",
+      "dueAt": "2026-12-03T09:00:00.000Z",
+      "prochainPassage": "2026-12-03T09:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Pop-corn aux girafes : 13 500 personnes réclament l’interdiction au zoo de La Palmyre"
     },
     {
       "channel": "instagram",
@@ -643,6 +669,15 @@
       "titre": "Bordeaux : la créatine des culturistes vendue pour bien vieillir"
     },
     {
+      "channel": "facebook",
+      "dueAt": "2026-12-04T08:24:05.136Z",
+      "prochainPassage": "2026-12-04T09:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Pop-corn aux girafes : 13 500 personnes réclament l’interdiction au zoo de La Palmyre"
+    },
+    {
       "channel": "instagram",
       "dueAt": "2026-12-04T11:07:25.274Z",
       "prochainPassage": "2026-12-04T11:20:00.000Z",
@@ -650,6 +685,15 @@
       "prevuInitialement": null,
       "raison": null,
       "titre": "Bordeaux : la créatine des culturistes vendue pour bien vieillir"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-04T17:32:05.521Z",
+      "prochainPassage": "2026-12-04T18:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Pop-corn aux girafes : 13 500 personnes réclament l’interdiction au zoo de La Palmyre"
     }
   ],
   "alertes": [],
@@ -777,7 +821,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-02T08:20:50.212Z"
+    "derniere": "2026-12-02T09:24:14.757Z"
   },
   "abonnes": {
     "instagram": {
@@ -816,7 +860,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-02T09:01:03.028Z",
+    "genereLe": "2026-12-02T09:24:52.909Z",
     "posts": 5,
     "parReseau": {
       "threads": {
@@ -935,7 +979,7 @@
     },
     "publies": {
       "threads": 4,
-      "x": 3,
+      "x": 4,
       "instagram": 2,
       "facebook": 3,
       "bluesky": 4
@@ -988,29 +1032,29 @@
   },
   "couts": {
     "jour": {
-      "appels": 1,
-      "entree": 7961,
-      "sortie": 835,
-      "cout": 0.048544,
+      "appels": 2,
+      "entree": 15952,
+      "sortie": 1794,
+      "cout": 0.099688,
       "cle": "2026-12-02"
     },
     "semaine": {
-      "appels": 26,
-      "entree": 208578,
-      "sortie": 23247,
-      "cout": 1.2992519999999999
+      "appels": 27,
+      "entree": 216569,
+      "sortie": 24206,
+      "cout": 1.350396
     },
     "mois": {
-      "appels": 6,
-      "entree": 48018,
-      "sortie": 5351,
-      "cout": 0.29909199999999997,
+      "appels": 7,
+      "entree": 56009,
+      "sortie": 6310,
+      "cout": 0.350236,
       "cle": "2026-12"
     },
-    "projection": 4.64,
-    "moyenneAppel": 0.0498,
+    "projection": 5.43,
+    "moyenneAppel": 0.05,
     "parModele": {
-      "claude-opus-5-5": 6
+      "claude-opus-5-5": 7
     },
     "serie": [
       [
@@ -1067,7 +1111,7 @@
       ],
       [
         "2026-12-02",
-        0.0485
+        0.0997
       ]
     ],
     "depuis": "2026-09-23"

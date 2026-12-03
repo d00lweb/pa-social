@@ -801,131 +801,6 @@
     "previewSent": false
   },
   {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36452",
-    "channel": "x",
-    "dueAt": 1796288400000,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "Pop-corn aux girafes : 13 500 personnes réclament l’interdiction au zoo de La Palmyre",
-      "link": "https://passion-aquitaine.ouest-france.fr/zoo-palmyre-pop-corn-girafes-petition/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36452",
-      "pubDate": "Wed, 02 Dec 2026 09:18:13 +0000",
-      "date": 1796203093000,
-      "categories": [
-        "Actus",
-        "Animaux",
-        "Charente-Maritime",
-        "Environnement",
-        "Nature"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/girafe-profil-zoo-palmyre.jpg",
-      "description": "Pop-corn pour girafes : au zoo de La Palmyre, une pétition réclame l’arrêt de la vente. Ce que prévoient la loi, le règlement du parc et les soigneurs."
-    },
-    "dossier": {
-      "nature": "actu",
-      "sensible": false,
-      "rubrique": "Charente-Maritime",
-      "visuel": {
-        "titre": "Pop-corn aux girafes : 13 500 personnes réclament l’interdiction au zoo de La Palmyre",
-        "surlignage": "13 500 personnes",
-        "description": "Une pétition demande l’arrêt de la vente de pop-corn destiné aux girafes. La loi, le règlement du parc et l’avis des soigneurs éclairent le débat.",
-        "texte_alternatif": "Les girafes du zoo de La Palmyre, en Charente-Maritime, au cœur d’une pétition de 13 500 personnes qui réclame l’interdiction du pop-corn qu’on leur donne."
-      },
-      "entites": [
-        {
-          "nom": "Zoo de La Palmyre",
-          "role": "sujet",
-          "type": "lieu"
-        }
-      ],
-      "domaines": [
-        "zoo",
-        "animal",
-        "biodiversité"
-      ],
-      "lieu": null,
-      "instagram": {
-        "texte": "Une longue langue de girafe qui attrape un grain de pop-corn 🦒\nAu zoo de La Palmyre, en Charente-Maritime, 13 500 personnes signent une pétition pour mettre fin à la vente de pop-corn aux visiteurs. Loi, règlement du parc et regard des soigneurs : on fait le point.",
-        "hashtags": [
-          "#LaPalmyre",
-          "#Girafes",
-          "#BienEtreAnimal"
-        ]
-      },
-      "facebook": {
-        "texte": "Au zoo de La Palmyre, faut-il encore laisser les visiteurs tendre du pop-corn aux girafes 🍿"
-      },
-      "bluesky": {
-        "texte": "13 500 signatures contre un sachet de pop-corn : à La Palmyre, en Charente-Maritime, une pétition vise la vente de friandises destinées aux girafes du zoo. Ce que disent la loi, le règlement et les soigneurs 🦒",
-        "hashtag": "#CharenteMaritime"
-      },
-      "threads": {
-        "texte": "🦒 La Palmyre, son zoo, ses girafes… et le pop-corn vendu pour les nourrir. Une pétition qui réunit déjà 13 500 personnes demande que cette vente s’arrête. Entre ce que prévoit la loi, ce qu’autorise le règlement du parc et ce qu’en pensent les soigneurs, le sujet est plus nuancé qu’il n’y paraît.",
-        "sujet": "Charente-Maritime"
-      },
-      "x": {
-        "texte": "Du pop-corn au menu des girafes 🍿 Au zoo de La Palmyre, 13 500 personnes réclament l’interdiction de sa vente aux visiteurs. Loi, règlement et soigneurs ont leur mot à dire."
-      },
-      "source": "ia",
-      "model": "claude-opus-5-5",
-      "usage": {
-        "input": 7991,
-        "output": 959
-      },
-      "angles": {
-        "instagram": "image évocatrice",
-        "facebook": "question intrigante",
-        "bluesky": "chiffre ou fait marquant en tête",
-        "threads": "lieu en tête",
-        "x": "effet de surprise"
-      },
-      "lieuSource": {
-        "precis": "Zoo de La Palmyre",
-        "ville": "Les Mathes",
-        "departement": "Charente-Maritime"
-      },
-      "lieuNom": "Zoo de La Palmyre",
-      "commune": "Les Mathes",
-      "comptes": {
-        "instagram": [
-          {
-            "nom": "Zoo de La Palmyre",
-            "handle": "zoolapalmyre_officiel",
-            "abonnes": 41578,
-            "preuve": 3,
-            "role": "sujet",
-            "echelon": "sujet"
-          },
-          {
-            "nom": "La Charente-Maritime",
-            "handle": "ma_charente_maritime",
-            "abonnes": 34903,
-            "preuve": 3,
-            "role": "territoire",
-            "echelon": "territoire",
-            "thematique": true
-          }
-        ],
-        "x": [
-          {
-            "nom": "Charente-Maritime",
-            "handle": "departement17",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "territoire",
-            "echelon": "territoire",
-            "thematique": true
-          }
-        ],
-        "bluesky": [],
-        "threads": [],
-        "facebook": []
-      }
-    },
-    "previewSent": false
-  },
-  {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36457",
     "channel": "instagram",
     "dueAt": 1796468778501,
@@ -1147,115 +1022,6 @@
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36457",
     "channel": "facebook",
     "dueAt": 1796412294473,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "Chevreuils et rats taupiers ravagent la moitié des 500 théiers d’un couple en Dordogne",
-      "link": "https://passion-aquitaine.ouest-france.fr/theiers-dordogne-chevreuils-rats-taupiers/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36457",
-      "pubDate": "Wed, 02 Dec 2026 13:17:29 +0000",
-      "date": 1796217449000,
-      "categories": [
-        "Actus",
-        "Agriculture",
-        "Dordogne",
-        "Économie"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/chevreuil-broutant-theiers-perigord.jpg",
-      "description": "Des théiers qui mettent huit à dix ans à grandir : en Périgord vert, un couple en replante 600 après les chevreuils. Au Pays basque, on récolte déjà."
-    },
-    "dossier": {
-      "nature": "actu",
-      "sensible": false,
-      "rubrique": "Périgord",
-      "visuel": {
-        "titre": "Chevreuils et rats taupiers ravagent la moitié des 500 théiers d’un couple en Dordogne",
-        "surlignage": "500 théiers",
-        "description": "Ces arbustes mettent huit à dix ans à grandir. En Périgord vert, le couple en replante 600 malgré les dégâts. Au Pays basque, la récolte de thé a déjà commencé.",
-        "texte_alternatif": "Une plantation de théiers d’un couple en Périgord vert, en Dordogne, où chevreuils et rats taupiers ont détruit la moitié des 500 arbustes."
-      },
-      "entites": [],
-      "domaines": [
-        "thé",
-        "agriculture"
-      ],
-      "lieu": null,
-      "instagram": {
-        "texte": "Du thé cultivé en Dordogne, vous y auriez pensé ? Les chevreuils, eux, l’ont trouvé\nEn Périgord vert, un couple a vu la moitié de ses 500 théiers ravagés par les chevreuils et les rats taupiers. Il en replante 600, alors qu’un théier met huit à dix ans à grandir. Au Pays basque, on récolte déjà 🍵",
-        "hashtags": [
-          "#Périgord",
-          "#Thé",
-          "#Agriculture"
-        ]
-      },
-      "facebook": {
-        "texte": "Six cents nouveaux théiers plantés en Périgord vert après le passage des chevreuils et des rats taupiers 🌱"
-      },
-      "bluesky": {
-        "texte": "En Dordogne, un couple cultive du thé et vient de perdre la moitié de ses 500 théiers 🦌 Chevreuils et rats taupiers sont passés par là. Il replante 600 arbustes, qui mettront huit à dix ans à grandir.",
-        "hashtag": "#Dordogne"
-      },
-      "threads": {
-        "texte": "Du thé qui pousse en Périgord vert, c’est déjà une surprise. Mais un couple y a vu ses théiers attaqués : 🦌 chevreuils et rats taupiers ont ravagé la moitié de ses 500 plants. Plutôt que d’abandonner, il en replante 600, en sachant qu’il faut huit à dix ans pour qu’un théier grandisse. Pendant ce temps, au Pays basque, on récolte déjà.",
-        "sujet": "Périgord"
-      },
-      "x": {
-        "texte": "Le thé français pousse aussi en Dordogne, mais il faut de la patience : huit à dix ans par théier. Un couple du Périgord vert en replante 600 après les ravages des chevreuils et des rats taupiers 🫖"
-      },
-      "source": "ia",
-      "model": "claude-opus-5-5",
-      "usage": {
-        "input": 7999,
-        "output": 911
-      },
-      "angles": {
-        "instagram": "question intrigante",
-        "facebook": "chiffre ou fait marquant en tête",
-        "bluesky": "lieu en tête",
-        "threads": "effet de surprise",
-        "x": "bénéfice pour le lecteur"
-      },
-      "lieuSource": {
-        "precis": "",
-        "ville": "",
-        "departement": "Dordogne"
-      },
-      "lieuNom": "Périgord",
-      "commune": null,
-      "comptes": {
-        "instagram": [
-          {
-            "nom": "Bienvenue au pays basque",
-            "handle": "bienvenue_au_pays_basque",
-            "abonnes": 54825,
-            "preuve": 3,
-            "role": "theme",
-            "echelon": "territoire",
-            "thematique": true
-          }
-        ],
-        "x": [
-          {
-            "nom": "Dordogne",
-            "handle": "cddordogne",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "territoire",
-            "echelon": "territoire",
-            "thematique": true
-          }
-        ],
-        "bluesky": [],
-        "threads": [],
-        "facebook": []
-      }
-    },
-    "previewSent": false
-  },
-  {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36457",
-    "channel": "threads",
-    "dueAt": 1796289297597,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2850,6 +2616,571 @@
             "nature": "mairie"
           }
         ],
+        "facebook": []
+      }
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36459",
+    "channel": "instagram",
+    "dueAt": 1796576661893,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Haies, mares, fossés : cette appli transforme le smartphone des viticulteurs en outil de biodiversité",
+      "link": "https://passion-aquitaine.ouest-france.fr/application-biodiversite-viticulture-diaeg/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36459",
+      "pubDate": "Thu, 03 Dec 2026 08:25:06 +0000",
+      "date": 1796286306000,
+      "categories": [
+        "Actus",
+        "Agriculture",
+        "Économie",
+        "Environnement",
+        "Gironde",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/viticulteurs.jpg",
+      "description": "L’application dIAEg aide les viticulteurs à cartographier et analyser la biodiversité de leurs parcelles. Elle a reçu le prix vitiREV 2026."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Gironde",
+      "visuel": {
+        "titre": "Haies, mares, fossés : une appli fait du smartphone des viticulteurs un outil biodiversité",
+        "surlignage": "biodiversité",
+        "description": "L’application dIAEg aide les viticulteurs à cartographier et analyser la biodiversité de leurs parcelles. Elle vient de recevoir le prix vitiREV 2026.",
+        "texte_alternatif": "L’application dIAEg permet aux viticulteurs de cartographier les haies, les mares et les fossés de leurs parcelles pour mieux connaître leur biodiversité."
+      },
+      "entites": [
+        {
+          "nom": "dIAEg",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "vitiREV",
+          "role": "acteur",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "viticulture",
+        "biodiversité",
+        "agriculture"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "📱 Un simple smartphone pour recenser les haies, les mares et les fossés d’un vignoble\nL’application dIAEg aide les viticulteurs à cartographier et analyser la biodiversité de leurs parcelles. Un outil récompensé par le prix vitiREV 2026.",
+        "hashtags": [
+          "#Gironde",
+          "#Biodiversité",
+          "#Viticulture"
+        ]
+      },
+      "facebook": {
+        "texte": "Avec l’appli dIAEg, un viticulteur peut cartographier la biodiversité de ses parcelles depuis son téléphone 🌿"
+      },
+      "bluesky": {
+        "texte": "Les haies, mares et fossés d’un vignoble ont désormais leur appli. En Gironde, 🏆 dIAEg, qui aide les viticulteurs à cartographier et analyser la biodiversité de leurs parcelles, a reçu le prix vitiREV 2026.",
+        "hashtag": "#Gironde"
+      },
+      "threads": {
+        "texte": "Imaginez un viticulteur qui longe ses rangs de vigne, téléphone en main, et note chaque haie, chaque mare, chaque fossé. C’est ce que propose dIAEg : une application pour cartographier et analyser la biodiversité de ses parcelles. Elle vient d’être distinguée par le prix vitiREV 2026 🍃",
+        "sujet": "Biodiversité"
+      },
+      "x": {
+        "texte": "🐸 Et si les mares et les haies d’un vignoble se cartographiaient au smartphone ? L’appli dIAEg aide les viticulteurs à analyser la biodiversité de leurs parcelles. Elle a reçu le prix vitiREV 2026."
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 8014,
+        "output": 906
+      },
+      "angles": {
+        "instagram": "effet de surprise",
+        "facebook": "bénéfice pour le lecteur",
+        "bluesky": "détail méconnu",
+        "threads": "image évocatrice",
+        "x": "question intrigante"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Gironde",
+      "commune": null,
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Office 🇫🇷 de la biodiversité",
+            "handle": "ofbiodiversite",
+            "abonnes": 52380,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "domaine",
+            "thematique": true
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      }
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36459",
+    "channel": "bluesky",
+    "dueAt": 1796387294525,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Haies, mares, fossés : cette appli transforme le smartphone des viticulteurs en outil de biodiversité",
+      "link": "https://passion-aquitaine.ouest-france.fr/application-biodiversite-viticulture-diaeg/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36459",
+      "pubDate": "Thu, 03 Dec 2026 08:25:06 +0000",
+      "date": 1796286306000,
+      "categories": [
+        "Actus",
+        "Agriculture",
+        "Économie",
+        "Environnement",
+        "Gironde",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/viticulteurs.jpg",
+      "description": "L’application dIAEg aide les viticulteurs à cartographier et analyser la biodiversité de leurs parcelles. Elle a reçu le prix vitiREV 2026."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Gironde",
+      "visuel": {
+        "titre": "Haies, mares, fossés : une appli fait du smartphone des viticulteurs un outil biodiversité",
+        "surlignage": "biodiversité",
+        "description": "L’application dIAEg aide les viticulteurs à cartographier et analyser la biodiversité de leurs parcelles. Elle vient de recevoir le prix vitiREV 2026.",
+        "texte_alternatif": "L’application dIAEg permet aux viticulteurs de cartographier les haies, les mares et les fossés de leurs parcelles pour mieux connaître leur biodiversité."
+      },
+      "entites": [
+        {
+          "nom": "dIAEg",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "vitiREV",
+          "role": "acteur",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "viticulture",
+        "biodiversité",
+        "agriculture"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "📱 Un simple smartphone pour recenser les haies, les mares et les fossés d’un vignoble\nL’application dIAEg aide les viticulteurs à cartographier et analyser la biodiversité de leurs parcelles. Un outil récompensé par le prix vitiREV 2026.",
+        "hashtags": [
+          "#Gironde",
+          "#Biodiversité",
+          "#Viticulture"
+        ]
+      },
+      "facebook": {
+        "texte": "Avec l’appli dIAEg, un viticulteur peut cartographier la biodiversité de ses parcelles depuis son téléphone 🌿"
+      },
+      "bluesky": {
+        "texte": "Les haies, mares et fossés d’un vignoble ont désormais leur appli. En Gironde, 🏆 dIAEg, qui aide les viticulteurs à cartographier et analyser la biodiversité de leurs parcelles, a reçu le prix vitiREV 2026.",
+        "hashtag": "#Gironde"
+      },
+      "threads": {
+        "texte": "Imaginez un viticulteur qui longe ses rangs de vigne, téléphone en main, et note chaque haie, chaque mare, chaque fossé. C’est ce que propose dIAEg : une application pour cartographier et analyser la biodiversité de ses parcelles. Elle vient d’être distinguée par le prix vitiREV 2026 🍃",
+        "sujet": "Biodiversité"
+      },
+      "x": {
+        "texte": "🐸 Et si les mares et les haies d’un vignoble se cartographiaient au smartphone ? L’appli dIAEg aide les viticulteurs à analyser la biodiversité de leurs parcelles. Elle a reçu le prix vitiREV 2026."
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 8014,
+        "output": 906
+      },
+      "angles": {
+        "instagram": "effet de surprise",
+        "facebook": "bénéfice pour le lecteur",
+        "bluesky": "détail méconnu",
+        "threads": "image évocatrice",
+        "x": "question intrigante"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Gironde",
+      "commune": null,
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Office 🇫🇷 de la biodiversité",
+            "handle": "ofbiodiversite",
+            "abonnes": 52380,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "domaine",
+            "thematique": true
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      }
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36459",
+    "channel": "facebook",
+    "dueAt": 1796544812306,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Haies, mares, fossés : cette appli transforme le smartphone des viticulteurs en outil de biodiversité",
+      "link": "https://passion-aquitaine.ouest-france.fr/application-biodiversite-viticulture-diaeg/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36459",
+      "pubDate": "Thu, 03 Dec 2026 08:25:06 +0000",
+      "date": 1796286306000,
+      "categories": [
+        "Actus",
+        "Agriculture",
+        "Économie",
+        "Environnement",
+        "Gironde",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/viticulteurs.jpg",
+      "description": "L’application dIAEg aide les viticulteurs à cartographier et analyser la biodiversité de leurs parcelles. Elle a reçu le prix vitiREV 2026."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Gironde",
+      "visuel": {
+        "titre": "Haies, mares, fossés : une appli fait du smartphone des viticulteurs un outil biodiversité",
+        "surlignage": "biodiversité",
+        "description": "L’application dIAEg aide les viticulteurs à cartographier et analyser la biodiversité de leurs parcelles. Elle vient de recevoir le prix vitiREV 2026.",
+        "texte_alternatif": "L’application dIAEg permet aux viticulteurs de cartographier les haies, les mares et les fossés de leurs parcelles pour mieux connaître leur biodiversité."
+      },
+      "entites": [
+        {
+          "nom": "dIAEg",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "vitiREV",
+          "role": "acteur",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "viticulture",
+        "biodiversité",
+        "agriculture"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "📱 Un simple smartphone pour recenser les haies, les mares et les fossés d’un vignoble\nL’application dIAEg aide les viticulteurs à cartographier et analyser la biodiversité de leurs parcelles. Un outil récompensé par le prix vitiREV 2026.",
+        "hashtags": [
+          "#Gironde",
+          "#Biodiversité",
+          "#Viticulture"
+        ]
+      },
+      "facebook": {
+        "texte": "Avec l’appli dIAEg, un viticulteur peut cartographier la biodiversité de ses parcelles depuis son téléphone 🌿"
+      },
+      "bluesky": {
+        "texte": "Les haies, mares et fossés d’un vignoble ont désormais leur appli. En Gironde, 🏆 dIAEg, qui aide les viticulteurs à cartographier et analyser la biodiversité de leurs parcelles, a reçu le prix vitiREV 2026.",
+        "hashtag": "#Gironde"
+      },
+      "threads": {
+        "texte": "Imaginez un viticulteur qui longe ses rangs de vigne, téléphone en main, et note chaque haie, chaque mare, chaque fossé. C’est ce que propose dIAEg : une application pour cartographier et analyser la biodiversité de ses parcelles. Elle vient d’être distinguée par le prix vitiREV 2026 🍃",
+        "sujet": "Biodiversité"
+      },
+      "x": {
+        "texte": "🐸 Et si les mares et les haies d’un vignoble se cartographiaient au smartphone ? L’appli dIAEg aide les viticulteurs à analyser la biodiversité de leurs parcelles. Elle a reçu le prix vitiREV 2026."
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 8014,
+        "output": 906
+      },
+      "angles": {
+        "instagram": "effet de surprise",
+        "facebook": "bénéfice pour le lecteur",
+        "bluesky": "détail méconnu",
+        "threads": "image évocatrice",
+        "x": "question intrigante"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Gironde",
+      "commune": null,
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Office 🇫🇷 de la biodiversité",
+            "handle": "ofbiodiversite",
+            "abonnes": 52380,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "domaine",
+            "thematique": true
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      }
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36459",
+    "channel": "threads",
+    "dueAt": 1796380030659,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Haies, mares, fossés : cette appli transforme le smartphone des viticulteurs en outil de biodiversité",
+      "link": "https://passion-aquitaine.ouest-france.fr/application-biodiversite-viticulture-diaeg/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36459",
+      "pubDate": "Thu, 03 Dec 2026 08:25:06 +0000",
+      "date": 1796286306000,
+      "categories": [
+        "Actus",
+        "Agriculture",
+        "Économie",
+        "Environnement",
+        "Gironde",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/viticulteurs.jpg",
+      "description": "L’application dIAEg aide les viticulteurs à cartographier et analyser la biodiversité de leurs parcelles. Elle a reçu le prix vitiREV 2026."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Gironde",
+      "visuel": {
+        "titre": "Haies, mares, fossés : une appli fait du smartphone des viticulteurs un outil biodiversité",
+        "surlignage": "biodiversité",
+        "description": "L’application dIAEg aide les viticulteurs à cartographier et analyser la biodiversité de leurs parcelles. Elle vient de recevoir le prix vitiREV 2026.",
+        "texte_alternatif": "L’application dIAEg permet aux viticulteurs de cartographier les haies, les mares et les fossés de leurs parcelles pour mieux connaître leur biodiversité."
+      },
+      "entites": [
+        {
+          "nom": "dIAEg",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "vitiREV",
+          "role": "acteur",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "viticulture",
+        "biodiversité",
+        "agriculture"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "📱 Un simple smartphone pour recenser les haies, les mares et les fossés d’un vignoble\nL’application dIAEg aide les viticulteurs à cartographier et analyser la biodiversité de leurs parcelles. Un outil récompensé par le prix vitiREV 2026.",
+        "hashtags": [
+          "#Gironde",
+          "#Biodiversité",
+          "#Viticulture"
+        ]
+      },
+      "facebook": {
+        "texte": "Avec l’appli dIAEg, un viticulteur peut cartographier la biodiversité de ses parcelles depuis son téléphone 🌿"
+      },
+      "bluesky": {
+        "texte": "Les haies, mares et fossés d’un vignoble ont désormais leur appli. En Gironde, 🏆 dIAEg, qui aide les viticulteurs à cartographier et analyser la biodiversité de leurs parcelles, a reçu le prix vitiREV 2026.",
+        "hashtag": "#Gironde"
+      },
+      "threads": {
+        "texte": "Imaginez un viticulteur qui longe ses rangs de vigne, téléphone en main, et note chaque haie, chaque mare, chaque fossé. C’est ce que propose dIAEg : une application pour cartographier et analyser la biodiversité de ses parcelles. Elle vient d’être distinguée par le prix vitiREV 2026 🍃",
+        "sujet": "Biodiversité"
+      },
+      "x": {
+        "texte": "🐸 Et si les mares et les haies d’un vignoble se cartographiaient au smartphone ? L’appli dIAEg aide les viticulteurs à analyser la biodiversité de leurs parcelles. Elle a reçu le prix vitiREV 2026."
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 8014,
+        "output": 906
+      },
+      "angles": {
+        "instagram": "effet de surprise",
+        "facebook": "bénéfice pour le lecteur",
+        "bluesky": "détail méconnu",
+        "threads": "image évocatrice",
+        "x": "question intrigante"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Gironde",
+      "commune": null,
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Office 🇫🇷 de la biodiversité",
+            "handle": "ofbiodiversite",
+            "abonnes": 52380,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "domaine",
+            "thematique": true
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      }
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36459",
+    "channel": "x",
+    "dueAt": 1796385600000,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Haies, mares, fossés : cette appli transforme le smartphone des viticulteurs en outil de biodiversité",
+      "link": "https://passion-aquitaine.ouest-france.fr/application-biodiversite-viticulture-diaeg/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36459",
+      "pubDate": "Thu, 03 Dec 2026 08:25:06 +0000",
+      "date": 1796286306000,
+      "categories": [
+        "Actus",
+        "Agriculture",
+        "Économie",
+        "Environnement",
+        "Gironde",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/viticulteurs.jpg",
+      "description": "L’application dIAEg aide les viticulteurs à cartographier et analyser la biodiversité de leurs parcelles. Elle a reçu le prix vitiREV 2026."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Gironde",
+      "visuel": {
+        "titre": "Haies, mares, fossés : une appli fait du smartphone des viticulteurs un outil biodiversité",
+        "surlignage": "biodiversité",
+        "description": "L’application dIAEg aide les viticulteurs à cartographier et analyser la biodiversité de leurs parcelles. Elle vient de recevoir le prix vitiREV 2026.",
+        "texte_alternatif": "L’application dIAEg permet aux viticulteurs de cartographier les haies, les mares et les fossés de leurs parcelles pour mieux connaître leur biodiversité."
+      },
+      "entites": [
+        {
+          "nom": "dIAEg",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "vitiREV",
+          "role": "acteur",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "viticulture",
+        "biodiversité",
+        "agriculture"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "📱 Un simple smartphone pour recenser les haies, les mares et les fossés d’un vignoble\nL’application dIAEg aide les viticulteurs à cartographier et analyser la biodiversité de leurs parcelles. Un outil récompensé par le prix vitiREV 2026.",
+        "hashtags": [
+          "#Gironde",
+          "#Biodiversité",
+          "#Viticulture"
+        ]
+      },
+      "facebook": {
+        "texte": "Avec l’appli dIAEg, un viticulteur peut cartographier la biodiversité de ses parcelles depuis son téléphone 🌿"
+      },
+      "bluesky": {
+        "texte": "Les haies, mares et fossés d’un vignoble ont désormais leur appli. En Gironde, 🏆 dIAEg, qui aide les viticulteurs à cartographier et analyser la biodiversité de leurs parcelles, a reçu le prix vitiREV 2026.",
+        "hashtag": "#Gironde"
+      },
+      "threads": {
+        "texte": "Imaginez un viticulteur qui longe ses rangs de vigne, téléphone en main, et note chaque haie, chaque mare, chaque fossé. C’est ce que propose dIAEg : une application pour cartographier et analyser la biodiversité de ses parcelles. Elle vient d’être distinguée par le prix vitiREV 2026 🍃",
+        "sujet": "Biodiversité"
+      },
+      "x": {
+        "texte": "🐸 Et si les mares et les haies d’un vignoble se cartographiaient au smartphone ? L’appli dIAEg aide les viticulteurs à analyser la biodiversité de leurs parcelles. Elle a reçu le prix vitiREV 2026."
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 8014,
+        "output": 906
+      },
+      "angles": {
+        "instagram": "effet de surprise",
+        "facebook": "bénéfice pour le lecteur",
+        "bluesky": "détail méconnu",
+        "threads": "image évocatrice",
+        "x": "question intrigante"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Gironde",
+      "commune": null,
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Office 🇫🇷 de la biodiversité",
+            "handle": "ofbiodiversite",
+            "abonnes": 52380,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "domaine",
+            "thematique": true
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
         "facebook": []
       }
     },

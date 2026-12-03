@@ -9,10 +9,12 @@ import { uploadFiles, assertPublic } from '../storage/ftp.mjs';
 import { sendDocument } from './telegram.mjs';
 import { notificationActive, story as storyMessage, storyNonEnvoyee } from './messages.mjs';
 import { unSeul, signaler } from './problemes.mjs';
-import { createGraph } from './meta-graph.mjs';
+import { createGraph, GraphError } from './meta-graph.mjs';
 import { MAX_MENTIONS } from '../brain/comptes.mjs';
-import { GuardError, DeferError } from '../core/errors.mjs';
-import { fromRoot } from '../core/config.mjs';
+import { PREUVE } from '../brain/decouverte.mjs';
+import { fold } from '../brain/annuaire.mjs';
+import { GuardError, DeferError, sansSecret } from '../core/errors.mjs';
+import { config, fromRoot } from '../core/config.mjs';
 
 export const id = 'instagram';
 
@@ -27,9 +29,20 @@ const MAX_TAGS = MAX_MENTIONS.instagram;
 // paraît aussi sur son profil, devant ses abonnés — le levier gratuit le plus fort pour être
 // découvert. Seulement le sujet lui-même (le festival, le restaurant, le club), deux au plus : ni les
 // artistes à l'affiche, ni la ville, qu'on tague sans leur demander de cosigner. Meta en admet trois.
-export const COLLABORATEURS_MAX = 2;
-export const collaborateurs = (comptes = []) => comptes
-  .filter((c) => c.echelon === 'sujet' && c.role === 'sujet')
+// Depuis le 03/12/2026 : jamais une collectivité (mairie, office de tourisme, département) ni un compte
+// national (plus de NATIONAL abonnés) : ils n'acceptent pas, et la demande passe pour du démarchage.
+// Le compte principal seul, et seulement s'il est prouvé (déclaré) : jamais un compte « lié » de la table.
+export const COLLABORATEURS_MAX = 1;
+export const NATIONAL = 100000;
+// pseudo d'une collectivité : ville (pas Villeneuve), mairie, métropole, agglo, département, région, office de tourisme
+const COLLECTIVITE = /ville(?!neuve|franche)|mairie|metropole|agglo|departement|region(?!al)|tourisme|^ma_/;
+// territoires : la commune, le département, la rubrique de l'article — une entité qui porte leur nom est une collectivité
+export const estCollectivite = (c, territoires = []) => COLLECTIVITE.test(String(c.handle ?? '').toLowerCase())
+  || /^(ville|mairie|office de tourisme|département|conseil départemental|région)\b/i.test(String(c.nom ?? '').trim())
+  || territoires.filter(Boolean).some((t) => fold(t) === fold(c.nom));
+export const collaborateurs = (comptes = [], { territoires = [] } = {}) => comptes
+  .filter((c) => c.echelon === 'sujet' && c.role === 'sujet' && !c.lie && (c.preuve ?? PREUVE.DECLAREE) >= PREUVE.DECLAREE
+    && !estCollectivite(c, territoires) && !((c.abonnes ?? 0) > NATIONAL))
   .slice(0, COLLABORATEURS_MAX)
   .map((c) => c.handle);
 const DEFAULT_PUBLIC = 'https://passion-aquitaine.ouest-france.fr/social';
@@ -87,7 +100,7 @@ export async function prepare(article, { dossier = fallbackDossier(article), ren
   const fmt = ({ size, fits }) => `${size}px${fits ? '' : ' (NE TIENT PAS)'}`;
   log(`   Police : titre ${fmt(slides.s1.title)} · story ${fmt(slides.story.title)} · description ${fmt(slides.s2.description)}`);
   if (!slides.s1.title.fits) problems.push('titre trop long : ne tient pas à 44 px sur 4 lignes (slide 1)');
-  if (!slides.story.title.fits) problems.push('titre trop long : ne tient pas à 44 px (story)');
+  // story : plus envoyée depuis le 03/12/2026, son titre ne bloque plus le carrousel
   if (!slides.s2.description.fits) problems.push('description trop longue : ne tient pas à 40 px sur 9 lignes');
 
   // fichiers écrits même bloqués, pour contrôle visuel
@@ -119,14 +132,57 @@ export async function stage(pkg) {
   return urls;
 }
 
-// Un compte renommé ou passé en privé ne doit jamais empêcher la publication : on retire la mention
-async function creerImage(graph, url, userTags, altText) {
+// Un compte renommé ou passé en privé ne doit jamais empêcher la publication. Depuis le 03/12/2026, on
+// ne retire que le tag refusé : chaque tag est essayé seul (un conteneur non publié chacun), les bons
+// sont reposés ensemble. Rend l'image et la trace : tags posés, tags refusés avec la raison de Meta.
+// Refus certain : Meta rejette un paramètre (code 100, ou un sous-code d'identification). Quota, panne
+// ou réseau ne disent rien du compte : le tag est alors « incertain », jamais compté contre lui.
+// Quota, restriction (config.restriction) et jeton : rien à voir avec un tag — l'erreur remonte telle quelle
+const RESTRICTION = new Set([4, 17, 32, 190, 368, 613, ...(config.restriction?.codes ?? [])]);
+const sousRestriction = (e) => RESTRICTION.has(e?.code) || (config.restriction?.subcodes ?? []).includes(e?.subcode);
+const refusCertain = (e) => e instanceof GraphError && !sousRestriction(e) && (e.code === 100 || Boolean(e.subcode));
+// la raison va dans l'historique public : ni jeton, ni identifiant de trace Meta
+const raisonPublique = (e) => sansSecret(String(e?.message ?? e).replace(/\(?\s*fbtrace[_ ]?(id)?[^)]*\)?/gi, '')).trim().slice(0, 200);
+
+export async function creerImage(graph, url, userTags, altText, log = console.error) {
+  const trace = { poses: userTags.map((u) => u.username), refuses: [], incertains: [] };
   try {
-    return await graph.createImage(url, { carouselItem: true, userTags, altText });
+    return { id: await graph.createImage(url, { carouselItem: true, userTags, altText }), trace };
   } catch (err) {
-    if (!userTags.length) throw err;
-    console.error(`   Mentions abandonnées : ${err.message}`);
-    return graph.createImage(url, { carouselItem: true, altText });
+    if (!userTags.length || !(err instanceof GraphError) || sousRestriction(err)) throw err;
+    // Témoin sans tag : s'il échoue aussi, la cause n'est pas un tag — l'erreur d'origine remonte, rien n'est noté
+    let temoin;
+    try {
+      temoin = await graph.createImage(url, { carouselItem: true, altText });
+    } catch {
+      throw err;
+    }
+    log(`   Mentions refusées ensemble : ${raisonPublique(err)} — essai une par une`);
+    const bons = [];
+    for (const u of userTags) {
+      try {
+        await graph.createImage(url, { carouselItem: true, userTags: [u], altText });
+        bons.push(u);
+      } catch (e) {
+        if (sousRestriction(e)) throw e; // limite atteinte en cours d'essai : on s'arrête là
+        (refusCertain(e) ? trace.refuses : trace.incertains).push({ handle: u.username, raison: raisonPublique(e) });
+        log(`   @${u.username} ${refusCertain(e) ? 'refusé' : 'non posé (cause incertaine)'} : ${raisonPublique(e)}`);
+      }
+    }
+    trace.poses = [];
+    if (!bons.length) return { id: temoin, trace };
+    // les tags gardés reprennent une répartition régulière
+    const places = bons.map((u, i) => ({ ...u, x: (i + 0.5) / bons.length }));
+    try {
+      const id = await graph.createImage(url, { carouselItem: true, userTags: places, altText });
+      trace.poses = bons.map((u) => u.username);
+      return { id, trace };
+    } catch (e) {
+      // acceptés un par un mais refusés ensemble : le témoin part, sans tag
+      log(`   Tags acceptés seuls, refusés ensemble : ${raisonPublique(e)} — image sans tag`);
+      trace.incertains.push(...bons.map((u) => ({ handle: u.username, raison: 'refusés ensemble' })));
+      return { id: temoin, trace };
+    }
   }
 }
 
@@ -161,16 +217,21 @@ export async function publish(pkg, { channel }) {
   const userTags = comptes.map((c, i) => ({ username: c.handle, x: (i + 0.5) / comptes.length, y: 0.9 }));
   const lieu = pkg.dossier.lieu ?? null;
   if (userTags.length) console.log(`   Mentions : ${comptes.map((c) => `@${c.handle}`).join(' ')}`);
-  const invites = collaborateurs(comptes);
+  const invites = collaborateurs(comptes, { territoires: [pkg.dossier.commune, pkg.dossier.lieuSource?.departement, pkg.dossier.rubrique] });
   if (invites.length) console.log(`   Collaboration proposée : ${invites.map((h) => `@${h}`).join(' ')}`);
   if (lieu) console.log(`   Lieu : ${lieu.nom} (${lieu.niveau})`);
 
   // la 1ʳᵉ image porte la description du sujet ; la 2ᵉ n'est que du texte, son texte alternatif est ce texte
   const alts = [pkg.dossier.visuel?.texte_alternatif ?? '', pkg.dossier.visuel?.description ?? ''];
   const children = [];
-  for (const [i, url] of [url1, url2].entries()) children.push(await creerImage(graph, url, i === 0 ? userTags : [], alts[i]));
+  let tags = { poses: [], refuses: [] };
+  for (const [i, url] of [url1, url2].entries()) {
+    const { id: enfant, trace } = await creerImage(graph, url, i === 0 ? userTags : [], alts[i]);
+    if (i === 0) tags = trace;
+    children.push(enfant);
+  }
   for (const child of children) await graph.waitFinished(child);
-  const { id: carousel, collaborateurs: proposes } = await creerCarrousel(graph, children, pkg.caption, { locationId: lieu?.id ?? null, collaborators: invites });
+  const { id: carousel, collaborateurs: proposes } = await creerCarrousel(graph, children, pkg.caption, { locationId: lieu?.id ?? null, collaborators: invites.filter((h) => tags.poses.includes(h)) }); // seulement un compte dont le tag est passé
   await graph.waitFinished(carousel);
   // Si Meta n'est toujours pas prêt après les reprises, l'article n'y est pour rien : on reporte
   // sans consommer d'essai, comme pour le quota. Trois échecs auraient abandonné la publication.
@@ -206,5 +267,10 @@ export async function publish(pkg, { channel }) {
       message: storyNonEnvoyee({ titre: pkg.article.title, imageUrl: storyUrl, lienArticle: pkg.article.link }),
     });
   }
-  return { mediaId, lien, collaborateurs: proposes };
+  // trace des tags (03/12/2026) : qui, pourquoi (échelon, rôle, preuve), et ce que Meta a accepté
+  const detail = (h) => {
+    const c = comptes.find((x) => x.handle === h) ?? {};
+    return { handle: h, nom: c.nom ?? '', echelon: c.echelon ?? null, role: c.role ?? null, preuve: c.preuve ?? null, abonnes: c.abonnes ?? null };
+  };
+  return { mediaId, lien, collaborateurs: proposes, tags: { poses: tags.poses.map(detail), refuses: tags.refuses.map((r) => ({ ...detail(r.handle), raison: r.raison })) } };
 }

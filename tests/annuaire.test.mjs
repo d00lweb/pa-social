@@ -96,7 +96,7 @@ test('lieu : seuls les identifiants longs sont acceptés par Meta', () => {
   assert.ok(!identifiantValide(null));
 });
 
-test('plusieurs pseudos pour une entité : les deux meilleurs, les miettes écartées', async () => {
+test('plusieurs pseudos pour une entité : le meilleur seul, les miettes écartées', async () => {
   const { garderLesMeilleurs, AUDIENCE_MINIMALE } = await import('../src/brain/comptes.mjs');
   const dit = [];
   const log = (m) => dit.push(m.trim());
@@ -105,18 +105,18 @@ test('plusieurs pseudos pour une entité : les deux meilleurs, les miettes écar
 
   // 25/09/2026 : « Miroir d'eau » a produit trois pseudos dont un à 43 abonnés. Tous tagués, ils
   // occupaient les trois places et évinçaient les comptes de référence, qui pèsent cent fois plus.
-  assert.deepEqual(await garderLesMeilleurs(['petit', 'moyen', 'gros'], 'X', log, mesurer), ['gros', 'moyen'], 'les deux plus suivis');
+  // 03/12/2026 : un seul compte par entité (deux homonymes tagués ensemble = au moins un mauvais tag)
+  assert.deepEqual(await garderLesMeilleurs(['petit', 'moyen', 'gros'], 'X', log, mesurer), ['gros'], 'le plus suivi');
   assert.ok(dit.at(-1).includes('écartés @petit (43 abonnés)'), dit.at(-1));
   assert.equal(AUDIENCE_MINIMALE, 100, 'en dessous, un compte n’apporte rien');
 
-  // deux au maximum : la troisième place revient à un compte de référence
-  assert.equal((await garderLesMeilleurs(['gros', 'moyen', 'muet1', 'muet2'], 'X', () => {}, mesurer)).length, 2);
+  // un seul au maximum
+  assert.equal((await garderLesMeilleurs(['gros', 'moyen', 'muet1', 'muet2'], 'X', () => {}, mesurer)).length, 1);
 
-  // comptes personnels, tous muets : celui qui se déclare officiel passe devant, et les deux sont
-  // tagués — chacun peut décider de suivre à son tour. C'est le cas de l'Ultra Trail de Pons.
+  // comptes personnels, tous muets : celui qui se déclare officiel passe devant, seul (Ultra Trail de Pons)
   assert.deepEqual(
     await garderLesMeilleurs(['ultratraildepons', 'ultratraildepons_officiel'], 'Ultra Trail de Pons', () => {}, async () => null),
-    ['ultratraildepons_officiel', 'ultratraildepons'],
+    ['ultratraildepons_officiel'],
   );
 
   // tous sous le seuil : plutôt que de ne rien taguer, on garde le premier candidat

@@ -211,7 +211,7 @@ async function viviersDeLaTable(texte, echelon, { touristique, ...ctx }) {
     const e = await memorise(`vivier:${fold(nom)}:${source}`, { ...ctx, jours: 30 }, (outils) => etablir(theme.instagram ?? [], { bluesky: theme.bluesky ?? [], outils }));
     const v = vide();
     for (const reseau of RESEAUX) {
-      for (const c of e[reseau] ?? []) v[reseau].push(entree(c, { nom, role: 'theme', echelon, thematique: true }));
+      for (const c of e[reseau] ?? []) v[reseau].push(entree(c, { nom, role: 'theme', echelon, thematique: true, specifique: Boolean(theme.lieux) }));
     }
     sortie.push({ ...v, specifique: Boolean(theme.lieux) });
   }
@@ -258,7 +258,7 @@ async function comptesDuDomaine(domaines, { ville, texte, touristique, ...ctx })
   for (const domaine of ville ? domaines.slice(0, 3) : []) {
     const e = await memorise(`locale:${fold(ville)}:${fold(domaine)}`, { ...ctx, jours: 90 }, (outils) => chercherLocal(ville, domaine, { outils }));
     if (e.neuf && (e.instagram ?? []).length) ctx.log(`   « ${domaine} » à ${ville} : ${resume(e)}`);
-    for (const reseau of RESEAUX) for (const c of e[reseau] ?? []) locaux[reseau].push(entree(c, { nom: domaine, role: 'theme', echelon: 'domaine', thematique: true }));
+    for (const reseau of RESEAUX) for (const c of e[reseau] ?? []) locaux[reseau].push(entree(c, { nom: domaine, role: 'theme', echelon: 'domaine', thematique: true, specifique: true }));
   }
   // Du plus précis au plus général : un vivier ancré dans le lieu de l'article (le cognac à
   // Cognac), les comptes du domaine dans la commune, puis les viviers généraux de la table.
@@ -306,22 +306,23 @@ export function rotation(candidats, recents = [], combien = 3) {
     .map((x) => x.c);
 }
 
-// La sélection, décidée le 06/10/2026 après trois semaines de mentions relues une à une.
+// La sélection, revue le 03/12/2026 (décision de Rem, audit des tags) : 47 des 60 derniers tags allaient
+// à des mairies, des départements et des offices de tourisme, qui ne relaient presque jamais.
 //
-// Ce qui fait gagner des abonnés, c'est d'être repartagé par un compte que l'article concerne : le
-// festival, ses artistes, le lieu, le club, la ville. Eux sont tagués à chaque fois — c'est leur
-// actualité, pas du démarchage. Les autres (un compte de thème, le département, le Pays basque)
-// ne le sont qu'à la marge : un seul au plus, là où le tag est discret (posé sur l'image Instagram)
-// ou laissé au choix (kit X), jamais sur Threads ni Bluesky où il s'écrit dans le texte, jamais
-// deux articles de suite, et le moins récemment mentionné d'abord. Mieux vaut une place vide qu'un
-// compte hors sujet : sous 7 articles sur 14, la Fondation du patrimoine finissait par lasser.
+// 1. Le sujet : ce que l'article nomme (le festival, le lieu, le club, l'institution en cause). Une
+//    commune ou un département n'y entre que si l'article les fait agir : ils sont alors une entité.
+// 2. Au plus un compte « satellite », en rotation, jamais deux articles de suite : seulement un compte
+//    ancré dans le lieu ou la commune de l'article (vivier de la table, club de la commune). Plus de
+//    compte de collectivité par défaut, plus de compte national ou généraliste.
 //
 // Plafonds : Instagram accepte vingt tags par image ; cinq laissent la place au sujet entier (un
-// festival et ses têtes d'affiche) et à la ville. Ailleurs la mention s'écrit : trois au plus.
+// festival et ses têtes d'affiche). Ailleurs la mention s'écrit : trois au plus, le sujet seulement.
 export const MAX_MENTIONS = { instagram: 5, x: 3, bluesky: 3, threads: 3, facebook: 3 };
 export const AUTRES_MAX = { instagram: 1, x: 1, bluesky: 0, threads: 0, facebook: 0 };
 
 const parReseau = (valeur, reseau) => (Array.isArray(valeur) ? valeur : valeur?.[reseau] ?? []);
+// satellite admis : un vivier ancré dans le lieu ou la commune, jamais un compte officiel de collectivité
+export const satelliteAdmis = (c) => c.role === 'theme' && Boolean(c.specifique) && !/tourisme/i.test(c.nom ?? '') && natureDe(c) !== 'tourisme';
 
 // recents : mentions passées, réseau par réseau, de la plus ancienne à la plus récente ;
 // dernier : celles de l'article précédent, réseau par réseau.
@@ -336,18 +337,9 @@ export function selectionner(echelons, { max = MAX_MENTIONS, autres = AUTRES_MAX
     const ajouter = (candidats, jusqua) => { for (const c of candidats) if (liste.length < jusqua && !pris(c)) liste.push(c); };
     const precedent = new Set(parReseau(dernier, reseau).map(fold));
     const tous = (nom) => (echelons[nom]?.[reseau] ?? []).flat().filter((c) => !bannis.has(fold(c.handle)));
-    const sujets = tous('sujet');
-    // la ville, sauf si elle était déjà taguée à l'article précédent (trois articles bordelais d'affilée)
-    const villes = tous('commune').filter((c) => !precedent.has(fold(c.handle)));
-
-    // 1. le sujet, en gardant une place pour la ville quand elle a un compte ; 2. la ville ;
-    // 3. le reste du sujet, s'il en reste
-    ajouter(sujets, plafond - (villes.some((c) => !pris(c)) ? 1 : 0));
-    ajouter(villes, plafond);
-    ajouter(sujets, plafond);
-    // 4. un compte non directement concerné, au plus, en rotation
+    ajouter(tous('sujet'), plafond);
     const place = Math.min(plafond - liste.length, autres[reseau] ?? 0);
-    const candidats = [...tous('domaine'), ...tous('territoire')].filter((c) => !precedent.has(fold(c.handle)) && !pris(c));
+    const candidats = [...tous('commune'), ...tous('domaine')].filter((c) => satelliteAdmis(c) && !precedent.has(fold(c.handle)) && !pris(c));
     if (place > 0) liste.push(...rotation(candidats, parReseau(recents, reseau), place));
   }
   return plan;

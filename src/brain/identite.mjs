@@ -157,8 +157,9 @@ export function estLArtiste(nom, compte) {
 // Audience en dessous de laquelle un compte bâti sur le nom n'apporte rien : un squatteur, un
 // compte abandonné, un homonyme minuscule. Un compte personnel, muet, garde sa chance.
 export const AUDIENCE_MINIMALE = 100;
-// Deux comptes au plus pour une même entité : la troisième place revient à un autre échelon.
-export const HOMONYMES_MAX = 2;
+// Un seul compte par entité (03/12/2026) : deux homonymes tagués ensemble (@lifecare et @life_care),
+// c'est au moins un mauvais tag.
+export const HOMONYMES_MAX = 1;
 
 export async function garderLesMeilleurs(handles, nom, log = () => {}, mesurer = async () => null) {
   const mesures = await Promise.all(handles.map(async (h) => ({ handle: h, abonnes: await mesurer(h) })));
@@ -218,9 +219,11 @@ async function instagramDe(entite, { table, fiche, site, scan, liens, image, out
     });
     const trouves = verifies.filter(Boolean);
     if (trouves.length) {
+      // un seul compte par entité (03/12/2026) : le premier vérifié, dans l'ordre de confiance des sources
+      const garde = trouves.slice(0, 1);
       // comptes voisins inscrits à la main : le Mondrian Bordeaux héberge le restaurant Morimoto
-      for (const h of table.lies ?? []) trouves.push({ handle: h, nom, abonnes: null, preuve: PREUVE.DECLAREE, lie: true });
-      return trouves;
+      for (const h of table.lies ?? []) garde.push({ handle: h, nom, abonnes: null, preuve: PREUVE.DECLAREE, lie: true });
+      return garde;
     }
   }
 
@@ -253,26 +256,19 @@ async function instagramDe(entite, { table, fiche, site, scan, liens, image, out
         : (compte.abonnes ?? 0) < AUDIENCE_MINIMALE ? `${compte.abonnes} abonnés`
           : !artiste && !semblFrancais(compte.description, { local: true }) ? 'biographie étrangère' : null;
     if (motif) log(`   @${compte.handle} écarté pour « ${nom} » : ${motif}`);
-    else retenus.push({ ...compte, preuve: PREUVE.CONSTRUITE });
+    else retenus.push({ ...compte, preuve: PREUVE.CONSTRUITE, source });
   }
   const surs = retenus.filter((c) => c.preuve >= PREUVE.DECLAREE);
   if (surs.length) return surs.slice(0, 1);
-  // un artiste : le plus suivi des comptes qui portent son nom, un seul — jamais deux homonymes
-  if (retenus.length) return retenus.sort((a, b) => (b.abonnes ?? 0) - (a.abonnes ?? 0)).slice(0, artiste ? 1 : HOMONYMES_MAX);
+  // Preuve stricte (03/12/2026) : un pseudo bâti sur le seul nom ne suffit plus. Restent le pseudo tiré
+  // du site officiel (bdangouleme.com → @bdangouleme, qui porte le nom) et l'artiste, reconnu à son nom
+  // et à son audience (estLArtiste) — le plus suivi, un seul.
+  const solides = retenus.filter((c) => artiste || c.source === 'domaine');
+  if (solides.length) return solides.sort((a, b) => (b.abonnes ?? 0) - (a.abonnes ?? 0)).slice(0, 1).map(({ source: _s, ...c }) => c);
 
-  // 4. Comptes personnels, muets : seul l'essai d'identification prouve qu'ils existent. Réservé
-  // aux formes bâties sur le nom exact, et limité : chaque essai crée un conteneur chez Meta.
-  if (entite.seul || artiste || !image) return [];
-  // Seuls les pseudos restés muets sont essayés : un compte décrit puis écarté (43 abonnés, un
-  // compte de fans) existe aussi, et l'essai le ferait revenir par la petite porte.
-  const muets = new Set(decrits.filter((d) => d.source === 'nom' && d.compte === null).map((d) => d.handle));
-  const essais = variantesHandle(nom).filter((h) => muets.has(h)).slice(0, 6);
-  const existent = (await enParallele(essais, 2, async (h) => ((await outils.existe(h, image)) ? h : null))).filter(Boolean);
-  if (!existent.length) return [];
-  // Plusieurs comptes pour la même entité : deux au plus. Aucune API ne dit lequel est l'officiel
-  // quand tous sont personnels ; ils sont bâtis sur le nom, donc aucun n'est étranger au sujet.
-  const gardes = await garderLesMeilleurs(existent, nom, log);
-  return gardes.map((handle) => ({ handle, nom, abonnes: null, preuve: PREUVE.CONSTRUITE }));
+  // 4. Plus de pseudo deviné confirmé par un essai chez Meta (03/12/2026) : l'essai prouve qu'un
+  // compte existe, pas qu'il est celui de l'entité. Sans preuve déclarée, pas de tag.
+  return [];
 }
 
 // ── X : aucun moyen de vérifier, donc seulement ce qui est déclaré ──

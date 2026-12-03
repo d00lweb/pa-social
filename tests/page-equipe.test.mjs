@@ -51,12 +51,11 @@ test('X figure parmi nos réseaux, avec ses abonnés saisis à la main', () => {
 
 test('planning : publications manuelles signalées, story après chaque carrousel', () => {
   assert.deepEqual(d.planning.map((p) => [p.reseau, p.format, p.manuel]), [
-    ['x', null, true],
     ['facebook', null, false],
     ['instagram', null, false],
     ['instagram', 'story', true],
-  ], 'Bluesky en pause, Instagram en attente de feu vert, Threads en échec : rien de cela n’est annoncé');
-  assert.equal(d.planning[2].heure, d.planning[3].heure, 'la story part avec le carrousel');
+  ], 'Bluesky en pause, Instagram en attente de feu vert, Threads en échec : rien de cela n’est annoncé ; kit X arrêté le 03/12/2026');
+  assert.equal(d.planning[1].heure, d.planning[2].heure, 'la story part avec le carrousel');
 });
 
 test('dernières publications : une carte par article, lien direct de chaque post', () => {

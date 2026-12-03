@@ -69,7 +69,15 @@ test('ce qui est enseigné passe avant la recherche, même mémorisée ; l’exc
     categories: ['Tourisme'], outils, maintenant: Date.parse('2026-10-06T08:00:00Z'),
   });
   const ig = plan.instagram.map((c) => c.handle);
-  assert.ok(ig.includes('villehendaye64700'));
-  assert.ok(ig.includes('hendaye_tourisme_et_commerce'), 'compte personnel non décrit par l’API : gardé, l’équipe sait qui le tient');
+  // 03/12/2026 : la commune n'est plus taguée d'office, même enseignée
+  assert.ok(!ig.includes('villehendaye64700'));
   assert.ok(!ig.includes('paysbasque_net'), 'exclu par /jamais');
+  // quand l'article la fait agir, elle est une entité : ce qui est enseigné sert alors
+  const agit = await resoudreComptes([{ nom: 'Hendaye', role: 'sujet', type: 'organisation' }], {
+    commune: 'Hendaye', departement: 'Pyrénées-Atlantiques', texte: 'À Hendaye, la mairie ferme la plage. Pays basque',
+    categories: ['Actus'], outils, maintenant: Date.parse('2026-10-06T08:00:00Z'),
+  });
+  const ig2 = agit.instagram.map((c) => c.handle);
+  assert.ok(ig2.includes('villehendaye64700'), ig2.join(' '));
+  assert.ok(!ig2.includes('paysbasque_net'), 'exclu par /jamais');
 });

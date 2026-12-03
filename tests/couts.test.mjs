@@ -111,10 +111,11 @@ test('budget du mois : dépense, part du plafond, dépassement', async () => {
   const now = Date.parse('2026-09-23T16:00:00Z');
   // 23/09/2026 : 3 $ était un chiffre posé avant d'avoir mesuré. L'essai comparatif donne 0,091 $
   // par article avec Opus 5, soit 4,65 $ par mois au rythme relevé de 1,7 article par jour.
-  assert.equal(BUDGET_MOIS, 6, 'plafond fixé à 6 $ par mois');
-  assert.equal(budgetDuMois(jour(2.4), now).depasse, false);
-  assert.equal(Math.round(budgetDuMois(jour(4.2), now).part * 100), 70, 'seuil d’alerte');
-  assert.equal(budgetDuMois(jour(6), now).depasse, true, 'au plafond, le rédacteur n’est plus appelé');
+  // 03/12/2026 : plafond porté à 11 $ (environ 10 €), texte complet de l'article et recherche des comptes
+  assert.equal(BUDGET_MOIS, 11, 'plafond fixé à 11 $ par mois');
+  assert.equal(budgetDuMois(jour(BUDGET_MOIS * 0.4), now).depasse, false);
+  assert.equal(Math.round(budgetDuMois(jour(BUDGET_MOIS * 0.7), now).part * 100), 70, 'seuil d’alerte');
+  assert.equal(budgetDuMois(jour(BUDGET_MOIS), now).depasse, true, 'au plafond, le rédacteur n’est plus appelé');
   assert.equal(budgetDuMois({}, now).depense, 0);
   // seuls les jours du mois en cours comptent
   assert.equal(budgetDuMois({ '2026-08-31': { appels: 9, cout: 9 } }, now).depense, 0);
@@ -156,14 +157,14 @@ test('le budget compte tout ce qui est facturé, et dit d’où la dépense vien
 });
 
 test('le montant facturé par Anthropic prime sur le relevé maison', async () => {
-  const { budgetDuMois } = await import('../src/brain/couts.mjs');
+  const { budgetDuMois, BUDGET_MOIS } = await import('../src/brain/couts.mjs');
   const now = Date.parse('2026-09-23T16:00:00Z');
   // Le relevé maison ne démarre qu'au jour de sa mise en service : il ignorait tout le début du
   // mois. « npm run couts:sync » va chercher la facturation réelle, qui fait foi.
   const releve = { '2026-09-23': { appels: 27, cout: 1.514 } };
-  const facture = { maj: '2026-09-23T17:00:00Z', jours: { '2026-09-17': 2.8, '2026-09-23': 1.4 }, total: 4.2 };
+  const facture = { maj: '2026-09-23T17:00:00Z', jours: { '2026-09-17': BUDGET_MOIS * 0.5, '2026-09-23': BUDGET_MOIS * 0.2 }, total: BUDGET_MOIS * 0.7 };
   const etat = budgetDuMois(releve, now, 'Europe/Paris', facture);
-  assert.equal(etat.depense, 4.2, 'les jours antérieurs au relevé comptent aussi');
+  assert.equal(Math.round(etat.depense * 100), Math.round(BUDGET_MOIS * 70), 'les jours antérieurs au relevé comptent aussi');
   assert.equal(Math.round(etat.part * 100), 70, 'l’alerte des 70 % part sur le montant facturé');
   // la facturation peut avoir quelques heures de retard : on ne descend jamais sous le relevé
   const enRetard = budgetDuMois(releve, now, 'Europe/Paris', { maj: '2026-09-23T06:00:00Z', jours: { '2026-09-23': 0.2 } });

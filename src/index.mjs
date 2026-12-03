@@ -48,6 +48,8 @@ const say = (text, extra, type = null) => send(text, extra, { type }).catch((e) 
 
 // Jeton qui sert à chaque réseau : un refus Meta touche Facebook et Instagram, un seul message
 const JETONS = { meta: 'Meta', threads: 'Threads' };
+// version des règles de sélection des comptes : un plan plus ancien est refait (2 : 03/12/2026)
+const COMPTES_V = 2;
 const jetonDe = (reseau) => (['instagram', 'facebook'].includes(reseau) ? 'meta' : reseau);
 
 // Un article perdu pour un réseau : un message par article, complété si d'autres réseaux échouent
@@ -165,7 +167,7 @@ function fileText({ queue, now }) {
 // /aide : ce que le bot envoie, puis les commandes (22/11/2026)
 const HELP = [
   '💬 <b>Ce que je t’envoie</b>',
-  '📌 <b>À faire</b> : ce que toi seul peux publier. Le kit X et la story Instagram, un message par article, avec l’image et un bouton pour chaque texte à copier.',
+  '📌 <b>À faire</b> : rien pour l’instant. Le kit X et la story à poster sont arrêtés depuis le 03/12 ; bientôt, deux messages pour partager chaque carrousel en story.',
   '⚠️ <b>Problème</b> : seulement quand il faut agir (article pas parti, jeton refusé ou bientôt fini, réseau en pause, site ou rédacteur injoignable, budget dépassé). Un message, un rappel par semaine au plus, puis ✅ <b>Réglé</b>. Rien entre 22 h et 8 h.',
   'Les chiffres sont dans le dashboard, onglet Réseaux sociaux.',
   '',
@@ -267,7 +269,9 @@ async function enrichir(dossier, article = null, memory = null) {
   // et la commune que Threads et Bluesky acceptent telle quelle. Calculés aussi pour les dossiers déjà en file.
   dossier.lieuNom ??= lieuNomme(source);
   dossier.commune ??= String(dossier.lieuSource?.ville ?? '').trim() || null;
-  if (dossier.comptes) return dossier;
+  // un plan bâti sous d'anciennes règles (la ville d'office, avant le 03/12/2026) est refait une fois
+  if (dossier.comptes && dossier.comptesV === COMPTES_V) return dossier;
+  const remiseAVersion = Boolean(dossier.comptes);
   // l'image de l'article sert à faire confirmer par Meta l'existence d'un compte trouvé
   dossier.comptes = await resoudreComptes(dossier.entites ?? [], {
     image: article?.image ?? null,
@@ -288,8 +292,10 @@ async function enrichir(dossier, article = null, memory = null) {
     dernier: memory?.dernieresMentions ?? {},
     log: console.log,
   });
+  dossier.comptesV = COMPTES_V;
   if (memory) retenirMentions(memory, dossier.comptes);
-  dossier.lieu = await resoudreLieu(source);
+  // simple remise à version : le lieu déjà résolu reste (un raté Wikidata ne doit pas l'effacer)
+  if (!remiseAVersion) dossier.lieu = await resoudreLieu(source);
   return dossier;
 }
 
@@ -365,6 +371,9 @@ function prune(queue, now) {
   const limit = now - config.queueRetentionDays * 24 * HOUR;
   for (let i = queue.length - 1; i >= 0; i--) {
     if (!OPEN.includes(queue[i].status) && queue[i].dueAt < limit) queue.splice(i, 1);
+    // réseau manuel coupé (kit X, arrêté le 03/12/2026) : ses posts en attente ne partiront jamais ; un
+    // réseau automatique coupé depuis le dashboard garde sa file, il peut être rallumé
+    else if (queue[i].status === 'pending' && config.channels[queue[i].channel]?.enabled === false && config.channels[queue[i].channel]?.manual) queue.splice(i, 1);
   }
 }
 
@@ -433,6 +442,8 @@ async function execute({ history, queue, memory, controls, now, items: articles 
         }
       }
       await enrichir(item.dossier, item.article, memory);
+      // plan refait : les autres réseaux du même article le reprennent tel quel
+      for (const autre of queue) if (autre.guid === item.guid && autre !== item && autre.dossier) Object.assign(autre.dossier, { comptes: item.dossier.comptes, comptesV: item.dossier.comptesV, lieu: item.dossier.lieu });
       const impl = CHANNELS[channel.id];
       // Facebook : history (visuel Instagram réutilisable), quand (le jour fixe le format), dernier essai (en lien)
       const pkg = await impl.prepare(item.article, {
@@ -444,7 +455,7 @@ async function execute({ history, queue, memory, controls, now, items: articles 
         console.log(`Départ ${channel.id} à ${paris(item.dueAt)} : attente de ${Math.round(attente / 1000)} s`);
         await new Promise((r) => setTimeout(r, attente));
       }
-      const { mediaId, lien: publieLien = null, collaborateurs = [] } = await impl.publish(pkg, { channel });
+      const { mediaId, lien: publieLien = null, collaborateurs = [], tags = null } = await impl.publish(pkg, { channel });
       // Lien direct, tout de suite : Instagram ne le renvoie pas à la publication, et sans lui le
       // message Telegram n'aurait pas de bouton pour aller voir le post. En cas d'échec, la reprise
       // de completerLiens le retrouvera au passage suivant.
@@ -465,7 +476,9 @@ async function execute({ history, queue, memory, controls, now, items: articles 
         format: pkg.mode ?? null,
         // Facebook : format du jour, quand la publication a dû partir autrement (repli en lien)
         ...(pkg.formatPrevu && pkg.formatPrevu !== pkg.mode ? { formatPrevu: pkg.formatPrevu } : {}),
-        mention: (item.dossier.comptes?.[channel.id] ?? []).length > 0,
+        // Instagram : les tags réellement posés, pas ceux prévus (03/12/2026)
+        mention: tags ? tags.poses.length > 0 : (item.dossier.comptes?.[channel.id] ?? []).length > 0,
+        ...(tags ? { tags } : {}),
         // invitations à cosigner (Instagram) : leur acceptation se relira sur le post
         ...(collaborateurs.length ? { collaborateurs } : {}),
         apercu: await capturerApercu(pkg, channel.id).catch(() => null),

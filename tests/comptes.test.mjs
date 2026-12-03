@@ -172,49 +172,50 @@ test('les liens : sites et comptes lus sans se tromper d’adresse', () => {
   assert.deepEqual(extraireLiens(page), { sites: ['https://ultratraildepons.fr/'], instagram: [] });
 });
 
-test('la sélection : le sujet et la ville à chaque fois, un seul compte non concerné, jamais deux fois de suite', () => {
-  const c = (handle, echelon) => ({ handle, echelon, thematique: echelon !== 'sujet' });
+test('la sélection (03/12/2026) : le sujet, un satellite ancré dans le lieu au plus, plus de collectivité par défaut', () => {
+  // role 'theme' + specifique : vivier de la table ancré dans un lieu ou une commune, club de la commune
+  const c = (handle, echelon, extra = {}) => ({ handle, echelon, thematique: echelon !== 'sujet', role: echelon === 'sujet' ? 'sujet' : echelon, ...extra });
+  const sat = (handle, echelon = 'domaine', nom = 'vivier') => c(handle, echelon, { role: 'theme', specifique: true, nom });
   // mêmes viviers sur chaque réseau, pour comparer les plafonds
   const echelons = (sujet, commune, domaine = [], territoire = []) => {
     const pour = (v) => ({ instagram: v, threads: v, bluesky: v, x: v });
     return {
       sujet: pour([sujet.map((h) => c(h, 'sujet'))]),
-      commune: pour([commune.map((h) => c(h, 'commune'))]),
-      domaine: pour(domaine.map((v) => v.map((h) => c(h, 'domaine')))),
+      commune: pour([commune.map((h) => (typeof h === 'string' ? c(h, 'commune') : h))]),
+      domaine: pour(domaine.map((v) => v.map((h) => (typeof h === 'string' ? c(h, 'domaine', { role: 'theme' }) : h)))),
       territoire: pour([territoire.map((h) => c(h, 'territoire'))]),
     };
   };
   const choix = (e, opts = {}, reseau = 'instagram') => selectionner(e, opts)[reseau].map((x) => x.handle);
 
-  // Bègles, 05/10/2026 : le festival et ses têtes d'affiche, puis la ville — et plus France Musique
+  // Bègles : le festival et ses têtes d'affiche ; ni la mairie ni le département par défaut
   const begles = echelons(['greenparadizefest', 'cerroneofficial', 'morcheebaband'], ['villedebegles'], [], ['departementgironde']);
-  assert.deepEqual(choix(begles), ['greenparadizefest', 'cerroneofficial', 'morcheebaband', 'villedebegles', 'departementgironde'], 'Instagram : cinq tags, un seul compte non concerné en dernier');
-  assert.deepEqual(choix(begles, {}, 'threads'), ['greenparadizefest', 'cerroneofficial', 'villedebegles'], 'Threads : trois, une place gardée pour la ville, aucun compte non concerné');
-  // un sujet foisonnant ne chasse jamais la ville
-  assert.deepEqual(choix(echelons(['a', 'b', 'c', 'd', 'e'], ['villedebegles'])), ['a', 'b', 'c', 'd', 'villedebegles']);
+  assert.deepEqual(choix(begles), ['greenparadizefest', 'cerroneofficial', 'morcheebaband'], 'Instagram : le sujet seul');
+  assert.deepEqual(choix(begles, {}, 'threads'), ['greenparadizefest', 'cerroneofficial', 'morcheebaband'], 'Threads : le sujet, plus jamais la ligne de la ville');
+  // une commune qui agit dans l'article est une entité du sujet : elle est taguée comme telle
+  assert.deepEqual(choix(echelons(['agen_ville'], ['agen_ville'])), ['agen_ville']);
 
-  // Hendaye, 04/10/2026 : la ville et son office (sujet de visiteurs), plus jamais trois comptes génériques
-  assert.deepEqual(
-    choix(echelons([], ['villehendaye64700', 'hendaye_tourisme_et_commerce'], [], ['paysbasque_net', 'bienvenue_au_pays_basque'])),
-    ['villehendaye64700', 'hendaye_tourisme_et_commerce', 'paysbasque_net'],
-  );
+  // Hendaye : la mairie et son office ne sont plus tagués d'office
+  assert.deepEqual(choix(echelons([], ['villehendaye64700', 'hendaye_tourisme_et_commerce'], [], ['paysbasque_net'])), []);
 
-  // le flood : un compte non concerné ne revient pas à l'article suivant, et la rotation sert le moins récent
-  const patrimoine = echelons(['chateaudebidache'], ['villedebidache'], [['fondationdupatrimoine'], ['histoirefrance']]);
-  assert.deepEqual(choix(patrimoine), ['chateaudebidache', 'villedebidache', 'fondationdupatrimoine']);
-  assert.deepEqual(choix(patrimoine, { dernier: { instagram: ['fondationdupatrimoine'] }, recents: { instagram: ['fondationdupatrimoine'] } }), ['chateaudebidache', 'villedebidache', 'histoirefrance']);
+  // un satellite : vivier ancré dans le lieu (huîtres du Bassin, cognac à Cognac), en rotation, jamais deux fois de suite
+  const cognac = echelons(['maisoncognac'], [], [[sat('cognac_official'), sat('lartducognac')]]);
+  assert.deepEqual(choix(cognac), ['maisoncognac', 'cognac_official']);
+  assert.deepEqual(choix(cognac, { dernier: { instagram: ['cognac_official'] }, recents: { instagram: ['cognac_official'] } }), ['maisoncognac', 'lartducognac']);
   // seul candidat, et déjà au dernier article : la place reste vide plutôt que de le répéter
-  assert.deepEqual(choix(echelons([], ['villedepoitiers'], [['fondationdupatrimoine']]), { dernier: { instagram: ['fondationdupatrimoine'] } }), ['villedepoitiers']);
-
-  // la ville n'est pas retaguée deux articles de suite ; le sujet, lui, toujours
-  const bordeaux = echelons(['fabfestivalbdx'], ['villedebordeaux'], [['moulinrougeofficiel']]);
-  assert.deepEqual(choix(bordeaux, { dernier: { instagram: ['villedebordeaux', 'fabfestivalbdx'] } }), ['fabfestivalbdx', 'moulinrougeofficiel']);
-
-  // Cognac : le vivier ancré dans le lieu passe avant le vivier général
-  assert.deepEqual(choix(echelons([], ['villedecognac'], [['cognac_official', 'lartducognac'], ['vinsdebordeaux']])), ['villedecognac', 'cognac_official']);
-  // X : un compte non concerné au plus, comme Instagram ; Bluesky aucun
-  assert.deepEqual(choix(patrimoine, {}, 'x'), ['chateaudebidache', 'villedebidache', 'fondationdupatrimoine']);
-  assert.deepEqual(choix(patrimoine, {}, 'bluesky'), ['chateaudebidache', 'villedebidache']);
+  assert.deepEqual(choix(echelons(['a'], [], [[sat('cognac_official')]]), { dernier: { instagram: ['cognac_official'] } }), ['a']);
+  // jamais un vivier national ou général (sans lieu), ni un office de tourisme, même ancré
+  assert.deepEqual(choix(echelons(['chateaudebidache'], [], [['fondationdupatrimoine', 'wwffrance']])), ['chateaudebidache']);
+  assert.deepEqual(choix(echelons(['a'], [sat('paysbasque_tourisme', 'commune', 'Pays basque tourisme')])), ['a']);
+  // le vivier d'une commune sans lieu (La Rochelle : office de tourisme et compte de la Ville) n'est pas un satellite
+  assert.deepEqual(choix(echelons(['fetedelamer'], ['villedelarochelle', c('larochelleensemble', 'commune', { role: 'theme', specifique: false, nom: 'La Rochelle' })])), ['fetedelamer']);
+  // un office de tourisme se reconnaît aussi à son pseudo
+  assert.deepEqual(choix(echelons(['a'], [], [[sat('otcognac', 'domaine', 'cognac'), sat('cognac_tourisme', 'domaine', 'cognac')]])), ['a']);
+  // Threads et Bluesky : aucun satellite ; X : un, comme Instagram
+  assert.deepEqual(choix(cognac, {}, 'threads'), ['maisoncognac']);
+  assert.deepEqual(choix(cognac, {}, 'x'), ['maisoncognac', 'cognac_official']);
+  // un sujet foisonnant : cinq au plus, sans place réservée
+  assert.deepEqual(choix(echelons(['a', 'b', 'c', 'd', 'e', 'f'], ['villedebegles'])), ['a', 'b', 'c', 'd', 'e']);
 });
 
 test('l’entité cherchée : la commune pour un lieu d’un seul mot, le nom seul pour un artiste', async () => {
@@ -307,9 +308,10 @@ test('mémoire des recherches : le doute ne se mémorise jamais comme une absenc
   const sain = faux({ fiches: { Bergerac: { label: 'Bergerac', insta: 'villedebergerac' } }, comptes: { villedebergerac: ig('villedebergerac', 'Ville de Bergerac', 19581) } });
   sain.memoire = { 'commune:mairie:bergerac': { cherche: '2026-09-25T00:00:00Z', instagram: [] } };
   const plan = await resoudreComptes([], { commune: 'Bergerac', departement: 'Dordogne', outils: sain });
-  assert.deepEqual(plan.instagram.map((c) => c.handle).slice(0, 1), ['villedebergerac'], 'une recherche d’une version précédente est refaite');
-  assert.equal(sain.memoire['commune:mairie:bergerac'].v, 3);
-  assert.equal(plan.instagram[0].thematique, true, 'la commune entre dans la rotation');
+  assert.equal(sain.memoire['commune:mairie:bergerac'].v, 3, 'une recherche d’une version précédente est refaite');
+  assert.deepEqual(sain.memoire['commune:mairie:bergerac'].instagram.map((c) => c.handle), ['villedebergerac']);
+  // 03/12/2026 : la mairie n'est plus taguée d'office (seulement si l'article la fait agir)
+  assert.ok(!plan.instagram.some((c) => c.handle === 'villedebergerac'));
 });
 
 test('mentions Bluesky et Threads : trois au plus, le nom remplacé, les autres en dernière ligne', () => {

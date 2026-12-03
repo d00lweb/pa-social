@@ -30,8 +30,8 @@ function typeset(d) {
       titre: t(d.visuel.titre), surlignage: t(d.visuel.surlignage), description: t(d.visuel.description ?? ''), texte_alternatif: t(d.visuel.texte_alternatif),
       // carrousel à 3 slides (03/12/2026) ; absents d'un dossier plus ancien
       ...(Array.isArray(d.visuel.essentiel) ? { essentiel: d.visuel.essentiel.map((f) => ({ gros: t(f.gros), texte: t(f.texte) })) } : {}),
-      ...(d.visuel.angle ? { angle: { surtitre: t(d.visuel.angle.surtitre), texte: t(d.visuel.angle.texte) } } : {}),
-      ...(d.visuel.pratique ? { pratique: Object.fromEntries(Object.entries(d.visuel.pratique).map(([k, x]) => [k, t(x ?? '')])) } : {}),
+      ...(typeof d.visuel.sujet === 'string' ? { sujet: t(d.visuel.sujet) } : {}),
+      ...(typeof d.visuel.accroche === 'string' ? { accroche: t(d.visuel.accroche) } : {}),
     },
     instagram: { ...d.instagram, texte: t(d.instagram.texte) },
     // Facebook : jamais de date dans le texte. Elle ouvre sur l'information la moins engageante,
@@ -108,7 +108,7 @@ export async function buildDossier(article, { memory, useCache = false, log = co
     article: { titre: article.title, description: article.description, categories: cleanCategories(article.categories), date: frDate(article.date), texte: corps },
     instagram_cites: instagramCites,
     // les derniers sur-titres de la 3ᵉ slide, à ne pas reprendre
-    angles_recents: memory.angles3 ?? [],
+    accroches_recentes: memory.angles3 ?? [],
     // comptes de référence des thèmes que l'article touche : le rédacteur garde ceux qui le concernent vraiment
     comptes_possibles: comptesProposes([article.title, article.description, cleanCategories(article.categories).join(' '), corps].join(' ')),
     lieu_detecte: place?.name ?? null,
@@ -170,7 +170,7 @@ export async function buildDossier(article, { memory, useCache = false, log = co
     // seuls les champs du carrousel à 3 fautent : le dossier vaut pour 2 images, gardé si les essais suivants échouent
     if (!sansCarrousel && Array.isArray(dossier.visuel.essentiel)) {
       const d2 = { ...dossier, visuel: { ...dossier.visuel } };
-      delete d2.visuel.essentiel; delete d2.visuel.angle; delete d2.visuel.pratique;
+      delete d2.visuel.essentiel; delete d2.visuel.sujet; delete d2.visuel.accroche;
       if (!controle(d2).length) sansCarrousel = () => finaliser(d2, ', sans 3 slides');
     }
 

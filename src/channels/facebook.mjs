@@ -4,6 +4,7 @@ import { splitAround } from '../brain/editorial.mjs';
 import { facebookComment } from '../brain/compose.mjs';
 import { loadSource, cropTo, SLIDE } from '../media/crop.mjs';
 import { createRenderer } from '../media/render.mjs';
+import { creditUne } from '../sources/article.mjs';
 import { uploadFiles, assertPublic } from '../storage/ftp.mjs';
 import { GraphError } from './meta-graph.mjs';
 import { lienNonPoste } from './messages.mjs';
@@ -86,6 +87,7 @@ async function visuel(article, dossier, { history, renderer: shared, log }) {
       ...splitAround(dossier.visuel.titre, dossier.visuel.surlignage),
       photo: photo.buffer,
       darken: photo.darken,
+      credit: await creditUne(article.link),
     });
   } finally {
     if (!shared) await renderer.close();

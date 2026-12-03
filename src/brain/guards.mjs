@@ -97,13 +97,14 @@ export function checkDossier(d, { source, limits, stopwords, genericCategories, 
     if (!f.texte?.trim() || graphemes(f.texte) > (limits.essentielTexte ?? 80)) problems.push(`« L’essentiel » ${i + 1} : ligne de ${limits.essentielTexte ?? 80} caractères au plus`);
     if (EMOJI.test(`${f.gros}${f.texte}`)) problems.push(`« L’essentiel » ${i + 1} : pas d’emoji`);
   }
-  const angle = d.visuel.angle ?? {};
   if (carrousel3) {
-    if (!angle.surtitre?.trim() || graphemes(angle.surtitre) > (limits.angleSurtitre ?? 24)) problems.push(`3ᵉ slide : sur-titre de ${limits.angleSurtitre ?? 24} caractères au plus`);
-    if (!angle.texte?.trim() || graphemes(angle.texte) > (limits.angleTexte ?? 150)) problems.push(`3ᵉ slide : texte de ${limits.angleTexte ?? 150} caractères au plus`);
-    if (/saviez[- ]vous|à découvrir|à ne pas manquer/i.test(angle.surtitre ?? '')) problems.push('3ᵉ slide : sur-titre creux interdit (« Le saviez-vous », « À découvrir », « À ne pas manquer »)');
+    const sujet = d.visuel.sujet ?? '';
+    const accroche = d.visuel.accroche ?? '';
+    if (!sujet.trim() || graphemes(sujet) > (limits.sujetSlides ?? 50)) problems.push(`sujet des slides 2 et 3 : ${limits.sujetSlides ?? 50} caractères au plus`);
+    if (!accroche.trim() || graphemes(accroche) > (limits.accroche ?? 130)) problems.push(`accroche de la 3ᵉ slide : ${limits.accroche ?? 130} caractères au plus`);
+    if (EMOJI.test(sujet + accroche)) problems.push('sujet et accroche : pas d’emoji');
+    if (/saviez[- ]vous|à découvrir|à ne pas manquer/i.test(accroche)) problems.push('accroche creuse interdite (« Le saviez-vous », « À découvrir », « À ne pas manquer »)');
   }
-  for (const [k, v] of Object.entries(d.visuel.pratique ?? {})) if (graphemes(v ?? '') > (limits.pratique ?? 70)) problems.push(`infos pratiques (${k}) : ${limits.pratique ?? 70} caractères au plus`);
   if (!d.threads.sujet || graphemes(d.threads.sujet) > limits.threadsTopic || /[.&#]/.test(d.threads.sujet)) problems.push(`sujet Threads invalide : « ${d.threads.sujet} »`);
 
   // textes
@@ -148,7 +149,7 @@ export function checkDossier(d, { source, limits, stopwords, genericCategories, 
   }
 
   // anti-invention : chiffres et noms propres présents dans les données
-  const produced = [titre, d.visuel.description, d.visuel.texte_alternatif, ...(d.visuel.essentiel ?? []).flatMap((f) => [f.gros, f.texte]), d.visuel.angle?.texte ?? '', ...Object.values(d.visuel.pratique ?? {}), ...Object.values(texts)];
+  const produced = [titre, d.visuel.description, d.visuel.texte_alternatif, ...(d.visuel.essentiel ?? []).flatMap((f) => [f.gros, f.texte]), d.visuel.sujet ?? '', d.visuel.accroche ?? '', ...Object.values(texts)];
   for (const n of new Set(produced.flatMap(numbers))) if (!srcNumbers.has(n)) problems.push(`chiffre absent des données : ${n}`);
   const allowed = [...knownNames, d.rubrique].map(fold);
   for (const name of new Set(produced.flatMap(properNames))) {

@@ -7,6 +7,7 @@ import { placerMentions } from '../brain/annuaire.mjs';
 import { resoudreHandle } from '../sources/bsky-public.mjs';
 import { loadSource, cropTo, X_FORMAT, SLIDE } from '../media/crop.mjs';
 import { createRenderer } from '../media/render.mjs';
+import { creditUne } from '../sources/article.mjs';
 import { GuardError } from '../core/errors.mjs';
 import { config, fromRoot } from '../core/config.mjs';
 
@@ -101,7 +102,7 @@ export async function prepare(article, { dossier, renderer: shared, log = consol
   try {
     const parts = splitAround(dossier.visuel.titre, dossier.visuel.surlignage);
     const photo = await cropTo(source, mode === 'card' ? X_FORMAT : SLIDE);
-    const visual = await renderer.render(mode === 'card' ? 'x' : 'slide1', { rubrique: dossier.rubrique, ...parts, photo: photo.buffer, darken: photo.darken });
+    const visual = await renderer.render(mode === 'card' ? 'x' : 'slide1', { rubrique: dossier.rubrique, ...parts, photo: photo.buffer, darken: photo.darken, credit: mode === 'card' ? '' : await creditUne(article.link) });
     if (!visual.title.fits) throw new GuardError(article, ['titre trop long pour le visuel Bluesky']);
     buffer = await underLimit(visual.buffer, mode === 'card' ? CARD : IMAGE);
   } finally {

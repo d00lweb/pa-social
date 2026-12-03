@@ -20,11 +20,9 @@ const SUPERSAMPLING = 2; // rendu x2 puis réduction : texte et logos plus nets
 const FORMATS = {
   slide1: { width: 1080, height: 1350, out: [1440, 1800] }, // largeur max des API Instagram et Threads
   slide2: { width: 1080, height: 1350, out: [1440, 1800] },
-  // carrousel à 3 slides (03/12/2026) : « L'essentiel », puis le détail (photo), les infos pratiques ou l'angle (sable)
+  // carrousel (03/12/2026) : « L'essentiel », puis la 2ᵉ photo de l'article avec son accroche
   essentiel: { width: 1080, height: 1350, out: [1440, 1800] },
   detail: { width: 1080, height: 1350, out: [1440, 1800] },
-  pratique: { width: 1080, height: 1350, out: [1440, 1800] },
-  angle: { width: 1080, height: 1350, out: [1440, 1800] },
   story: { width: 1080, height: 1920, out: [1080, 1920] },
   x: { width: 1600, height: 900, out: [1600, 900] }, // 16:9, affiché sans recadrage sur X
 };
@@ -97,6 +95,7 @@ export async function createRenderer() {
       DESCRIPTION: esc(data.description),
       // « 1/3 › » sur la 1ʳᵉ image d’un carrousel à 3 slides
       SUITE: data.suite ? `${esc(data.suite)} <i>${SUITE}</i>` : '',
+      CREDIT: esc(data.credit ?? ''),
     });
 
     const page = await browser.newPage({ viewport: { width, height }, deviceScaleFactor: SUPERSAMPLING });
@@ -127,7 +126,7 @@ export async function createRenderer() {
   // descendre sous le plancher (prepare repasse alors au carrousel à 2 images).
   async function renderSlide(format, data) {
     const { width, height, out } = FORMATS[format];
-    const html = fill(templateSlides, { ...assets, FORMAT: format === 'pratique' || format === 'angle' ? `sable ${format}` : format, CORPS: corpsDe(format, data) });
+    const html = fill(templateSlides, { ...assets, FORMAT: format, CORPS: corpsDe(format, data) });
     const page = await browser.newPage({ viewport: { width, height }, deviceScaleFactor: SUPERSAMPLING });
     try {
       await page.setContent(html, { waitUntil: 'load' });
@@ -148,43 +147,31 @@ export async function createRenderer() {
 function ajuster(format) {
   const zone = document.querySelector(format === 'detail' ? '.bloc' : '.corps');
   if (!zone) return true;
-  const textes = [...zone.querySelectorAll('strong, p, h2, .phrase')];
+  const textes = [...zone.querySelectorAll('strong, p, h2')];
   const base = textes.map((e) => parseFloat(getComputedStyle(e).fontSize));
-  const deborde = () => (format === 'detail' ? zone.getBoundingClientRect().top < 200 : zone.scrollHeight > zone.clientHeight + 1)
+  const deborde = () => (format === 'detail' ? zone.getBoundingClientRect().top < 240 : zone.scrollHeight > zone.clientHeight + 1)
     || textes.some((e) => e.scrollWidth > e.clientWidth + 1);
   for (let k = 1; k >= 0.8 && deborde(); k -= 0.025) textes.forEach((e, i) => { e.style.fontSize = `${base[i] * k}px`; });
   return !deborde();
 }
 
 const SUITE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>';
-const ICONES = {
-  quand: '<rect x="3" y="4.5" width="18" height="16.5" rx="2.5"/><path d="M16 2.5v4M8 2.5v4M3 10h18"/>',
-  ou: '<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>',
-  combien: '<path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2M13 17v2M13 11v2"/>',
-};
-const icone = (k) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICONES[k]}</svg>`;
 const PIED = '<div class="pied"><span>L’article complet sur Passion Aquitaine</span></div>';
 
 // Le corps HTML de chaque slide, textes échappés ; un nom composé ne se coupe jamais à son trait d’union
 const escSlide = (s) => esc(s).replace(/(?<=\p{L})-(?=\p{L})/gu, '‑');
+// `n` : nombre de slides du carrousel (3, ou 2 sans 2ᵉ photo) ; flèche tant qu'il en reste
+const credit = (c) => (c ? `<span class="credit">${escSlide(c)}</span>` : '');
 export function corpsDe(format, d = {}) {
+  const n = d.n ?? 3;
   if (format === 'essentiel') {
-    return `${d.photo ? `<div class="fond" style="background-image:url('${dataUri(d.photo, 'image/jpeg')}')"></div>` : ''}<div class="voile"></div>`
-      + `<div class="corps"><div class="kick"><b>L’essentiel</b><span>${escSlide(d.rubrique)}</span></div>`
-      + (d.essentiel ?? []).map((f) => `<div class="fait"><strong>${escSlide(f.gros)}</strong><p>${escSlide(f.texte)}</p></div>`).join('')
-      + `</div><div class="num">2/3 <i>${SUITE}</i></div>`;
+    return `${d.photo ? `<div class="fond" style="background-image:url('${dataUri(d.photo, 'image/jpeg')}')"></div>` : ''}`
+      + `<div class="corps"><div class="tete"><span class="puce">${escSlide(d.rubrique)}</span><h2 class="sujet">${escSlide(d.sujet)}</h2></div>`
+      + `<div class="faits"><div class="ess">L’essentiel</div>${(d.essentiel ?? []).map((f) => `<div class="fait"><strong>${escSlide(f.gros)}</strong><p>${escSlide(f.texte)}</p></div>`).join('')}</div></div>`
+      + (n > 2 ? `<div class="num">2/${n} <i>${SUITE}</i></div>` : PIED);
   }
-  if (format === 'detail') {
-    return `<img class="img" src="${dataUri(d.photo, 'image/jpeg')}" alt=""><div class="voile"></div>`
-      + `<div class="bloc"><span class="kick"><b>${escSlide(d.angle?.surtitre)}</b></span><p>${escSlide(d.angle?.texte)}</p></div>`
-      + (d.credit ? `<span class="credit">${escSlide(d.credit)}</span>` : '') + PIED;
-  }
-  if (format === 'pratique') {
-    const lignes = [['quand', 'Quand'], ['ou', 'Où'], ['combien', 'Combien']].filter(([k]) => d.pratique?.[k]?.trim());
-    return `<div class="corps"><h2>Infos <em>pratiques</em></h2>`
-      + lignes.map(([k, l]) => `<div class="ligne"><span class="rond">${icone(k)}</span><div><small>${l}</small><p>${escSlide(d.pratique[k])}</p></div></div>`).join('')
-      + `</div>${PIED}`;
-  }
-  // angle sans photo : sur fond sable
-  return `<div class="corps"><div><span class="kick"><b>${escSlide(d.angle?.surtitre)}</b></span></div><p class="phrase">${escSlide(d.angle?.texte)}</p></div>${PIED}`;
+  // 3ᵉ slide : la 2ᵉ photo de l'article, le lieu et le sujet en gros, l'accroche
+  return `<img class="img" src="${dataUri(d.photo, 'image/jpeg')}" alt=""><div class="voile"></div>`
+    + `<div class="bloc"><span class="puce">${escSlide(d.rubrique)}</span><h2 class="sujet">${escSlide(d.sujet)}</h2><p class="accroche">${escSlide(d.accroche)}</p></div>`
+    + credit(d.credit) + PIED;
 }

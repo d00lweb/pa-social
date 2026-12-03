@@ -7,6 +7,7 @@ import { placerMentions } from '../brain/annuaire.mjs';
 import { lienNonPoste } from './messages.mjs';
 import { loadSource, cropTo, toMetaJpeg, SLIDE } from '../media/crop.mjs';
 import { createRenderer } from '../media/render.mjs';
+import { creditUne } from '../sources/article.mjs';
 import { uploadFiles, assertPublic } from '../storage/ftp.mjs';
 import { GraphError } from './meta-graph.mjs';
 import { signaler } from './problemes.mjs';
@@ -79,6 +80,7 @@ export async function prepare(article, { dossier, renderer: shared, log = consol
       ...splitAround(dossier.visuel.titre, dossier.visuel.surlignage),
       photo: photo.buffer,
       darken: photo.darken,
+      credit: await creditUne(article.link),
     });
   } finally {
     if (!shared) await renderer.close();

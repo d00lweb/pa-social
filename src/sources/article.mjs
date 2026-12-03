@@ -129,6 +129,41 @@ export async function lireArticle(url) {
   return { texte, sites: liens.sites, instagram: [...new Set([...liens.instagram, ...instagram])], images: extraireImages(html) };
 }
 
+// Crédit tiré d'une légende : ce qui suit « © », sinon le dernier segment après un tiret
+// (« … 31 décembre – Ville de Saint-Maixent »), sinon rien
+export function creditDeLegende(legende) {
+  const t = String(legende ?? '').replace(/<[^>]+>/g, ' ').replace(/&copy;/gi, '©')
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&#(\d+);/g, (e, n) => ENTITES[e] ?? String.fromCodePoint(Number(n)))
+    .replace(/&[#\w]+;/g, (e) => ENTITES[e] ?? ' ').replace(/\s+/g, ' ').trim();
+  const segments = t.split(/\s[–—-]\s/);
+  const auteur = t.includes('©') ? t.split('©').pop() : segments.length > 1 ? segments.at(-1) : '';
+  const net = String(auteur ?? '').trim().replace(/[.]$/, '');
+  return net && net.length <= 60 ? `© ${net}` : '';
+}
+
+// Crédit de la photo à la une (slide 1) : la légende de la médiathèque du site, une lecture par article
+const credits = new Map();
+export function creditUne(url, { lire = lirePage, api = fetch } = {}) {
+  if (!url) return Promise.resolve('');
+  if (!credits.has(url)) {
+    credits.set(url, (async () => {
+      try {
+        const html = await lire(url);
+        const une = /<img\b[^>]*wp-post-image[^>]*>/i.exec(html)?.[0] ?? '';
+        const id = /wp-?image[_-](\d+)/i.exec(une)?.[1];
+        if (!id) return '';
+        const res = await api(`${new URL(url).origin}/wp-json/wp/v2/media/${id}?_fields=caption`, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(TIMEOUT) });
+        if (!res.ok) return '';
+        return creditDeLegende((await res.json())?.caption?.rendered);
+      } catch {
+        return '';
+      }
+    })());
+  }
+  return credits.get(url);
+}
+
 export async function liensArticle(url) {
   const { sites, instagram } = await lireArticle(url);
   return { sites, instagram };

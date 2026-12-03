@@ -1,21 +1,38 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { corpsDe } from '../src/media/render.mjs';
-import { extraireImages } from '../src/sources/article.mjs';
+import { extraireImages, creditDeLegende, creditUne } from '../src/sources/article.mjs';
 import { secondePhoto } from '../src/channels/instagram.mjs';
 
 // 03/12/2026 : carrousel à 3 slides (maquettes validées par la rédaction)
 
 test('slides 2 et 3 : textes échappés, noms composés insécables, pied commun', () => {
-  const e = corpsDe('essentiel', { rubrique: 'Landes <b>', essentiel: [{ gros: '1358', texte: 'à Mont-de-Marsan & <script>' }, { gros: 'A', texte: 'b' }, { gros: 'C', texte: 'd' }] });
+  const e = corpsDe('essentiel', { rubrique: 'Landes <b>', sujet: 'Le foie gras', essentiel: [{ gros: '1358', texte: 'à Mont-de-Marsan & <script>' }, { gros: 'A', texte: 'b' }, { gros: 'C', texte: 'd' }] });
   assert.ok(!e.includes('<script>') && e.includes('&lt;script&gt;') && e.includes('Landes &lt;b&gt;'));
   assert.ok(e.includes('Mont‑de‑Marsan'), 'trait d’union insécable');
   assert.equal((e.match(/class="fait"/g) ?? []).length, 3);
-  const p = corpsDe('pratique', { pratique: { quand: 'Du 18 octobre', ou: 'Bayonne', combien: '' } });
-  assert.ok(p.includes('Quand') && p.includes('Où') && !p.includes('Combien'), 'une ligne vide ne s’affiche pas');
-  assert.ok(p.includes('L’article complet sur Passion Aquitaine'));
-  const a = corpsDe('angle', { angle: { surtitre: 'Le détail', texte: 'Un texte' } });
-  assert.ok(a.includes('Le détail') && a.includes('Un texte'));
+  assert.ok(e.includes('class="sujet">Le foie gras<'), 'le sujet en gros : la slide se comprend seule');
+  assert.match(e, /2\/3 <i>/);
+  // sans 2ᵉ photo : 2 slides, la 2ᵉ porte le pied et plus de flèche
+  const e2 = corpsDe('essentiel', { rubrique: 'Landes', sujet: 'X', essentiel: [], n: 2 });
+  assert.ok(!e2.includes('class="num"') && e2.includes('L’article complet sur Passion Aquitaine'));
+  const d = corpsDe('detail', { photo: Buffer.from('x'), rubrique: 'La Palmyre', sujet: 'Du pop-corn pour les girafes', accroche: 'Un autre zoo l’a retiré', credit: '© Gareth Byrd' });
+  assert.ok(d.includes('La Palmyre') && d.includes('class="sujet">Du pop‑corn pour les girafes<') && d.includes('class="accroche">Un autre zoo l’a retiré<'));
+  assert.ok(d.includes('<span class="credit">© Gareth Byrd</span>') && d.includes('L’article complet sur Passion Aquitaine'));
+  assert.ok(!corpsDe('detail', { photo: Buffer.from('x'), sujet: 's', accroche: 'a' }).includes('class="credit"'), 'sans crédit : rien');
+});
+
+test('crédit de la photo à la une : après « © », sinon après le dernier tiret ; lu dans la médiathèque', async () => {
+  assert.equal(creditDeLegende('<p>La girafe se nourrit de feuilles &copy; Eric Kilby</p>'), '© Eric Kilby');
+  assert.equal(creditDeLegende('<p>Saint-Maixent reste en alerte &#8211; Ville de Saint-Maixent</p>'), '© Ville de Saint-Maixent');
+  assert.equal(creditDeLegende('Une photo sans auteur'), '');
+  assert.equal(creditDeLegende('Saint-Jean-de-Luz'), '', 'un trait d’union n’est pas un tiret');
+  const html = '<img width="1200" src="https://site.fr/u/a.jpg" class="attachment-post-thumbnail wpimage_36449 wp-post-image" alt="">';
+  let appele = '';
+  const api = async (u) => { appele = u; return { ok: true, json: async () => ({ caption: { rendered: '<p>Girafe © Eric Kilby</p>' } }) }; };
+  assert.equal(await creditUne('https://site.fr/article-test/', { lire: async () => html, api }), '© Eric Kilby');
+  assert.equal(appele, 'https://site.fr/wp-json/wp/v2/media/36449?_fields=caption');
+  assert.equal(await creditUne('https://site.fr/sans-une/', { lire: async () => '<p>rien</p>', api }), '');
 });
 
 test('photos de l’article : légende et crédit, image générée par IA marquée, ni avatar ni logo', () => {

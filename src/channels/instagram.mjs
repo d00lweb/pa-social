@@ -3,7 +3,7 @@ import { writeFile, mkdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { frenchTypography, splitAround } from '../brain/editorial.mjs';
 import { fallbackDossier } from '../brain/fallback.mjs';
-import { lireArticle } from '../sources/article.mjs';
+import { lireArticle, creditUne } from '../sources/article.mjs';
 import { loadSource, cropTo, SLIDE, STORY } from '../media/crop.mjs';
 import { createRenderer } from '../media/render.mjs';
 import { uploadFiles, assertPublic } from '../storage/ftp.mjs';
@@ -68,9 +68,11 @@ export async function prepare(article, { dossier = fallbackDossier(article), ren
   else if (slideText.length > MAX_DESC) problems.push(`texte de la 2ᵉ image trop long : ${slideText.length} caractères (max ${MAX_DESC})`);
   if (!source) throw new GuardError(article, problems);
 
-  // Carrousel à 3 slides (03/12/2026) : seulement avec un dossier du rédacteur qui les a écrites
+  // Carrousel (maquettes v3 du 03/12/2026) : slide 2 « L'essentiel » avec le sujet en gros, slide 3 la
+  // 2ᵉ photo de l'article et son accroche ; sans 2ᵉ photo, 2 slides. Dossier plus ancien : l'ancien carrousel.
   const v = dossier.visuel ?? {};
-  let trois = Array.isArray(v.essentiel) && v.essentiel.length === 3 && Boolean(v.angle?.texte?.trim());
+  const nouveau = Array.isArray(v.essentiel) && v.essentiel.length === 3 && Boolean(v.sujet?.trim());
+  let n = 0; // nombre de slides du nouveau carrousel ; 0 : ancien carrousel à 2 images
   const renderer = shared ?? (await createRenderer());
   let slides;
   let alt3 = '';
@@ -78,43 +80,45 @@ export async function prepare(article, { dossier = fallbackDossier(article), ren
     const [photo, storyPhoto] = await Promise.all([cropTo(source, SLIDE), cropTo(source, STORY)]);
     log(`   Cadrage : ${photo.info} | story : ${storyPhoto.info}`);
     const common = { rubrique: dossier.rubrique, ...parts };
-    slides = {
-      s1: await renderer.render('slide1', { ...common, photo: photo.buffer, darken: photo.darken, suite: trois ? '1/3' : null }),
-      story: await renderer.render('story', { ...common, photo: storyPhoto.buffer, darken: storyPhoto.darken }),
-    };
-    if (trois) {
+    const credit = await creditUne(article.link);
+    const seconde = nouveau && v.accroche?.trim() ? await secondePhoto(article).catch(() => null) : null;
+    n = nouveau ? (seconde ? 3 : 2) : 0;
+    const une = () => renderer.render('slide1', { ...common, photo: photo.buffer, darken: photo.darken, credit, suite: n ? `1/${n}` : null });
+    const essentiel = () => renderer.renderSlide('essentiel', { photo: photo.buffer, rubrique: dossier.rubrique, sujet: v.sujet, essentiel: v.essentiel, n });
+    slides = { s1: await une(), story: await renderer.render('story', { ...common, photo: storyPhoto.buffer, darken: storyPhoto.darken }) };
+    if (n) {
       try {
-        slides.s2 = await renderer.renderSlide('essentiel', { photo: photo.buffer, rubrique: dossier.rubrique, essentiel: v.essentiel });
-        const pratique = Object.values(v.pratique ?? {}).filter((x) => String(x ?? '').trim()).length >= 2;
-        const seconde = pratique ? null : await secondePhoto(article);
-        if (pratique) {
-          slides.s3 = await renderer.renderSlide('pratique', { pratique: v.pratique });
-          alt3 = `Infos pratiques. ${[v.pratique.quand, v.pratique.ou, v.pratique.combien].filter(Boolean).join('. ')}`;
-        } else if (seconde) {
-          slides.s3 = await renderer.renderSlide('detail', { photo: seconde.photo.buffer, angle: v.angle, credit: seconde.credit });
-          alt3 = `${seconde.legende || v.angle.texte}`;
-        } else {
-          slides.s3 = await renderer.renderSlide('angle', { angle: v.angle });
-          alt3 = `${v.angle.surtitre} : ${v.angle.texte}`;
+        slides.s2 = await essentiel();
+        if (!slides.s2.tient) throw new Error('« L’essentiel » trop chargé');
+        if (n === 3) {
+          try {
+            slides.s3 = await renderer.renderSlide('detail', { photo: seconde.photo.buffer, rubrique: dossier.rubrique, sujet: v.sujet, accroche: v.accroche, credit: seconde.credit });
+            if (!slides.s3.tient) throw new Error('accroche trop longue');
+            alt3 = `${seconde.legende || v.accroche}`;
+          } catch (e) {
+            // la 3ᵉ ne tient pas : 2 slides, repères refaits
+            log(`   3ᵉ slide impossible (${e.message}) : 2 slides`);
+            n = 2;
+            [slides.s1, slides.s2] = [await une(), await essentiel()];
+          }
         }
-        log(`   Carrousel à 3 slides : ${pratique ? 'infos pratiques' : seconde ? `2ᵉ photo (${seconde.credit || 'sans crédit'})` : 'angle sur fond sable'}`);
-        if (!slides.s2.tient || !slides.s3.tient) throw new Error('slide 2 ou 3 trop chargée');
+        log(`   Carrousel à ${n} slides${n === 3 ? ` : 2ᵉ photo (${seconde.credit})` : ' (pas de 2ᵉ photo créditée)'}${credit ? ` · crédit de la une : ${credit}` : ''}`);
       } catch (e) {
-        // un texte qui ne tient pas ou un rendu en échec : l'ancien carrousel à 2 images plutôt qu'un post bloqué
-        log(`   Carrousel à 3 impossible (${e.message}) : carrousel à 2 images`);
-        trois = false;
-        slides.s1 = await renderer.render('slide1', { ...common, photo: photo.buffer, darken: photo.darken });
+        // « L'essentiel » qui ne tient pas ou un rendu en échec : l'ancien carrousel plutôt qu'un post bloqué
+        log(`   Nouveau carrousel impossible (${e.message}) : carrousel à 2 images`);
+        n = 0;
+        slides.s1 = await une();
       }
     }
-    if (!trois) slides.s2 = await renderer.render('slide2', { description: slideText });
+    if (!n) slides.s2 = await renderer.render('slide2', { description: slideText });
   } finally {
     if (!shared) await renderer.close();
   }
   const fmt = ({ size, fits }) => `${size}px${fits ? '' : ' (NE TIENT PAS)'}`;
-  log(`   Police : titre ${fmt(slides.s1.title)} · story ${fmt(slides.story.title)}${trois ? '' : ` · description ${fmt(slides.s2.description)}`}`);
+  log(`   Police : titre ${fmt(slides.s1.title)} · story ${fmt(slides.story.title)}${n ? '' : ` · description ${fmt(slides.s2.description)}`}`);
   if (!slides.s1.title.fits) problems.push('titre trop long : ne tient pas à 44 px sur 4 lignes (slide 1)');
   // story : plus envoyée depuis le 03/12/2026, son titre ne bloque plus le carrousel
-  if (!trois && !slides.s2.description.fits) problems.push('description trop longue : ne tient pas à 40 px sur 9 lignes');
+  if (!n && !slides.s2.description.fits) problems.push('description trop longue : ne tient pas à 40 px sur 9 lignes');
 
   // fichiers écrits même bloqués, pour contrôle visuel
   const stamp = new Date(article.date).toISOString().slice(0, 10).replaceAll('-', '');
@@ -122,7 +126,7 @@ export async function prepare(article, { dossier = fallbackDossier(article), ren
   const files = [
     { name: `${base}-1.jpg`, buffer: slides.s1.buffer },
     { name: `${base}-2.jpg`, buffer: slides.s2.buffer },
-    ...(trois ? [{ name: `${base}-3.jpg`, buffer: slides.s3.buffer }] : []),
+    ...(n === 3 ? [{ name: `${base}-3.jpg`, buffer: slides.s3.buffer }] : []),
     { name: `${base}-story.jpg`, buffer: slides.story.buffer },
   ];
   await mkdir(fromRoot('out'), { recursive: true });
@@ -130,12 +134,12 @@ export async function prepare(article, { dossier = fallbackDossier(article), ren
 
   if (problems.length) throw new GuardError(article, problems);
   // textes alternatifs, image par image
-  const alts = [v.texte_alternatif ?? '', trois ? `L’essentiel. ${v.essentiel.map((f) => `${f.gros} : ${f.texte}`).join('. ')}` : (v.description ?? ''), ...(trois ? [alt3] : [])];
+  const alts = [v.texte_alternatif ?? '', n ? `${v.sujet}. L’essentiel : ${v.essentiel.map((f) => `${f.gros}, ${f.texte}`).join('. ')}` : (v.description ?? ''), ...(n === 3 ? [alt3] : [])];
   return { article, dossier, files, alts, caption: buildCaption(dossier, description) };
 }
 
 // 2ᵉ photo de l'article pour la 3ᵉ slide : une autre que celle du titre, jamais une image générée par IA,
-// assez grande ; null sinon (la 3ᵉ slide passe alors sur fond sable)
+// assez grande ; null sinon (le carrousel n'a alors que 2 slides)
 const nomImage = (u) => String(u ?? '').split('/').pop().replace(/\.(jpe?g|png|webp)(\.webp)?$/i, '')
   .replace(/-\d+x\d+$/, '').replace(/-(scaled|rotated)$/, '').replace(/-e\d+$/, '');
 // crédit exigé : une photo sans auteur connu ne part pas sur Instagram

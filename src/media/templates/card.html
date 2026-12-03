@@ -114,6 +114,11 @@
   .suite svg { width: 28px; height: 28px; }
   .suite:empty { display: none; }
 
+  /* Crédit de la photo, vertical en haut à droite (choix de la rédaction, 03/12/2026) : haut du logo, marge droite du titre */
+  .credit { position: absolute; z-index: 3; right: 88px; top: 57px; max-height: 420px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; writing-mode: vertical-rl; font-weight: 600; font-size: 22px; letter-spacing: .06em; color: rgba(255,255,255,.92); text-shadow: 0 1px 3px rgba(0,0,0,.9), 0 0 12px rgba(0,0,0,.65); }
+  .credit:empty { display: none; }
+  .story .credit, .x .credit { display: none; }
+
   /* Slide 2 */
   .slide2 { background: var(--rouge); }
   /* marges haut/bas égales : centrage vertical sur le canevas, sous le bandeau */
@@ -152,6 +157,7 @@
   </div>
 
   <div class="suite only-photo">{{SUITE}}</div>
+  <span class="credit only-photo">{{CREDIT}}</span>
 
   <div class="desc-box only-slide2"><p class="desc">{{DESCRIPTION}}</p></div>
 </div>

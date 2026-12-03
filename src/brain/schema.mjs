@@ -10,10 +10,11 @@ export const DossierSchema = z.object({
     surlignage: z.string(),
     description: z.string(),
     texte_alternatif: z.string(),
-    // carrousel à 3 slides (03/12/2026) : « L'essentiel » en 3 faits, l'angle de la 3ᵉ slide, les infos pratiques
+    // carrousel (maquettes v3, 03/12/2026) : le sujet en gros sur les slides 2 et 3, « L'essentiel » en
+    // 3 faits, l'accroche de la 3ᵉ slide (2ᵉ photo de l'article)
+    sujet: z.string(),
     essentiel: z.array(z.object({ gros: z.string(), texte: z.string() })),
-    angle: z.object({ surtitre: z.string(), texte: z.string() }),
-    pratique: z.object({ quand: z.string(), ou: z.string(), combien: z.string() }),
+    accroche: z.string(),
   }),
   // entités réellement citées ou impliquées, par ordre de pertinence ; liste vide si aucune. Le type
   // dit comment chercher leur compte : un festival s'abrège en « fest », un artiste ajoute

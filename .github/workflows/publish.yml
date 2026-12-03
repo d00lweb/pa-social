@@ -77,6 +77,9 @@ jobs:
               sleep $((essai * 20))
             fi
           done
+          # Miroir Ubuntu muet (03/12/2026) : le navigateur seul, la machine de GitHub a déjà ses bibliothèques
+          echo "::warning::Paquets Ubuntu injoignables : navigateur installé sans eux"
+          if npx playwright install chromium; then exit 0; fi
           echo "::error::Navigateur du rendu non installé après 3 essais"
           exit 1
 

@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-03T08:01:23.285Z",
+  "genereLe": "2026-12-03T08:21:06.243Z",
   "jour": "2026-12-03",
   "reseaux": {
     "instagram": {
@@ -61,7 +61,7 @@
         "reply"
       ],
       "aujourdhui": 1,
-      "semaine": 15,
+      "semaine": 14,
       "total": 115,
       "dernier": "2026-12-03T08:11:51.103Z",
       "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3qtbvt3dk2g"
@@ -89,7 +89,7 @@
       },
       "formats": null,
       "aujourdhui": 1,
-      "semaine": 15,
+      "semaine": 14,
       "total": 111,
       "dernier": "2026-12-03T08:09:35.063Z",
       "lienDernier": "https://www.facebook.com/1720946116697936/posts/1812354034223810"
@@ -701,18 +701,18 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 833,
+    "releves": 836,
     "parReseau": {
       "instagram": {
         "posts": 99,
         "interactionsMoyennes": 11.7
       },
       "bluesky": {
-        "posts": 100,
+        "posts": 101,
         "interactionsMoyennes": 0.1
       },
       "facebook": {
-        "posts": 96,
+        "posts": 97,
         "interactionsMoyennes": 1.5
       },
       "threads": {
@@ -863,8 +863,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-03T08:11:59.290Z",
-    "posts": 12,
+    "genereLe": "2026-12-03T08:21:10.655Z",
+    "posts": 13,
     "parReseau": {
       "threads": {
         "posts": 4,
@@ -879,7 +879,7 @@
         "moyenne": 3.5
       },
       "bluesky": {
-        "posts": 3,
+        "posts": 4,
         "moyenne": 0
       }
     },
@@ -889,7 +889,7 @@
         "moyenne": 23.3
       },
       "card": {
-        "posts": 2,
+        "posts": 3,
         "moyenne": 0
       },
       "reply": {
@@ -899,8 +899,8 @@
     },
     "parCreneau": {
       "matin": {
-        "posts": 8,
-        "moyenne": 12.8
+        "posts": 9,
+        "moyenne": 11.3
       },
       "soir": {
         "posts": 2,
@@ -948,7 +948,7 @@
       },
       "bluesky": {
         "8 h – 9 h 30": {
-          "posts": 1,
+          "posts": 2,
           "moyenne": 0
         },
         "12 h – 13 h 30": {
@@ -983,24 +983,21 @@
       "creneauReseau": "7 h – 8 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36396",
-      "channel": "facebook",
-      "mediaId": "227437307428711_1811021714357042",
-      "publieLe": "2026-12-02T07:25:14.853Z",
-      "format": null,
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36411",
+      "channel": "bluesky",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n3ock6mbbj2k",
+      "publieLe": "2026-12-02T08:06:55.593Z",
+      "format": "card",
       "jalon": 1,
-      "releveLe": "2026-12-03T08:01:23.285Z",
+      "releveLe": "2026-12-03T08:21:06.243Z",
       "likes": 0,
       "commentairesBruts": 0,
       "partages": 0,
-      "vues": 109,
-      "reactions": 0,
-      "portee": 0,
-      "clics": 0,
+      "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "-24 % de vétérinaires ruraux en 10 ans : pourquoi Limoges veut inverser la tendance",
-      "lien": "https://www.facebook.com/1720946116697936/posts/1811021714357042",
+      "titre": "Né de son grand-père : le premier ourson de la vallée d’Aspe depuis 2004",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3ock6mbbj2k",
       "mention": false,
       "creneau": "matin",
       "creneauReseau": "8 h – 9 h 30"
@@ -1011,8 +1008,8 @@
         "moyenne": 3.6
       },
       "sans": {
-        "posts": 7,
-        "moyenne": 14.1
+        "posts": 8,
+        "moyenne": 12.4
       }
     },
     "publies": {
@@ -1066,7 +1063,7 @@
       "Le format « reponse » fait 233 fois mieux que « reply » (23.3 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « reply » de la rotation dans config/channels.json.",
       "Abonnés : Instagram progresse le plus (+7, +0,1 %).",
       "Rapporté aux abonnés, Threads engage 197 fois plus que Facebook (1,97 % contre 0,01 %) : c’est là que chaque post compte le plus.",
-      "Les mentions n'apportent rien de mesurable pour l'instant (3.6 contre 14.1). À laisser tourner encore un mois avant de conclure."
+      "Les mentions n'apportent rien de mesurable pour l'instant (3.6 contre 12.4). À laisser tourner encore un mois avant de conclure."
     ]
   },
   "couts": {

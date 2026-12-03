@@ -26,6 +26,10 @@ test('crédit de la photo à la une : après « © », sinon après le dernier t
   assert.equal(creditDeLegende('<p>La girafe se nourrit de feuilles &copy; Eric Kilby</p>'), '© Eric Kilby');
   assert.equal(creditDeLegende('<p>Saint-Maixent reste en alerte &#8211; Ville de Saint-Maixent</p>'), '© Ville de Saint-Maixent');
   assert.equal(creditDeLegende('Une photo sans auteur'), '');
+  assert.equal(creditDeLegende('Le foie gras sans intermédiaire &#8211; Image IA'), 'Image générée par IA', 'jamais de © sur une image IA');
+  assert.equal(creditDeLegende('Un maire © Visuel d’illustration (IA)'), 'Image générée par IA');
+  assert.equal(creditDeLegende('Détection de cancer de la peau via l’intelligence artificielle'), '', 'un sujet sur l’IA n’est pas une image IA');
+  assert.equal(creditDeLegende('Le data center d’IA de Bordeaux © Jean Dupont'), '© Jean Dupont');
   assert.equal(creditDeLegende('Deux bébés raies visibles à Biarritz @Valerie Hukalo'), '© Valerie Hukalo', 'crédit en « @ » de la rédaction');
   assert.equal(creditDeLegende('Le moulin © Crédit photo d’origine : Abbadia'), '© Abbadia', '« Crédit photo : » retiré');
   assert.equal(creditDeLegende('Saint-Jean-de-Luz'), '', 'un trait d’union n’est pas un tiret');

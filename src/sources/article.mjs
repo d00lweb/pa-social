@@ -141,6 +141,9 @@ export function creditDeLegende(legende) {
   const arobase = /(?:^|\s)@\s?([^@\s][^@]{1,59})$/.exec(t)?.[1];
   const auteur = t.includes('©') ? t.split('©').pop() : arobase ?? (segments.length > 1 ? segments.at(-1) : '');
   const net = String(auteur ?? '').trim().replace(/^cr[ée]dits?(\s+photos?)?(\s+d[’']origine)?\s*:?\s*/i, '').replace(/[.]$/, '').trim();
+  // image faite par IA : jamais de « © », on le dit tel quel
+  const IA = /\bIA\b|\bI\.A\.|intelligence artificielle|g[ée]n[ée]r[ée]e? par/i;
+  if (IA.test(net) || (!net && /(image|photo|visuel|montage|illustration)\b[^.]{0,30}(\bIA\b|g[ée]n[ée]r[ée]e? par)/i.test(t))) return 'Image générée par IA';
   return net && net.length <= 60 ? `© ${net}` : '';
 }
 

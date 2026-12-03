@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-03T17:01:38.555Z",
+  "genereLe": "2026-12-03T18:01:17.824Z",
   "jour": "2026-12-03",
   "reseaux": {
     "instagram": {
@@ -634,7 +634,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 843,
+    "releves": 845,
     "parReseau": {
       "instagram": {
         "posts": 100,
@@ -757,7 +757,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-03T16:21:28.922Z"
+    "derniere": "2026-12-03T18:01:17.824Z"
   },
   "abonnes": {
     "instagram": {
@@ -796,8 +796,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-03T17:01:42.059Z",
-    "posts": 17,
+    "genereLe": "2026-12-03T18:01:22.152Z",
+    "posts": 19,
     "parReseau": {
       "threads": {
         "posts": 6,
@@ -808,11 +808,11 @@
         "moyenne": 5.7
       },
       "instagram": {
-        "posts": 3,
-        "moyenne": 3
+        "posts": 4,
+        "moyenne": 2.8
       },
       "bluesky": {
-        "posts": 5,
+        "posts": 6,
         "moyenne": 0.2
       }
     },
@@ -828,6 +828,10 @@
       "reply": {
         "posts": 1,
         "moyenne": 0
+      },
+      "image": {
+        "posts": 1,
+        "moyenne": 0
       }
     },
     "parCreneau": {
@@ -836,8 +840,8 @@
         "moyenne": 11
       },
       "soir": {
-        "posts": 2,
-        "moyenne": 7
+        "posts": 4,
+        "moyenne": 4
       },
       "après-midi": {
         "posts": 5,
@@ -868,6 +872,10 @@
           "posts": 1,
           "moyenne": 6
         },
+        "18 h – 19 h 30": {
+          "posts": 1,
+          "moyenne": 2
+        },
         "12 h – 13 h 30": {
           "posts": 2,
           "moyenne": 1.5
@@ -893,12 +901,12 @@
           "moyenne": 0
         },
         "18 h – 19 h 30": {
-          "posts": 1,
+          "posts": 2,
           "moyenne": 0
         }
       }
     },
-    "interactionsTotal": 128,
+    "interactionsTotal": 130,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36411",
       "channel": "threads",
@@ -921,28 +929,28 @@
     },
     "moinsBon": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36362",
-      "channel": "threads",
-      "mediaId": "18643519849017266",
-      "publieLe": "2026-12-02T12:16:14.684Z",
-      "format": "reponse",
+      "channel": "bluesky",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n3pan7fvlx2v",
+      "publieLe": "2026-12-02T17:05:29.288Z",
+      "format": "image",
       "jalon": 1,
-      "releveLe": "2026-12-03T12:20:43.825Z",
+      "releveLe": "2026-12-03T18:01:17.824Z",
       "likes": 0,
-      "commentairesBruts": 1,
+      "commentairesBruts": 0,
       "partages": 0,
-      "vues": 517,
+      "vues": null,
       "commentaires": 0,
       "v": 2,
       "titre": "Bordeaux : la créatine des culturistes vendue pour bien vieillir",
-      "lien": "https://www.threads.com/@lovaquitaine/post/DgchpV9G616",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3pan7fvlx2v",
       "mention": true,
-      "creneau": "après-midi",
-      "creneauReseau": "13 h – 14 h 30"
+      "creneau": "soir",
+      "creneauReseau": "18 h – 19 h 30"
     },
     "mentions": {
       "avec": {
-        "posts": 7,
-        "moyenne": 2.9
+        "posts": 9,
+        "moyenne": 2.4
       },
       "sans": {
         "posts": 10,
@@ -997,10 +1005,10 @@
       "instagram": 0.03
     },
     "conseils": [
-      "Le format « reponse » fait 168 fois mieux que « reply » (16.8 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « reply » de la rotation dans config/channels.json.",
+      "Le format « reponse » fait 168 fois mieux que « image » (16.8 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json.",
       "Abonnés : Instagram progresse le plus (+7, +0,1 %).",
       "Rapporté aux abonnés, Threads engage 142 fois plus que Facebook (1,42 % contre 0,01 %) : c’est là que chaque post compte le plus.",
-      "Les mentions n'apportent rien de mesurable pour l'instant (2.9 contre 10.8). À laisser tourner encore un mois avant de conclure."
+      "Les mentions n'apportent rien de mesurable pour l'instant (2.4 contre 10.8). À laisser tourner encore un mois avant de conclure."
     ]
   },
   "couts": {

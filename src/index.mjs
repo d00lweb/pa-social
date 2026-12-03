@@ -24,6 +24,7 @@ import { telegramEnabled, send, sendPhotos, getUpdates, answerCallback, clearBut
 import { buildPreviewText, previewButtons } from './channels/preview.mjs';
 import { esc, publicationRatee, raisonCourte, jetonRefuse, pauseAuto, flux as fluxMessage, passageEnEchec, messageRegle } from './channels/messages.mjs';
 import { signaler, regler, ajouterCause, retirerCause, distribuer, ouverts, etatDesProblemes, activerDisque } from './channels/problemes.mjs';
+import { partagerStories, attendreEtPartager } from './channels/stories.mjs';
 import * as instagram from './channels/instagram.mjs';
 import * as x from './channels/x.mjs';
 import * as bluesky from './channels/bluesky.mjs';
@@ -562,6 +563,8 @@ async function main() {
   requireEnv(['IG_USER_ID', 'IG_TOKEN', 'SFTP_HOST', 'SFTP_USER', 'SFTP_PASS', 'SFTP_DIR']);
   const url = process.env.RSS_URL || DEFAULT_RSS;
   if (DRY_RUN) return dryRun(await fetchItems(url));
+  // début du passage (:00 ou :20) : borne l'attente des messages de partage en story
+  const debutPassage = passageDe(Date.now());
 
   const [history, queue, memory, controls, tg] = await Promise.all([
     loadHistory(), loadQueue(), loadMemory(), loadJson('controls.json', defaultControls()), loadJson('telegram.json', { offset: 0 }),
@@ -594,6 +597,8 @@ async function main() {
   let failed = 0;
   try {
     await handleTelegram(ctx);
+    // partage en story du dernier carrousel, s'il est dû (deux messages Telegram, 03/12/2026)
+    await partagerStories({ history, now: Date.now() }).catch((e) => console.error(`Partage en story : ${e.message}`));
     await plan(items, ctx);
     ordonner(ctx);
     await sendPreviews(ctx);
@@ -642,6 +647,8 @@ async function main() {
     // problèmes : un message chacun, un rappel par semaine au plus, « réglé » à la fin, rien la nuit
     if (!DRY_RUN) await distribuer({ envoyer: envoyerMessage, editer: editText }).catch((e) => console.error(`Telegram (problèmes) : ${e.message}`));
   }
+  // l'état est enregistré : un message de partage dû avant la fin du passage est attendu puis envoyé
+  await attendreEtPartager({ history, debut: debutPassage }).catch((e) => console.error(`Partage en story : ${e.message}`));
   const open = queue.filter((q) => OPEN.includes(q.status));
   console.log(open.length ? `File : ${open.map((q) => `${q.channel} ${q.status} ${paris(q.dueAt)}`).join(' · ')}` : 'File vide.');
   if (failed) process.exitCode = 1;

@@ -25,7 +25,8 @@ const titre = 'Un titre & <balise>';
 // Tous les messages qui peuvent partir, sur des valeurs piégées
 export const exemples = () => [
   ['kit X', M.kitX({ titre, mode: 'reponse', texte: 'Texte <x> & 🎭', longueur: 120, reponse: '📖 L’article : https://site.fr/a', intent: 'https://x.com/intent/post?text=a', comptes: [{ nom: 'Musée', handle: 'musee' }], aChercher: [{ nom: 'Ville & Co', handle: 'ville' }], lieu: 'Bordeaux', alt: 'Une façade' })],
-  ['story', M.story({ titre, lienArticle: 'https://site.fr/a', comptes: ['villedebordeaux'], lieu: 'Bordeaux' })],
+  ['partage en story', M.partageStory({ rang: 1, titre, lienPost: 'https://www.instagram.com/p/ABC/', comptes: ['zoolapalmyre_officiel', 'code<animal>'] })],
+  ['2e partage en story', M.partageStory({ rang: 2, titre, lienPost: 'https://www.instagram.com/p/ABC/', comptes: [] })],
   ['article pas parti', M.publicationRatee({ titre, lienArticle: 'https://site.fr/a', reseaux: [{ nom: 'Instagram', raison: 'image <404>' }, { nom: 'Threads', raison: 'x & y' }] })],
   ['lien non posté', M.lienNonPoste({ reseau: 'Facebook', titre, texte: '📖 L’article : https://site.fr/a?b=1&c=2', lienPost: 'https://www.facebook.com/p/1' })],
   ['jeton refusé', M.jetonRefuse('meta')],

@@ -13,15 +13,15 @@
       "actif": true
     },
     {
-      "id": "story",
+      "id": "story-partage",
       "famille": "livrable",
-      "titre": "Story Instagram",
-      "quand": "après la publication du carrousel",
-      "frequence": "1 message par article",
+      "titre": "Partage en story",
+      "quand": "environ 25 min puis 1 h 25 après chaque carrousel Instagram, jamais la nuit",
+      "frequence": "2 messages par carrousel",
       "copiable": true,
-      "module": "channels/instagram.mjs",
+      "module": "channels/stories.mjs",
       "reglable": true,
-      "actif": false
+      "actif": true
     },
     {
       "id": "apercu",

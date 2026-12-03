@@ -88,34 +88,29 @@ export function kitX({ titre, mode = 'reponse', texte, longueur, reponse = null,
 }
 
 // Story Instagram : UN message, l'image et ses boutons (avant : l'image puis un message par élément)
-export function story({ titre, lienArticle, comptes = [], lieu = null }) {
+// Partage en story (03/12/2026) : Rem partage lui-même le carrousel en story, à partir de ce message.
+// Deux par carrousel (1er vers +25 min, 2e vers +1 h 25), le lien direct du post, et 3 ou 4 comptes à
+// mentionner dans la story, un bouton qui copie par compte. `seul` : le 1er n'a pas pu partir.
+export const COMPTES_STORY_MAX = 4;
+export function partageStory({ rang, seul = false, titre, lienPost, comptes = [] }) {
+  const quoi = rang === 1 ? '📲 1ᵉʳ partage en story' : seul ? '📲 Partage en story' : '📲 2ᵉ partage en story';
+  const a = comptes.slice(0, COMPTES_STORY_MAX);
   return gabarit({
     famille: 'afaire',
-    quoi: 'Story Instagram à poster',
+    quoi,
     sujet: titre,
     lignes: [
-      'Publie l’image en story, puis pose le sticker lien avec l’adresse du bouton.',
-      // adresse trop longue pour un bouton : dans le message, un appui la copie
-      [...String(lienArticle ?? '')].length > COPIE_MAX ? `<b>Lien</b> : <code>${esc(lienArticle)}</code>` : null,
-      comptes.length ? `<b>À mentionner</b> : ${comptes.map((h) => `@${esc(h)}`).join(', ')}` : null,
-      lieu ? `<b>Lieu</b> : ${esc(lieu)}` : null,
+      rang === 1 || seul
+        ? 'Ouvre le carrousel, touche ✈️ puis « Ajouter à la story ».'
+        : 'Ouvre le carrousel, fais glisser jusqu’à « L’essentiel », touche ✈️ puis « Ajouter à la story ».',
+      a.length ? `<b>À mentionner dans la story</b> : ${a.map((h) => `@${esc(h)}`).join(' ')}` : null,
     ],
     boutons: [
-      [copie('Lien du sticker', lienArticle)],
-      ...parTrois(comptes.map((h) => copie(`@${h}`, `@${h}`))),
-      [copie('Lieu', lieu)],
+      [lien('📲 Ouvrir le carrousel', lienPost)],
+      ...parTrois(a.map((h) => copie(`@${h}`, `@${h}`))),
     ],
   });
 }
-
-// La story n'a pas pu partir sur Telegram : l'image et le lien, pour la poster quand même
-export const storyNonEnvoyee = ({ titre, imageUrl, lienArticle }) => gabarit({
-  famille: 'probleme',
-  quoi: 'Story Instagram non envoyée',
-  sujet: titre,
-  lignes: ['Le carrousel est en ligne. Ouvre l’image de la story, enregistre-la et publie-la avec le sticker lien.'],
-  boutons: [[lien('Ouvrir l’image de la story', imageUrl)], [copie('Lien du sticker', lienArticle)]],
-});
 
 // ── ⚠️ Problèmes ───────────────────────────────────────────────────────────────
 // Raison d'un échec, en mots simples

@@ -1,4 +1,5 @@
 import sharp from 'sharp';
+import { sujetDe } from './sujet.mjs';
 
 const UA = 'pa-social/0.1 (+https://passion-aquitaine.ouest-france.fr)';
 const MAX_BYTES = 8 * 1024 * 1024; // limite Meta
@@ -9,10 +10,12 @@ const MAP_WIDTH = 200;
 const COVERAGE_MIN = 0.7; // part du sujet à garder, sinon on élargit le cadre
 const FADE_RATIO = 0.13; // hauteur du fondu, en part de la largeur du visuel
 
-// Cadres candidats (largeur/hauteur), du plus serré au plus large
-export const SLIDE = { width: 1440, height: 1800, ratios: [0.8, 0.9, 1, 1.125, 1.25], photoCenter: null };
-export const X_FORMAT = { width: 1600, height: 900, ratios: [1.78, 1.9, 2.1], photoCenter: 0.5 };
-export const STORY = { width: 1080, height: 1920, ratios: [0.5625, 0.66, 0.8, 0.9, 1], photoCenter: 0.43 };
+// Cadres candidats (largeur/hauteur), du plus serré au plus large. `ratioSujet` : cadre le plus large
+// admis pour ne pas couper l'indispensable repéré par l'IA (photo nette en haut, fond flouté dessous)
+export const SLIDE = { width: 1440, height: 1800, ratios: [0.8, 0.9, 1, 1.125, 1.25], photoCenter: null, ratioSujet: 1.6 };
+export const X_FORMAT = { width: 1600, height: 900, ratios: [1.78, 1.9, 2.1], photoCenter: 0.5, ratioSujet: 2.4 };
+export const STORY = { width: 1080, height: 1920, ratios: [0.5625, 0.66, 0.8, 0.9, 1], photoCenter: 0.43, ratioSujet: 1.25 };
+const MARGE = 0.03; // air autour du sujet, en part de la fenêtre
 
 export async function loadSource(url) {
   const res = await fetch(url, { headers: { 'User-Agent': UA } });
@@ -23,7 +26,7 @@ export async function loadSource(url) {
     .rotate()
     .png({ compressionLevel: 1 })
     .toBuffer({ resolveWithObject: true });
-  return { buffer: data, width: info.width, height: info.height };
+  return { buffer: data, width: info.width, height: info.height, url };
 }
 
 export async function toMetaJpeg(input) {
@@ -111,8 +114,12 @@ async function saliency(buffer) {
   return { map, W, H };
 }
 
-// Fenêtre de ratio donné qui contient le plus de sujet
-function bestWindow({ map, W, H }, ratio) {
+// Taille d'une fenêtre de ratio donné, en part de l'image
+const taille = ({ W, H }, ratio) => (W / H >= ratio ? { fw: Math.round(H * ratio) / W, fh: 1 } : { fw: 1, fh: Math.round(W / ratio) / H });
+
+// Fenêtre de ratio donné qui contient le plus de sujet ; avec `boite` (fractions de l'image), seulement
+// parmi celles qui la gardent entière, avec un peu d'air ; null si elle ne tient pas à ce ratio
+export function bestWindow({ map, W, H }, ratio, boite = null) {
   const I = new Float64Array((W + 1) * (H + 1));
   for (let y = 0; y < H; y++) {
     let row = 0;
@@ -124,9 +131,19 @@ function bestWindow({ map, W, H }, ratio) {
   const total = I[H * (W + 1) + W] || 1;
   const ww = W / H >= ratio ? Math.round(H * ratio) : W;
   const wh = W / H >= ratio ? H : Math.round(W / ratio);
-  let best = { x: 0, y: 0, sum: -1 };
-  for (let y = 0; y <= H - wh; y++) {
-    for (let x = 0; x <= W - ww; x++) {
+  let [xMin, xMax, yMin, yMax] = [0, W - ww, 0, H - wh];
+  if (boite) {
+    const [mx, my] = [ww * MARGE, wh * MARGE];
+    // de l'air autour de la boîte, autant que le bord de l'image en laisse
+    xMin = Math.max(xMin, Math.ceil(boite.x1 * W + Math.min(mx, W - boite.x1 * W) - ww));
+    xMax = Math.min(xMax, Math.floor(boite.x0 * W - Math.min(mx, boite.x0 * W)));
+    yMin = Math.max(yMin, Math.ceil(boite.y1 * H + Math.min(my, H - boite.y1 * H) - wh));
+    yMax = Math.min(yMax, Math.floor(boite.y0 * H - Math.min(my, boite.y0 * H)));
+    if (xMin > xMax || yMin > yMax) return null;
+  }
+  let best = { x: xMin, y: yMin, sum: -1 };
+  for (let y = yMin; y <= yMax; y++) {
+    for (let x = xMin; x <= xMax; x++) {
       const sum = I[(y + wh) * (W + 1) + x + ww] - I[y * (W + 1) + x + ww] - I[(y + wh) * (W + 1) + x] + I[y * (W + 1) + x];
       if (sum > best.sum) best = { x, y, sum };
     }
@@ -134,14 +151,37 @@ function bestWindow({ map, W, H }, ratio) {
   return { x: best.x, y: best.y, w: ww, h: wh, coverage: best.sum / total };
 }
 
-export async function cropTo(src, { width, height, ratios, photoCenter }) {
+export async function cropTo(src, { width, height, ratios, photoCenter, ratioSujet }, { sujet, log } = {}) {
   const sal = await saliency(src.buffer);
   const srcRatio = src.width / src.height;
+  // l'indispensable repéré par l'IA (visages, tête d'un animal) ne se coupe jamais
+  // un échec du repérage ne bloque jamais une publication
+  const boite = sujet === undefined ? await sujetDe(src, { log }).catch(() => null) : sujet;
+  const candidats = [...ratios];
+  if (boite && ratioSujet > ratios.at(-1)) {
+    for (let r = ratios.at(-1) + 0.1; r < ratioSujet - 1e-9; r += 0.1) candidats.push(Math.round(r * 100) / 100);
+    candidats.push(ratioSujet);
+  }
 
-  // cadre le plus serré qui garde assez de sujet
-  let win;
+  // avec l'indispensable : le cadre le plus serré qui le garde entier (photo pleine, la plus grande) ;
+  // sans : le plus serré qui garde assez de détail
+  let win = null;
   let ratio;
-  for (ratio of ratios) {
+  for (const r of boite ? candidats : []) {
+    win = bestWindow(sal, r, boite);
+    ratio = r;
+    if (win) break;
+  }
+  const entier = Boolean(boite && win);
+  // trop grand pour tout cadre : le cadre qui en garde le plus, centré sur lui
+  if (boite && !win) {
+    const part = (r) => { const t = taille(sal, r); return Math.min(1, t.fw / (boite.x1 - boite.x0)) * Math.min(1, t.fh / (boite.y1 - boite.y0)); };
+    ratio = candidats.reduce((m, r) => (part(r) > part(m) + 1e-6 ? r : m), candidats[0]);
+    const t = taille(sal, ratio);
+    const [cx, cy, dx, dy] = [(boite.x0 + boite.x1) / 2, (boite.y0 + boite.y1) / 2, Math.min(boite.x1 - boite.x0, t.fw * 0.9) / 2, Math.min(boite.y1 - boite.y0, t.fh * 0.9) / 2];
+    win = bestWindow(sal, ratio, { x0: cx - dx, x1: cx + dx, y0: cy - dy, y1: cy + dy });
+  }
+  if (!win) for (ratio of ratios) {
     win = bestWindow(sal, ratio);
     if (win.coverage >= COVERAGE_MIN || ratio >= srcRatio) break;
   }
@@ -151,8 +191,12 @@ export async function cropTo(src, { width, height, ratios, photoCenter }) {
   const h = Math.min(src.height, Math.round(win.h * scale));
   const left = Math.max(0, Math.min(src.width - w, Math.round(win.x * scale)));
   let top = Math.max(0, Math.min(src.height - h, Math.round(win.y * scale)));
-  // fenêtre descendue de 10 % : le sujet remonte au-dessus du bloc titre
-  if (h < src.height) top = Math.min(src.height - h, Math.round(top + h * FOCUS_SHIFT));
+  // fenêtre descendue de 10 % : le sujet remonte au-dessus du bloc titre, sans couper l'indispensable
+  if (h < src.height) {
+    top = Math.min(src.height - h, Math.round(top + h * FOCUS_SHIFT));
+    if (entier) top = Math.max(0, Math.min(top, Math.floor(boite.y0 * src.height - Math.min(h * MARGE, boite.y0 * src.height))));
+  }
+  const quoi = boite ? `« ${boite.sujet} » ${entier ? 'gardé entier' : 'trop grand, coupé'}` : `carte de détail, sujet gardé ${Math.round(win.coverage * 100)} %`;
 
   const photoH = Math.min(height, Math.round(width / (w / h)));
   const window = sharp(src.buffer).extract({ left, top, width: w, height: h });
@@ -208,6 +252,6 @@ export async function cropTo(src, { width, height, ratios, photoCenter }) {
     buffer: await toMetaJpeg(frame),
     luminance,
     darken: luminance > LUMINANCE_MAX,
-    info: `${mode}, ratio ${ratio}, sujet gardé ${Math.round(win.coverage * 100)} %`,
+    info: `${mode}, ratio ${ratio}, ${quoi}`,
   };
 }

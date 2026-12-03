@@ -1,0 +1,87 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import sharp from 'sharp';
+import { bestWindow, cropTo, SLIDE } from '../src/media/crop.mjs';
+import { normaliser, sujetDe } from '../src/media/sujet.mjs';
+
+const carte = (W, H, chaud) => {
+  const map = new Float32Array(W * H).fill(0.05);
+  for (let y = chaud.y0; y < chaud.y1; y++) for (let x = chaud.x0; x < chaud.x1; x++) map[y * W + x] = 1;
+  return { map, W, H };
+};
+
+test('indispensable : boîte de l’IA en pixels ramenée en fractions, incohérente refusée', () => {
+  assert.deepEqual(normaliser({ quoi: 'tête', x0: 512, y0: 0, x1: 256, y1: 288, w: 1024, h: 576 }), { sujet: 'tête', x0: 0.25, y0: 0, x1: 0.5, y1: 0.5 });
+  assert.equal(normaliser({ quoi: 'x', x0: 10, y0: 10, x1: 12, y1: 300, w: 1024, h: 576 }), null, 'trop étroite');
+  assert.equal(normaliser({ quoi: 'x', x0: 10, y0: 10, x1: 300, y1: 300 }), null, 'sans taille d’image');
+});
+
+test('fenêtre : la carte de détail tire vers les taches du cou, la tête reste entière', () => {
+  // carte « girafe » : beaucoup de détail à gauche (cou), la tête à droite en compte peu
+  const sal = carte(200, 112, { x0: 0, y0: 30, x1: 70, y1: 112 });
+  const tete = { x0: 0.45, y0: 0.05, x1: 0.8, y1: 0.7 };
+  const libre = bestWindow(sal, 0.8);
+  assert.ok(libre.x + libre.w < 0.8 * 200, 'sans boîte, le museau est coupé');
+  const w = bestWindow(sal, 0.8, tete);
+  assert.ok(w.x <= 0.45 * 200 && w.x + w.w >= 0.8 * 200, 'avec la boîte, la tête est dedans');
+  assert.equal(bestWindow(sal, 0.8, { x0: 0.1, y0: 0, x1: 0.9, y1: 1 }), null, 'trop large pour ce cadre');
+  // boîte collée au haut de l'image : pas d'air exigé de ce côté
+  assert.ok(bestWindow(sal, 0.9, { x0: 0.3, y0: 0, x1: 0.7, y1: 0.75 }));
+});
+
+test('cadrage : l’indispensable reste dans l’image finale, élargie si besoin', async () => {
+  const buffer = await sharp({ create: { width: 1200, height: 675, channels: 3, background: '#4a7' } }).png().toBuffer();
+  const src = { buffer, width: 1200, height: 675 };
+  const r = await cropTo(src, SLIDE, { sujet: { sujet: 'tête', x0: 0.27, y0: 0.01, x1: 0.78, y1: 0.75 } });
+  assert.match(r.info, /« tête » gardé entier/);
+  assert.match(r.info, /ratio 1(\.\d+)?,/, 'cadre élargi au-delà de 0,8');
+  // une tête qui tient en 4:5 : photo pleine, pas de fond flouté
+  const petit = await cropTo(src, SLIDE, { sujet: { sujet: 'tête', x0: 0.5, y0: 0.1, x1: 0.8, y1: 0.6 } });
+  assert.match(petit.info, /^plein cadre, ratio 0\.8,/);
+  // trop large pour tout cadre : le plus large, centré sur lui, dit coupé
+  const groupe = await cropTo(src, SLIDE, { sujet: { sujet: 'groupe', x0: 0, y0: 0.2, x1: 1, y1: 0.8 } });
+  assert.match(groupe.info, /ratio 1\.6, « groupe » trop grand, coupé/);
+  const sans = await cropTo(src, SLIDE, { sujet: null });
+  assert.match(sans.info, /carte de détail/);
+});
+
+test('sujet : une photo n’est demandée qu’une fois, une panne ne se répète pas dans le passage', async () => {
+  let appels = 0;
+  let stock = {};
+  const outils = {
+    demander: async () => { appels++; return { quoi: 'tête', x0: 100, y0: 0, x1: 500, y1: 400, w: 1000, h: 500 }; },
+    charger: async () => stock,
+    enregistrer: async (v) => { stock = v; },
+    log: () => {},
+  };
+  const src = { url: 'https://site.fr/u/a.jpg?ver=2', buffer: Buffer.alloc(1) };
+  const [a, b] = await Promise.all([sujetDe(src, outils), sujetDe(src, outils)]);
+  assert.equal(appels, 1);
+  assert.deepEqual(a, b);
+  assert.equal(Object.values(stock)[0].url, 'https://site.fr/u/a.jpg');
+  assert.equal(await sujetDe({ buffer: Buffer.alloc(1) }, outils), null, 'sans adresse');
+  // panne : rien de gardé, pas de nouvel essai dans le même passage
+  const panne = { ...outils, demander: async () => { appels++; throw new Error('panne'); } };
+  const src2 = { url: 'https://site.fr/u/b.jpg', buffer: Buffer.alloc(1) };
+  const avant = appels;
+  assert.equal(await sujetDe(src2, panne), null);
+  assert.equal(await sujetDe(src2, panne), null);
+  assert.equal(appels, avant + 1);
+  assert.ok(!Object.values(stock).some((v) => v.url.endsWith('b.jpg')));
+});
+
+test('sujet : réponse inutilisable gardée (pas repayée), fichier illisible sans effet', async () => {
+  let appels = 0;
+  let stock = null; // fichier illisible
+  const outils = {
+    demander: async () => { appels++; return { vide: true, raison: 'max_tokens' }; },
+    charger: async () => stock,
+    enregistrer: async (v) => { stock = v; },
+    log: () => {},
+  };
+  assert.equal(await sujetDe({ url: 'https://site.fr/u/c.jpg', buffer: Buffer.alloc(1) }, outils), null);
+  assert.equal(Object.values(stock)[0].vide, true);
+  assert.equal(appels, 1);
+  const lecture = { ...outils, charger: async () => { throw new Error('JSON tronqué'); } };
+  assert.equal(await sujetDe({ url: 'https://site.fr/u/d.jpg', buffer: Buffer.alloc(1) }, lecture), null);
+});

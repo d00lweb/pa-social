@@ -6,7 +6,7 @@ import { planDueAt, recheck, countToday, nextDay, passageDe, ordonnerFile, dayKe
 import { NETWORKS, NAMES, shortId, parseCommand, defaultControls, isPaused, needsValidation, targets, applyDecision } from './core/control.mjs';
 import { fetchItems, lireFlux, matchArticle } from './sources/rss.mjs';
 import { buildDossier, rubriqueJustifiee } from './brain/dossier.mjs';
-import { resoudreComptes } from './brain/comptes.mjs';
+import { resoudreComptes, noterDates, jugementTags, appliquerRepos } from './brain/comptes.mjs';
 import { lireEnseignes, enregistrerEnseignes, enseigner, exclure, oublier, texteEnseignes } from './brain/enseignes.mjs';
 import { resoudreLieu, lieuNomme } from './brain/lieux.mjs';
 import { recolterLieux } from './measure/recolte.mjs';
@@ -49,8 +49,8 @@ const say = (text, extra, type = null) => send(text, extra, { type }).catch((e) 
 
 // Jeton qui sert à chaque réseau : un refus Meta touche Facebook et Instagram, un seul message
 const JETONS = { meta: 'Meta', threads: 'Threads' };
-// version des règles de sélection des comptes : un plan plus ancien est refait (2 : 03/12/2026)
-const COMPTES_V = 2;
+// version des règles de sélection des comptes : un plan plus ancien est refait (3 : doctrine de Rem, 03/12/2026)
+const COMPTES_V = 3;
 const jetonDe = (reseau) => (['instagram', 'facebook'].includes(reseau) ? 'meta' : reseau);
 
 // Un article perdu pour un réseau : un message par article, complété si d'autres réseaux échouent
@@ -291,6 +291,11 @@ async function enrichir(dossier, article = null, memory = null) {
     // directement concerné ne revient deux fois de suite, et la rotation sert les moins récents
     recents: memory?.mentionsParReseau ?? {},
     dernier: memory?.dernieresMentions ?? {},
+    // jugement du rédacteur (ton, commune, tourisme), ou prudent : secours, dossier ancien, filet du drame
+    tags: jugementTags(dossier, article),
+    dates: memory?.tagsDates ?? {},
+    // où se passe l'article : rubrique, commune, département (les viviers d'un lieu s'y ancrent)
+    ancrage: [dossier.rubrique, dossier.commune ?? dossier.lieuSource?.ville, dossier.lieuSource?.departement].filter(Boolean).join(' '),
     log: console.log,
   });
   dossier.comptesV = COMPTES_V;
@@ -446,9 +451,13 @@ async function execute({ history, queue, memory, controls, now, items: articles 
       // plan refait : les autres réseaux du même article le reprennent tel quel
       for (const autre of queue) if (autre.guid === item.guid && autre !== item && autre.dossier) Object.assign(autre.dossier, { comptes: item.dossier.comptes, comptesV: item.dossier.comptesV, lieu: item.dossier.lieu });
       const impl = CHANNELS[channel.id];
+      // Instagram : le repos des collectivités et des comptes du thème se revérifie à la publication
+      const dossierPub = channel.id === 'instagram' && item.dossier.comptes?.instagram
+        ? { ...item.dossier, comptes: { ...item.dossier.comptes, instagram: appliquerRepos(item.dossier.comptes.instagram, memory?.tagsDates ?? {}, Date.now()) } }
+        : item.dossier;
       // Facebook : history (visuel Instagram réutilisable), quand (le jour fixe le format), dernier essai (en lien)
       const pkg = await impl.prepare(item.article, {
-        dossier: item.dossier, history, quand: Math.max(Date.now(), item.dueAt), dernierEssai: item.attempts >= config.retry.maxAttempts - 1,
+        dossier: dossierPub, history, quand: Math.max(Date.now(), item.dueAt), dernierEssai: item.attempts >= config.retry.maxAttempts - 1,
       });
       // minute de départ fixée à l'avance par ordonnerFile : on l'attend, les visuels déjà prêts
       const attente = item.dueAt - Date.now();
@@ -484,6 +493,8 @@ async function execute({ history, queue, memory, controls, now, items: articles 
         ...(collaborateurs.length ? { collaborateurs } : {}),
         apercu: await capturerApercu(pkg, channel.id).catch(() => null),
       });
+      // repos des collectivités et des comptes non cités : date du tag et de l'invitation
+      if (tags) noterDates(memory, { tags: tags.poses.map((x) => x.handle), invites: collaborateurs }, Date.now());
       queue.splice(queue.indexOf(item), 1);
       await Promise.all([saveHistory(history), saveQueue(queue)]);
       console.log(`Publié ${channel.id} : ${mediaId}`);

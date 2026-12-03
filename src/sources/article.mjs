@@ -38,21 +38,62 @@ export function extraireLiens(html) {
   return { sites: [...new Set(sites)], instagram: [...new Set(instagram)] };
 }
 
-const memo = new Map();
+// Texte du corps de l'article (03/12/2026) : donné au rédacteur pour reconnaître les acteurs et les
+// faits, et les comptes des publications Instagram intégrées (« … partagée par Nom (@compte) »).
+export const TEXTE_MAX = 6000;
+const ENTITES = { '&amp;': '&', '&lt;': '<', '&gt;': '>', '&quot;': '"', '&#039;': "'", '&#39;': "'", '&nbsp;': ' ', '&#160;': ' ', '&#8217;': '’', '&#8216;': '‘', '&#8220;': '“', '&#8221;': '”', '&#8211;': '–', '&#8212;': '—', '&#8230;': '…', '&#8239;': ' ', '&#171;': '«', '&#187;': '»', '&rsquo;': '’', '&laquo;': '«', '&raquo;': '»', '&hellip;': '…' };
 
-export function liensArticle(url) {
-  if (!url) return Promise.resolve({ sites: [], instagram: [] });
-  if (!memo.has(url)) {
-    memo.set(url, (async () => {
+export function extraireTexte(html) {
+  const page = String(html ?? '');
+  // depuis <article> seulement : le CSS en ligne de l'en-tête peut nommer « .wd-entry-content »
+  const article = page.search(/<article[\s>]/i);
+  if (article < 0) return { texte: '', instagram: [] };
+  const contenu = page.slice(article).search(/wd-entry-content|class="[^"]*entry-content/i);
+  const debut = contenu >= 0 ? article + contenu : article;
+  const fin = page.indexOf('</article>', debut);
+  let corps = page.slice(page.indexOf('>', debut) + 1, fin > debut ? fin : undefined);
+  const integres = [...corps.matchAll(/\(@([A-Za-z0-9._]{2,30})\)/g)].map((m) => m[1].toLowerCase()).filter((h) => !NOTRE_COMPTE.has(h));
+  corps = corps
+    .replace(/<(script|style|noscript|svg|figcaption|nav|aside|form|button)\b[\s\S]*?<\/\1>/gi, ' ')
+    .replace(/<\/(p|h[1-6]|li|div|tr|blockquote)>/gi, '\n')
+    .replace(/<\/t[dh]>/gi, ' | ')
+    .replace(/<br\s*\/?>/gi, '\n')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+    .replace(/&#(\d+);/g, (e, n) => ENTITES[e] ?? String.fromCodePoint(Number(n)))
+    .replace(/&[#\w]+;/g, (e) => ENTITES[e] ?? ' ');
+  // un lien coupé de son mot laisse une espace avant la virgule ou le point : « La Palmyre , »
+  const texte = corps.split('\n').map((l) => l.replace(/\s+/g, ' ').replace(/ ([,.)])/g, '$1').trim()).filter((l) => l.length > 1).join('\n');
+  const car = [...texte];
+  return { texte: car.length > TEXTE_MAX ? `${car.slice(0, TEXTE_MAX).join('')}…` : texte, instagram: [...new Set(integres)] };
+}
+
+// une seule lecture de la page par passage, pour les liens et pour le texte
+const pages = new Map();
+function lirePage(url) {
+  if (!pages.has(url)) {
+    pages.set(url, (async () => {
       try {
         const res = await fetch(url, { headers: { 'User-Agent': UA }, redirect: 'follow', signal: AbortSignal.timeout(TIMEOUT) });
-        if (!res.ok) return { sites: [], instagram: [] };
-        return extraireLiens(await res.text());
+        return res.ok ? await res.text() : '';
       } catch (e) {
         console.error(`   Article « ${url} » : ${e.message}`);
-        return { sites: [], instagram: [] };
+        return '';
       }
     })());
   }
-  return memo.get(url);
+  return pages.get(url);
+}
+
+export async function lireArticle(url) {
+  if (!url) return { texte: '', sites: [], instagram: [] };
+  const html = await lirePage(url);
+  const liens = extraireLiens(html);
+  const { texte, instagram } = extraireTexte(html);
+  return { texte, sites: liens.sites, instagram: [...new Set([...liens.instagram, ...instagram])] };
+}
+
+export async function liensArticle(url) {
+  const { sites, instagram } = await lireArticle(url);
+  return { sites, instagram };
 }

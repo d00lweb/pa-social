@@ -42,7 +42,7 @@ export function nextEmojiPositions(memory, positions, networks) {
 // article. La première fait tourner les comptes non directement concernés (le moins récemment
 // mentionné d'abord) ; la seconde empêche qu'un même compte revienne deux articles de suite.
 // `plan` : { réseau: [comptes] }, tel que rendu par resoudreComptes.
-export function retenirMentions(memory, plan = {}, taille = 60) {
+export function retenirMentions(memory, plan = {}, taille = 150) {
   memory.mentionsParReseau ??= {};
   memory.dernieresMentions ??= {};
   for (const [reseau, comptes] of Object.entries(plan ?? {})) {

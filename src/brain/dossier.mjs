@@ -9,6 +9,7 @@ import { fallbackDossier, sansDate } from './fallback.mjs';
 import { signalerIaIndisponible, iaRetablie, verifierBudget, COUPER_AU_PLAFOND } from './couts.mjs';
 import { nextAngles, nextEmojiPositions } from './memory.mjs';
 import { reparer } from './reparations.mjs';
+import { lireArticle } from '../sources/article.mjs';
 
 const ed = JSON.parse(readFileSync(fromRoot('config/editorial.json'), 'utf8'));
 const system = readFileSync(fromRoot('prompts/editorial.md'), 'utf8');
@@ -92,9 +93,13 @@ export async function buildDossier(article, { memory, useCache = false, log = co
   }
 
   const { askEditor } = await import('./ai.mjs');
-  const source = [article.title, article.description, cleanCategories(article.categories).join(', '), frDate(article.date), new Date(article.date).toISOString().slice(0, 10)].join('\n');
+  // texte complet de l'article (03/12/2026) : les acteurs et les faits du corps, et les comptes Instagram
+  // qu'il cite ; sans page lisible, le rédacteur travaille comme avant, sur le titre et la description
+  const { texte: corps, instagram: instagramCites } = await lireArticle(article.link).catch(() => ({ texte: '', instagram: [] }));
+  const source = [article.title, article.description, cleanCategories(article.categories).join(', '), frDate(article.date), new Date(article.date).toISOString().slice(0, 10), corps].join('\n');
   const payload = {
-    article: { titre: article.title, description: article.description, categories: cleanCategories(article.categories), date: frDate(article.date) },
+    article: { titre: article.title, description: article.description, categories: cleanCategories(article.categories), date: frDate(article.date), texte: corps },
+    instagram_cites: instagramCites,
     lieu_detecte: place?.name ?? null,
     zones_possibles: candidateZones(article, place),
     angles,
@@ -127,7 +132,7 @@ export async function buildDossier(article, { memory, useCache = false, log = co
     // n'est acceptable que si les données la justifient (voir candidateZones), sinon la rubrique
     // retombe sur la commune, le département ou un thème.
     const rubriquesAutorisees = rubriquesPermises(article);
-    const controle = (d) => checkDossier(d, { ...ed, source, knownNames: [...ed.knownNames, ...placeNames(), ...ed.themes.map((t) => t.rubrique)], memory: memory.recent ?? {}, questions, recentEmojis: memory.emojis ?? {}, emojiPlacement, rubriquesAutorisees });
+    const controle = (d) => checkDossier(d, { ...ed, source, knownNames: [...ed.knownNames, ...placeNames(), ...ed.themes.map((t) => t.rubrique)], memory: memory.recent ?? {}, questions, recentEmojis: memory.emojis ?? {}, emojiPlacement, rubriquesAutorisees, sourceRubrique: [article.title, article.description, cleanCategories(article.categories).join(', ')].join('\n') });
     const finaliser = async (d, note) => {
       const final = {
         ...d,

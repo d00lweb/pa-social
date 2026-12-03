@@ -172,50 +172,60 @@ test('les liens : sites et comptes lus sans se tromper d’adresse', () => {
   assert.deepEqual(extraireLiens(page), { sites: ['https://ultratraildepons.fr/'], instagram: [] });
 });
 
-test('la sélection (03/12/2026) : le sujet, un satellite ancré dans le lieu au plus, plus de collectivité par défaut', () => {
-  // role 'theme' + specifique : vivier de la table ancré dans un lieu ou une commune, club de la commune
+test('la sélection, doctrine de Rem (03/12/2026) : tous les concernés, rien sur un drame', () => {
   const c = (handle, echelon, extra = {}) => ({ handle, echelon, thematique: echelon !== 'sujet', role: echelon === 'sujet' ? 'sujet' : echelon, ...extra });
-  const sat = (handle, echelon = 'domaine', nom = 'vivier') => c(handle, echelon, { role: 'theme', specifique: true, nom });
-  // mêmes viviers sur chaque réseau, pour comparer les plafonds
-  const echelons = (sujet, commune, domaine = [], territoire = []) => {
+  const theme = (handle, echelon = 'domaine', extra = {}) => c(handle, echelon, { role: 'theme', nom: 'vivier', ...extra });
+  const echelons = ({ sujet = [], commune = [], domaine = [], territoire = [] } = {}) => {
     const pour = (v) => ({ instagram: v, threads: v, bluesky: v, x: v });
-    return {
-      sujet: pour([sujet.map((h) => c(h, 'sujet'))]),
-      commune: pour([commune.map((h) => (typeof h === 'string' ? c(h, 'commune') : h))]),
-      domaine: pour(domaine.map((v) => v.map((h) => (typeof h === 'string' ? c(h, 'domaine', { role: 'theme' }) : h)))),
-      territoire: pour([territoire.map((h) => c(h, 'territoire'))]),
-    };
+    return { sujet: pour([sujet]), commune: pour([commune]), domaine: pour([domaine]), territoire: pour([territoire]) };
   };
-  const choix = (e, opts = {}, reseau = 'instagram') => selectionner(e, opts)[reseau].map((x) => x.handle);
+  const maintenant = Date.parse('2026-12-03T12:00:00Z');
+  const sel = (e, opts = {}, reseau = 'instagram') => selectionner(e, { maintenant, ...opts })[reseau];
+  const ig = (e, opts) => sel(e, opts).map((x) => x.handle);
+  const tags = (o = {}) => ({ ton: 'normal', commune: false, tourisme: false, ...o });
 
-  // Bègles : le festival et ses têtes d'affiche ; ni la mairie ni le département par défaut
-  const begles = echelons(['greenparadizefest', 'cerroneofficial', 'morcheebaband'], ['villedebegles'], [], ['departementgironde']);
-  assert.deepEqual(choix(begles), ['greenparadizefest', 'cerroneofficial', 'morcheebaband'], 'Instagram : le sujet seul');
-  assert.deepEqual(choix(begles, {}, 'threads'), ['greenparadizefest', 'cerroneofficial', 'morcheebaband'], 'Threads : le sujet, plus jamais la ligne de la ville');
-  // une commune qui agit dans l'article est une entité du sujet : elle est taguée comme telle
-  assert.deepEqual(choix(echelons(['agen_ville'], ['agen_ville'])), ['agen_ville']);
+  // 5 écoles de surf à Biarritz : les 5, la mairie si l'article parle de la commune, l'office pour une sortie, les comptes du surf
+  const surf = echelons({
+    sujet: ['ecole1', 'ecole2', 'ecole3', 'ecole4', 'ecole5'].map((h, i) => c(h, 'sujet', { abonnes: 1000 * (i + 1) })),
+    commune: [c('ville2biarritz', 'commune', { nature: 'mairie' }), c('biarritz_tourisme', 'commune', { nature: 'tourisme' })],
+    domaine: [theme('surfingfrance', 'domaine', { abonnes: 50000 }), theme('ripitup.fr')],
+  });
+  const plan = sel(surf, { tags: tags({ commune: true, tourisme: true }) });
+  assert.deepEqual(plan.map((x) => x.handle), ['ecole1', 'ecole2', 'ecole3', 'ecole4', 'ecole5', 'ville2biarritz', 'biarritz_tourisme', 'surfingfrance', 'ripitup.fr']);
+  // invitations : cinq, les écoles d'abord (la plus suivie en tête), jamais au-delà de cinq
+  const invites = plan.filter((x) => x.inviter).sort((a, b) => a.inviter - b.inviter).map((x) => x.handle);
+  assert.deepEqual(invites, ['ecole5', 'ecole4', 'ecole3', 'ecole2', 'ecole1']);
+  // sans sujet de sortie : pas d'office de tourisme ; commune décor : pas de mairie
+  assert.deepEqual(ig(surf, { tags: tags() }), ['ecole1', 'ecole2', 'ecole3', 'ecole4', 'ecole5', 'surfingfrance', 'ripitup.fr']);
 
-  // Hendaye : la mairie et son office ne sont plus tagués d'office
-  assert.deepEqual(choix(echelons([], ['villehendaye64700', 'hendaye_tourisme_et_commerce'], [], ['paysbasque_net'])), []);
+  // la cible d'une critique est taguée (droit de réponse), jamais invitée ; l'association qui l'a lancée, si
+  const zoo = echelons({ sujet: [c('zoolapalmyre_officiel', 'sujet', { role: 'cible', abonnes: 90000 }), c('codeanimal', 'sujet', { role: 'acteur', abonnes: 20000 })], domaine: [theme('l214')] });
+  const pz = sel(zoo, { tags: tags() });
+  assert.deepEqual(pz.map((x) => x.handle), ['zoolapalmyre_officiel', 'codeanimal', 'l214']);
+  assert.ok(!pz.find((x) => x.handle === 'zoolapalmyre_officiel').inviter, 'la cible n’est pas invitée');
+  assert.deepEqual(pz.filter((x) => x.inviter).map((x) => x.handle), ['codeanimal'], 'article critique : seulement les comptes cités sont invités');
 
-  // un satellite : vivier ancré dans le lieu (huîtres du Bassin, cognac à Cognac), en rotation, jamais deux fois de suite
-  const cognac = echelons(['maisoncognac'], [], [[sat('cognac_official'), sat('lartducognac')]]);
-  assert.deepEqual(choix(cognac), ['maisoncognac', 'cognac_official']);
-  assert.deepEqual(choix(cognac, { dernier: { instagram: ['cognac_official'] }, recents: { instagram: ['cognac_official'] } }), ['maisoncognac', 'lartducognac']);
-  // seul candidat, et déjà au dernier article : la place reste vide plutôt que de le répéter
-  assert.deepEqual(choix(echelons(['a'], [], [[sat('cognac_official')]]), { dernier: { instagram: ['cognac_official'] } }), ['a']);
-  // jamais un vivier national ou général (sans lieu), ni un office de tourisme, même ancré
-  assert.deepEqual(choix(echelons(['chateaudebidache'], [], [['fondationdupatrimoine', 'wwffrance']])), ['chateaudebidache']);
-  assert.deepEqual(choix(echelons(['a'], [sat('paysbasque_tourisme', 'commune', 'Pays basque tourisme')])), ['a']);
-  // le vivier d'une commune sans lieu (La Rochelle : office de tourisme et compte de la Ville) n'est pas un satellite
-  assert.deepEqual(choix(echelons(['fetedelamer'], ['villedelarochelle', c('larochelleensemble', 'commune', { role: 'theme', specifique: false, nom: 'La Rochelle' })])), ['fetedelamer']);
-  // un office de tourisme se reconnaît aussi à son pseudo
-  assert.deepEqual(choix(echelons(['a'], [], [[sat('otcognac', 'domaine', 'cognac'), sat('cognac_tourisme', 'domaine', 'cognac')]])), ['a']);
-  // Threads et Bluesky : aucun satellite ; X : un, comme Instagram
-  assert.deepEqual(choix(cognac, {}, 'threads'), ['maisoncognac']);
-  assert.deepEqual(choix(cognac, {}, 'x'), ['maisoncognac', 'cognac_official']);
-  // un sujet foisonnant : cinq au plus, sans place réservée
-  assert.deepEqual(choix(echelons(['a', 'b', 'c', 'd', 'e', 'f'], ['villedebegles'])), ['a', 'b', 'c', 'd', 'e']);
+  // drame humain : rien, nulle part ; affaire pénale : pas d'artiste (une personne)
+  assert.deepEqual(ig(surf, { tags: tags({ ton: 'drame', commune: true }) }), []);
+  assert.deepEqual(sel(surf, { tags: tags({ ton: 'drame' }) }, 'threads'), []);
+  assert.deepEqual(ig(echelons({ sujet: [c('promoteur', 'sujet', { type: 'artiste' }), c('societe', 'sujet', { type: 'organisation' })] }), { tags: tags({ ton: 'penal', commune: true }) }), ['societe']);
+
+  // repos : une même mairie pas plus d'une fois par 3 jours, un compte du thème une fois par 7 jours, invité une fois par 14 jours
+  const hier = new Date(maintenant - 86400e3).toISOString();
+  const dates = { ville2biarritz: { tag: hier }, surfingfrance: { tag: new Date(maintenant - 8 * 86400e3).toISOString(), invitation: hier } };
+  const repos = sel(surf, { tags: tags({ commune: true }), dates });
+  assert.ok(!repos.some((x) => x.handle === 'ville2biarritz'), 'mairie taguée hier');
+  assert.ok(repos.some((x) => x.handle === 'surfingfrance' && !x.inviter), 'tagué, mais invité hier : pas d’invitation');
+  // un compte cité dans l'article n'a jamais de repos
+  assert.deepEqual(ig(echelons({ sujet: [c('ville2biarritz', 'sujet', { role: 'acteur' })] }), { tags: tags(), dates }), ['ville2biarritz']);
+
+  // douze tags au plus sur Instagram ; Threads et Bluesky : le sujet seul, trois au plus
+  const foule = echelons({ sujet: Array.from({ length: 15 }, (_, i) => c(`a${i}`, 'sujet')) });
+  assert.equal(ig(foule, { tags: tags() }).length, 12);
+  assert.deepEqual(sel(surf, { tags: tags({ commune: true, tourisme: true }) }, 'threads').map((x) => x.handle), ['ecole1', 'ecole2', 'ecole3']);
+  // un vivier du thème : rotation, jamais deux articles de suite
+  const vin = echelons({ sujet: [c('chateau', 'sujet')], domaine: [theme('vinsdebordeaux', 'domaine', { specifique: true })] });
+  assert.deepEqual(ig(vin, { tags: tags(), dernier: { instagram: ['vinsdebordeaux'] } }), ['chateau']);
 });
 
 test('l’entité cherchée : la commune pour un lieu d’un seul mot, le nom seul pour un artiste', async () => {
@@ -328,4 +338,58 @@ test('mentions Bluesky et Threads : trois au plus, le nom remplacé, les autres 
   const court = placerMentions('Sélection de bande dessinée.', comptes.slice(2), { tient: (t) => t.length <= 60 });
   assert.equal(court.texte, 'Sélection de bande dessinée.\n@citebd.bsky.social');
   assert.equal(placerMentions('Texte', comptes, { tient: (t) => t.length <= 5 }).places.length, 0);
+});
+
+test('choix de Rem (config/tags-choix.json) : « Ne plus taguer » et « Remettre » priment, un fichier abîmé ne casse rien', async () => {
+  const { lireChoixTags, exclusDe } = await import('../src/brain/comptes.mjs');
+  const choix = lireChoixTags(() => JSON.stringify({ v: 1, jamais: { WWFFrance: '2026-12-03' }, remettre: { paysbasque_net: '2026-12-03' } }));
+  assert.deepEqual(choix, { jamais: ['wwffrance'], remettre: ['paysbasque_net'] });
+  assert.deepEqual(exclusDe({ exclus: ['paysbasque_net', 'autre'] }, choix), ['autre', 'wwffrance'], 'remis : sort de /jamais ; « ne plus taguer » : exclu');
+  assert.deepEqual(lireChoixTags(() => '{abîmé'), { jamais: [], remettre: [] });
+  assert.deepEqual(lireChoixTags(() => { throw new Error('absent'); }), { jamais: [], remettre: [] });
+  assert.deepEqual(lireChoixTags(() => JSON.stringify({ jamais: { 'pas un pseudo !': 1 } })).jamais, [], 'seulement des pseudos valides');
+});
+
+test('relecture du 03/12/2026 : secours, affaire pénale, filet du drame, repos à la publication', async () => {
+  const { selectionner, jugementTags, evoqueUnDrame, appliquerRepos } = await import('../src/brain/comptes.mjs');
+  const c = (handle, echelon, extra = {}) => ({ handle, echelon, role: echelon === 'sujet' ? 'sujet' : echelon, ...extra });
+  const pour = (v) => ({ instagram: v, threads: v, bluesky: v, x: v });
+  const e = { sujet: pour([[c('club', 'sujet', { type: 'organisation' }), c('elu', 'sujet', { type: 'personne', role: 'acteur' })]]), commune: pour([[c('ville', 'commune', { nature: 'mairie' })]]), domaine: pour([[c('surfingfrance', 'domaine', { role: 'theme' })]]) };
+  const ig = (tags) => selectionner(e, { tags })['instagram'];
+  // secours : les comptes cités seulement, aucune invitation
+  const secours = ig({ ton: 'normal', commune: true, tourisme: false, secours: true });
+  assert.deepEqual(secours.map((x) => x.handle), ['club', 'elu']);
+  assert.ok(!secours.some((x) => x.inviter));
+  // affaire pénale : aucune personne, aucune invitation
+  const penal = ig({ ton: 'penal', commune: false, tourisme: false });
+  assert.deepEqual(penal.map((x) => x.handle), ['club', 'surfingfrance']);
+  assert.ok(!penal.some((x) => x.inviter));
+  // dossier ancien (sans jugement) : tags, pas d'invitation
+  assert.ok(!ig({ ton: 'normal', commune: false, tourisme: false, inviter: false }).some((x) => x.inviter));
+  // Threads : jamais un compte de thème non cité ni une source
+  const th = selectionner({ sujet: pour([[c('fest', 'sujet'), c('wwf', 'sujet', { role: 'theme' }), c('labo', 'sujet', { role: 'source' })]]) }, { tags: { ton: 'normal', commune: false, tourisme: false } }).threads;
+  assert.deepEqual(th.map((x) => x.handle), ['fest']);
+  // jugement
+  assert.equal(jugementTags({ source: 'fallback' }, { title: 'Un surfeur meurt noyé à Lacanau' }).ton, 'drame');
+  assert.equal(jugementTags({ source: 'fallback' }, { title: 'Festival de surf' }).secours, true);
+  assert.equal(jugementTags({ source: 'ia', sensible: true, tags: { ton: 'normal', commune: true, tourisme: false } }, { title: 'Agressée dans le tram à Bordeaux' }).ton, 'drame');
+  assert.equal(jugementTags({ source: 'ia', sensible: false }, { title: 'x' }).inviter, false, 'dossier sans jugement');
+  assert.ok(evoqueUnDrame('Décès du chanteur') && !evoqueUnDrame('Un violon de 1700'));
+  // repos à la publication : la mairie taguée hier sort, une invitation trop récente tombe, les rangs se resserrent
+  const maintenant = Date.parse('2026-12-05T12:00:00Z');
+  const hier = '2026-12-04T12:00:00Z';
+  const plan = [{ handle: 'a', echelon: 'sujet', role: 'sujet', inviter: 1 }, { handle: 'ville', echelon: 'commune', role: 'commune', inviter: 2 }, { handle: 'wwf', echelon: 'domaine', role: 'theme', inviter: 3 }, { handle: 'lpo', echelon: 'domaine', role: 'theme', inviter: 4 }];
+  const r = appliquerRepos(plan, { ville: { tag: hier }, wwf: { tag: '2026-11-20T00:00:00Z', invitation: hier } }, maintenant);
+  assert.deepEqual(r.map((x) => [x.handle, x.inviter ?? null]), [['a', 1], ['wwf', null], ['lpo', 2]]);
+});
+
+test('texte de l’article : depuis <article>, jamais le CSS de l’en-tête ; entités et tableaux', async () => {
+  const { extraireTexte } = await import('../src/sources/article.mjs');
+  const page = `<html><head><style>.wd-entry-content{color:red}</style></head><body><article><div class="wd-entry-content entry-content"><p>Au zoo de La Palmyre, 1200&#215;675 pixels &amp; plus.</p><table><tr><td>Lundi</td><td>10 h</td></tr></table><blockquote class="instagram-media">Une publication partagée par Zoo (@zoolapalmyre_officiel)</blockquote><figure><figcaption>© Photo</figcaption></figure></div></article><footer>@lovaquitaine</footer></body></html>`;
+  const r = extraireTexte(page);
+  assert.ok(r.texte.startsWith('Au zoo de La Palmyre, 1200×675 pixels & plus.'), r.texte);
+  assert.ok(r.texte.includes('Lundi | 10 h'), 'cellules séparées');
+  assert.ok(!r.texte.includes('color:red') && !r.texte.includes('© Photo'));
+  assert.deepEqual(r.instagram, ['zoolapalmyre_officiel']);
+  assert.deepEqual(extraireTexte('<html>rien</html>'), { texte: '', instagram: [] });
 });

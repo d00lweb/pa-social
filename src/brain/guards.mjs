@@ -47,7 +47,7 @@ const EMOJIS = /\p{Extended_Pictographic}️?/gu;
 const bareEmoji = (e) => e.replace(/️/g, '');
 export const extractEmojis = (text) => (String(text).match(EMOJIS) ?? []).map(bareEmoji);
 
-export function checkDossier(d, { source, limits, stopwords, genericCategories, internalCategoryPattern, bannedHashtags, knownNames, similarityMax, memorySimilarityMax, memory = {}, questions = {}, baitPatterns = [], sensitiveEmojis = [], recentEmojis = {}, emojiPlacement = {}, rubriquesAutorisees = null }) {
+export function checkDossier(d, { source, limits, stopwords, genericCategories, internalCategoryPattern, bannedHashtags, knownNames, similarityMax, memorySimilarityMax, memory = {}, questions = {}, baitPatterns = [], sensitiveEmojis = [], recentEmojis = {}, emojiPlacement = {}, rubriquesAutorisees = null, sourceRubrique = null }) {
   const problems = [];
   const stop = new Set(stopwords.map((w) => fold(w)));
   const src = fold(source);
@@ -65,7 +65,8 @@ export function checkDossier(d, { source, limits, stopwords, genericCategories, 
   // justifient, ou de la liste des rubriques thématiques. Rien d'autre.
   if (rub && rubriquesAutorisees) {
     const permises = rubriquesAutorisees.map(fold).filter(Boolean);
-    if (!permises.includes(rub) && !src.includes(rub)) {
+    // le corps de l'article (03/12/2026) ne justifie pas une rubrique : un nom cité en passant n'en fait pas une
+    if (!permises.includes(rub) && !(sourceRubrique === null ? src : fold(sourceRubrique)).includes(rub)) {
       problems.push(`rubrique absente des données : « ${d.rubrique} »`);
     }
   }

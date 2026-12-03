@@ -68,7 +68,7 @@ export function suspect(candidat) {
 }
 
 // Ordre de priorité des rôles : le sujet de l'article d'abord, le thème en dernier recours
-const POIDS = { sujet: 0, acteur: 1, tutelle: 2, theme: 3 };
+const POIDS = { sujet: 0, acteur: 1, cible: 2, source: 3, tutelle: 4, theme: 5 };
 
 // Retient au plus `max` comptes, un seul par entité, en respectant l'ordre des rôles
 export function choisir(comptes, { max = 2 } = {}) {

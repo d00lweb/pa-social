@@ -12,6 +12,8 @@ import { decrireInstagram, existeSurInstagram } from '../sources/instagram-publi
 import { chercheActeurs, lireProfil } from '../sources/bsky-public.mjs';
 import { surThreads } from '../sources/threads.mjs';
 import { liensArticle } from '../sources/article.mjs';
+import { readFileSync } from 'node:fs';
+import { fromRoot } from '../core/config.mjs';
 
 export { variantesHandle, garderLesMeilleurs, AUDIENCE_MINIMALE };
 
@@ -116,14 +118,14 @@ async function comptesDesSujets(entites, { max, texte, liens, image, commune, en
     log(`   Sujet « ${entite.nom} » (${entite.role}${entite.type ? `, ${entite.type}` : ''}) : ${r ? resume(r) : 'aucun compte'}`);
     if (!r) return;
     for (const reseau of RESEAUX) {
-      for (const c of r[reseau] ?? []) viviers[reseau].push(entree(c, { nomFixe: entite.nomFixe ?? entite.nom, role: entite.role, echelon: 'sujet' }));
+      for (const c of r[reseau] ?? []) viviers[reseau].push(entree(c, { nomFixe: entite.nomFixe ?? entite.nom, role: entite.role, echelon: 'sujet', type: entite.type }));
     }
   });
   return Object.fromEntries(RESEAUX.map((r) => [r, [viviers[r]]]));
 }
 
 // ── Commune ──
-async function comptesDeLaCommune(ville, { departement, touristique, texte, enseignes, ...ctx }) {
+async function comptesDeLaCommune(ville, { departement, touristique, texte, ancrage = texte, enseignes, ...ctx }) {
   const echelon = Object.fromEntries(RESEAUX.map((r) => [r, []]));
   if (!ville) return echelon;
   // La mairie parle de tout ce qui arrive sur son territoire ; l'office de tourisme ne parle
@@ -153,7 +155,8 @@ async function comptesDeLaCommune(ville, { departement, touristique, texte, ense
   }
   for (const reseau of RESEAUX) echelon[reseau].push(trouves[reseau]);
   // viviers de la table rattachés à la commune (La Rochelle), après ses comptes officiels
-  for (const v of await viviersDeLaTable(texte, 'commune', { touristique, ...ctx })) {
+  // vivier d'une commune : seulement si l'article s'y passe (pas pour une simple mention)
+  for (const v of await viviersDeLaTable(ancrage, 'commune', { touristique, ...ctx })) {
     for (const reseau of RESEAUX) echelon[reseau].push(v[reseau] ?? []);
   }
   return echelon;
@@ -269,11 +272,13 @@ async function comptesDuDomaine(domaines, { ville, texte, touristique, ...ctx })
 }
 
 // ── Territoire ──
-async function comptesDuTerritoire(departement, { touristique, texte, ...ctx }) {
+async function comptesDuTerritoire(departement, { touristique, texte, ancrage = texte, ...ctx }) {
   const echelon = Object.fromEntries(RESEAUX.map((r) => [r, []]));
   const ajouter = (v) => { for (const reseau of RESEAUX) echelon[reseau].push(v[reseau] ?? []); };
   // le territoire vécu d'abord (Pays basque, Béarn), le département administratif ensuite
-  for (const v of await viviersDeLaTable(texte, 'territoire', { touristique, ...ctx })) ajouter(v);
+  // vivier d'un territoire (Pays basque, Béarn) : seulement si l'article s'y passe. Le 03/12/2026, « Au Pays
+  // basque, on récolte déjà » taguait deux pages basques sous un article sur des théiers du Périgord.
+  for (const v of await viviersDeLaTable(ancrage, 'territoire', { touristique, ...ctx })) ajouter(v);
   const t = territoireDe(departement);
   if (!t) return echelon;
   const tourisme = [t.tourisme ?? []].flat();
@@ -282,10 +287,10 @@ async function comptesDuTerritoire(departement, { touristique, texte, ...ctx }) 
     tourisme: await etablir(tourisme, { outils }),
   }));
   // l'office de tourisme du département pour un sujet de visiteurs, le conseil départemental toujours
-  const parts = touristique ? [e.tourisme, e.conseil] : [e.conseil];
+  const parts = touristique ? [[e.tourisme, true], [e.conseil, false]] : [[e.conseil, false]];
   const v = vide();
-  for (const part of parts) {
-    for (const reseau of RESEAUX) for (const c of part?.[reseau] ?? []) v[reseau].push(entree(c, { nom: departement, role: 'territoire', echelon: 'territoire', thematique: true }));
+  for (const [part, tourisme] of parts) {
+    for (const reseau of RESEAUX) for (const c of part?.[reseau] ?? []) v[reseau].push(entree(c, { nom: departement, role: 'territoire', echelon: 'territoire', thematique: true, tourisme }));
   }
   ajouter(v);
   return echelon;
@@ -306,30 +311,54 @@ export function rotation(candidats, recents = [], combien = 3) {
     .map((x) => x.c);
 }
 
-// La sélection, revue le 03/12/2026 (décision de Rem, audit des tags) : 47 des 60 derniers tags allaient
-// à des mairies, des départements et des offices de tourisme, qui ne relaient presque jamais.
-//
-// 1. Le sujet : ce que l'article nomme (le festival, le lieu, le club, l'institution en cause). Une
-//    commune ou un département n'y entre que si l'article les fait agir : ils sont alors une entité.
-// 2. Au plus un compte « satellite », en rotation, jamais deux articles de suite : seulement un compte
-//    ancré dans le lieu ou la commune de l'article (vivier de la table, club de la commune). Plus de
-//    compte de collectivité par défaut, plus de compte national ou généraliste.
-//
-// Plafonds : Instagram accepte vingt tags par image ; cinq laissent la place au sujet entier (un
-// festival et ses têtes d'affiche). Ailleurs la mention s'écrit : trois au plus, le sujet seulement.
-export const MAX_MENTIONS = { instagram: 5, x: 3, bluesky: 3, threads: 3, facebook: 3 };
-export const AUTRES_MAX = { instagram: 1, x: 1, bluesky: 0, threads: 0, facebook: 0 };
+// La sélection, doctrine de Rem (03/12/2026, doctrine/reseaux-sociaux-moteur-tags.md) : « il faut y aller
+// à fond », taguer tous les concernés, sans jamais un compte sans rapport. Sur Instagram (tags sur la
+// première image, invisibles dans le texte) :
+// 1. tout ce que l'article nomme (sujet, acteurs, cible pour son droit de réponse, source, tutelle) ;
+// 2. la mairie quand l'article parle de la vie de ses habitants ou la met en valeur (`tags.commune`),
+//    l'office de tourisme de la commune et du département pour une sortie ou une découverte
+//    (`tags.tourisme`) ; une même collectivité, pas plus d'une fois tous les 3 jours ;
+// 3. jusqu'à 4 comptes de référence du thème, même non cités (viviers de la table), en rotation, un
+//    même compte pas plus d'une fois par 7 jours ;
+// 4. rien sur un drame humain (`tags.ton === 'drame'`).
+// Ailleurs (Threads, Bluesky) la mention s'écrit dans le texte : le sujet seulement, trois au plus.
+// Instagram accepte vingt tags par image : douze laissent de la marge à une liste d'adresses.
+export const MAX_MENTIONS = { instagram: 12, x: 3, bluesky: 3, threads: 3, facebook: 3 };
+export const AUTRES_MAX = { instagram: 4, x: 1, bluesky: 0, threads: 0, facebook: 0 };
+export const REPOS_JOURS = { collectivite: 3, theme: 7, invitation: 14 };
+// Invitations à cosigner : jusqu'à 5 (l'API en annonce 3 ou 5 selon la page : 3 en repli), par rang
+export const COLLABORATEURS_MAX = 5;
+const RANG_INVITATION = { sujet: 0, acteur: 1, source: 2, tutelle: 3, commune: 4, territoire: 4, theme: 5 };
+const JOUR = 86400e3;
+export const TAGS_DEFAUT = { ton: 'normal', commune: false, tourisme: false };
+const PERSONNES = ['artiste', 'personne'];
+
+// Choix de Rem depuis le dashboard (config/tags-choix.json, 03/12/2026) : « Ne plus taguer » et « Remettre ».
+// Ils priment sur le moteur et sur /jamais. Fichier absent ou abîmé : aucun choix, rien ne casse.
+export function lireChoixTags(lire = () => readFileSync(fromRoot('config/tags-choix.json'), 'utf8')) {
+  try {
+    const j = JSON.parse(String(lire()).replace(/^﻿/, ''));
+    const cles = (o) => Object.keys(o && typeof o === 'object' ? o : {}).map(fold).filter((h) => /^[a-z0-9._]{1,30}$/.test(h));
+    return { jamais: cles(j.jamais), remettre: cles(j.remettre) };
+  } catch {
+    return { jamais: [], remettre: [] };
+  }
+}
+export const exclusDe = (enseignes, choix = lireChoixTags()) => [...new Set([...(enseignes?.exclus ?? []).map(fold).filter((h) => !choix.remettre.includes(h)), ...choix.jamais])];
 
 const parReseau = (valeur, reseau) => (Array.isArray(valeur) ? valeur : valeur?.[reseau] ?? []);
-// satellite admis : un vivier ancré dans le lieu ou la commune, jamais un compte officiel de collectivité
-export const satelliteAdmis = (c) => c.role === 'theme' && Boolean(c.specifique) && !/tourisme/i.test(c.nom ?? '') && natureDe(c) !== 'tourisme';
+// les offices de tourisme ne passent qu'avec un sujet de sortie ou de découverte
+const estTourisme = (c) => c.nature === 'tourisme' || c.tourisme === true || /tourisme/i.test(c.nom ?? '') || natureDe(c) === 'tourisme';
 
 // recents : mentions passées, réseau par réseau, de la plus ancienne à la plus récente ;
-// dernier : celles de l'article précédent, réseau par réseau.
-// exclus : comptes que l'équipe ne veut plus voir tagués (/jamais), sur aucun réseau ni à aucun échelon.
-export function selectionner(echelons, { max = MAX_MENTIONS, autres = AUTRES_MAX, recents = {}, dernier = {}, exclus = [] } = {}) {
+// dernier : celles de l'article précédent, réseau par réseau ;
+// exclus : comptes que l'équipe ne veut plus voir tagués (/jamais), sur aucun réseau ni à aucun échelon ;
+// tags : le jugement du rédacteur ; dates : dernier tag et dernière invitation de chaque compte.
+export function selectionner(echelons, { max = MAX_MENTIONS, autres = AUTRES_MAX, recents = {}, dernier = {}, exclus = [], tags = TAGS_DEFAUT, dates = {}, maintenant = Date.now() } = {}) {
   const plan = vide();
+  if (tags?.ton === 'drame') return plan;
   const bannis = new Set(exclus.map(fold));
+  const repos = (c, jours, quoi = 'tag') => { const d = dates[fold(c.handle)]?.[quoi]; return !d || maintenant - Date.parse(d) >= jours * JOUR; };
   for (const reseau of RESEAUX) {
     const plafond = typeof max === 'number' ? max : (max[reseau] ?? 3);
     const liste = plan[reseau];
@@ -337,12 +366,59 @@ export function selectionner(echelons, { max = MAX_MENTIONS, autres = AUTRES_MAX
     const ajouter = (candidats, jusqua) => { for (const c of candidats) if (liste.length < jusqua && !pris(c)) liste.push(c); };
     const precedent = new Set(parReseau(dernier, reseau).map(fold));
     const tous = (nom) => (echelons[nom]?.[reseau] ?? []).flat().filter((c) => !bannis.has(fold(c.handle)));
-    ajouter(tous('sujet'), plafond);
-    const place = Math.min(plafond - liste.length, autres[reseau] ?? 0);
-    const candidats = [...tous('commune'), ...tous('domaine')].filter((c) => satelliteAdmis(c) && !precedent.has(fold(c.handle)) && !pris(c));
-    if (place > 0) liste.push(...rotation(candidats, parReseau(recents, reseau), place));
+    // 1. ce que l'article nomme ; affaire pénale : jamais une personne (artiste ou personne nommée)
+    const sujets = tous('sujet').filter((c) => tags?.ton !== 'penal' || !PERSONNES.includes(c.type));
+    if (reseau !== 'instagram') {
+      // la mention s'écrit dans le texte : le sujet, ses acteurs et la cible seulement
+      ajouter(sujets.filter((c) => !c.role || ['sujet', 'acteur', 'cible'].includes(c.role)), plafond);
+      const place = Math.min(plafond - liste.length, autres[reseau] ?? 0);
+      const candidats = [...tous('commune'), ...tous('domaine')].filter((c) => c.role === 'theme' && c.specifique && !estTourisme(c) && !precedent.has(fold(c.handle)) && !pris(c));
+      if (place > 0 && !tags?.secours) liste.push(...rotation(candidats, parReseau(recents, reseau), place));
+      continue;
+    }
+    ajouter(sujets, plafond);
+    // Dossier de secours (rédacteur injoignable) : aucun jugement de ton, donc les seuls comptes cités
+    if (!tags?.secours) {
+      // 2. la mairie et le tourisme concernés ; jamais la mairie quand c'est elle que l'article met en cause
+      const cibles = sujets.filter((c) => c.role === 'cible').map((c) => fold(c.nom));
+      const officiels = [...tous('commune'), ...tous('territoire')].filter((c) => c.role === 'commune' || c.role === 'territoire');
+      if (tags?.ton === 'normal' && tags?.commune) ajouter(officiels.filter((c) => c.role === 'commune' && !estTourisme(c) && !cibles.includes(fold(c.nom)) && repos(c, REPOS_JOURS.collectivite)), plafond);
+      if (tags?.ton === 'normal' && tags?.tourisme) ajouter(officiels.filter((c) => estTourisme(c) && repos(c, REPOS_JOURS.collectivite)), plafond);
+      // 3. les comptes de référence du thème
+      const place = Math.min(plafond - liste.length, autres.instagram ?? 0);
+      const candidats = [...tous('commune'), ...tous('domaine'), ...tous('territoire')]
+        .filter((c) => c.role === 'theme' && (tags?.tourisme || !estTourisme(c)) && repos(c, REPOS_JOURS.theme) && !precedent.has(fold(c.handle)) && !pris(c));
+      if (place > 0) liste.push(...rotation(candidats, parReseau(recents, reseau), place));
+    }
+    // Invitations : le rang, puis l'audience ; jamais la cible d'une critique ; un compte non cité, pas
+    // plus d'une fois par 14 jours. Aucune sans jugement du rédacteur (secours, dossier ancien) ni en
+    // affaire pénale ; un article critique n'invite que des comptes qu'il cite.
+    if (tags?.secours || tags?.inviter === false || tags?.ton !== 'normal') continue;
+    const critique = sujets.some((c) => c.role === 'cible');
+    const rang = (c) => (c.role === 'cible' ? null : RANG_INVITATION[c.echelon === 'sujet' ? c.role : c.role === 'theme' ? 'theme' : c.echelon] ?? RANG_INVITATION.theme);
+    const invites = liste
+      .filter((c) => rang(c) !== null && (!critique || c.echelon === 'sujet') && (c.echelon === 'sujet' || repos(c, REPOS_JOURS.invitation, 'invitation')))
+      .sort((a, b) => rang(a) - rang(b) || (b.abonnes ?? 0) - (a.abonnes ?? 0))
+      .slice(0, COLLABORATEURS_MAX);
+    plan.instagram = liste.map((c) => (invites.includes(c) ? { ...c, inviter: invites.indexOf(c) + 1 } : c));
   }
   return plan;
+}
+
+// Dates du dernier tag et de la dernière invitation de chaque compte (mémoire du robot) : elles
+// règlent le repos des collectivités et des comptes non cités.
+export function noterDates(memoire, { tags = [], invites = [] } = {}, maintenant = Date.now()) {
+  if (!memoire) return;
+  memoire.tagsDates ??= {};
+  const le = new Date(maintenant).toISOString();
+  for (const h of tags) (memoire.tagsDates[fold(h)] ??= {}).tag = le;
+  for (const h of invites) (memoire.tagsDates[fold(h)] ??= {}).invitation = le;
+  // 400 comptes au plus : les plus anciens partent
+  const cles = Object.keys(memoire.tagsDates);
+  if (cles.length > 400) {
+    const plusRecent = (k) => Math.max(...Object.values(memoire.tagsDates[k]).map((d) => Date.parse(d) || 0));
+    for (const k of cles.sort((a, b) => plusRecent(a) - plusRecent(b)).slice(0, cles.length - 400)) delete memoire.tagsDates[k];
+  }
 }
 
 // Les comptes à taguer, réseau par réseau. Un compte mentionné est notifié, et va voir : c'est le
@@ -350,27 +426,62 @@ export function selectionner(echelons, { max = MAX_MENTIONS, autres = AUTRES_MAX
 export async function resoudreComptes(entites = [], {
   max = MAX_MENTIONS, image = null, texte = null, domaines = [], commune = null, departement = null, lien = null,
   categories = [], recents = {}, dernier = {}, log = () => {}, outils = outilsReels(), maintenant = Date.now(),
+  tags = TAGS_DEFAUT, dates = {}, ancrage = null,
 } = {}) {
+  if (tags?.ton === 'drame') {
+    log('   Drame humain : aucun compte tagué');
+    return vide();
+  }
   const valeurs = await outils.charger().catch(() => ({}));
   // les recherches d'une version précédente sont abandonnées : elles seront refaites
   const memoire = { valeurs: Object.fromEntries(Object.entries(valeurs).filter(([, e]) => e?.v === VERSION)), modifiee: Object.keys(valeurs).some((k) => valeurs[k]?.v !== VERSION) };
   const ctx = { outils, memoire, maintenant, log };
-  const touristique = sujetTouristique(texte, categories);
+  const touristique = Boolean(tags?.tourisme) || sujetTouristique(texte, categories);
   const enseignes = outils.enseignes ? await outils.enseignes().catch(() => AUCUN_ENSEIGNE()) : AUCUN_ENSEIGNE();
   const liens = lien ? await outils.liensArticle(lien).catch(() => ({ sites: [], instagram: [] })) : { sites: [], instagram: [] };
 
   const echelons = {
-    // le sujet entier : un festival et ses têtes d'affiche, le lieu qui l'accueille — cinq au plus
-    sujet: await comptesDesSujets(entites, { max: 5, texte, liens, image, commune, enseignes, outils, log }),
-    commune: await comptesDeLaCommune(commune, { departement, touristique, texte, enseignes, ...ctx }).catch((e) => { log(`   Commune : ${e.message}`); return {}; }),
+    // tout ce que l'article nomme : dix entités au plus (une liste d'adresses)
+    sujet: await comptesDesSujets(entites, { max: 10, texte, liens, image, commune, enseignes, outils, log }),
+    commune: await comptesDeLaCommune(commune, { departement, touristique, texte, ancrage: ancrage ?? texte, enseignes, ...ctx }).catch((e) => { log(`   Commune : ${e.message}`); return {}; }),
     domaine: await comptesDuDomaine(domaines, { ville: commune, texte, touristique, ...ctx }).catch((e) => { log(`   Domaine : ${e.message}`); return {}; }),
-    territoire: await comptesDuTerritoire(departement, { touristique, texte, ...ctx }).catch((e) => { log(`   Territoire : ${e.message}`); return {}; }),
+    territoire: await comptesDuTerritoire(departement, { touristique, texte, ancrage: ancrage ?? texte, ...ctx }).catch((e) => { log(`   Territoire : ${e.message}`); return {}; }),
   };
   if (memoire.modifiee) await outils.enregistrer(memoire.valeurs).catch((e) => log(`   Comptes appris non enregistrés : ${e.message}`));
 
-  const plan = selectionner(echelons, { max, recents, dernier, exclus: enseignes.exclus ?? [] });
+  const plan = selectionner(echelons, { max, recents, dernier, exclus: exclusDe(enseignes, outils.choix ? outils.choix() : lireChoixTags()), tags, dates, maintenant });
   for (const reseau of ['instagram', 'bluesky', 'threads', 'x']) {
-    if (plan[reseau].length) log(`   Mentions ${reseau} : ${plan[reseau].map((c) => `@${c.handle} (${c.echelon})`).join(' · ')}`);
+    if (plan[reseau].length) log(`   Mentions ${reseau} : ${plan[reseau].map((c) => `@${c.handle} (${c.echelon}${c.role ? `, ${c.role}` : ''}${c.inviter ? `, invité ${c.inviter}` : ''})`).join(' · ')}`);
   }
   return plan;
+}
+
+// Filet de vocabulaire du drame humain (03/12/2026, relecture) : pour le dossier de secours, qui n'a pas
+// de jugement, et pour un article que le rédacteur dit sensible.
+const DRAME = /(?<![\p{L}])(meurt|meurent|noy[ée]e?s?|noyade|tu[ée]e?s?|meurtre|assassin\p{L}*|homicide|viol[ée]?e?s?|suicid\p{L}*|agress\p{L}*|décès|décéd\p{L}*|disparu[es]?|blessés? graves?|enlèvement|fusillade)(?![\p{L}])/iu;
+export const evoqueUnDrame = (texte) => DRAME.test(String(texte ?? ''));
+
+// Le jugement qui pilote les tags d'un dossier : celui du rédacteur, ou un jugement prudent.
+//  · dossier de secours : rien que les comptes cités, aucune invitation ;
+//  · dossier d'avant le 03/12/2026 (sans jugement) : aucune invitation ;
+//  · « sensible » et vocabulaire du drame : aucun tag.
+export function jugementTags(dossier = {}, article = {}) {
+  const texte = `${article?.title ?? ''} ${article?.description ?? ''}`;
+  if (dossier.source && dossier.source !== 'ia') return { ...TAGS_DEFAUT, secours: true, ton: dossier.sensible || evoqueUnDrame(texte) ? 'drame' : 'normal' };
+  if (!dossier.tags) return { ...TAGS_DEFAUT, inviter: false, ton: dossier.sensible ? 'drame' : 'normal' };
+  if (dossier.sensible && evoqueUnDrame(texte)) return { ...dossier.tags, ton: 'drame' };
+  return dossier.tags;
+}
+
+// Le repos se vérifie aussi à la publication, 2 ou 3 jours après le plan : une collectivité ou un compte
+// du thème tagué entre-temps sort de la liste, une invitation trop récente tombe (les rangs se resserrent).
+export function appliquerRepos(comptes = [], dates = {}, maintenant = Date.now()) {
+  const repos = (c, jours, quoi = 'tag') => { const d = dates[fold(c.handle)]?.[quoi]; return !d || maintenant - Date.parse(d) >= jours * JOUR; };
+  const gardes = comptes.filter((c) => c.echelon === 'sujet'
+    || (c.role === 'theme' ? repos(c, REPOS_JOURS.theme) : repos(c, REPOS_JOURS.collectivite)));
+  const invites = gardes.filter((c) => c.inviter && (c.echelon === 'sujet' || repos(c, REPOS_JOURS.invitation, 'invitation'))).sort((a, b) => a.inviter - b.inviter);
+  return gardes.map((c) => {
+    const { inviter: _i, ...reste } = c;
+    return invites.includes(c) ? { ...reste, inviter: invites.indexOf(c) + 1 } : reste;
+  });
 }

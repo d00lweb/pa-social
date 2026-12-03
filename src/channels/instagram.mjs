@@ -7,9 +7,7 @@ import { loadSource, cropTo, SLIDE, STORY } from '../media/crop.mjs';
 import { createRenderer } from '../media/render.mjs';
 import { uploadFiles, assertPublic } from '../storage/ftp.mjs';
 import { createGraph, GraphError } from './meta-graph.mjs';
-import { MAX_MENTIONS } from '../brain/comptes.mjs';
-import { PREUVE } from '../brain/decouverte.mjs';
-import { fold } from '../brain/annuaire.mjs';
+import { MAX_MENTIONS, COLLABORATEURS_MAX } from '../brain/comptes.mjs';
 import { GuardError, DeferError, sansSecret } from '../core/errors.mjs';
 import { config, fromRoot } from '../core/config.mjs';
 
@@ -18,28 +16,17 @@ export const id = 'instagram';
 const ed = JSON.parse(readFileSync(fromRoot('config/editorial.json'), 'utf8'));
 const MIN_SOURCE_WIDTH = 1200;
 const MAX_DESC = 300;
-// Depuis le 06/10/2026, le plafond est celui de la sélection (src/brain/comptes.mjs) : cinq, pour le
-// sujet entier (un festival et ses têtes d'affiche) et la ville.
+// Plafond de la sélection (src/brain/comptes.mjs) : douze tags, tous sur la première image (décision de Rem, 03/12/2026).
 const MAX_TAGS = MAX_MENTIONS.instagram;
 
-// Collaboration : le compte au cœur de l'article est invité à cosigner le post. S'il accepte, le post
-// paraît aussi sur son profil, devant ses abonnés — le levier gratuit le plus fort pour être
-// découvert. Seulement le sujet lui-même (le festival, le restaurant, le club), deux au plus : ni les
-// artistes à l'affiche, ni la ville, qu'on tague sans leur demander de cosigner. Meta en admet trois.
-// Depuis le 03/12/2026 : jamais une collectivité (mairie, office de tourisme, département) ni un compte
-// national (plus de NATIONAL abonnés) : ils n'acceptent pas, et la demande passe pour du démarchage.
-// Le compte principal seul, et seulement s'il est prouvé (déclaré) : jamais un compte « lié » de la table.
-export const COLLABORATEURS_MAX = 1;
-export const NATIONAL = 100000;
-// pseudo d'une collectivité : ville (pas Villeneuve), mairie, métropole, agglo, département, région, office de tourisme
-const COLLECTIVITE = /ville(?!neuve|franche)|mairie|metropole|agglo|departement|region(?!al)|tourisme|^ma_/;
-// territoires : la commune, le département, la rubrique de l'article — une entité qui porte leur nom est une collectivité
-export const estCollectivite = (c, territoires = []) => COLLECTIVITE.test(String(c.handle ?? '').toLowerCase())
-  || /^(ville|mairie|office de tourisme|département|conseil départemental|région)\b/i.test(String(c.nom ?? '').trim())
-  || territoires.filter(Boolean).some((t) => fold(t) === fold(c.nom));
-export const collaborateurs = (comptes = [], { territoires = [] } = {}) => comptes
-  .filter((c) => c.echelon === 'sujet' && c.role === 'sujet' && !c.lie && (c.preuve ?? PREUVE.DECLAREE) >= PREUVE.DECLAREE
-    && !estCollectivite(c, territoires) && !((c.abonnes ?? 0) > NATIONAL))
+// Collaboration : un compte invité à cosigner qui accepte fait paraître le post sur son profil, devant
+// ses abonnés — le levier gratuit le plus fort. Doctrine de Rem (03/12/2026) : le maximum quand c'est
+// pertinent. La sélection classe les invités (`inviter` : 1, 2…) : le sujet, les acteurs, la source, la
+// tutelle, la mairie ou le tourisme concernés, les comptes du thème ; jamais la cible d'une critique.
+export { COLLABORATEURS_MAX };
+export const collaborateurs = (comptes = []) => comptes
+  .filter((c) => c.inviter)
+  .sort((a, b) => a.inviter - b.inviter)
   .slice(0, COLLABORATEURS_MAX)
   .map((c) => c.handle);
 const DEFAULT_PUBLIC = 'https://passion-aquitaine.ouest-france.fr/social';
@@ -191,6 +178,11 @@ export async function creerCarrousel(graph, children, caption, { locationId = nu
   try {
     return { id: await graph.createCarousel(children, caption, { locationId, collaborators }), collaborateurs: collaborators };
   } catch (err) {
+    // plus de 3 invités refusés : l'API n'en accepte peut-être que 3, nouvel essai avec les 3 premiers
+    if (collaborators.length > 3) {
+      log(`   ${collaborators.length} invitations refusées : ${err.message} — essai avec 3`);
+      return creerCarrousel(graph, children, caption, { locationId, collaborators: collaborators.slice(0, 3) }, log);
+    }
     if (collaborators.length) {
       log(`   Collaboration abandonnée : ${err.message}`);
       return creerCarrousel(graph, children, caption, { locationId }, log);
@@ -211,10 +203,12 @@ export async function publish(pkg, { channel }) {
   // mentions posées sur la 1ʳᵉ image (invisibles dans le texte), lieu porté par le carrousel
   const comptes = (pkg.dossier.comptes?.instagram ?? []).slice(0, MAX_TAGS);
   // répartition régulière : 1 tag au centre, 2 aux quarts, 3 aux sixièmes — jamais hors du cadre
-  const userTags = comptes.map((c, i) => ({ username: c.handle, x: (i + 0.5) / comptes.length, y: 0.9 }));
+  // deux rangées au-delà de six, pour que les tags ne se chevauchent pas
+  const parRang = Math.ceil(comptes.length / (comptes.length > 6 ? 2 : 1)) || 1;
+  const userTags = comptes.map((c, i) => ({ username: c.handle, x: ((i % parRang) + 0.5) / parRang, y: i < parRang ? 0.9 : 0.8 }));
   const lieu = pkg.dossier.lieu ?? null;
   if (userTags.length) console.log(`   Mentions : ${comptes.map((c) => `@${c.handle}`).join(' ')}`);
-  const invites = collaborateurs(comptes, { territoires: [pkg.dossier.commune, pkg.dossier.lieuSource?.departement, pkg.dossier.rubrique] });
+  const invites = collaborateurs(comptes);
   if (invites.length) console.log(`   Collaboration proposée : ${invites.map((h) => `@${h}`).join(' ')}`);
   if (lieu) console.log(`   Lieu : ${lieu.nom} (${lieu.niveau})`);
 
@@ -228,16 +222,27 @@ export async function publish(pkg, { channel }) {
     children.push(enfant);
   }
   for (const child of children) await graph.waitFinished(child);
-  const { id: carousel, collaborateurs: proposes } = await creerCarrousel(graph, children, pkg.caption, { locationId: lieu?.id ?? null, collaborators: invites.filter((h) => tags.poses.includes(h)) }); // seulement un compte dont le tag est passé
-  await graph.waitFinished(carousel);
-  // Si Meta n'est toujours pas prêt après les reprises, l'article n'y est pour rien : on reporte
-  // sans consommer d'essai, comme pour le quota. Trois échecs auraient abandonné la publication.
+  // seulement un compte dont le tag est passé
+  const invitables = invites.filter((h) => tags.poses.includes(h));
+  // Des invitations refusées seulement à la préparation ou à la publication (pas à la création) ne
+  // doivent pas faire perdre le post : nouvel essai avec 3 invités, puis sans (les images servent encore).
+  const essais = [invitables, invitables.slice(0, 3), []].filter((l, i, t) => i === 0 || l.length < t[i - 1].length);
   let mediaId;
-  try {
-    mediaId = await graph.publish(carousel);
-  } catch (err) {
-    if (err.code === 9007 || err.subcode === 2207027) throw new DeferError(`Instagram n’a pas fini de préparer le carrousel (${err.message})`);
-    throw err;
+  let proposes = [];
+  for (const [i, collaborators] of essais.entries()) {
+    const cree = await creerCarrousel(graph, children, pkg.caption, { locationId: lieu?.id ?? null, collaborators });
+    proposes = cree.collaborateurs;
+    try {
+      await graph.waitFinished(cree.id);
+      mediaId = await graph.publish(cree.id);
+      break;
+    } catch (err) {
+      // Si Meta n'est toujours pas prêt après les reprises, l'article n'y est pour rien : on reporte
+      // sans consommer d'essai, comme pour le quota. Trois échecs auraient abandonné la publication.
+      if (err.code === 9007 || err.subcode === 2207027) throw new DeferError(`Instagram n’a pas fini de préparer le carrousel (${err.message})`);
+      if (!proposes.length || i === essais.length - 1 || sousRestriction(err) || !(err instanceof GraphError)) throw err;
+      console.error(`   Carrousel refusé avec ${proposes.length} invitations : ${raisonPublique(err)} — nouvel essai`);
+    }
   }
   // permalien pour l'avis Telegram : un échec ici ne doit rien casser, le post est déjà en ligne
   const lien = await graph.permalink(mediaId).catch(() => null);
@@ -249,5 +254,5 @@ export async function publish(pkg, { channel }) {
     const c = comptes.find((x) => x.handle === h) ?? {};
     return { handle: h, nom: c.nom ?? '', echelon: c.echelon ?? null, role: c.role ?? null, preuve: c.preuve ?? null, abonnes: c.abonnes ?? null };
   };
-  return { mediaId, lien, collaborateurs: proposes, tags: { poses: tags.poses.map(detail), refuses: tags.refuses.map((r) => ({ ...detail(r.handle), raison: r.raison })) } };
+  return { mediaId, lien, collaborateurs: proposes, tags: { poses: tags.poses.map(detail), refuses: tags.refuses.map((r) => ({ ...detail(r.handle), raison: r.raison })), incertains: (tags.incertains ?? []).map((r) => ({ ...detail(r.handle), raison: r.raison })) } };
 }

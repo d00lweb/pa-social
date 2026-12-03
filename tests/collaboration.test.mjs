@@ -7,20 +7,12 @@ import { collaborateurs, creerCarrousel, COLLABORATEURS_MAX } from '../src/chann
 
 const c = (handle, echelon, role) => ({ handle, echelon, role });
 
-test('invités : le sujet lui-même, un seul (03/12/2026) — ni les artistes, ni la ville', () => {
-  // Bègles : le festival est le sujet ; Cerrone et Morcheeba se produisent (acteurs) ; la ville est tagguée
-  const begles = [
-    c('greenparadizefest', 'sujet', 'sujet'),
-    c('cerroneofficial', 'sujet', 'acteur'),
-    c('morcheebaband', 'sujet', 'acteur'),
-    c('villedebegles', 'commune', 'commune'),
-  ];
-  assert.deepEqual(collaborateurs(begles), ['greenparadizefest']);
-  assert.deepEqual(collaborateurs([c('a', 'sujet', 'sujet'), c('b', 'sujet', 'sujet'), c('d', 'sujet', 'sujet')]), ['a'], `${COLLABORATEURS_MAX} au plus`);
-  assert.deepEqual(collaborateurs([{ ...c('mondrian', 'sujet', 'sujet'), lie: true }]), [], 'un compte lié de la table n’est pas invité');
-  assert.deepEqual(collaborateurs([{ ...c('devine', 'sujet', 'sujet'), preuve: 1 }]), [], 'seulement un compte déclaré');
-  assert.deepEqual(collaborateurs([{ ...c('larochelleensemble', 'sujet', 'sujet'), nom: 'La Rochelle' }], { territoires: ['La Rochelle', 'Charente-Maritime'] }), [], 'la commune de l’article, même sous un pseudo sans « ville »');
-  assert.deepEqual(collaborateurs([c('villehendaye64700', 'commune', 'commune')]), [], 'Hendaye sans compte pour le château : personne n’est invité');
+test('invités (doctrine de Rem, 03/12/2026) : ceux que la sélection a classés, cinq au plus, dans l’ordre', () => {
+  const comptes = [c('a', 'sujet', 'sujet'), { ...c('b', 'sujet', 'acteur'), inviter: 2 }, { ...c('d', 'sujet', 'sujet'), inviter: 1 }, { ...c('e', 'sujet', 'cible') }];
+  assert.deepEqual(collaborateurs(comptes), ['d', 'b'], 'seulement les comptes classés, par rang');
+  const six = Array.from({ length: 6 }, (_, i) => ({ ...c(`x${i}`, 'sujet', 'sujet'), inviter: i + 1 }));
+  assert.deepEqual(collaborateurs(six), ['x0', 'x1', 'x2', 'x3', 'x4'], `${COLLABORATEURS_MAX} au plus`);
+  assert.equal(COLLABORATEURS_MAX, 5);
   assert.deepEqual(collaborateurs(), []);
 });
 
@@ -62,13 +54,12 @@ test('une collaboration ou un lieu refusés ne bloquent jamais le post', async (
   await assert.rejects(creerCarrousel(g3, ['i1'], 'texte', {}, log), /Meta en panne/);
 });
 
-test('03/12/2026 : jamais d’invitation à une collectivité ni à un compte national', async () => {
-  const { estCollectivite, NATIONAL } = await import('../src/channels/instagram.mjs');
-  assert.deepEqual(collaborateurs([c('villedeagen', 'sujet', 'sujet'), c('fetedelamer', 'sujet', 'sujet')]), ['fetedelamer'], 'la mairie en sujet est taguée, pas invitée');
-  assert.deepEqual(collaborateurs([c('paysbasque_tourisme', 'sujet', 'sujet')]), []);
-  assert.deepEqual(collaborateurs([{ ...c('equipedefrance', 'sujet', 'sujet'), abonnes: NATIONAL + 1 }, { ...c('clublocal', 'sujet', 'sujet'), abonnes: 4000 }]), ['clublocal']);
-  assert.ok(estCollectivite({ handle: 'departementgironde' }) && estCollectivite({ handle: 'x', nom: 'Ville de Bègles' }));
-  assert.ok(!estCollectivite({ handle: 'villeneuvefestival', nom: 'Villeneuve Festival' }), 'un festival dont le nom commence par « ville » n’est pas une mairie');
+test('cinq invités refusés : nouvel essai avec trois, puis sans', async () => {
+  const essais = [];
+  const g = { async createCarousel(children, caption, { collaborators = [] } = {}) { essais.push(collaborators.length); if (collaborators.length > 3) throw new Error('too many collaborators'); return 'c1'; } };
+  const r = await creerCarrousel(g, ['i1'], 'texte', { collaborators: ['a', 'b', 'c', 'd', 'e'] }, () => {});
+  assert.deepEqual(r, { id: 'c1', collaborateurs: ['a', 'b', 'c'] });
+  assert.deepEqual(essais, [5, 3]);
 });
 
 test('03/12/2026 : un tag refusé ne retire que lui, et la trace dit ce que Meta a accepté', async () => {

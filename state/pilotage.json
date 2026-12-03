@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-03T12:20:43.825Z",
+  "genereLe": "2026-12-03T13:01:05.248Z",
   "jour": "2026-12-03",
   "reseaux": {
     "instagram": {
@@ -61,7 +61,7 @@
         "reply"
       ],
       "aujourdhui": 2,
-      "semaine": 15,
+      "semaine": 14,
       "total": 116,
       "dernier": "2026-12-03T12:14:54.815Z",
       "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3raujrthm2a"
@@ -157,7 +157,7 @@
         "reponse"
       ],
       "aujourdhui": 1,
-      "semaine": 14,
+      "semaine": 13,
       "total": 115,
       "dernier": "2026-12-03T09:01:43.243Z",
       "lienDernier": null
@@ -641,14 +641,14 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 841,
+    "releves": 843,
     "parReseau": {
       "instagram": {
         "posts": 100,
         "interactionsMoyennes": 11.7
       },
       "bluesky": {
-        "posts": 101,
+        "posts": 102,
         "interactionsMoyennes": 0.1
       },
       "facebook": {
@@ -803,8 +803,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-03T12:26:52.379Z",
-    "posts": 16,
+    "genereLe": "2026-12-03T13:01:08.712Z",
+    "posts": 17,
     "parReseau": {
       "threads": {
         "posts": 6,
@@ -819,8 +819,8 @@
         "moyenne": 3
       },
       "bluesky": {
-        "posts": 4,
-        "moyenne": 0
+        "posts": 5,
+        "moyenne": 0.2
       }
     },
     "parFormat": {
@@ -829,8 +829,8 @@
         "moyenne": 16.8
       },
       "card": {
-        "posts": 3,
-        "moyenne": 0
+        "posts": 4,
+        "moyenne": 0.3
       },
       "reply": {
         "posts": 1,
@@ -847,7 +847,7 @@
         "moyenne": 7
       },
       "après-midi": {
-        "posts": 4,
+        "posts": 5,
         "moyenne": 0.8
       }
     },
@@ -891,12 +891,12 @@
         }
       },
       "bluesky": {
+        "12 h – 13 h 30": {
+          "posts": 2,
+          "moyenne": 0.5
+        },
         "8 h – 9 h 30": {
           "posts": 2,
-          "moyenne": 0
-        },
-        "12 h – 13 h 30": {
-          "posts": 1,
           "moyenne": 0
         },
         "18 h – 19 h 30": {
@@ -905,7 +905,7 @@
         }
       }
     },
-    "interactionsTotal": 127,
+    "interactionsTotal": 128,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36411",
       "channel": "threads",
@@ -952,8 +952,8 @@
         "moyenne": 2.9
       },
       "sans": {
-        "posts": 9,
-        "moyenne": 11.9
+        "posts": 10,
+        "moyenne": 10.8
       }
     },
     "publies": {
@@ -1007,7 +1007,7 @@
       "Le format « reponse » fait 168 fois mieux que « reply » (16.8 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « reply » de la rotation dans config/channels.json.",
       "Abonnés : Instagram progresse le plus (+7, +0,1 %).",
       "Rapporté aux abonnés, Threads engage 142 fois plus que Facebook (1,42 % contre 0,01 %) : c’est là que chaque post compte le plus.",
-      "Les mentions n'apportent rien de mesurable pour l'instant (2.9 contre 11.9). À laisser tourner encore un mois avant de conclure."
+      "Les mentions n'apportent rien de mesurable pour l'instant (2.9 contre 10.8). À laisser tourner encore un mois avant de conclure."
     ]
   },
   "couts": {

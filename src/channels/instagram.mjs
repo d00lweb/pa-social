@@ -3,6 +3,7 @@ import { writeFile, mkdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { frenchTypography, splitAround } from '../brain/editorial.mjs';
 import { fallbackDossier } from '../brain/fallback.mjs';
+import { lireArticle } from '../sources/article.mjs';
 import { loadSource, cropTo, SLIDE, STORY } from '../media/crop.mjs';
 import { createRenderer } from '../media/render.mjs';
 import { uploadFiles, assertPublic } from '../storage/ftp.mjs';
@@ -67,25 +68,53 @@ export async function prepare(article, { dossier = fallbackDossier(article), ren
   else if (slideText.length > MAX_DESC) problems.push(`texte de la 2ᵉ image trop long : ${slideText.length} caractères (max ${MAX_DESC})`);
   if (!source) throw new GuardError(article, problems);
 
+  // Carrousel à 3 slides (03/12/2026) : seulement avec un dossier du rédacteur qui les a écrites
+  const v = dossier.visuel ?? {};
+  let trois = Array.isArray(v.essentiel) && v.essentiel.length === 3 && Boolean(v.angle?.texte?.trim());
   const renderer = shared ?? (await createRenderer());
   let slides;
+  let alt3 = '';
   try {
     const [photo, storyPhoto] = await Promise.all([cropTo(source, SLIDE), cropTo(source, STORY)]);
     log(`   Cadrage : ${photo.info} | story : ${storyPhoto.info}`);
     const common = { rubrique: dossier.rubrique, ...parts };
     slides = {
-      s1: await renderer.render('slide1', { ...common, photo: photo.buffer, darken: photo.darken }),
-      s2: await renderer.render('slide2', { description: slideText }),
+      s1: await renderer.render('slide1', { ...common, photo: photo.buffer, darken: photo.darken, suite: trois ? '1/3' : null }),
       story: await renderer.render('story', { ...common, photo: storyPhoto.buffer, darken: storyPhoto.darken }),
     };
+    if (trois) {
+      try {
+        slides.s2 = await renderer.renderSlide('essentiel', { photo: photo.buffer, rubrique: dossier.rubrique, essentiel: v.essentiel });
+        const pratique = Object.values(v.pratique ?? {}).filter((x) => String(x ?? '').trim()).length >= 2;
+        const seconde = pratique ? null : await secondePhoto(article);
+        if (pratique) {
+          slides.s3 = await renderer.renderSlide('pratique', { pratique: v.pratique });
+          alt3 = `Infos pratiques. ${[v.pratique.quand, v.pratique.ou, v.pratique.combien].filter(Boolean).join('. ')}`;
+        } else if (seconde) {
+          slides.s3 = await renderer.renderSlide('detail', { photo: seconde.photo.buffer, angle: v.angle, credit: seconde.credit });
+          alt3 = `${seconde.legende || v.angle.texte}`;
+        } else {
+          slides.s3 = await renderer.renderSlide('angle', { angle: v.angle });
+          alt3 = `${v.angle.surtitre} : ${v.angle.texte}`;
+        }
+        log(`   Carrousel à 3 slides : ${pratique ? 'infos pratiques' : seconde ? `2ᵉ photo (${seconde.credit || 'sans crédit'})` : 'angle sur fond sable'}`);
+        if (!slides.s2.tient || !slides.s3.tient) throw new Error('slide 2 ou 3 trop chargée');
+      } catch (e) {
+        // un texte qui ne tient pas ou un rendu en échec : l'ancien carrousel à 2 images plutôt qu'un post bloqué
+        log(`   Carrousel à 3 impossible (${e.message}) : carrousel à 2 images`);
+        trois = false;
+        slides.s1 = await renderer.render('slide1', { ...common, photo: photo.buffer, darken: photo.darken });
+      }
+    }
+    if (!trois) slides.s2 = await renderer.render('slide2', { description: slideText });
   } finally {
     if (!shared) await renderer.close();
   }
   const fmt = ({ size, fits }) => `${size}px${fits ? '' : ' (NE TIENT PAS)'}`;
-  log(`   Police : titre ${fmt(slides.s1.title)} · story ${fmt(slides.story.title)} · description ${fmt(slides.s2.description)}`);
+  log(`   Police : titre ${fmt(slides.s1.title)} · story ${fmt(slides.story.title)}${trois ? '' : ` · description ${fmt(slides.s2.description)}`}`);
   if (!slides.s1.title.fits) problems.push('titre trop long : ne tient pas à 44 px sur 4 lignes (slide 1)');
   // story : plus envoyée depuis le 03/12/2026, son titre ne bloque plus le carrousel
-  if (!slides.s2.description.fits) problems.push('description trop longue : ne tient pas à 40 px sur 9 lignes');
+  if (!trois && !slides.s2.description.fits) problems.push('description trop longue : ne tient pas à 40 px sur 9 lignes');
 
   // fichiers écrits même bloqués, pour contrôle visuel
   const stamp = new Date(article.date).toISOString().slice(0, 10).replaceAll('-', '');
@@ -93,13 +122,34 @@ export async function prepare(article, { dossier = fallbackDossier(article), ren
   const files = [
     { name: `${base}-1.jpg`, buffer: slides.s1.buffer },
     { name: `${base}-2.jpg`, buffer: slides.s2.buffer },
+    ...(trois ? [{ name: `${base}-3.jpg`, buffer: slides.s3.buffer }] : []),
     { name: `${base}-story.jpg`, buffer: slides.story.buffer },
   ];
   await mkdir(fromRoot('out'), { recursive: true });
   await Promise.all(files.map((f) => writeFile(fromRoot('out', f.name), f.buffer)));
 
   if (problems.length) throw new GuardError(article, problems);
-  return { article, dossier, files, caption: buildCaption(dossier, description) };
+  // textes alternatifs, image par image
+  const alts = [v.texte_alternatif ?? '', trois ? `L’essentiel. ${v.essentiel.map((f) => `${f.gros} : ${f.texte}`).join('. ')}` : (v.description ?? ''), ...(trois ? [alt3] : [])];
+  return { article, dossier, files, alts, caption: buildCaption(dossier, description) };
+}
+
+// 2ᵉ photo de l'article pour la 3ᵉ slide : une autre que celle du titre, jamais une image générée par IA,
+// assez grande ; null sinon (la 3ᵉ slide passe alors sur fond sable)
+const nomImage = (u) => String(u ?? '').split('/').pop().replace(/\.(jpe?g|png|webp)(\.webp)?$/i, '')
+  .replace(/-\d+x\d+$/, '').replace(/-(scaled|rotated)$/, '').replace(/-e\d+$/, '');
+// crédit exigé : une photo sans auteur connu ne part pas sur Instagram
+export async function secondePhoto(article, { lire = lireArticle, charger = loadSource, cadrer = cropTo } = {}) {
+  const { images = [] } = await lire(article.link).catch(() => ({ images: [] }));
+  const choix = images.find((x) => !x.ia && x.credit?.replace(/^©\s*/, '').trim() && nomImage(x.src) !== nomImage(article.image));
+  if (!choix) return null;
+  try {
+    const src = await charger(choix.src);
+    if (src.width < 800) return null;
+    return { photo: await cadrer(src, SLIDE), credit: choix.credit, legende: choix.legende };
+  } catch {
+    return null;
+  }
 }
 
 // Dépôt FTP + vérification des URL publiques
@@ -199,7 +249,8 @@ export async function publish(pkg, { channel }) {
   const { usage } = await graph.publishingLimit();
   if (usage >= channel.maxPer24h) throw new DeferError(`quota atteint : ${usage} publications sur 24 h`);
 
-  const [url1, url2] = await stage(pkg); // la 3ᵉ, la story, reste déposée sur le site
+  // les images du carrousel (2 ou 3) ; la story reste déposée sur le site
+  const images = (await stage(pkg)).filter((u) => !/-story\.jpg$/.test(u));
   // mentions posées sur la 1ʳᵉ image (invisibles dans le texte), lieu porté par le carrousel
   const comptes = (pkg.dossier.comptes?.instagram ?? []).slice(0, MAX_TAGS);
   // répartition régulière : 1 tag au centre, 2 aux quarts, 3 aux sixièmes — jamais hors du cadre
@@ -213,10 +264,10 @@ export async function publish(pkg, { channel }) {
   if (lieu) console.log(`   Lieu : ${lieu.nom} (${lieu.niveau})`);
 
   // la 1ʳᵉ image porte la description du sujet ; la 2ᵉ n'est que du texte, son texte alternatif est ce texte
-  const alts = [pkg.dossier.visuel?.texte_alternatif ?? '', pkg.dossier.visuel?.description ?? ''];
+  const alts = pkg.alts ?? [pkg.dossier.visuel?.texte_alternatif ?? '', pkg.dossier.visuel?.description ?? ''];
   const children = [];
   let tags = { poses: [], refuses: [] };
-  for (const [i, url] of [url1, url2].entries()) {
+  for (const [i, url] of images.entries()) {
     const { id: enfant, trace } = await creerImage(graph, url, i === 0 ? userTags : [], alts[i]);
     if (i === 0) tags = trace;
     children.push(enfant);

@@ -296,6 +296,8 @@ async function enrichir(dossier, article = null, memory = null) {
     dates: memory?.tagsDates ?? {},
     // où se passe l'article : rubrique, commune, département (les viviers d'un lieu s'y ancrent)
     ancrage: [dossier.rubrique, dossier.commune ?? dossier.lieuSource?.ville, dossier.lieuSource?.departement].filter(Boolean).join(' '),
+    // comptes de référence choisis par le rédacteur ; absents d'un dossier plus ancien
+    comptesTheme: Array.isArray(dossier.comptes_theme) ? dossier.comptes_theme : null,
     log: console.log,
   });
   dossier.comptesV = COMPTES_V;
@@ -344,7 +346,7 @@ async function sendPreviews({ queue, memory, history, now }) {
       const dossier = items.find((i) => i.dossier)?.dossier ?? (await buildDossier(article, { memory }));
       for (const i of items) i.dossier = dossier;
       const pkg = await instagram.prepare(article, { dossier, log: () => {} });
-      await sendPhotos([pkg.files[0].buffer, pkg.files[1].buffer]);
+      await sendPhotos(pkg.files.filter((f) => !f.name.endsWith('-story.jpg')).map((f) => f.buffer));
       const awaiting = items.some((i) => i.status === 'awaiting');
       const published = NETWORKS.filter((n) => hasPublished(history, guid, n));
       const text = buildPreviewText({ article, dossier, caption: pkg.caption, items, published, when: (ms) => when(ms, now) });

@@ -393,3 +393,26 @@ test('texte de l’article : depuis <article>, jamais le CSS de l’en-tête ; e
   assert.deepEqual(r.instagram, ['zoolapalmyre_officiel']);
   assert.deepEqual(extraireTexte('<html>rien</html>'), { texte: '', instagram: [] });
 });
+
+test('comptes de référence par thème : choisis par le rédacteur, ancrés dans leur lieu, jamais une collectivité', async () => {
+  const { comptesDesThemes, selectionner } = await import('../src/brain/comptes.mjs');
+  const table = {
+    zoos: { nom: 'Zoos', comptes: [{ handle: 'zoopessac', lieux: ['Gironde'], inviter: true }, { handle: 'la_spa', inviter: false }, { handle: 'agen_ville', inviter: true }] },
+    landes: { nom: 'Landes', lieux: ['Landes', 'Dax'], comptes: [{ handle: 'landescommunaute', inviter: true }] },
+  };
+  const tous = ['zoopessac', 'la_spa', 'agen_ville'];
+  assert.deepEqual(comptesDesThemes(tous, { ancrage: 'Charente-Maritime La Palmyre', table }).map((c) => c.handle), ['la_spa'], 'le zoo girondin ne sert pas en Charente-Maritime ; la mairie jamais');
+  assert.deepEqual(comptesDesThemes(tous, { ancrage: 'Gironde Pessac', table }).map((c) => c.handle), ['zoopessac', 'la_spa']);
+  assert.deepEqual(comptesDesThemes(['landescommunaute'], { ancrage: 'Gironde', table }), [], 'thème ancré : seulement si l’article s’y passe');
+  assert.deepEqual(comptesDesThemes(['invente_par_ia'], { table }), [], 'jamais un pseudo absent de la table');
+  const { comptesProposes } = await import('../src/brain/comptes.mjs');
+  const tz = { zoos: { nom: 'Zoos', motsCles: ['zoo', 'girafe'], comptes: table.zoos.comptes }, landes: { ...table.landes, motsCles: ['landes'] } };
+  assert.deepEqual(comptesProposes('Pétition au zoo de La Palmyre', { table: tz }).map((c) => c.handle), ['zoopessac', 'la_spa'], 'proposés : les comptes du thème touché, sans mairie');
+  assert.deepEqual(comptesProposes('Un zoologue', { table: tz }), [], 'mot entier seulement');
+  // dans la sélection : à la place des viviers à mots-clés ; « tag seulement » jamais invité
+  const pour = (v) => ({ instagram: v, threads: v, bluesky: v, x: v });
+  const e = { sujet: pour([[{ handle: 'fest', echelon: 'sujet', role: 'sujet' }]]), domaine: pour([[{ handle: 'ancien', echelon: 'domaine', role: 'theme' }]]), theme: { instagram: [comptesDesThemes(['zoopessac', 'la_spa'], { ancrage: 'Gironde', table })] } };
+  const plan = selectionner(e, { tags: { ton: 'normal', commune: false, tourisme: false } }).instagram;
+  assert.deepEqual(plan.map((x) => x.handle), ['fest', 'zoopessac', 'la_spa']);
+  assert.deepEqual(plan.filter((x) => x.inviter).map((x) => x.handle), ['fest', 'zoopessac'], 'la_spa : tag seulement');
+});

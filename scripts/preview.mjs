@@ -102,7 +102,7 @@ const previewData = {
     surlignage: d.visuel.surlignage,
     alt: d.visuel.texte_alternatif,
     error: error ?? null,
-    images: pkg ? { slide1: `out/${pkg.files[0].name}`, slide2: `out/${pkg.files[1].name}`, story: `out/${pkg.files[2].name}`, x: xpkg ? `out/${xpkg.files[0].name}` : null, bluesky: bpkg ? `out/${bpkg.files[0].name}` : null } : null,
+    images: pkg ? { slide1: `out/${pkg.files[0].name}`, slide2: `out/${pkg.files[1].name}`, story: `out/${pkg.files.find((f) => f.name.endsWith('-story.jpg')).name}`, x: xpkg ? `out/${xpkg.files[0].name}` : null, bluesky: bpkg ? `out/${bpkg.files[0].name}` : null } : null,
     networks: {
       instagram: { text: pkg?.caption ?? d.instagram.texte, hashtags: d.instagram.hashtags },
       facebook: { text: d.facebook.texte, comment: facebookComment(article, d) },

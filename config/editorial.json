@@ -1,7 +1,7 @@
 {
   "model": "claude-opus-5-5",
   "effort": "low",
-  "promptVersion": 12,
+  "promptVersion": 15,
   "emojiPositions": [
     "en tête du texte",
     "à la fin de la première phrase",
@@ -74,6 +74,11 @@
     "highlight": 24,
     "rubrique": 24,
     "slideText": 220,
+    "essentielGros": 16,
+    "essentielTexte": 80,
+    "angleSurtitre": 24,
+    "angleTexte": 150,
+    "pratique": 70,
     "instagramText": 700,
     "instagramFirstLine": 125,
     "facebook": 140,

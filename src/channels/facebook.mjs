@@ -63,7 +63,9 @@ const nomFichier = (article, suffixe) => {
 
 // Le visuel 4:5 : celui du carrousel Instagram s'il est déjà en ligne, sinon rendu ici (même gabarit)
 async function visuel(article, dossier, { history, renderer: shared, log }) {
-  const insta = history.find((e) => e.guid === article.guid && e.channel === 'instagram')?.apercu?.image;
+  // carrousel en 3 : sa première image porte « 1/3 », on rend la nôtre sans
+  const trois = Array.isArray(dossier.visuel?.essentiel) && dossier.visuel.essentiel.length > 0;
+  const insta = trois ? null : history.find((e) => e.guid === article.guid && e.channel === 'instagram')?.apercu?.image;
   if (insta && insta.startsWith(`${base()}/`)) {
     try {
       await assertPublic(insta);

@@ -68,6 +68,42 @@ export function extraireTexte(html) {
   return { texte: car.length > TEXTE_MAX ? `${car.slice(0, TEXTE_MAX).join('')}…` : texte, instagram: [...new Set(integres)] };
 }
 
+// Photos du corps de l'article (03/12/2026, 3ᵉ slide du carrousel) : adresse, légende et crédit (après
+// « © »). Une image générée par IA est marquée : elle ne sert jamais de photo.
+export function extraireImages(html) {
+  const page = String(html ?? '');
+  const article = page.search(/<article[\s>]/i);
+  if (article < 0) return [];
+  const corps = page.slice(article, page.indexOf('</article>', article) > article ? page.indexOf('</article>', article) : undefined);
+  const net = (s) => String(s ?? '').replace(/<[^>]+>/g, ' ').replace(/&copy;/gi, '©')
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&#(\d+);/g, (e, n) => ENTITES[e] ?? String.fromCodePoint(Number(n)))
+    .replace(/&[#\w]+;/g, (e) => ENTITES[e] ?? ' ').replace(/\s+/g, ' ').trim();
+  // légendes classiques : <p … id="caption-attachment-N" … class="wp-caption-text">, attributs dans tout ordre
+  const legendes = new Map();
+  for (const m of corps.matchAll(/<p\b([^>]*)>([\s\S]*?)<\/p>/gi)) {
+    const id = /\bid="(caption-attachment-\d+)"/.exec(m[1])?.[1];
+    if (id && /wp-caption-text/.test(m[1])) legendes.set(id, net(m[2]));
+  }
+  const attr = (b, nom) => net(new RegExp(`\\s${nom}="([^"]*)"`, 'i').exec(b)?.[1]);
+  const images = [];
+  for (const m of corps.matchAll(/<img\b[^>]*>/gi)) {
+    const balise = m[0];
+    if (!/wp-image-\d+/.test(balise)) continue; // ni avatar, ni logo
+    const src = /\ssrc="(https:\/\/[^"]+?\.(?:jpe?g|png|webp))"/i.exec(balise)?.[1];
+    if (!src) continue;
+    // sinon <figure><img …><figcaption>…</figcaption></figure> (bloc image de l'éditeur)
+    const apres = corps.slice(m.index + balise.length, m.index + balise.length + 2000);
+    const fig = /^(?:(?!<img\b|<\/figure>)[\s\S])*?<figcaption\b[^>]*>([\s\S]*?)<\/figcaption>/i.exec(apres)?.[1];
+    const legende = legendes.get(/aria-describedby="(caption-attachment-\d+)"/.exec(balise)?.[1]) ?? net(fig);
+    const credit = legende.includes('©') ? `© ${legende.split('©').pop().trim()}` : '';
+    const textes = [legende, attr(balise, 'alt'), attr(balise, 'title')].join(' ');
+    const ia = /\bIA\b|\bI\.A\./.test(textes) || /g[ée]n[ée]r[ée]e? par (l[’'])?ia\b|intelligence artificielle|midjourney|dall[-·. ]?e|gemini|chatgpt|stable diffusion/i.test(textes);
+    images.push({ src, legende, credit, ia });
+  }
+  return images.filter((x, i, t) => t.findIndex((y) => y.src === x.src) === i);
+}
+
 // une seule lecture de la page par passage, pour les liens et pour le texte
 const pages = new Map();
 function lirePage(url) {
@@ -86,11 +122,11 @@ function lirePage(url) {
 }
 
 export async function lireArticle(url) {
-  if (!url) return { texte: '', sites: [], instagram: [] };
+  if (!url) return { texte: '', sites: [], instagram: [], images: [] };
   const html = await lirePage(url);
   const liens = extraireLiens(html);
   const { texte, instagram } = extraireTexte(html);
-  return { texte, sites: liens.sites, instagram: [...new Set([...liens.instagram, ...instagram])] };
+  return { texte, sites: liens.sites, instagram: [...new Set([...liens.instagram, ...instagram])], images: extraireImages(html) };
 }
 
 export async function liensArticle(url) {

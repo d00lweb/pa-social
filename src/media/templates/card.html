@@ -108,6 +108,12 @@
   .no-of .logo-of, .no-of .avec { display: none; }
   .no-of .bandeau { width: auto; padding: 0 30px; }
 
+  /* Repère de défilement d’un carrousel à 3 slides (03/12/2026) */
+  .suite { position: absolute; z-index: 3; right: 56px; bottom: 52px; display: flex; align-items: center; gap: 14px; padding: 0 9px 0 22px; height: 76px; border-radius: 38px; background: rgba(0,0,0,.45); font-weight: 700; font-size: 27px; letter-spacing: 1.5px; }
+  .suite i { display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; background: #fff; color: #1d1d1f; font-style: normal; }
+  .suite svg { width: 28px; height: 28px; }
+  .suite:empty { display: none; }
+
   /* Slide 2 */
   .slide2 { background: var(--rouge); }
   /* marges haut/bas égales : centrage vertical sur le canevas, sous le bandeau */
@@ -144,6 +150,8 @@
     <div class="rubrique">{{RUBRIQUE}}</div>
     <div class="title">{{TITLE_BEFORE}}<span class="hl">{{TITLE_HL}}</span>{{TITLE_AFTER}}</div>
   </div>
+
+  <div class="suite only-photo">{{SUITE}}</div>
 
   <div class="desc-box only-slide2"><p class="desc">{{DESCRIPTION}}</p></div>
 </div>

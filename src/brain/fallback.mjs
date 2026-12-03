@@ -101,8 +101,10 @@ export function fallbackDossier(article) {
     entites: [],
     // sans IA : aucun jugement de ton ni de commune, donc rien d'autre que les comptes déclarés
     tags: { ton: 'normal', commune: false, tourisme: false },
+    comptes_theme: [],
     lieu: { precis: '', ville: '', departement: place?.name ?? '' },
-    visuel: { titre, surlignage: highlight, description, texte_alternatif: clip(`${rubrique} : ${titre}`, ed.limits.altText) },
+    // sans IA : pas de 3 faits ni de 3ᵉ slide, le carrousel garde ses 2 images
+    visuel: { titre, surlignage: highlight, description, texte_alternatif: clip(`${rubrique} : ${titre}`, ed.limits.altText), essentiel: [], angle: { surtitre: '', texte: '' }, pratique: { quand: '', ou: '', combien: '' } },
     instagram: { texte: withEmoji(description, emoji), hashtags: tags.slice(0, 3) },
     // Facebook : le texte tient au-dessus de la carte d'aperçu, il ne redit donc pas le titre
     facebook: { texte: accroche({ titre, description, emoji, max: ed.limits.facebook }) },

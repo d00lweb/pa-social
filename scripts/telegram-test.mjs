@@ -27,5 +27,5 @@ console.log('Kit X d’exemple envoyé');
 
 // Story Instagram, à l'identique elle aussi
 const s = story({ titre: article.title, lienArticle: article.link, comptes: (dossier.comptes?.instagram ?? []).map((c) => c.handle), lieu: dossier.lieuNom ?? dossier.commune ?? null });
-await sendDocument(pkg.files[2].buffer, 'story.jpg', { caption: s.text, reply_markup: s.reply_markup });
+await sendDocument(pkg.files.find((f) => f.name.endsWith('-story.jpg')).buffer, 'story.jpg', { caption: s.text, reply_markup: s.reply_markup });
 console.log('Story d’exemple envoyée');

@@ -63,4 +63,7 @@ export function remember(memory, dossier, networks, size) {
     const emojis = (text.match(/\p{Extended_Pictographic}/gu) ?? []);
     memory.emojis[net] = [...(memory.emojis[net] ?? []), emojis].slice(-2);
   }
+  // sur-titres de la 3ᵉ slide : jamais le même angle deux fois de suite (03/12/2026)
+  const angle = dossier.visuel?.angle?.surtitre?.trim();
+  if (angle) memory.angles3 = [...(memory.angles3 ?? []), angle].slice(-4);
 }

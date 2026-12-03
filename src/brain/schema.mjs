@@ -10,6 +10,10 @@ export const DossierSchema = z.object({
     surlignage: z.string(),
     description: z.string(),
     texte_alternatif: z.string(),
+    // carrousel à 3 slides (03/12/2026) : « L'essentiel » en 3 faits, l'angle de la 3ᵉ slide, les infos pratiques
+    essentiel: z.array(z.object({ gros: z.string(), texte: z.string() })),
+    angle: z.object({ surtitre: z.string(), texte: z.string() }),
+    pratique: z.object({ quand: z.string(), ou: z.string(), combien: z.string() }),
   }),
   // entités réellement citées ou impliquées, par ordre de pertinence ; liste vide si aucune. Le type
   // dit comment chercher leur compte : un festival s'abrège en « fest », un artiste ajoute
@@ -26,6 +30,8 @@ export const DossierSchema = z.object({
   // tags Instagram (03/12/2026) : ton (drame humain ou affaire pénale : pas de tag de personne), la commune
   // concernée (vie de ses habitants, mise en valeur) et un sujet de sortie ou de découverte (office de tourisme)
   tags: z.object({ ton: z.enum(['normal', 'drame', 'penal']), commune: z.boolean(), tourisme: z.boolean() }),
+  // comptes de référence choisis parmi `comptes_possibles` (config/themes.json) : 0 à 4, ceux qui concernent vraiment l'article
+  comptes_theme: z.array(z.string()),
   // localisation du sujet : du plus précis au plus large, chaîne vide si inconnu
   lieu: z.object({ precis: z.string(), ville: z.string(), departement: z.string() }),
   instagram: z.object({ texte: z.string(), hashtags: z.array(z.string()) }),

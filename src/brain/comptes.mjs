@@ -386,7 +386,9 @@ export function selectionner(echelons, { max = MAX_MENTIONS, autres = AUTRES_MAX
       if (tags?.ton === 'normal' && tags?.tourisme) ajouter(officiels.filter((c) => estTourisme(c) && repos(c, REPOS_JOURS.collectivite)), plafond);
       // 3. les comptes de référence du thème
       const place = Math.min(plafond - liste.length, autres.instagram ?? 0);
-      const candidats = [...tous('commune'), ...tous('domaine'), ...tous('territoire')]
+      // les thèmes choisis par le rédacteur (table de référence) ; un dossier plus ancien garde les viviers à mots-clés
+      const viviers = echelons.theme ? tous('theme') : [...tous('commune'), ...tous('domaine'), ...tous('territoire')];
+      const candidats = viviers
         .filter((c) => c.role === 'theme' && (tags?.tourisme || !estTourisme(c)) && repos(c, REPOS_JOURS.theme) && !precedent.has(fold(c.handle)) && !pris(c));
       if (place > 0) liste.push(...rotation(candidats, parReseau(recents, reseau), place));
     }
@@ -397,7 +399,7 @@ export function selectionner(echelons, { max = MAX_MENTIONS, autres = AUTRES_MAX
     const critique = sujets.some((c) => c.role === 'cible');
     const rang = (c) => (c.role === 'cible' ? null : RANG_INVITATION[c.echelon === 'sujet' ? c.role : c.role === 'theme' ? 'theme' : c.echelon] ?? RANG_INVITATION.theme);
     const invites = liste
-      .filter((c) => rang(c) !== null && (!critique || c.echelon === 'sujet') && (c.echelon === 'sujet' || repos(c, REPOS_JOURS.invitation, 'invitation')))
+      .filter((c) => rang(c) !== null && !c.nonInvite && (!critique || c.echelon === 'sujet') && (c.echelon === 'sujet' || repos(c, REPOS_JOURS.invitation, 'invitation')))
       .sort((a, b) => rang(a) - rang(b) || (b.abonnes ?? 0) - (a.abonnes ?? 0))
       .slice(0, COLLABORATEURS_MAX);
     plan.instagram = liste.map((c) => (invites.includes(c) ? { ...c, inviter: invites.indexOf(c) + 1 } : c));
@@ -426,7 +428,7 @@ export function noterDates(memoire, { tags = [], invites = [] } = {}, maintenant
 export async function resoudreComptes(entites = [], {
   max = MAX_MENTIONS, image = null, texte = null, domaines = [], commune = null, departement = null, lien = null,
   categories = [], recents = {}, dernier = {}, log = () => {}, outils = outilsReels(), maintenant = Date.now(),
-  tags = TAGS_DEFAUT, dates = {}, ancrage = null,
+  tags = TAGS_DEFAUT, dates = {}, ancrage = null, comptesTheme = null,
 } = {}) {
   if (tags?.ton === 'drame') {
     log('   Drame humain : aucun compte tagué');
@@ -446,6 +448,8 @@ export async function resoudreComptes(entites = [], {
     commune: await comptesDeLaCommune(commune, { departement, touristique, texte, ancrage: ancrage ?? texte, enseignes, ...ctx }).catch((e) => { log(`   Commune : ${e.message}`); return {}; }),
     domaine: await comptesDuDomaine(domaines, { ville: commune, texte, touristique, ...ctx }).catch((e) => { log(`   Domaine : ${e.message}`); return {}; }),
     territoire: await comptesDuTerritoire(departement, { touristique, texte, ancrage: ancrage ?? texte, ...ctx }).catch((e) => { log(`   Territoire : ${e.message}`); return {}; }),
+    // comptes de référence choisis par le rédacteur dans la table (Instagram seulement : les pseudos y sont prouvés)
+    ...(Array.isArray(comptesTheme) ? { theme: { instagram: [comptesDesThemes(comptesTheme, { ancrage: ancrage ?? '' })] } } : {}),
   };
   if (memoire.modifiee) await outils.enregistrer(memoire.valeurs).catch((e) => log(`   Comptes appris non enregistrés : ${e.message}`));
 
@@ -484,4 +488,54 @@ export function appliquerRepos(comptes = [], dates = {}, maintenant = Date.now()
     const { inviter: _i, ...reste } = c;
     return invites.includes(c) ? { ...reste, inviter: invites.indexOf(c) + 1 } : reste;
   });
+}
+
+// Comptes de référence par thème (config/themes.json, recherche du 03/12/2026) : le rédacteur choisit les
+// thèmes de l'article ; un compte (ou un thème) qui a des `lieux` ne sert que si l'article s'y passe ;
+// jamais une collectivité ici (elle passe par la règle de la mairie) ; `inviter: false` → tag seulement.
+const COLLECTIVITE = /^(ville|villede|mairie|departement|region|agglo|metropole|prefet|cd\d{2})|(ville|mairie|departement|agglo|metropole)$|_ville$|^ville_|ledepartement/;
+export function lireThemes(lire = () => readFileSync(fromRoot('config/themes.json'), 'utf8')) {
+  try {
+    return JSON.parse(String(lire()).replace(/^\uFEFF/, '')).themes ?? {};
+  } catch {
+    return {};
+  }
+}
+// Les comptes proposés au rédacteur : ceux des thèmes dont un mot-clé figure, en mot entier, dans l'article.
+// Il garde ceux qui concernent vraiment l'article (`comptes_theme`) : un thème est trop large pour choisir seul.
+export function comptesProposes(texte, { table = lireThemes(), max = 60 } = {}) {
+  const t = fold(texte ?? '');
+  const mot = (m) => new RegExp(`(^|[^\\p{L}])${fold(m).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}([^\\p{L}]|$)`, 'u').test(t);
+  const sortie = [];
+  // les thèmes les plus touchés d'abord (nombre de mots-clés trouvés), 15 comptes chacun au plus
+  const touches = Object.values(table).map((theme) => ({ theme, n: (theme.motsCles ?? []).filter(mot).length })).filter((x) => x.n).sort((a, b) => b.n - a.n);
+  for (const { theme } of touches) {
+    let parTheme = 0;
+    for (const c of theme.comptes ?? []) {
+      if (sortie.length >= max) return sortie;
+      if (parTheme >= 15) break;
+      if (COLLECTIVITE.test(c.handle) || sortie.some((x) => x.handle === c.handle)) continue;
+      parTheme++;
+      sortie.push({ handle: c.handle, nom: c.nom || theme.nom, theme: theme.nom, ...(c.lieux ? { lieux: c.lieux } : theme.lieux ? { lieux: theme.lieux.slice(0, 3) } : {}) });
+    }
+  }
+  return sortie;
+}
+
+// Les comptes que le rédacteur a choisis, retrouvés dans la table (jamais un pseudo inventé), dans son
+// ordre ; un compte ancré dans un lieu ne sert que si l'article s'y passe ; jamais une collectivité ici.
+export function comptesDesThemes(handles = [], { ancrage = '', table = lireThemes() } = {}) {
+  const lieu = fold(ancrage);
+  const ici = (lieux) => !lieux?.length || lieux.some((l) => lieu.includes(fold(l)));
+  const sortie = [];
+  for (const h of handles.map((x) => String(x ?? '').toLowerCase().replace(/^@/, ''))) {
+    if (!/^[a-z0-9._]{1,30}$/.test(h) || COLLECTIVITE.test(h) || sortie.some((x) => x.handle === h)) continue;
+    for (const [k, t] of Object.entries(table)) {
+      const c = (t.comptes ?? []).find((x) => x.handle === h);
+      if (!c || !ici(t.lieux) || !ici(c.lieux)) continue;
+      sortie.push({ handle: h, nom: c.nom || t.nom, abonnes: null, preuve: PREUVE.DECLAREE, role: 'theme', echelon: 'theme', thematique: true, theme: k, ...(c.inviter ? {} : { nonInvite: true }) });
+      break;
+    }
+  }
+  return sortie;
 }

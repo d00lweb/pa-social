@@ -1,0 +1,4802 @@
+{
+  "_lecture": "Comptes de référence par thème (recherche du 03/12/2026, preuve : site officiel ou Wikidata, médias écartés). Les comptes des thèmes que touche l’article sont proposés au rédacteur (comptes_possibles), qui choisit ceux qui concernent vraiment le sujet (comptes_theme). Un compte avec lieux ne sert que si l’article s’y passe ; inviter : bon candidat à la cosignature. Un compte se retire ici ou par « Ne plus taguer » dans le dashboard.",
+  "themes": {
+    "ours-et-grande-faune-des-pyrenees": {
+      "nom": "Ours et grande faune des Pyrénées",
+      "comptes": [
+        {
+          "handle": "paysdelours",
+          "nom": "Pays de l'Ours – Adet",
+          "lieux": [
+            "Pyrénées-Atlantiques",
+            "Hautes-Pyrénées",
+            "Béarn",
+            "Pays basque"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "ferusassociation",
+          "nom": "FERUS",
+          "inviter": true
+        },
+        {
+          "handle": "parc_national_pyrenees",
+          "nom": "Parc national des Pyrénées",
+          "inviter": true
+        },
+        {
+          "handle": "refugeparcours",
+          "nom": "Parc'Ours (Borce)",
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "parcanimalierdespyrenees",
+          "nom": "Parc animalier des Pyrénées",
+          "lieux": [
+            "Hautes-Pyrénées"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "aspasnature",
+          "nom": "ASPAS",
+          "inviter": true
+        },
+        {
+          "handle": "ofbiodiversite",
+          "nom": "Office français de la biodiversité",
+          "inviter": false
+        },
+        {
+          "handle": "wwffrance",
+          "nom": "WWF France",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "ours",
+        "ours brun",
+        "ourson",
+        "plantigrade",
+        "loup",
+        "lynx",
+        "vautour",
+        "gypaète",
+        "bouquetin",
+        "isard",
+        "prédation",
+        "estive"
+      ]
+    },
+    "protection-animale-et-zoos": {
+      "nom": "Protection animale et zoos",
+      "comptes": [
+        {
+          "handle": "zoolapalmyre_officiel",
+          "nom": "Zoo de La Palmyre",
+          "lieux": [
+            "Charente-Maritime"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "zoobordeauxpessac",
+          "nom": "Zoo de Bordeaux Pessac",
+          "lieux": [
+            "Gironde"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "zoo.asson",
+          "nom": "Zoo d'Asson",
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "zoodyssee.officiel",
+          "nom": "Zoodyssée",
+          "lieux": [
+            "Deux-Sèvres"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "parczooreynou",
+          "nom": "Parc Zoo du Reynou",
+          "lieux": [
+            "Haute-Vienne"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "valleedessinges",
+          "nom": "La Vallée des Singes",
+          "lieux": [
+            "Vienne"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "zoo_de_labenne",
+          "nom": "Zoo de Labenne",
+          "lieux": [
+            "Landes"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "reservezoologiquedecalviac",
+          "nom": "Réserve zoologique de Calviac",
+          "lieux": [
+            "Dordogne"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "zoodubassindarcachon",
+          "nom": "Zoo du Bassin d'Arcachon",
+          "lieux": [
+            "Gironde"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "loupsdechabrieres",
+          "nom": "Les Loups de Chabrières",
+          "lieux": [
+            "Creuse"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "aquariumlarochelle",
+          "nom": "Aquarium La Rochelle",
+          "lieux": [
+            "Charente-Maritime"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "aquariumbiarritz",
+          "nom": "Aquarium de Biarritz",
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "aquarium.du.perigord.noir",
+          "nom": "Aquarium du Périgord Noir",
+          "lieux": [
+            "Dordogne"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "hegalaldia",
+          "nom": "Hegalaldia",
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "la_spa",
+          "nom": "SPA",
+          "inviter": false
+        },
+        {
+          "handle": "30millionsdamis",
+          "nom": "Fondation 30 Millions d'Amis",
+          "inviter": false
+        },
+        {
+          "handle": "fondationbrigittebardot",
+          "nom": "Fondation Brigitte Bardot",
+          "inviter": false
+        },
+        {
+          "handle": "fondationassistanceanimaux",
+          "nom": "Fondation Assistance aux animaux",
+          "inviter": false
+        },
+        {
+          "handle": "association_l214",
+          "nom": "L214",
+          "inviter": false
+        },
+        {
+          "handle": "onevoiceanimal",
+          "nom": "One Voice",
+          "inviter": false
+        },
+        {
+          "handle": "seashepherdfrance",
+          "nom": "Sea Shepherd France",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "zoo",
+        "parc animalier",
+        "refuge",
+        "spa",
+        "abandon",
+        "adoption",
+        "maltraitance",
+        "naissance",
+        "soigneur",
+        "aquarium",
+        "cruauté",
+        "animal sauvé."
+      ]
+    },
+    "oiseaux-et-biodiversite": {
+      "nom": "Oiseaux et biodiversité",
+      "comptes": [
+        {
+          "handle": "lpo_officiel",
+          "nom": "LPO (siège à Rochefort)",
+          "inviter": true
+        },
+        {
+          "handle": "lpo.aquitaine",
+          "nom": "LPO Aquitaine",
+          "inviter": true
+        },
+        {
+          "handle": "ro_teich",
+          "nom": "Réserve ornithologique du Teich",
+          "lieux": [
+            "Gironde"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "cen_nouvelleaquitaine",
+          "nom": "CEN Nouvelle-Aquitaine",
+          "inviter": true
+        },
+        {
+          "handle": "sepansoaquitaine",
+          "nom": "SEPANSO Aquitaine",
+          "inviter": true
+        },
+        {
+          "handle": "cistude.nature",
+          "nom": "Cistude Nature",
+          "lieux": [
+            "Gironde"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "reservemaraisorx",
+          "nom": "Réserve naturelle du Marais d'Orx",
+          "lieux": [
+            "Landes"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "pnr_landes_de_gascogne",
+          "nom": "PNR Landes de Gascogne",
+          "inviter": true
+        },
+        {
+          "handle": "pnr_perigordlimousin",
+          "nom": "PNR Périgord-Limousin",
+          "inviter": true
+        },
+        {
+          "handle": "pnrmillevaches",
+          "nom": "PNR de Millevaches",
+          "inviter": true
+        },
+        {
+          "handle": "parc_naturel_regional_medoc",
+          "nom": "PNR Médoc",
+          "inviter": true
+        },
+        {
+          "handle": "parcmaraispoitevin",
+          "nom": "PNR Marais poitevin",
+          "inviter": true
+        },
+        {
+          "handle": "museumdebordeaux",
+          "nom": "Muséum de Bordeaux",
+          "inviter": true
+        },
+        {
+          "handle": "jardin_botanique_de_bordeaux",
+          "nom": "Jardin botanique de Bordeaux",
+          "inviter": true
+        },
+        {
+          "handle": "reserves_naturelles_de_france",
+          "nom": "Réserves naturelles de France",
+          "inviter": true
+        },
+        {
+          "handle": "fne.asso",
+          "nom": "France Nature Environnement",
+          "inviter": false
+        },
+        {
+          "handle": "le_museum",
+          "nom": "Muséum national d'histoire naturelle",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "oiseau",
+        "migration",
+        "grue cendrée",
+        "cigogne",
+        "rapace",
+        "nidification",
+        "espèce protégée",
+        "biodiversité",
+        "réserve naturelle",
+        "zone humide",
+        "espèce invasive",
+        "comptage."
+      ]
+    },
+    "ocean-littoral-et-peche": {
+      "nom": "Océan, littoral et pêche",
+      "comptes": [
+        {
+          "handle": "surfridereurope",
+          "nom": "Surfrider Foundation Europe (Biarritz)",
+          "inviter": true
+        },
+        {
+          "handle": "observatoire_cote_aquitaine",
+          "nom": "Observatoire de la côte de Nouvelle-Aquitaine",
+          "inviter": true
+        },
+        {
+          "handle": "citedelocean",
+          "nom": "Cité de l'Océan (Biarritz)",
+          "inviter": true
+        },
+        {
+          "handle": "waterfamily_",
+          "nom": "Water Family – Du Flocon à la Vague",
+          "inviter": true
+        },
+        {
+          "handle": "pharedecordouan",
+          "nom": "Phare de Cordouan",
+          "inviter": true
+        },
+        {
+          "handle": "portatlantiquelarochelle",
+          "nom": "Port Atlantique La Rochelle",
+          "inviter": true
+        },
+        {
+          "handle": "conservatoiredulittoral",
+          "nom": "Conservatoire du littoral",
+          "inviter": false
+        },
+        {
+          "handle": "ifremer_officiel",
+          "nom": "Ifremer",
+          "inviter": false
+        },
+        {
+          "handle": "sauveteurs_en_mer",
+          "nom": "SNSM",
+          "inviter": false
+        },
+        {
+          "handle": "lessauveteursenmer",
+          "nom": "SNSM",
+          "inviter": false
+        },
+        {
+          "handle": "comitenationaldespeches",
+          "nom": "Comité national des pêches",
+          "inviter": false
+        },
+        {
+          "handle": "premar_ceclant",
+          "nom": "Préfecture maritime de l'Atlantique",
+          "inviter": false
+        },
+        {
+          "handle": "bloom_association",
+          "nom": "Bloom",
+          "inviter": false
+        },
+        {
+          "handle": "fondationdelamer",
+          "nom": "Fondation de la mer",
+          "inviter": false
+        },
+        {
+          "handle": "fondationtaraocean",
+          "nom": "Fondation Tara Océan",
+          "inviter": false
+        },
+        {
+          "handle": "greenpeace_france",
+          "nom": "Greenpeace France",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "océan",
+        "littoral",
+        "érosion",
+        "trait de côte",
+        "dune",
+        "marée",
+        "baïne",
+        "pêcheur",
+        "chalutier",
+        "criée",
+        "dauphin",
+        "échouage",
+        "submersion",
+        "sauvetage en mer."
+      ]
+    },
+    "eau-potable-rivieres-et-pollution": {
+      "nom": "Eau potable, rivières et pollution",
+      "comptes": [
+        {
+          "handle": "eau_grandsudouest",
+          "nom": "Agence de l'eau Adour-Garonne",
+          "lieux": [
+            "Bassin d'Arcachon",
+            "Gironde"
+          ],
+          "inviter": false
+        },
+        {
+          "handle": "loirebretagne",
+          "nom": "Agence de l'eau Loire-Bretagne",
+          "inviter": false
+        },
+        {
+          "handle": "eptbcharente",
+          "nom": "EPTB Charente",
+          "inviter": true
+        },
+        {
+          "handle": "federationpeche33",
+          "nom": "Fédération de pêche de la Gironde",
+          "inviter": true
+        },
+        {
+          "handle": "federationdepeche24",
+          "nom": "Fédération de pêche de la Dordogne",
+          "inviter": true
+        },
+        {
+          "handle": "atmonouvelleaquitaine",
+          "nom": "Atmo Nouvelle-Aquitaine",
+          "inviter": true
+        },
+        {
+          "handle": "rivieressauvages",
+          "nom": "Rivières Sauvages",
+          "inviter": true
+        },
+        {
+          "handle": "generationsfutures_",
+          "nom": "Générations Futures",
+          "inviter": true
+        },
+        {
+          "handle": "centreinformationeau",
+          "nom": "Centre d'information sur l'eau",
+          "inviter": false
+        },
+        {
+          "handle": "quechoisirensemble",
+          "nom": "UFC-Que Choisir",
+          "inviter": false
+        },
+        {
+          "handle": "ufcquechoisir",
+          "nom": "UFC-Que Choisir",
+          "inviter": false
+        },
+        {
+          "handle": "brgm_fr",
+          "nom": "BRGM",
+          "inviter": false
+        },
+        {
+          "handle": "ong_robin_des_bois",
+          "nom": "Robin des Bois",
+          "inviter": false
+        },
+        {
+          "handle": "zerowastefr",
+          "nom": "Zero Waste France",
+          "inviter": false
+        },
+        {
+          "handle": "suez_group",
+          "nom": "Suez",
+          "inviter": false
+        },
+        {
+          "handle": "veoliafrance",
+          "nom": "Veolia",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "eau potable",
+        "eau du robinet",
+        "nappe phréatique",
+        "sécheresse",
+        "restriction d'eau",
+        "pesticides",
+        "pfas",
+        "pollution",
+        "rivière",
+        "crue",
+        "station d'épuration",
+        "bassine",
+        "qualité de l'air"
+      ]
+    },
+    "surf": {
+      "nom": "Surf",
+      "comptes": [
+        {
+          "handle": "surfingfrance",
+          "nom": "Fédération française de surf (Hossegor)",
+          "inviter": true
+        },
+        {
+          "handle": "surfing_aquitaine",
+          "nom": "Ligue de surf Nouvelle-Aquitaine",
+          "inviter": true
+        },
+        {
+          "handle": "hossegorofficiel",
+          "nom": "Hossegor (office de tourisme)",
+          "inviter": true
+        },
+        {
+          "handle": "angletcotebasque",
+          "nom": "Anglet Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "iloveanglet",
+          "nom": "Anglet Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "medocatlantique",
+          "nom": "Médoc Atlantique (Lacanau)",
+          "inviter": true
+        },
+        {
+          "handle": "villedelacanau",
+          "nom": "Ville de Lacanau",
+          "inviter": true
+        },
+        {
+          "handle": "surfridereurope",
+          "nom": "Surfrider Foundation Europe",
+          "inviter": true
+        },
+        {
+          "handle": "wsl",
+          "nom": "World Surf League",
+          "inviter": false
+        },
+        {
+          "handle": "quiksilver",
+          "nom": "Quiksilver / Rip Curl / Billabong",
+          "inviter": false
+        },
+        {
+          "handle": "ripcurl",
+          "nom": "Quiksilver / Rip Curl / Billabong",
+          "inviter": false
+        },
+        {
+          "handle": "billabong",
+          "nom": "Quiksilver / Rip Curl / Billabong",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "surf",
+        "surfeur",
+        "vague",
+        "spot",
+        "planche",
+        "houle",
+        "longboard",
+        "bodyboard",
+        "compétition de surf",
+        "école de surf"
+      ]
+    },
+    "rugby": {
+      "nom": "Rugby",
+      "comptes": [
+        {
+          "handle": "francerugby",
+          "nom": "FFR / XV de France",
+          "inviter": false
+        },
+        {
+          "handle": "top14rugby",
+          "nom": "Top 14",
+          "inviter": false
+        },
+        {
+          "handle": "rugbyprod2",
+          "nom": "Pro D2",
+          "inviter": false
+        },
+        {
+          "handle": "ubbrugby",
+          "nom": "Union Bordeaux Bègles",
+          "inviter": false
+        },
+        {
+          "handle": "staderochelais",
+          "nom": "Stade Rochelais",
+          "inviter": false
+        },
+        {
+          "handle": "sectionpaloisebearnpyrenees",
+          "nom": "Section Paloise",
+          "inviter": false
+        },
+        {
+          "handle": "avironrugbypro",
+          "nom": "Aviron Bayonnais",
+          "inviter": false
+        },
+        {
+          "handle": "bopb_officiel",
+          "nom": "Biarritz Olympique",
+          "inviter": false
+        },
+        {
+          "handle": "cabriverugbyofficiel",
+          "nom": "CA Brive",
+          "inviter": false
+        },
+        {
+          "handle": "agen_rugby",
+          "nom": "SU Agen",
+          "inviter": false
+        },
+        {
+          "handle": "stademontoisrugby",
+          "nom": "Stade Montois",
+          "inviter": false
+        },
+        {
+          "handle": "usdaxrugby",
+          "nom": "US Dax",
+          "inviter": false
+        },
+        {
+          "handle": "saxv_charente_rugby",
+          "nom": "Soyaux Angoulême XV",
+          "inviter": false
+        },
+        {
+          "handle": "leslionnesdustadebordelais",
+          "nom": "Stade Bordelais (Lionnes)",
+          "inviter": true
+        },
+        {
+          "handle": "sarlatrugby",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "usbrugby24",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "usmarmande",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "stadelangonnaisrugby",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "ual_rugby",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "sjlo_pb",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "stadehendayaisrugby",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "cognacrugby.charente",
+          "nom": "",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "rugby",
+        "top 14",
+        "pro d2",
+        "xv de france",
+        "essai",
+        "mêlée",
+        "ovalie",
+        "demi-finale",
+        "bouclier de brennus",
+        "champions cup",
+        "six nations",
+        "transfert"
+      ]
+    },
+    "vin-de-bordeaux-et-vignoble": {
+      "nom": "Vin de Bordeaux et vignoble",
+      "comptes": [
+        {
+          "handle": "vinsdebordeaux",
+          "nom": "Vins de Bordeaux (CIVB)",
+          "inviter": true
+        },
+        {
+          "handle": "laciteduvin",
+          "nom": "La Cité du Vin",
+          "inviter": true
+        },
+        {
+          "handle": "ugcbwines",
+          "nom": "Union des Grands Crus de Bordeaux",
+          "inviter": true
+        },
+        {
+          "handle": "vinssaintemilion",
+          "nom": "Vins de Saint-Émilion",
+          "inviter": true
+        },
+        {
+          "handle": "crus_bourgeois_du_medoc",
+          "nom": "Crus Bourgeois du Médoc",
+          "inviter": true
+        },
+        {
+          "handle": "sauternes_barsac",
+          "nom": "Sauternes et Barsac",
+          "inviter": true
+        },
+        {
+          "handle": "pessacleognan",
+          "nom": "Pessac-Léognan",
+          "inviter": true
+        },
+        {
+          "handle": "lesvinsdegraves",
+          "nom": "Vins de Graves",
+          "inviter": true
+        },
+        {
+          "handle": "planetebordeaux",
+          "nom": "Planète Bordeaux",
+          "inviter": true
+        },
+        {
+          "handle": "bordeauxfetelevin",
+          "nom": "Bordeaux Fête le Vin",
+          "inviter": true
+        },
+        {
+          "handle": "vinsbergeracduras",
+          "nom": "Vins de Bergerac et Duras",
+          "inviter": true
+        },
+        {
+          "handle": "vignoblesdusudouest",
+          "nom": "Vignobles du Sud-Ouest",
+          "inviter": true
+        },
+        {
+          "handle": "lesvinsdusudouest",
+          "nom": "Vignobles du Sud-Ouest",
+          "inviter": true
+        },
+        {
+          "handle": "marathondumedoc",
+          "nom": "Marathon du Médoc",
+          "inviter": true
+        },
+        {
+          "handle": "isvv_bordeaux",
+          "nom": "ISVV (Institut de la vigne et du vin)",
+          "inviter": true
+        },
+        {
+          "handle": "vigneronsindependants",
+          "nom": "Vignerons indépendants",
+          "inviter": false
+        },
+        {
+          "handle": "vinblaye",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "cotesdebourg",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "vinsdefronsac",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "vins_entredeuxmers",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "sweetbordeauxofficiel",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "vigneronsdujurancon",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "vigneronsdebuzet",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "vigneronsbuzet",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "cave_irouleguy",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "mysaintemilion",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "girondetourisme",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "vinexposium",
+          "nom": "",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "vin",
+        "vignoble",
+        "vendanges",
+        "château viticole",
+        "grand cru",
+        "millésime",
+        "primeurs",
+        "viticulteur",
+        "arrachage",
+        "mildiou",
+        "appellation",
+        "œnotourisme"
+      ]
+    },
+    "cognac": {
+      "nom": "Cognac",
+      "comptes": [
+        {
+          "handle": "cognac_official",
+          "nom": "Interprofession du cognac (BNIC)",
+          "inviter": true
+        },
+        {
+          "handle": "destinationcognac",
+          "nom": "Destination Cognac (office de tourisme)",
+          "inviter": true
+        },
+        {
+          "handle": "lafeteducognac",
+          "nom": "Fête du Cognac",
+          "inviter": true
+        },
+        {
+          "handle": "cognacbluespassions",
+          "nom": "Cognac Blues Passions",
+          "inviter": true
+        },
+        {
+          "handle": "villedecognac",
+          "nom": "Ville de Cognac",
+          "inviter": true
+        },
+        {
+          "handle": "grandcognac",
+          "nom": "Grand Cognac",
+          "inviter": true
+        },
+        {
+          "handle": "infinimentcharentes",
+          "nom": "Charentes Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "hennessy",
+          "nom": "Hennessy",
+          "inviter": false
+        },
+        {
+          "handle": "destinationhennessy",
+          "nom": "Hennessy",
+          "inviter": false
+        },
+        {
+          "handle": "remymartin",
+          "nom": "Rémy Martin",
+          "inviter": false
+        },
+        {
+          "handle": "courvoisier",
+          "nom": "Courvoisier",
+          "inviter": false
+        },
+        {
+          "handle": "camuscognac",
+          "nom": "Camus",
+          "inviter": false
+        },
+        {
+          "handle": "delamaincognac",
+          "nom": "Delamain",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "cognac",
+        "eau-de-vie",
+        "distillation",
+        "alambic",
+        "chai",
+        "maison de cognac",
+        "pineau",
+        "viticulteur charentais",
+        "exportations",
+        "taxes chinoises"
+      ]
+    },
+    "gastronomie-et-produits-du-terroir": {
+      "nom": "Gastronomie et produits du terroir",
+      "comptes": [
+        {
+          "handle": "lesproduitsdenouvelleaquitaine",
+          "nom": "Agence de l'alimentation Nouvelle-Aquitaine",
+          "inviter": true
+        },
+        {
+          "handle": "jambon_debayonne",
+          "nom": "Jambon de Bayonne",
+          "inviter": true
+        },
+        {
+          "handle": "pimentespelette_aop",
+          "nom": "Piment d'Espelette AOP",
+          "inviter": true
+        },
+        {
+          "handle": "foiegrasperigord",
+          "nom": "Foie gras du Périgord",
+          "inviter": true
+        },
+        {
+          "handle": "leshuitresmarennesoleron",
+          "nom": "Huîtres Marennes Oléron",
+          "inviter": true
+        },
+        {
+          "handle": "ossauiratyaop",
+          "nom": "Ossau-Iraty",
+          "inviter": true
+        },
+        {
+          "handle": "pruneau_dagen_off",
+          "nom": "Pruneau d'Agen",
+          "inviter": true
+        },
+        {
+          "handle": "beurre_charentes_poitou_aop",
+          "nom": "Beurre Charentes-Poitou",
+          "inviter": true
+        },
+        {
+          "handle": "noix_du_perigord_aop",
+          "nom": "Noix du Périgord",
+          "inviter": true
+        },
+        {
+          "handle": "aoppommedulimousin",
+          "nom": "Pomme du Limousin",
+          "inviter": true
+        },
+        {
+          "handle": "kintoaaop",
+          "nom": "Kintoa (porc basque)",
+          "inviter": true
+        },
+        {
+          "handle": "qualitelandes",
+          "nom": "Qualité Landes",
+          "inviter": true
+        },
+        {
+          "handle": "flocdegascogne",
+          "nom": "Floc de Gascogne",
+          "inviter": true
+        },
+        {
+          "handle": "armagnac",
+          "nom": "Armagnac (BNIA)",
+          "lieux": [
+            "Landes"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "biltoki",
+          "nom": "Biltoki (halles)",
+          "inviter": true
+        },
+        {
+          "handle": "marchedescapucins",
+          "nom": "Marché des Capucins",
+          "lieux": [
+            "Bordeaux",
+            "Gironde"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "gueuleton",
+          "nom": "Gueuleton",
+          "lieux": [
+            "Lot-et-Garonne"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "foiegrasfrancais",
+          "nom": "Foie gras (CIFOG)",
+          "inviter": false
+        },
+        {
+          "handle": "gaultetmillaufr",
+          "nom": "Gault&Millau",
+          "inviter": false
+        },
+        {
+          "handle": "collegeculinairedefrance",
+          "nom": "Collège culinaire de France",
+          "inviter": false
+        },
+        {
+          "handle": "canelesbaillardran",
+          "nom": "Baillardran / Sturia",
+          "inviter": false
+        },
+        {
+          "handle": "caviarsturia",
+          "nom": "Baillardran / Sturia",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "gastronomie",
+        "recette",
+        "spécialité",
+        "aop",
+        "igp",
+        "foie gras",
+        "jambon de bayonne",
+        "huître",
+        "canelé",
+        "piment d'espelette",
+        "truffe",
+        "fromage de brebis",
+        "pruneau",
+        "chef étoilé",
+        "marché"
+      ]
+    },
+    "agriculture-et-elevage": {
+      "nom": "Agriculture et élevage",
+      "comptes": [
+        {
+          "handle": "chambreagriculturena",
+          "nom": "Chambre régionale d'agriculture NA",
+          "inviter": true
+        },
+        {
+          "handle": "salonagriculture",
+          "nom": "Salon de l'agriculture Nouvelle-Aquitaine",
+          "inviter": true
+        },
+        {
+          "handle": "racelimousine",
+          "nom": "Race Limousine",
+          "inviter": true
+        },
+        {
+          "handle": "bionouvelleaquitaine",
+          "nom": "Bio Nouvelle-Aquitaine",
+          "inviter": true
+        },
+        {
+          "handle": "interbio_nouvelleaquitaine",
+          "nom": "Interbio Nouvelle-Aquitaine",
+          "inviter": true
+        },
+        {
+          "handle": "safer_nouvelleaquitaine",
+          "nom": "Safer Nouvelle-Aquitaine",
+          "inviter": true
+        },
+        {
+          "handle": "bdxsciencesagro",
+          "nom": "Bordeaux Sciences Agro",
+          "inviter": true
+        },
+        {
+          "handle": "maisadour",
+          "nom": "Maïsadour",
+          "lieux": [
+            "Landes"
+          ],
+          "inviter": false
+        },
+        {
+          "handle": "lurberri",
+          "nom": "Lur Berri",
+          "lieux": [
+            "Pays basque",
+            "Pyrénées-Atlantiques"
+          ],
+          "inviter": false
+        },
+        {
+          "handle": "bienvenuealafermefrance",
+          "nom": "Bienvenue à la ferme",
+          "inviter": true
+        },
+        {
+          "handle": "terredeliens",
+          "nom": "Terre de Liens",
+          "inviter": true
+        },
+        {
+          "handle": "chambres_agriculture",
+          "nom": "Chambres d'agriculture France",
+          "inviter": false
+        },
+        {
+          "handle": "lafnsea",
+          "nom": "FNSEA",
+          "inviter": false
+        },
+        {
+          "handle": "fnsea",
+          "nom": "FNSEA",
+          "inviter": false
+        },
+        {
+          "handle": "jeunes.agriculteurs.nat",
+          "nom": "Jeunes Agriculteurs",
+          "inviter": false
+        },
+        {
+          "handle": "salondelagriculture",
+          "nom": "Salon international de l'agriculture",
+          "inviter": false
+        },
+        {
+          "handle": "inrae",
+          "nom": "INRAE",
+          "inviter": false
+        },
+        {
+          "handle": "inrae_france",
+          "nom": "INRAE",
+          "inviter": false
+        },
+        {
+          "handle": "min_agriculture",
+          "nom": "Ministère de l'Agriculture",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "agriculteur",
+        "éleveur",
+        "exploitation",
+        "récolte",
+        "maïs",
+        "élevage",
+        "vache",
+        "troupeau",
+        "grippe aviaire",
+        "tuberculose bovine",
+        "pac",
+        "salon de l'agriculture",
+        "installation",
+        "sécheresse agricole."
+      ]
+    },
+    "patrimoine-et-archeologie": {
+      "nom": "Patrimoine et archéologie",
+      "comptes": [
+        {
+          "handle": "fondationdupatrimoine",
+          "nom": "Fondation du patrimoine",
+          "inviter": true
+        },
+        {
+          "handle": "lascauxofficiel",
+          "nom": "Lascaux (centre international)",
+          "lieux": [
+            "Dordogne"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "museeprehistoire",
+          "nom": "Musée national de Préhistoire",
+          "lieux": [
+            "Dordogne"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "musee_aquitaine",
+          "nom": "Musée d'Aquitaine",
+          "lieux": [
+            "Gironde"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "bordeauxpatrimoinemondial",
+          "nom": "Bordeaux Patrimoine Mondial",
+          "inviter": true
+        },
+        {
+          "handle": "museevesunna",
+          "nom": "Vesunna (Périgueux)",
+          "inviter": true
+        },
+        {
+          "handle": "maaperigord",
+          "nom": "Musée d'art et d'archéologie du Périgord",
+          "inviter": true
+        },
+        {
+          "handle": "cassinomagus_officiel",
+          "nom": "Cassinomagus (Chassenon)",
+          "lieux": [
+            "Charente"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "paleosite",
+          "nom": "Paléosite (Saint-Césaire)",
+          "lieux": [
+            "Charente-Maritime"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "museedangouleme",
+          "nom": "Musée d'Angoulême",
+          "inviter": true
+        },
+        {
+          "handle": "museesaintecroix.poitiers",
+          "nom": "Musée Sainte-Croix (Poitiers)",
+          "inviter": true
+        },
+        {
+          "handle": "abbayesaintsavin",
+          "nom": "Abbaye de Saint-Savin",
+          "lieux": [
+            "Vienne"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "abbayeauxdames",
+          "nom": "Abbaye aux Dames (Saintes)",
+          "lieux": [
+            "Charente-Maritime"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "eveha_archeo",
+          "nom": "Éveha (Limoges)",
+          "inviter": true
+        },
+        {
+          "handle": "lacorderieroyale_cim",
+          "nom": "Corderie Royale (Rochefort)",
+          "inviter": true
+        },
+        {
+          "handle": "hermione_lafayette",
+          "nom": "L'Hermione",
+          "inviter": true
+        },
+        {
+          "handle": "citetapisserieaubusson",
+          "nom": "Cité de la tapisserie (Aubusson)",
+          "lieux": [
+            "Creuse"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "reseau_vauban_unesco",
+          "nom": "Réseau Vauban",
+          "inviter": true
+        },
+        {
+          "handle": "lesplusbeauxvillagesdefrance",
+          "nom": "Les Plus Beaux Villages de France",
+          "inviter": true
+        },
+        {
+          "handle": "petitescitesdecaractere",
+          "nom": "Petites Cités de Caractère",
+          "inviter": true
+        },
+        {
+          "handle": "vmf_patrimoine",
+          "nom": "VMF Patrimoine",
+          "inviter": true
+        },
+        {
+          "handle": "rempart_asso",
+          "nom": "Rempart",
+          "inviter": true
+        },
+        {
+          "handle": "maisonspaysannes",
+          "nom": "Maisons Paysannes de France",
+          "inviter": true
+        },
+        {
+          "handle": "sitescites",
+          "nom": "Sites & Cités remarquables",
+          "lieux": [
+            "Bordeaux",
+            "Gironde"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "lecmn",
+          "nom": "Centre des monuments nationaux",
+          "inviter": false
+        },
+        {
+          "handle": "culture_gouv",
+          "nom": "Ministère de la Culture",
+          "inviter": false
+        },
+        {
+          "handle": "centredelamemoireoradour",
+          "nom": "",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "patrimoine",
+        "archéologie",
+        "fouilles",
+        "vestige",
+        "gallo-romain",
+        "préhistoire",
+        "grotte ornée",
+        "monument historique",
+        "restauration",
+        "loto du patrimoine",
+        "unesco",
+        "abbaye",
+        "église romane"
+      ]
+    },
+    "chateaux": {
+      "nom": "Châteaux",
+      "comptes": [
+        {
+          "handle": "chateaudecastelnaud",
+          "nom": "Château de Castelnaud",
+          "lieux": [
+            "Dordogne"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "chateaudesmilandes",
+          "nom": "Château des Milandes",
+          "lieux": [
+            "Dordogne"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "chateaudehautefort",
+          "nom": "Château de Hautefort",
+          "lieux": [
+            "Dordogne"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "chateaudebiron",
+          "nom": "Château de Biron",
+          "lieux": [
+            "Dordogne"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "chateaudebourdeilles",
+          "nom": "Château de Bourdeilles",
+          "lieux": [
+            "Dordogne"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "chateaudecommarque",
+          "nom": "Château de Commarque",
+          "lieux": [
+            "Dordogne"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "chateaubonaguil",
+          "nom": "Château de Bonaguil",
+          "lieux": [
+            "Lot-et-Garonne"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "chateauduras",
+          "nom": "Château de Duras",
+          "lieux": [
+            "Lot-et-Garonne"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "chateaudepau",
+          "nom": "Château de Pau",
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "chateau.la.rochefoucauld",
+          "nom": "Château de La Rochefoucauld",
+          "lieux": [
+            "Charente"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "chateaufortderoquetaillade",
+          "nom": "Château de Roquetaillade",
+          "lieux": [
+            "Gironde"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "chateauroyaldecazeneuve",
+          "nom": "Château de Cazeneuve",
+          "lieux": [
+            "Gironde"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "chateaudelabrede",
+          "nom": "Château de La Brède",
+          "lieux": [
+            "Gironde"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "larochecourbon",
+          "nom": "Château de la Roche Courbon",
+          "lieux": [
+            "Charente-Maritime"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "chateauoiron",
+          "nom": "Château d'Oiron",
+          "lieux": [
+            "Deux-Sèvres"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "lademeurehistorique",
+          "nom": "La Demeure Historique",
+          "inviter": true
+        },
+        {
+          "handle": "dartagnans",
+          "nom": "Dartagnans",
+          "inviter": true
+        },
+        {
+          "handle": "chateaumonbazillac",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "chateau.de.losse",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "chateaudebridoire",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "marqueyssac",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "chateaudefenelon",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "chateaumichelmontaigne",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "chateaudepuymartinsarlat",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "chateau_de_vayres",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "chateautoulouselautrec_malrome",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "chateaudurtubie",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "chateau_rochechouart",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "chateaudeturenne",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "toursdemerle",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "chateaudepurnon",
+          "nom": "",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "château",
+        "forteresse",
+        "donjon",
+        "château fort",
+        "manoir",
+        "demeure",
+        "à vendre",
+        "restauration",
+        "visite",
+        "jardins",
+        "médiéval"
+      ]
+    },
+    "train-et-mobilite-en-nouvelle-aquitaine": {
+      "nom": "Train et mobilité en Nouvelle-Aquitaine",
+      "comptes": [
+        {
+          "handle": "region_nouvelle_aquitaine",
+          "nom": "Région Nouvelle-Aquitaine",
+          "inviter": false
+        },
+        {
+          "handle": "modalis_mobilites",
+          "nom": "Modalis (Nouvelle-Aquitaine Mobilités)",
+          "inviter": true
+        },
+        {
+          "handle": "lisea_lgv_sea",
+          "nom": "LISEA (LGV Tours-Bordeaux)",
+          "inviter": true
+        },
+        {
+          "handle": "infotbm",
+          "nom": "TBM (Bordeaux Métropole)",
+          "inviter": false
+        },
+        {
+          "handle": "txiktxakpaysbasque",
+          "nom": "Txik Txak (Pays basque)",
+          "inviter": true
+        },
+        {
+          "handle": "yelo_larochelle",
+          "nom": "Yélo (La Rochelle)",
+          "inviter": true
+        },
+        {
+          "handle": "tcl_limoges",
+          "nom": "TCL (Limoges)",
+          "inviter": true
+        },
+        {
+          "handle": "vitalis_poitiers",
+          "nom": "Vitalis (Poitiers)",
+          "inviter": true
+        },
+        {
+          "handle": "idelis64",
+          "nom": "Idelis (Pau)",
+          "inviter": true
+        },
+        {
+          "handle": "bordeaux.aeroport",
+          "nom": "Aéroport de Bordeaux",
+          "inviter": false
+        },
+        {
+          "handle": "aeroportbordeaux",
+          "nom": "Aéroport de Bordeaux",
+          "inviter": false
+        },
+        {
+          "handle": "aeroportdebiarritz",
+          "nom": "Aéroport de Biarritz",
+          "inviter": false
+        },
+        {
+          "handle": "aeroportpaupyrenees",
+          "nom": "Aéroport de Pau",
+          "inviter": false
+        },
+        {
+          "handle": "sncfvoyageurs",
+          "nom": "SNCF Voyageurs",
+          "inviter": false
+        },
+        {
+          "handle": "groupesncf",
+          "nom": "Groupe SNCF",
+          "inviter": false
+        },
+        {
+          "handle": "tgvinoui",
+          "nom": "TGV inOui / Ouigo",
+          "inviter": false
+        },
+        {
+          "handle": "ouigo",
+          "nom": "TGV inOui / Ouigo",
+          "inviter": false
+        },
+        {
+          "handle": "vinci_autoroutes",
+          "nom": "Vinci Autoroutes",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "train",
+        "ter",
+        "tgv",
+        "lgv",
+        "gare",
+        "sncf",
+        "ligne ferroviaire",
+        "retard",
+        "grève",
+        "tramway",
+        "bus",
+        "car",
+        "aéroport",
+        "autoroute",
+        "bouchon",
+        "covoiturage"
+      ]
+    },
+    "science-espace-et-recherche": {
+      "nom": "Science, espace et recherche",
+      "comptes": [
+        {
+          "handle": "capsciences",
+          "nom": "Cap Sciences",
+          "lieux": [
+            "Gironde"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "emfpoitiers",
+          "nom": "Espace Mendès France",
+          "lieux": [
+            "Vienne"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "recreasciences",
+          "nom": "Récréasciences",
+          "lieux": [
+            "Haute-Vienne",
+            "Corrèze",
+            "Creuse",
+            "Limousin"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "universitedebordeaux",
+          "nom": "Université de Bordeaux",
+          "inviter": true
+        },
+        {
+          "handle": "bordeauxneurocampus",
+          "nom": "Bordeaux Neurocampus",
+          "inviter": true
+        },
+        {
+          "handle": "ihu.liryc",
+          "nom": "IHU Liryc",
+          "inviter": true
+        },
+        {
+          "handle": "bordeauxinp",
+          "nom": "Bordeaux INP",
+          "inviter": true
+        },
+        {
+          "handle": "univpau_uppa",
+          "nom": "Université de Pau (UPPA)",
+          "inviter": true
+        },
+        {
+          "handle": "univlarochelle",
+          "nom": "Universités de La Rochelle, Limoges, Poitiers",
+          "inviter": true
+        },
+        {
+          "handle": "univ_limoges",
+          "nom": "Universités de La Rochelle, Limoges, Poitiers",
+          "inviter": true
+        },
+        {
+          "handle": "univpoitiers",
+          "nom": "Universités de La Rochelle, Limoges, Poitiers",
+          "inviter": true
+        },
+        {
+          "handle": "museehydravions",
+          "nom": "Musée de l'hydraviation (Biscarrosse)",
+          "lieux": [
+            "Landes"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "futuroscope",
+          "nom": "Futuroscope",
+          "lieux": [
+            "Vienne"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "aerospace.valley",
+          "nom": "Aerospace Valley",
+          "inviter": true
+        },
+        {
+          "handle": "arianegroup",
+          "nom": "ArianeGroup",
+          "inviter": false
+        },
+        {
+          "handle": "dassaultaviation",
+          "nom": "Dassault Aviation",
+          "inviter": false
+        },
+        {
+          "handle": "cnes_france",
+          "nom": "CNES",
+          "inviter": false
+        },
+        {
+          "handle": "europeanspaceagency",
+          "nom": "Agence spatiale européenne",
+          "inviter": false
+        },
+        {
+          "handle": "cnrs",
+          "nom": "CNRS / Inserm / CEA",
+          "inviter": false
+        },
+        {
+          "handle": "inserm",
+          "nom": "CNRS / Inserm / CEA",
+          "inviter": false
+        },
+        {
+          "handle": "cea_officiel",
+          "nom": "CNRS / Inserm / CEA",
+          "inviter": false
+        },
+        {
+          "handle": "citeespace",
+          "nom": "Cité de l'espace / Pic du Midi",
+          "inviter": false
+        },
+        {
+          "handle": "picdumidi",
+          "nom": "Cité de l'espace / Pic du Midi",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "science",
+        "chercheur",
+        "étude",
+        "découverte",
+        "laboratoire",
+        "espace",
+        "fusée",
+        "satellite",
+        "astronomie",
+        "étoile",
+        "laser",
+        "université",
+        "innovation"
+      ]
+    },
+    "sante": {
+      "nom": "Santé",
+      "comptes": [
+        {
+          "handle": "chudelimoges",
+          "nom": "CHU de Limoges",
+          "inviter": true
+        },
+        {
+          "handle": "chu_de_poitiers",
+          "nom": "CHU de Poitiers",
+          "inviter": true
+        },
+        {
+          "handle": "institut_bergonie",
+          "nom": "Institut Bergonié",
+          "lieux": [
+            "Gironde"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "hopitaldepau",
+          "nom": "Centre hospitalier de Pau",
+          "inviter": true
+        },
+        {
+          "handle": "efs_officiel",
+          "nom": "Établissement français du sang",
+          "inviter": true
+        },
+        {
+          "handle": "liguecontrelecancer",
+          "nom": "Ligue contre le cancer",
+          "inviter": true
+        },
+        {
+          "handle": "rubanroseofficiel",
+          "nom": "Ruban Rose",
+          "inviter": true
+        },
+        {
+          "handle": "france_assos_sante",
+          "nom": "France Assos Santé",
+          "inviter": false
+        },
+        {
+          "handle": "santepubliquefrance",
+          "nom": "Santé publique France",
+          "inviter": false
+        },
+        {
+          "handle": "mes_tips_sante",
+          "nom": "Assurance Maladie",
+          "inviter": false
+        },
+        {
+          "handle": "inserm",
+          "nom": "Inserm",
+          "inviter": false
+        },
+        {
+          "handle": "institut.pasteur",
+          "nom": "Institut Pasteur",
+          "inviter": false
+        },
+        {
+          "handle": "institut_national_du_cancer",
+          "nom": "Institut national du cancer",
+          "inviter": false
+        },
+        {
+          "handle": "fondationarc",
+          "nom": "Fondation ARC / FRM",
+          "inviter": false
+        },
+        {
+          "handle": "frm_officiel",
+          "nom": "Fondation ARC / FRM",
+          "inviter": false
+        },
+        {
+          "handle": "mangerbougerfr",
+          "nom": "Manger Bouger / Psycom",
+          "inviter": false
+        },
+        {
+          "handle": "psycom_org",
+          "nom": "Manger Bouger / Psycom",
+          "inviter": false
+        },
+        {
+          "handle": "telethon_france",
+          "nom": "AFM-Téléthon",
+          "inviter": false
+        },
+        {
+          "handle": "croixrougefr",
+          "nom": "Croix-Rouge française",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "santé",
+        "hôpital",
+        "chu",
+        "urgences",
+        "médecin",
+        "désert médical",
+        "cancer",
+        "épidémie",
+        "vaccin",
+        "don du sang",
+        "dépistage",
+        "canicule",
+        "moustique tigre",
+        "maladie."
+      ]
+    },
+    "seniors": {
+      "nom": "Seniors",
+      "comptes": [
+        {
+          "handle": "pfpauvres",
+          "nom": "Petits Frères des Pauvres",
+          "inviter": true
+        },
+        {
+          "handle": "assosielbleu",
+          "nom": "Siel Bleu",
+          "inviter": true
+        },
+        {
+          "handle": "france_parkinson",
+          "nom": "France Parkinson",
+          "inviter": true
+        },
+        {
+          "handle": "vaincrealzheimer",
+          "nom": "Fondation Vaincre Alzheimer",
+          "inviter": true
+        },
+        {
+          "handle": "fondationmedalz",
+          "nom": "Fondation Médéric Alzheimer",
+          "inviter": false
+        },
+        {
+          "handle": "ensemble2generations_national",
+          "nom": "ensemble2générations",
+          "inviter": true
+        },
+        {
+          "handle": "les_petites_cantines",
+          "nom": "Les Petites Cantines",
+          "inviter": true
+        },
+        {
+          "handle": "unadomicile",
+          "nom": "UNA (aide à domicile)",
+          "inviter": false
+        },
+        {
+          "handle": "les_retraiteurs",
+          "nom": "Agirc-Arrco",
+          "inviter": false
+        },
+        {
+          "handle": "fondationdefrance",
+          "nom": "Fondation de France",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "senior",
+        "retraité",
+        "retraite",
+        "ehpad",
+        "personne âgée",
+        "centenaire",
+        "isolement",
+        "aidant",
+        "alzheimer",
+        "autonomie",
+        "maintien à domicile",
+        "pension."
+      ]
+    },
+    "culture-basque": {
+      "nom": "Culture basque",
+      "comptes": [
+        {
+          "handle": "eke.icb",
+          "nom": "Institut culturel basque (EKE)",
+          "inviter": true
+        },
+        {
+          "handle": "seaska.ikastolak",
+          "nom": "Seaska (ikastola)",
+          "inviter": true
+        },
+        {
+          "handle": "herri_urrats",
+          "nom": "Herri Urrats",
+          "inviter": true
+        },
+        {
+          "handle": "fetes_de_bayonne",
+          "nom": "Fêtes de Bayonne",
+          "inviter": true
+        },
+        {
+          "handle": "ffpelotebasque",
+          "nom": "Fédération française de pelote basque",
+          "inviter": true
+        },
+        {
+          "handle": "lurrama",
+          "nom": "Lurrama",
+          "inviter": true
+        },
+        {
+          "handle": "eusko_moneta",
+          "nom": "Eusko (monnaie locale)",
+          "inviter": true
+        },
+        {
+          "handle": "malandain_ballet_biarritz",
+          "nom": "Malandain Ballet Biarritz",
+          "inviter": true
+        },
+        {
+          "handle": "ehzfestibala",
+          "nom": "Euskal Herria Zuzenean",
+          "inviter": true
+        },
+        {
+          "handle": "aek_korrika",
+          "nom": "AEK",
+          "inviter": true
+        },
+        {
+          "handle": "scenenationale_sudaquitain",
+          "nom": "Scène nationale du Sud-Aquitain",
+          "inviter": true
+        },
+        {
+          "handle": "maisonbasquedebordeaux",
+          "nom": "Maison basque de Bordeaux",
+          "inviter": true
+        },
+        {
+          "handle": "etxepareinst",
+          "nom": "Institut Etxepare",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "basque",
+        "euskara",
+        "ikastola",
+        "pelote",
+        "fronton",
+        "force basque",
+        "bertsu",
+        "danse basque",
+        "fêtes de bayonne",
+        "korrika",
+        "chant basque",
+        "makila."
+      ]
+    },
+    "pays-basque": {
+      "nom": "Pays basque",
+      "lieux": [
+        "Pays basque",
+        "Pyrénées-Atlantiques",
+        "Bayonne",
+        "Biarritz",
+        "Anglet",
+        "Saint-Jean-de-Luz",
+        "Hendaye",
+        "Espelette",
+        "Saint-Jean-Pied-de-Port",
+        "Cambo-les-Bains",
+        "Bidart",
+        "Guéthary"
+      ],
+      "comptes": [
+        {
+          "handle": "enpaysbasque_euskalherrian",
+          "nom": "Office de tourisme Pays basque",
+          "inviter": true
+        },
+        {
+          "handle": "ville2biarritz",
+          "nom": "Ville de Biarritz",
+          "inviter": true
+        },
+        {
+          "handle": "destination_biarritz",
+          "nom": "Biarritz Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "bayonnemaville",
+          "nom": "Ville de Bayonne",
+          "inviter": true
+        },
+        {
+          "handle": "visitbayonne",
+          "nom": "Bayonne Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "villeanglet",
+          "nom": "Ville d'Anglet",
+          "inviter": true
+        },
+        {
+          "handle": "villehendaye64700",
+          "nom": "Ville d'Hendaye",
+          "inviter": true
+        },
+        {
+          "handle": "hendaye_tourisme_et_commerce",
+          "nom": "Hendaye Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "traindelarhune",
+          "nom": "Train de la Rhune",
+          "inviter": true
+        },
+        {
+          "handle": "villaarnaga",
+          "nom": "Villa Arnaga",
+          "inviter": true
+        },
+        {
+          "handle": "departement64",
+          "nom": "Département des Pyrénées-Atlantiques",
+          "inviter": false
+        },
+        {
+          "handle": "uztaritze",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "mairie_arcangues",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "avironrugbypro",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "bopb_officiel",
+          "nom": "",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "pays basque",
+        "côte basque",
+        "euskadi",
+        "pyrénées-atlantiques",
+        "bayonne",
+        "biarritz",
+        "anglet",
+        "saint-jean-de-luz",
+        "hendaye",
+        "espelette",
+        "saint-jean-pied-de-port",
+        "cambo-les-bains",
+        "bidart",
+        "guéthary"
+      ]
+    },
+    "bearn": {
+      "nom": "Béarn",
+      "lieux": [
+        "Béarn",
+        "Pau",
+        "Oloron-Sainte-Marie",
+        "Orthez",
+        "Lescar",
+        "Laruns",
+        "Jurançon",
+        "Salies-de-Béarn",
+        "Ossau",
+        "Aspe"
+      ],
+      "comptes": [
+        {
+          "handle": "ville_pau",
+          "nom": "Ville de Pau / agglomération",
+          "inviter": true
+        },
+        {
+          "handle": "tourismepau",
+          "nom": "Pau Pyrénées Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "valleedossaupyrenees",
+          "nom": "Vallée d'Ossau (tourisme)",
+          "inviter": true
+        },
+        {
+          "handle": "pyrenees_bearnaises_tourisme",
+          "nom": "Pyrénées béarnaises (Haut-Béarn)",
+          "inviter": true
+        },
+        {
+          "handle": "pyrenees_bearnaises",
+          "nom": "Pyrénées béarnaises (Haut-Béarn)",
+          "inviter": true
+        },
+        {
+          "handle": "coeurdebearn_tourisme",
+          "nom": "Cœur de Béarn",
+          "inviter": true
+        },
+        {
+          "handle": "ville_oloronsaintemarie",
+          "nom": "Ville d'Oloron-Sainte-Marie",
+          "inviter": true
+        },
+        {
+          "handle": "gourette_officiel",
+          "nom": "Gourette",
+          "inviter": true
+        },
+        {
+          "handle": "artouste_officiel",
+          "nom": "Artouste",
+          "inviter": true
+        },
+        {
+          "handle": "festivalhestivoc",
+          "nom": "Festival Hestiv'Òc",
+          "inviter": true
+        },
+        {
+          "handle": "escola_gaston_febus",
+          "nom": "Escòla Gaston Fèbus",
+          "inviter": true
+        },
+        {
+          "handle": "paufootballclub",
+          "nom": "Pau FC",
+          "inviter": false
+        },
+        {
+          "handle": "ebplo",
+          "nom": "Élan Béarnais",
+          "inviter": false
+        },
+        {
+          "handle": "sectionpaloisebearnpyrenees",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "chateaudepau",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "vigneronsdujurancon",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "zoo.asson",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "univpau_uppa",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "hopitaldepau",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "idelis64",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "lapierrestmartin",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "ccipaubearn",
+          "nom": "",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "béarn",
+        "béarnais",
+        "gave",
+        "estive",
+        "garbure",
+        "henri iv",
+        "pau",
+        "oloron-sainte-marie",
+        "orthez",
+        "lescar",
+        "laruns",
+        "jurançon",
+        "salies-de-béarn",
+        "ossau",
+        "aspe"
+      ]
+    },
+    "landes": {
+      "nom": "Landes",
+      "lieux": [
+        "Landes",
+        "Mont-de-Marsan",
+        "Dax",
+        "Hossegor",
+        "Capbreton",
+        "Biscarrosse",
+        "Mimizan",
+        "Seignosse"
+      ],
+      "comptes": [
+        {
+          "handle": "villededax",
+          "nom": "Ville de Dax",
+          "inviter": true
+        },
+        {
+          "handle": "daxtourisme",
+          "nom": "Dax Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "montdemarsan_ville",
+          "nom": "Ville de Mont-de-Marsan",
+          "inviter": true
+        },
+        {
+          "handle": "montdemarsantourisme",
+          "nom": "Mont-de-Marsan Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "hossegorofficiel",
+          "nom": "Hossegor",
+          "inviter": true
+        },
+        {
+          "handle": "landesatlantiquesud",
+          "nom": "Landes Atlantique Sud (Capbreton…)",
+          "inviter": true
+        },
+        {
+          "handle": "capbreton_officiel",
+          "nom": "Ville de Capbreton",
+          "inviter": true
+        },
+        {
+          "handle": "bisca_grands_lacs",
+          "nom": "Bisca Grands Lacs",
+          "inviter": true
+        },
+        {
+          "handle": "mimizantourisme",
+          "nom": "Mimizan Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "destinationcln",
+          "nom": "Côte Landes Nature",
+          "inviter": true
+        },
+        {
+          "handle": "seignossetourisme",
+          "nom": "Seignosse Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "landeschalossetourisme",
+          "nom": "Landes Chalosse",
+          "inviter": true
+        },
+        {
+          "handle": "ecomusee_de_marqueze",
+          "nom": "Écomusée de Marquèze",
+          "inviter": true
+        },
+        {
+          "handle": "musicalarue",
+          "nom": "Musicalarue",
+          "inviter": true
+        },
+        {
+          "handle": "ccideslandes",
+          "nom": "CCI des Landes",
+          "inviter": true
+        },
+        {
+          "handle": "pompiers40",
+          "nom": "Pompiers des Landes",
+          "inviter": false
+        },
+        {
+          "handle": "stademontoisrugby",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "usdaxrugby",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "pnr_landes_de_gascogne",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "reservemaraisorx",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "qualitelandes",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "zoo_de_labenne",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "museehydravions",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "maisadour",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "ccmacs40",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "villedeparentisenborn",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "xlhabitat",
+          "nom": "",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "landes",
+        "landais",
+        "forêt des landes",
+        "pin maritime",
+        "gemmage",
+        "course landaise",
+        "feria",
+        "échasses",
+        "airial",
+        "thermalisme",
+        "mont-de-marsan",
+        "dax",
+        "hossegor",
+        "capbreton",
+        "biscarrosse",
+        "mimizan",
+        "seignosse"
+      ]
+    },
+    "bassin-d-arcachon": {
+      "nom": "Bassin d'Arcachon",
+      "lieux": [
+        "Bassin d'Arcachon",
+        "Arcachon",
+        "La Teste-de-Buch",
+        "Gujan-Mestras",
+        "Le Teich",
+        "Biganos",
+        "Audenge",
+        "Lanton",
+        "Andernos",
+        "Arès",
+        "Lège-Cap-Ferret",
+        "Pyla"
+      ],
+      "comptes": [
+        {
+          "handle": "bassindarcachon",
+          "nom": "Bassin d'Arcachon (marque du SIBA)",
+          "inviter": true
+        },
+        {
+          "handle": "destination_arcachon",
+          "nom": "Arcachon Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "villearcachon",
+          "nom": "Ville d'Arcachon",
+          "inviter": true
+        },
+        {
+          "handle": "dunedupilat",
+          "nom": "Grande Dune du Pilat",
+          "inviter": true
+        },
+        {
+          "handle": "lege_capferret",
+          "nom": "Lège-Cap Ferret Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "villelatestedebuch",
+          "nom": "Ville de La Teste-de-Buch",
+          "inviter": true
+        },
+        {
+          "handle": "andernostourisme",
+          "nom": "Andernos Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "coeurdubassindarcachon",
+          "nom": "Cœur du Bassin",
+          "inviter": true
+        },
+        {
+          "handle": "officedetourismegujanmestras",
+          "nom": "Gujan-Mestras Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "villeleteich",
+          "nom": "Ville du Teich",
+          "inviter": true
+        },
+        {
+          "handle": "ro_teich",
+          "nom": "Réserve ornithologique du Teich",
+          "inviter": true
+        },
+        {
+          "handle": "maisondelhuitre",
+          "nom": "Maison de l'huître",
+          "inviter": true
+        },
+        {
+          "handle": "bateliersarcachon",
+          "nom": "Union des bateliers arcachonnais",
+          "inviter": true
+        },
+        {
+          "handle": "uba_arcachon",
+          "nom": "Union des bateliers arcachonnais",
+          "inviter": true
+        },
+        {
+          "handle": "agglocobas2024",
+          "nom": "Agglomération COBAS",
+          "inviter": true
+        }
+      ],
+      "motsCles": [
+        "bassin d'arcachon",
+        "dune du pilat",
+        "banc d'arguin",
+        "île aux oiseaux",
+        "cabanes tchanquées",
+        "ostréiculteur",
+        "pinasse",
+        "huître",
+        "arcachon",
+        "la teste-de-buch",
+        "gujan-mestras",
+        "le teich",
+        "biganos",
+        "audenge",
+        "lanton",
+        "andernos",
+        "arès",
+        "lège-cap-ferret",
+        "pyla"
+      ]
+    },
+    "perigord": {
+      "nom": "Périgord",
+      "lieux": [
+        "Périgord",
+        "Dordogne",
+        "Périgueux",
+        "Sarlat",
+        "Bergerac",
+        "Brantôme",
+        "Les Eyzies",
+        "Montignac",
+        "Domme",
+        "Beynac"
+      ],
+      "comptes": [
+        {
+          "handle": "dordogneperigordtourisme",
+          "nom": "Dordogne Périgord Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "cddordogne24",
+          "nom": "Département de la Dordogne",
+          "inviter": false
+        },
+        {
+          "handle": "cddordogne",
+          "nom": "Département de la Dordogne",
+          "inviter": false
+        },
+        {
+          "handle": "sarlattourisme",
+          "nom": "Sarlat Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "tourisme_grandperigueux",
+          "nom": "Grand Périgueux Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "pays_de_bergerac_tourisme",
+          "nom": "Pays de Bergerac Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "villedebergerac",
+          "nom": "Ville de Bergerac",
+          "inviter": true
+        },
+        {
+          "handle": "lascaux.vallee.vezere",
+          "nom": "Lascaux-Dordogne (vallée Vézère)",
+          "inviter": true
+        },
+        {
+          "handle": "perigordnoir_valleedordogne",
+          "nom": "Périgord Noir Vallée Dordogne",
+          "inviter": true
+        },
+        {
+          "handle": "tourismeperigorddronnebelle",
+          "nom": "Périgord Dronne Belle (Brantôme)",
+          "inviter": true
+        },
+        {
+          "handle": "festival_sarlat",
+          "nom": "Festival du film de Sarlat",
+          "inviter": true
+        },
+        {
+          "handle": "gouffredeproumeyssac_officiel",
+          "nom": "Gouffre de Proumeyssac",
+          "inviter": true
+        },
+        {
+          "handle": "eyrignac",
+          "nom": "Jardins d'Eyrignac",
+          "inviter": true
+        },
+        {
+          "handle": "maisonfortedereignac",
+          "nom": "Maison forte de Reignac",
+          "inviter": true
+        },
+        {
+          "handle": "la_roque_saint_christophe",
+          "nom": "La Roque Saint-Christophe",
+          "inviter": true
+        },
+        {
+          "handle": "lascauxofficiel",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "museeprehistoire",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "museevesunna",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "foiegrasperigord",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "noix_du_perigord_aop",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "vinsbergeracduras",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "pnr_perigordlimousin",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "reservezoologiquedecalviac",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "boulazacbasketofficiel",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "perigord_grand_trail",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "sdis_24",
+          "nom": "",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "périgord",
+        "dordogne",
+        "périgourdin",
+        "truffe",
+        "foie gras",
+        "noix",
+        "gabarre",
+        "bastide",
+        "grotte",
+        "périgueux",
+        "sarlat",
+        "bergerac",
+        "brantôme",
+        "les eyzies",
+        "montignac",
+        "domme",
+        "beynac"
+      ]
+    },
+    "sorties-et-bons-plans-a-bordeaux": {
+      "nom": "Sorties et bons plans à Bordeaux",
+      "lieux": [
+        "Bordeaux",
+        "Mérignac",
+        "Pessac",
+        "Talence",
+        "Bègles",
+        "Cenon"
+      ],
+      "comptes": [
+        {
+          "handle": "visitbordeaux",
+          "nom": "Bordeaux Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "villedebordeaux",
+          "nom": "Ville de Bordeaux",
+          "inviter": false
+        },
+        {
+          "handle": "bordeauxmetropole",
+          "nom": "Bordeaux Métropole",
+          "inviter": false
+        },
+        {
+          "handle": "darwin.camp",
+          "nom": "Darwin",
+          "inviter": true
+        },
+        {
+          "handle": "bassinsdelumieres",
+          "nom": "Bassins des Lumières",
+          "inviter": true
+        },
+        {
+          "handle": "operadebordeaux",
+          "nom": "Opéra national de Bordeaux",
+          "inviter": true
+        },
+        {
+          "handle": "arkeaarena",
+          "nom": "Arkéa Arena",
+          "inviter": true
+        },
+        {
+          "handle": "rs_barbey",
+          "nom": "Rock School Barbey",
+          "inviter": true
+        },
+        {
+          "handle": "krakatoamerignac",
+          "nom": "Krakatoa",
+          "inviter": true
+        },
+        {
+          "handle": "lerocherdepalmer",
+          "nom": "Rocher de Palmer",
+          "inviter": true
+        },
+        {
+          "handle": "tnbaquitaine",
+          "nom": "TnBA",
+          "inviter": true
+        },
+        {
+          "handle": "capcmusee",
+          "nom": "CAPC",
+          "inviter": true
+        },
+        {
+          "handle": "musba_bordeaux",
+          "nom": "Musée des Beaux-Arts",
+          "inviter": true
+        },
+        {
+          "handle": "madd_bordeaux",
+          "nom": "MADD",
+          "inviter": true
+        },
+        {
+          "handle": "museemermarine_bordeaux",
+          "nom": "Musée Mer Marine",
+          "inviter": true
+        },
+        {
+          "handle": "fabfestivalbdx",
+          "nom": "FAB",
+          "inviter": true
+        },
+        {
+          "handle": "bordeauxopenair",
+          "nom": "Bordeaux Open Air",
+          "inviter": true
+        },
+        {
+          "handle": "fifib33",
+          "nom": "FIFIB",
+          "inviter": true
+        },
+        {
+          "handle": "librairie_mollat",
+          "nom": "Librairie Mollat",
+          "inviter": true
+        },
+        {
+          "handle": "laciteduvin",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "capsciences",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "museumdebordeaux",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "musee_aquitaine",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "marchedescapucins",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "biltoki",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "bordeauxfetelevin",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "jardin_botanique_de_bordeaux",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "zoobordeauxpessac",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "girondetourisme",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "departementgironde",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "girondins",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "bordeauxmetropolebasket",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "gbbhandball",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "stadebordelais.omnisports",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "matmut.atl",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "bordeauxgazette",
+          "nom": "",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "bordeaux",
+        "bordelais",
+        "sortie",
+        "bon plan",
+        "week-end",
+        "gratuit",
+        "exposition",
+        "concert",
+        "restaurant",
+        "bar",
+        "marché",
+        "festival",
+        "agenda",
+        "ouverture",
+        "mérignac",
+        "pessac",
+        "talence",
+        "bègles",
+        "cenon"
+      ]
+    },
+    "la-rochelle": {
+      "nom": "La Rochelle (et Charente-Maritime)",
+      "lieux": [
+        "La Rochelle",
+        "Charente-Maritime",
+        "Rochefort",
+        "Royan",
+        "Saintes",
+        "Île de Ré",
+        "Île d'Oléron"
+      ],
+      "comptes": [
+        {
+          "handle": "larochelleensemble",
+          "nom": "Ville de La Rochelle",
+          "inviter": true
+        },
+        {
+          "handle": "larochelleagglo",
+          "nom": "Agglomération de La Rochelle",
+          "inviter": true
+        },
+        {
+          "handle": "nouslarochelle",
+          "nom": "La Rochelle Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "francofolieslarochelle",
+          "nom": "Francofolies",
+          "inviter": true
+        },
+        {
+          "handle": "grand_pavois_official",
+          "nom": "Grand Pavois",
+          "inviter": true
+        },
+        {
+          "handle": "lasirene17",
+          "nom": "La Sirène",
+          "inviter": true
+        },
+        {
+          "handle": "la_coursive",
+          "nom": "La Coursive",
+          "inviter": true
+        },
+        {
+          "handle": "festivallarochellecinema",
+          "nom": "Festival La Rochelle Cinéma",
+          "inviter": true
+        },
+        {
+          "handle": "marathondelarochelle",
+          "nom": "Marathon de La Rochelle",
+          "inviter": true
+        },
+        {
+          "handle": "ma_charente_maritime",
+          "nom": "Département de la Charente-Maritime",
+          "inviter": false
+        },
+        {
+          "handle": "destination_iledere",
+          "nom": "Île de Ré (tourisme)",
+          "inviter": true
+        },
+        {
+          "handle": "iledoleron_tourisme",
+          "nom": "Île d'Oléron – Marennes",
+          "inviter": true
+        },
+        {
+          "handle": "bassindemarennes_tourisme",
+          "nom": "Île d'Oléron – Marennes",
+          "inviter": true
+        },
+        {
+          "handle": "rochefortocean",
+          "nom": "Rochefort Océan",
+          "inviter": true
+        },
+        {
+          "handle": "villederochefort",
+          "nom": "Ville de Rochefort",
+          "inviter": true
+        },
+        {
+          "handle": "royanatlantique",
+          "nom": "Royan Atlantique",
+          "inviter": true
+        },
+        {
+          "handle": "saintestourisme",
+          "nom": "Saintes Tourisme / Ville de Saintes",
+          "inviter": true
+        },
+        {
+          "handle": "villedesaintes",
+          "nom": "Saintes Tourisme / Ville de Saintes",
+          "inviter": true
+        },
+        {
+          "handle": "staderochelais",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "aquariumlarochelle",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "portatlantiquelarochelle",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "univlarochelle",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "yelo_larochelle",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "zoolapalmyre_officiel",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "hermione_lafayette",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "lacorderieroyale_cim",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "staderochelaisbasket",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "villederoyan",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "cdciledere",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "sdis17",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "exceliagroup",
+          "nom": "",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "la rochelle",
+        "rochelais",
+        "vieux port",
+        "tours",
+        "charente-maritime",
+        "pertuis",
+        "rochefort",
+        "royan",
+        "saintes",
+        "île de ré",
+        "île d'oléron"
+      ]
+    },
+    "limoges-et-limousin": {
+      "nom": "Limoges et Limousin",
+      "lieux": [
+        "Limoges",
+        "Haute-Vienne",
+        "Corrèze",
+        "Creuse",
+        "Limousin",
+        "Brive",
+        "Tulle",
+        "Guéret"
+      ],
+      "comptes": [
+        {
+          "handle": "ville_de_limoges",
+          "nom": "Ville de Limoges",
+          "inviter": true
+        },
+        {
+          "handle": "limogesmetropole",
+          "nom": "Limoges Métropole",
+          "inviter": true
+        },
+        {
+          "handle": "limogestourisme",
+          "nom": "Destination Limoges",
+          "inviter": true
+        },
+        {
+          "handle": "visitlimousin",
+          "nom": "Limousin tourisme (Haute-Vienne)",
+          "inviter": true
+        },
+        {
+          "handle": "hautevienne_dep",
+          "nom": "Département de la Haute-Vienne",
+          "inviter": false
+        },
+        {
+          "handle": "limogescsp",
+          "nom": "Limoges CSP",
+          "inviter": false
+        },
+        {
+          "handle": "mnadlimoges",
+          "nom": "Musée national Adrien Dubouché",
+          "inviter": true
+        },
+        {
+          "handle": "operalimoges",
+          "nom": "Opéra de Limoges",
+          "inviter": true
+        },
+        {
+          "handle": "zenith_limoges_metropole",
+          "nom": "Zénith Limoges Métropole",
+          "inviter": true
+        },
+        {
+          "handle": "lesfrancophonies",
+          "nom": "Les Francophonies",
+          "inviter": true
+        },
+        {
+          "handle": "bernardaud",
+          "nom": "Bernardaud",
+          "inviter": false
+        },
+        {
+          "handle": "tourismecorreze",
+          "nom": "Corrèze Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "correzeledepartement",
+          "nom": "Département de la Corrèze",
+          "inviter": false
+        },
+        {
+          "handle": "ville2brive",
+          "nom": "Ville de Brive / Brive Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "brive_tourisme",
+          "nom": "Ville de Brive / Brive Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "brive_festival",
+          "nom": "Brive Festival",
+          "inviter": true
+        },
+        {
+          "handle": "foirelivrebrive",
+          "nom": "Foire du livre de Brive",
+          "inviter": true
+        },
+        {
+          "handle": "departement_creuse",
+          "nom": "Département de la Creuse",
+          "inviter": false
+        },
+        {
+          "handle": "univ_limoges",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "chudelimoges",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "tcl_limoges",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "parczooreynou",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "cassinomagus_officiel",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "chateau_rochechouart",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "eveha_archeo",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "recreasciences",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "racelimousine",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "citetapisserieaubusson",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "loupsdechabrieres",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "pnrmillevaches",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "cabriverugbyofficiel",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "chateaudeturenne",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "toursdemerle",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "tourdulimousinorganisation",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "ville2tulle",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "villedegueret",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "creuseconfluence",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "sdis_23",
+          "nom": "",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "limoges",
+        "limougeaud",
+        "porcelaine",
+        "émail",
+        "limousin",
+        "haute-vienne",
+        "corrèze",
+        "creuse",
+        "brive",
+        "tulle",
+        "guéret"
+      ]
+    },
+    "poitiers": {
+      "nom": "Poitiers (Vienne et Deux-Sèvres)",
+      "lieux": [
+        "Poitiers",
+        "Vienne",
+        "Deux-Sèvres",
+        "Niort",
+        "Châtellerault"
+      ],
+      "comptes": [
+        {
+          "handle": "ville_de_poitiers",
+          "nom": "Ville de Poitiers",
+          "inviter": true
+        },
+        {
+          "handle": "grandpoitiers",
+          "nom": "Grand Poitiers",
+          "inviter": true
+        },
+        {
+          "handle": "visitpoitiers",
+          "nom": "Visit Poitiers",
+          "inviter": true
+        },
+        {
+          "handle": "laviennetourisme",
+          "nom": "Tourisme Vienne",
+          "inviter": true
+        },
+        {
+          "handle": "departement86",
+          "nom": "Département de la Vienne",
+          "inviter": false
+        },
+        {
+          "handle": "futuroscope",
+          "nom": "Futuroscope",
+          "inviter": true
+        },
+        {
+          "handle": "arena_futuroscope",
+          "nom": "Arena Futuroscope",
+          "inviter": true
+        },
+        {
+          "handle": "tap.scenenationale",
+          "nom": "TAP",
+          "inviter": true
+        },
+        {
+          "handle": "confortmoderne",
+          "nom": "Confort Moderne",
+          "inviter": true
+        },
+        {
+          "handle": "poitiersfilmfestival",
+          "nom": "Poitiers Film Festival",
+          "inviter": true
+        },
+        {
+          "handle": "gamers_assembly",
+          "nom": "Gamers Assembly",
+          "inviter": true
+        },
+        {
+          "handle": "pb86officiel",
+          "nom": "Poitiers Basket 86",
+          "inviter": false
+        },
+        {
+          "handle": "ville_de_niort",
+          "nom": "Ville de Niort",
+          "inviter": true
+        },
+        {
+          "handle": "niortmaraispoitevin",
+          "nom": "Niort Marais Poitevin Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "deuxsevres79",
+          "nom": "Département des Deux-Sèvres",
+          "inviter": false
+        },
+        {
+          "handle": "univpoitiers",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "chu_de_poitiers",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "emfpoitiers",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "vitalis_poitiers",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "museesaintecroix.poitiers",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "valleedessinges",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "abbayesaintsavin",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "chateauoiron",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "zoodyssee.officiel",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "parcmaraispoitevin",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "stadepoitevinvolleybeach",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "grandchatellerault",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "niortagglo",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "chamoisniortaisfc",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "moulinduroc_niort",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "sdis86",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "sdis79",
+          "nom": "",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "poitiers",
+        "poitevin",
+        "vienne",
+        "deux-sèvres",
+        "futuroscope",
+        "marais poitevin",
+        "niort",
+        "châtellerault"
+      ]
+    },
+    "randonnee-et-montagne": {
+      "nom": "Randonnée et montagne",
+      "comptes": [
+        {
+          "handle": "ffrandonnee",
+          "nom": "FFRandonnée",
+          "inviter": true
+        },
+        {
+          "handle": "ffcam_federation",
+          "nom": "Fédération des clubs alpins (FFCAM)",
+          "inviter": true
+        },
+        {
+          "handle": "ffmontagne_escalade",
+          "nom": "FFME",
+          "inviter": false
+        },
+        {
+          "handle": "parc_national_pyrenees",
+          "nom": "Parc national des Pyrénées",
+          "inviter": true
+        },
+        {
+          "handle": "lespyrenees_officiel",
+          "nom": "Les Pyrénées (destination)",
+          "inviter": true
+        },
+        {
+          "handle": "npyski",
+          "nom": "N'PY",
+          "inviter": true
+        },
+        {
+          "handle": "lapierrestmartin",
+          "nom": "La Pierre Saint-Martin",
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "leschaletsdiraty",
+          "nom": "Chalets d'Iraty",
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "hexatrek",
+          "nom": "HexaTrek",
+          "inviter": true
+        },
+        {
+          "handle": "cheminscompostelle",
+          "nom": "Agence des chemins de Compostelle",
+          "inviter": true
+        },
+        {
+          "handle": "pyrandonnees",
+          "nom": "Pyrandonnées",
+          "inviter": true
+        },
+        {
+          "handle": "altituderando",
+          "nom": "Altituderando",
+          "inviter": true
+        },
+        {
+          "handle": "gtvo.fr",
+          "nom": "Grand Trail de la Vallée d'Ossau",
+          "inviter": true
+        },
+        {
+          "handle": "terraaventura_lespoiz",
+          "nom": "Tèrra Aventura",
+          "inviter": true
+        },
+        {
+          "handle": "ign_france",
+          "nom": "IGN",
+          "inviter": false
+        },
+        {
+          "handle": "meteofrance",
+          "nom": "Météo-France",
+          "inviter": false
+        },
+        {
+          "handle": "gourette_officiel",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "artouste_officiel",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "valleedossaupyrenees",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "pyrenees_bearnaises_tourisme",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "picdumidi",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "perigord_grand_trail",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "pyrenex_officiel",
+          "nom": "",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "randonnée",
+        "sentier",
+        "refuge",
+        "sommet",
+        "pic",
+        "lac de montagne",
+        "bivouac",
+        "trail",
+        "neige",
+        "station de ski",
+        "avalanche",
+        "secours en montagne"
+      ]
+    },
+    "velo": {
+      "nom": "Vélo",
+      "comptes": [
+        {
+          "handle": "lavelodyssee",
+          "nom": "La Vélodyssée",
+          "inviter": true
+        },
+        {
+          "handle": "scandiberique",
+          "nom": "La Scandibérique",
+          "inviter": true
+        },
+        {
+          "handle": "laflowvelo",
+          "nom": "La Flow Vélo",
+          "inviter": true
+        },
+        {
+          "handle": "canal_des_2_mers_a_velo",
+          "nom": "Canal des 2 mers à vélo",
+          "inviter": true
+        },
+        {
+          "handle": "velo_francette",
+          "nom": "La Vélo Francette",
+          "inviter": true
+        },
+        {
+          "handle": "francevelotourisme",
+          "nom": "France Vélo Tourisme",
+          "inviter": true
+        },
+        {
+          "handle": "velocitebordeauxmetropole",
+          "nom": "Vélo-Cité Bordeaux",
+          "inviter": true
+        },
+        {
+          "handle": "tourdulimousinorganisation",
+          "nom": "Tour du Limousin",
+          "inviter": true
+        },
+        {
+          "handle": "tpc_nouvelleaquitaine",
+          "nom": "Tour Poitou-Charentes",
+          "inviter": true
+        },
+        {
+          "handle": "tourpoitoucharentes",
+          "nom": "Tour Poitou-Charentes",
+          "inviter": true
+        },
+        {
+          "handle": "maiavelofrance",
+          "nom": "Mai à vélo",
+          "inviter": true
+        },
+        {
+          "handle": "ffvelo_officiel",
+          "nom": "Fédération française de cyclotourisme",
+          "inviter": false
+        },
+        {
+          "handle": "letourdefrance",
+          "nom": "Tour de France",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "vélo",
+        "cycliste",
+        "piste cyclable",
+        "véloroute",
+        "voie verte",
+        "vélodyssée",
+        "vtt",
+        "gravel",
+        "cyclotourisme",
+        "tour de france",
+        "étape",
+        "vélo électrique."
+      ]
+    },
+    "immobilier-et-logement": {
+      "nom": "Immobilier et logement",
+      "comptes": [
+        {
+          "handle": "girondehabitat",
+          "nom": "Gironde Habitat",
+          "inviter": true
+        },
+        {
+          "handle": "aquitanis",
+          "nom": "Aquitanis",
+          "inviter": true
+        },
+        {
+          "handle": "domofrance_",
+          "nom": "Domofrance",
+          "inviter": true
+        },
+        {
+          "handle": "xlhabitat",
+          "nom": "XL Habitat (Landes)",
+          "inviter": true
+        },
+        {
+          "handle": "habitatsudatlantic",
+          "nom": "Habitat Sud Atlantic",
+          "lieux": [
+            "Pyrénées-Atlantiques",
+            "Landes"
+          ],
+          "inviter": true
+        },
+        {
+          "handle": "bordeauxeuratlantique",
+          "nom": "Bordeaux Euratlantique",
+          "inviter": true
+        },
+        {
+          "handle": "lafabbordeauxmetropole",
+          "nom": "La Fab (Bordeaux Métropole)",
+          "inviter": true
+        },
+        {
+          "handle": "cauegironde",
+          "nom": "CAUE de la Gironde",
+          "inviter": true
+        },
+        {
+          "handle": "crous_bordeauxaquitaine",
+          "nom": "Crous Bordeaux-Aquitaine",
+          "inviter": true
+        },
+        {
+          "handle": "fondationpourlelogement",
+          "nom": "Fondation pour le logement (ex-Abbé Pierre)",
+          "inviter": true
+        },
+        {
+          "handle": "habitatethumanisme",
+          "nom": "Habitat et Humanisme",
+          "inviter": true
+        },
+        {
+          "handle": "anil_officiel",
+          "nom": "ANIL (réseau des ADIL)",
+          "inviter": false
+        },
+        {
+          "handle": "fnaim_officiel",
+          "nom": "FNAIM",
+          "inviter": false
+        },
+        {
+          "handle": "unionhlm",
+          "nom": "Union sociale pour l'habitat",
+          "inviter": false
+        },
+        {
+          "handle": "francerenov_officiel",
+          "nom": "France Rénov' (Anah)",
+          "inviter": false
+        },
+        {
+          "handle": "clcvorg",
+          "nom": "CLCV",
+          "inviter": false
+        },
+        {
+          "handle": "cdchabitat",
+          "nom": "CDC Habitat",
+          "inviter": false
+        },
+        {
+          "handle": "century21fr",
+          "nom": "Century 21 / Orpi",
+          "inviter": false
+        },
+        {
+          "handle": "orpifrance",
+          "nom": "Century 21 / Orpi",
+          "inviter": false
+        },
+        {
+          "handle": "bourseimmobilier",
+          "nom": "",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "immobilier",
+        "logement",
+        "loyer",
+        "prix au mètre carré",
+        "achat",
+        "vente",
+        "maison",
+        "appartement",
+        "hlm",
+        "locataire",
+        "propriétaire",
+        "airbnb",
+        "résidence secondaire",
+        "rénovation",
+        "taxe foncière."
+      ]
+    },
+    "emploi-et-economie-regionale": {
+      "nom": "Emploi et économie régionale",
+      "comptes": [
+        {
+          "handle": "region_nouvelle_aquitaine",
+          "nom": "Région Nouvelle-Aquitaine",
+          "inviter": false
+        },
+        {
+          "handle": "capmetiers",
+          "nom": "Cap Métiers Nouvelle-Aquitaine",
+          "inviter": true
+        },
+        {
+          "handle": "cma.nouvelle.aquitaine",
+          "nom": "Chambre de métiers NA",
+          "inviter": true
+        },
+        {
+          "handle": "medefgironde",
+          "nom": "Medef Gironde",
+          "inviter": true
+        },
+        {
+          "handle": "frenchtechbdx",
+          "nom": "French Tech Bordeaux",
+          "inviter": true
+        },
+        {
+          "handle": "investinbordeaux",
+          "nom": "Invest in Bordeaux",
+          "inviter": true
+        },
+        {
+          "handle": "ccipaubearn",
+          "nom": "CCI Pau Béarn",
+          "inviter": true
+        },
+        {
+          "handle": "ccideslandes",
+          "nom": "CCI des Landes",
+          "inviter": true
+        },
+        {
+          "handle": "missionlocalebordeaux",
+          "nom": "Mission locale Bordeaux",
+          "inviter": true
+        },
+        {
+          "handle": "kedgebs",
+          "nom": "Kedge Business School",
+          "inviter": false
+        },
+        {
+          "handle": "estia_officiel",
+          "nom": "ESTIA",
+          "inviter": false
+        },
+        {
+          "handle": "afpa_formation",
+          "nom": "Afpa",
+          "inviter": false
+        },
+        {
+          "handle": "1jeune1solution",
+          "nom": "1 jeune 1 solution",
+          "inviter": false
+        },
+        {
+          "handle": "hellowork_",
+          "nom": "Hellowork",
+          "inviter": false
+        },
+        {
+          "handle": "bpifrance",
+          "nom": "Bpifrance",
+          "inviter": false
+        },
+        {
+          "handle": "urssafofficiel",
+          "nom": "Urssaf",
+          "inviter": false
+        },
+        {
+          "handle": "cdiscount",
+          "nom": "Cdiscount (Bordeaux)",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "emploi",
+        "recrutement",
+        "embauche",
+        "chômage",
+        "entreprise",
+        "usine",
+        "licenciement",
+        "fermeture",
+        "salaire",
+        "apprentissage",
+        "formation",
+        "start-up",
+        "investissement",
+        "implantation."
+      ]
+    },
+    "meteo-incendies-et-foret": {
+      "nom": "Météo, incendies et forêt",
+      "comptes": [
+        {
+          "handle": "meteofrance",
+          "nom": "Météo-France",
+          "inviter": false
+        },
+        {
+          "handle": "keraunos_observatoire",
+          "nom": "Keraunos",
+          "inviter": true
+        },
+        {
+          "handle": "infoclimat",
+          "nom": "Infoclimat",
+          "inviter": true
+        },
+        {
+          "handle": "onf_officiel",
+          "nom": "Office national des forêts",
+          "inviter": false
+        },
+        {
+          "handle": "cnpf_foret",
+          "nom": "CNPF (forêt privée)",
+          "inviter": true
+        },
+        {
+          "handle": "sapeurs_pompiers_de_france",
+          "nom": "Sapeurs-pompiers de France",
+          "inviter": false
+        },
+        {
+          "handle": "sapeurspompiers33",
+          "nom": "Pompiers : Gironde, Landes, Pyrénées-Atlantiques, Charente-Maritime, Dordogne, L",
+          "lieux": [
+            "Gironde"
+          ],
+          "inviter": false
+        },
+        {
+          "handle": "pompiers40",
+          "nom": "Pompiers : Gironde, Landes, Pyrénées-Atlantiques, Charente-Maritime, Dordogne, L",
+          "lieux": [
+            "Landes"
+          ],
+          "inviter": false
+        },
+        {
+          "handle": "sdis.64",
+          "nom": "Pompiers : Gironde, Landes, Pyrénées-Atlantiques, Charente-Maritime, Dordogne, L",
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ],
+          "inviter": false
+        },
+        {
+          "handle": "sdis17",
+          "nom": "Pompiers : Gironde, Landes, Pyrénées-Atlantiques, Charente-Maritime, Dordogne, L",
+          "lieux": [
+            "Charente-Maritime"
+          ],
+          "inviter": false
+        },
+        {
+          "handle": "sdis_24",
+          "nom": "Pompiers : Gironde, Landes, Pyrénées-Atlantiques, Charente-Maritime, Dordogne, L",
+          "lieux": [
+            "Dordogne"
+          ],
+          "inviter": false
+        },
+        {
+          "handle": "sdis47_officiel",
+          "nom": "Pompiers : Gironde, Landes, Pyrénées-Atlantiques, Charente-Maritime, Dordogne, L",
+          "lieux": [
+            "Lot-et-Garonne"
+          ],
+          "inviter": false
+        },
+        {
+          "handle": "pompiers_charente",
+          "nom": "Pompiers : Gironde, Landes, Pyrénées-Atlantiques, Charente-Maritime, Dordogne, L",
+          "lieux": [
+            "Charente"
+          ],
+          "inviter": false
+        },
+        {
+          "handle": "prefet33",
+          "nom": "Préfecture de la Gironde et de région",
+          "inviter": false
+        },
+        {
+          "handle": "proteccivilefr",
+          "nom": "Protection civile",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "météo",
+        "orage",
+        "tempête",
+        "canicule",
+        "vigilance",
+        "grêle",
+        "inondation",
+        "incendie",
+        "feu de forêt",
+        "pompiers",
+        "hectares",
+        "sécheresse"
+      ]
+    },
+    "festivals-et-musique": {
+      "nom": "Festivals et musique",
+      "comptes": [
+        {
+          "handle": "festivalgarorock",
+          "nom": "Garorock (Marmande)",
+          "inviter": true
+        },
+        {
+          "handle": "francofolieslarochelle",
+          "nom": "Francofolies",
+          "inviter": true
+        },
+        {
+          "handle": "musicalarue",
+          "nom": "Musicalarue",
+          "inviter": true
+        },
+        {
+          "handle": "festivalodp",
+          "nom": "ODP Talence",
+          "inviter": true
+        },
+        {
+          "handle": "stereoparc",
+          "nom": "Stereoparc (Rochefort)",
+          "inviter": true
+        },
+        {
+          "handle": "nuitsatypiques",
+          "nom": "Les Nuits Atypiques",
+          "inviter": true
+        },
+        {
+          "handle": "freemusicfestival",
+          "nom": "Free Music",
+          "inviter": true
+        },
+        {
+          "handle": "musiquesmetisses",
+          "nom": "Musiques Métisses (Angoulême)",
+          "inviter": true
+        },
+        {
+          "handle": "ffangouleme",
+          "nom": "Film francophone d'Angoulême",
+          "inviter": true
+        },
+        {
+          "handle": "fipadoc",
+          "nom": "FIPADOC (Biarritz)",
+          "inviter": true
+        },
+        {
+          "handle": "fbal.biarritz",
+          "nom": "Biarritz Amérique latine",
+          "inviter": true
+        },
+        {
+          "handle": "circuitdesremparts",
+          "nom": "Circuit des Remparts (Angoulême)",
+          "inviter": true
+        },
+        {
+          "handle": "alca_naquitaine",
+          "nom": "ALCA Nouvelle-Aquitaine",
+          "inviter": true
+        }
+      ],
+      "motsCles": [
+        "festival",
+        "concert",
+        "programmation",
+        "tête d'affiche",
+        "billetterie",
+        "scène",
+        "édition"
+      ]
+    },
+    "football-basket-et-autres-sports": {
+      "nom": "Football, basket et autres sports",
+      "comptes": [
+        {
+          "handle": "girondins",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "paufootballclub",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "chamoisniortaisfc",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "liguefootballna",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "fff",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "limogescsp",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "ebplo",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "pb86officiel",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "staderochelaisbasket",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "bordeauxmetropolebasket",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "boulazacbasketofficiel",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "gbbhandball",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "bergerac_handball",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "stadepoitevinvolleybeach",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "creps_bordeaux",
+          "nom": "",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "football",
+        "girondins",
+        "ligue 2",
+        "national",
+        "basket",
+        "csp",
+        "élan béarnais",
+        "handball",
+        "volley",
+        "match",
+        "victoire",
+        "montée."
+      ]
+    },
+    "tourisme-en-nouvelle-aquitaine": {
+      "nom": "Tourisme en Nouvelle-Aquitaine (transversal)",
+      "comptes": [
+        {
+          "handle": "en_nouvelle_aquitaine",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "destination_nouvelle_aquitaine",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "girondetourisme",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "dordogneperigordtourisme",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "infinimentcharentes",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "laviennetourisme",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "visitlimousin",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "tourismecorreze",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "tourismelotetgaronne",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "terraaventura_lespoiz",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "lesplusbeauxvillagesdefrance",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "petitescitesdecaractere",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "gitesdefrance",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "clevacances_france",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "leroutard",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "detoursenfrance",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "explorefrance",
+          "nom": "",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "tourisme",
+        "touristes",
+        "vacances",
+        "séjour",
+        "visite",
+        "week-end",
+        "balade",
+        "escapade"
+      ]
+    },
+    "charente-et-angouleme": {
+      "nom": "Charente et Angoulême",
+      "lieux": [
+        "Charente",
+        "Angoulême",
+        "Cognac",
+        "Jarnac"
+      ],
+      "comptes": [
+        {
+          "handle": "villeangouleme",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "grandangouleme",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "departementcharente",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "angoulemetourisme",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "museedangouleme",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "saxv_charente_rugby",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "circuitdesremparts",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "ffangouleme",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "musiquesmetisses",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "chateau.la.rochefoucauld",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "cassinomagus_officiel",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "eptbcharente",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "pompiers_charente",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "charentelibre",
+          "nom": "",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "charente",
+        "angoulême",
+        "cognac",
+        "jarnac"
+      ]
+    },
+    "lot-et-garonne": {
+      "nom": "Lot-et-Garonne",
+      "lieux": [
+        "Lot-et-Garonne",
+        "Agen",
+        "Marmande",
+        "Villeneuve-sur-Lot",
+        "Nérac"
+      ],
+      "comptes": [
+        {
+          "handle": "lotetgaronneledepartement",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "tourismelotetgaronne",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "agen_ville",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "agen_rugby",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "festivalgarorock",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "pruneau_dagen_off",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "fermeetmuseedupruneau",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "chateaubonaguil",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "chateauduras",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "vigneronsdebuzet",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "gueuleton",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "villeneuvesurlot",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "usmarmande",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "sdis47_officiel",
+          "nom": "",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "lot-et-garonne",
+        "agen",
+        "marmande",
+        "villeneuve-sur-lot",
+        "nérac"
+      ]
+    },
+    "solidarite": {
+      "nom": "Solidarité",
+      "comptes": [
+        {
+          "handle": "restos.du.coeur",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "secourspop",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "banquesalimentaires",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "croixrougefr",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "emmausfrance",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "fondationpourlelogement",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "pfpauvres",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "proteccivilefr",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "apfhandicap",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "unicef_france",
+          "nom": "",
+          "inviter": false
+        },
+        {
+          "handle": "uniscite",
+          "nom": "",
+          "inviter": false
+        }
+      ],
+      "motsCles": [
+        "solidarité",
+        "bénévole",
+        "collecte",
+        "don",
+        "précarité",
+        "sans-abri",
+        "aide alimentaire",
+        "maraude",
+        "association caritative."
+      ]
+    }
+  }
+}

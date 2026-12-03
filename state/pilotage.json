@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-03T07:00:43.792Z",
+  "genereLe": "2026-12-03T07:20:46.569Z",
   "jour": "2026-12-03",
   "reseaux": {
     "instagram": {
@@ -122,11 +122,11 @@
       "formats": [
         "reponse"
       ],
-      "aujourdhui": 0,
-      "semaine": 14,
-      "total": 111,
-      "dernier": "2026-12-02T12:16:14.684Z",
-      "lienDernier": "https://www.threads.com/@lovaquitaine/post/DgchpV9G616"
+      "aujourdhui": 1,
+      "semaine": 15,
+      "total": 112,
+      "dernier": "2026-12-03T07:31:31.335Z",
+      "lienDernier": "https://www.threads.com/@lovaquitaine/post/Dgel4TZljpT"
     },
     "x": {
       "actif": true,
@@ -164,6 +164,22 @@
     }
   },
   "articles": [
+    {
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36452",
+      "titre": "Pop-corn aux girafes : 13 500 personnes réclament l’interdiction au zoo de La Palmyre",
+      "lien": "https://passion-aquitaine.ouest-france.fr/zoo-palmyre-pop-corn-girafes-petition/",
+      "at": "2026-12-03T07:31:31.335Z",
+      "reseaux": {
+        "threads": {
+          "texte": "🦒 La Palmyre, son zoo, ses girafes… et le pop-corn vendu pour les nourrir. Une pétition qui réunit déjà 13 500 personnes demande que cette vente s’arrête. Entre ce que prévoit la loi, ce qu’autorise le règlement du parc et ce qu’en pensent les soigneurs, le sujet est plus nuancé qu’il n’y paraît.",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261202-1014f098-th.jpg",
+          "mode": "reponse",
+          "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/zoo-palmyre-pop-corn-girafes-petition/",
+          "sujet": "Les Mathes",
+          "publieLe": "2026-12-03T07:31:31.335Z"
+        }
+      }
+    },
     {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36411",
       "titre": "Né de son grand-père : le premier ourson de la vallée d’Aspe depuis 2004",
@@ -363,57 +379,19 @@
           "publieLe": "2026-12-02T11:31:21.083Z"
         }
       }
-    },
-    {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36385",
-      "titre": "Rachat promis à 180%, appartements jamais livrés : le scandale du château de la Cazine secoue la Creuse",
-      "lien": "https://passion-aquitaine.ouest-france.fr/chateau-de-la-cazine-escroquerie-creuse/",
-      "at": "2026-12-01T11:10:10.703Z",
-      "reseaux": {
-        "threads": {
-          "texte": "ℹ️ Château de la Cazine, dans la Creuse. Des investisseurs y avaient placé leur argent sur des appartements qui n’ont jamais été livrés. Une décision britannique montre qu’on leur promettait un rachat à 180 %, et que des alertes avaient été émises dès 2013. Un dernier recours est prévu en janvier.",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261130-9d0fdba6-th.jpg",
-          "mode": "reponse",
-          "reponse": "🔎 Pour tout savoir : https://passion-aquitaine.ouest-france.fr/chateau-de-la-cazine-escroquerie-creuse/",
-          "sujet": "Creuse",
-          "publieLe": "2026-11-30T09:27:14.436Z"
-        },
-        "x": {
-          "texte": "Des alertes dès 2013 📰 Pourtant, les investisseurs du château de la Cazine, en #Creuse, se voyaient promettre un rachat à 180 %. Les appartements n’ont jamais été livrés, dernier recours en janvier.",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261130-9d0fdba6-x.jpg",
-          "mode": "reponse",
-          "reponse": "🔎 Pour tout savoir : https://passion-aquitaine.ouest-france.fr/chateau-de-la-cazine-escroquerie-creuse/",
-          "sujet": null,
-          "publieLe": "2026-11-30T12:00:41.270Z"
-        },
-        "bluesky": {
-          "texte": "Un rachat promis à 180 % et des appartements jamais livrés : en #Creuse, les investisseurs du château de la Cazine découvrent, par une décision britannique, que des alertes existaient dès 2013 📰",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261130-9d0fdba6-bsky.jpg",
-          "mode": "reply",
-          "reponse": "📖 L'article complet : https://passion-aquitaine.ouest-france.fr/chateau-de-la-cazine-escroquerie-creuse/",
-          "sujet": null,
-          "publieLe": "2026-11-30T12:24:43.843Z"
-        },
-        "facebook": {
-          "texte": "Des alertes existaient sur ce placement dans un château creusois, selon une décision britannique 🗞️",
-          "image": null,
-          "mode": "lien",
-          "reponse": null,
-          "sujet": null,
-          "publieLe": "2026-11-30T20:27:43.831Z"
-        },
-        "instagram": {
-          "texte": "Un château creusois, des appartements promis aux investisseurs, jamais livrés 📰\n⠀\nAu château de la Cazine, dans la Creuse, une décision britannique montre un rachat promis à 180 % et des alertes dès 2013. Les investisseurs ont un dernier recours en janvier.\n⠀\n➡️ Article complet sur le site Passion Aquitaine\n⠀\n#Creuse #ChateauDeLaCazine #Investissement",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261130-9d0fdba6-1.jpg",
-          "mode": null,
-          "reponse": null,
-          "sujet": null,
-          "publieLe": "2026-12-01T11:10:10.703Z"
-        }
-      }
     }
   ],
   "publications": [
+    {
+      "channel": "threads",
+      "at": "2026-12-03T07:31:31.335Z",
+      "titre": "Pop-corn aux girafes : 13 500 personnes réclament l’interdiction au zoo de La Palmyre",
+      "lien": "https://passion-aquitaine.ouest-france.fr/zoo-palmyre-pop-corn-girafes-petition/",
+      "lienPost": "https://www.threads.com/@lovaquitaine/post/Dgel4TZljpT",
+      "format": "reponse",
+      "texte": "🦒 La Palmyre, son zoo, ses girafes… et le pop-corn vendu pour les nourrir. Une pétition qui réunit déjà 13 500 personnes demande que cette vente s’arrête. Entre ce que prévoit la loi, ce qu’autorise le règlement du parc et ce qu’en pensent les soigneurs, le sujet est plus nuancé qu’il n’y paraît.",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261202-1014f098-th.jpg"
+    },
     {
       "channel": "facebook",
       "at": "2026-12-02T19:33:55.936Z",
@@ -503,28 +481,9 @@
       "format": "reponse",
       "texte": "Dans l’affaire Marion Wagon, fillette disparue à Agen, l’ADN a été tiré d’un cahier de poésie 🗞️ Mi-novembre, il n’était pourtant pas inscrit au fichier national : une loi de 2021 attendait encore son décret d’application.",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261201-250b6600-th.jpg"
-    },
-    {
-      "channel": "x",
-      "at": "2026-12-02T09:24:42.673Z",
-      "titre": "Né de son grand-père : le premier ourson de la vallée d’Aspe depuis 2004",
-      "lien": "https://passion-aquitaine.ouest-france.fr/oursons-bearn-vallee-aspe-consanguinite/",
-      "lienPost": null,
-      "format": "reponse",
-      "texte": "🧬 Un ourson peut-il naître de son propre grand-père ? C’est le cas en vallée d’Aspe, où le petit d’Arriu est le premier né depuis 2004. La consanguinité des ours pyrénéens interroge.",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261201-70cddad4-x.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "threads",
-      "dueAt": "2026-12-03T07:27:23.036Z",
-      "prochainPassage": "2026-12-03T08:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Pop-corn aux girafes : 13 500 personnes réclament l’interdiction au zoo de La Palmyre"
-    },
     {
       "channel": "facebook",
       "dueAt": "2026-12-03T08:08:04.499Z",
@@ -744,7 +703,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 830,
+    "releves": 831,
     "parReseau": {
       "instagram": {
         "posts": 99,
@@ -906,16 +865,16 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-03T07:01:13.551Z",
-    "posts": 10,
+    "genereLe": "2026-12-03T07:31:35.808Z",
+    "posts": 11,
     "parReseau": {
+      "threads": {
+        "posts": 4,
+        "moyenne": 23.3
+      },
       "facebook": {
         "posts": 2,
         "moyenne": 8.5
-      },
-      "threads": {
-        "posts": 3,
-        "moyenne": 6.7
       },
       "instagram": {
         "posts": 2,
@@ -928,8 +887,8 @@
     },
     "parFormat": {
       "reponse": {
-        "posts": 3,
-        "moyenne": 6.7
+        "posts": 4,
+        "moyenne": 23.3
       },
       "card": {
         "posts": 2,
@@ -941,13 +900,13 @@
       }
     },
     "parCreneau": {
+      "matin": {
+        "posts": 7,
+        "moyenne": 14.6
+      },
       "soir": {
         "posts": 2,
         "moyenne": 7
-      },
-      "matin": {
-        "posts": 6,
-        "moyenne": 4.8
       },
       "après-midi": {
         "posts": 2,
@@ -957,8 +916,8 @@
     "parCreneauReseau": {
       "threads": {
         "7 h – 8 h 30": {
-          "posts": 1,
-          "moyenne": 9
+          "posts": 2,
+          "moyenne": 41
         },
         "10 h – 11 h 30": {
           "posts": 1,
@@ -1004,29 +963,26 @@
         }
       }
     },
-    "interactionsTotal": 44,
+    "interactionsTotal": 117,
     "meilleur": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36403",
-      "channel": "facebook",
-      "mediaId": "227437307428711_1810469521078928",
-      "publieLe": "2026-12-01T20:16:47.115Z",
-      "format": null,
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36411",
+      "channel": "threads",
+      "mediaId": "17916954210489660",
+      "publieLe": "2026-12-02T07:11:28.333Z",
+      "format": "reponse",
       "jalon": 1,
-      "releveLe": "2026-12-02T20:20:36.232Z",
-      "likes": 11,
+      "releveLe": "2026-12-03T07:20:46.569Z",
+      "likes": 71,
       "commentairesBruts": 1,
-      "partages": 3,
-      "vues": 14400,
-      "reactions": 11,
-      "portee": 0,
-      "clics": 211,
+      "partages": 2,
+      "vues": 4668,
       "commentaires": 0,
       "v": 2,
-      "titre": "Sous la Dune du Pilat, des outils de pêche de l’âge du fer menacés par l’océan",
-      "lien": "https://www.facebook.com/1720946116697936/posts/1810469521078928",
+      "titre": "Né de son grand-père : le premier ourson de la vallée d’Aspe depuis 2004",
+      "lien": "https://www.threads.com/@lovaquitaine/post/Dgb-xPzlv4E",
       "mention": false,
-      "creneau": "soir",
-      "creneauReseau": "20 h – 21 h 30"
+      "creneau": "matin",
+      "creneauReseau": "7 h – 8 h 30"
     },
     "moinsBon": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36396",
@@ -1054,12 +1010,12 @@
         "moyenne": 3.6
       },
       "sans": {
-        "posts": 5,
-        "moyenne": 5.2
+        "posts": 6,
+        "moyenne": 16.5
       }
     },
     "publies": {
-      "threads": 6,
+      "threads": 7,
       "x": 6,
       "instagram": 4,
       "facebook": 4,
@@ -1101,15 +1057,15 @@
       "x": null
     },
     "engagement": {
+      "threads": 1.97,
       "facebook": 0.02,
-      "threads": 0.57,
       "instagram": 0.03
     },
     "conseils": [
-      "Le format « reponse » fait 67 fois mieux que « reply » (6.7 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « reply » de la rotation dans config/channels.json.",
+      "Le format « reponse » fait 233 fois mieux que « reply » (23.3 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « reply » de la rotation dans config/channels.json.",
       "Abonnés : Instagram progresse le plus (+7, +0,1 %).",
-      "Rapporté aux abonnés, Threads engage 28,5 fois plus que Facebook (0,57 % contre 0,02 %) : c’est là que chaque post compte le plus.",
-      "Les mentions n'apportent rien de mesurable pour l'instant (3.6 contre 5.2). À laisser tourner encore un mois avant de conclure."
+      "Rapporté aux abonnés, Threads engage 98,5 fois plus que Facebook (1,97 % contre 0,02 %) : c’est là que chaque post compte le plus.",
+      "Les mentions n'apportent rien de mesurable pour l'instant (3.6 contre 16.5). À laisser tourner encore un mois avant de conclure."
     ]
   },
   "couts": {

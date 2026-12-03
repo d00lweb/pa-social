@@ -1,14 +1,14 @@
 {
   "2026-12": {
     "cle": "2026-12",
-    "publications": 26,
-    "articles": 7,
-    "interactions": 44,
+    "publications": 27,
+    "articles": 8,
+    "interactions": 117,
     "parReseau": {
       "facebook": 4,
       "instagram": 4,
       "x": 6,
-      "threads": 6,
+      "threads": 7,
       "bluesky": 6
     },
     "gains": {
@@ -19,6 +19,13 @@
       "bluesky": 2
     },
     "top": [
+      {
+        "reseau": "threads",
+        "titre": "Né de son grand-père : le premier ourson de la vallée d’Aspe depuis 2004",
+        "lien": "https://www.threads.com/@lovaquitaine/post/Dgb-xPzlv4E",
+        "image": "https://passion-aquitaine.ouest-france.fr/social/20261201-70cddad4-th-vignette.jpg",
+        "interactions": 73
+      },
       {
         "reseau": "facebook",
         "titre": "Sous la Dune du Pilat, des outils de pêche de l’âge du fer menacés par l’océan",
@@ -46,13 +53,6 @@
         "lien": "https://www.instagram.com/p/DgZb93qIG1A/",
         "image": "https://passion-aquitaine.ouest-france.fr/social/20261201-a5aa0b47-1-vignette.jpg",
         "interactions": 6
-      },
-      {
-        "reseau": "facebook",
-        "titre": "Elvis à Bordeaux, une soirée rock’n’roll dans un chai de 1870",
-        "lien": "https://www.facebook.com/1720946116697936/posts/1809687034490510",
-        "image": "https://passion-aquitaine.ouest-france.fr/social/20261201-a5aa0b47-1-vignette.jpg",
-        "interactions": 3
       }
     ]
   },

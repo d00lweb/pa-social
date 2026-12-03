@@ -1,6 +1,6 @@
 {
-  "genereLe": "2026-12-03T22:21:30.094Z",
-  "jour": "2026-12-03",
+  "genereLe": "2026-12-03T23:01:07.388Z",
+  "jour": "2026-12-04",
   "reseaux": {
     "instagram": {
       "actif": true,
@@ -24,7 +24,7 @@
         "end": 7
       },
       "formats": null,
-      "aujourdhui": 2,
+      "aujourdhui": 0,
       "semaine": 14,
       "total": 115,
       "dernier": "2026-12-03T14:28:52.313Z",
@@ -60,7 +60,7 @@
         "image",
         "reply"
       ],
-      "aujourdhui": 3,
+      "aujourdhui": 0,
       "semaine": 15,
       "total": 117,
       "dernier": "2026-12-03T14:34:52.327Z",
@@ -88,7 +88,7 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 2,
+      "aujourdhui": 0,
       "semaine": 14,
       "total": 112,
       "dernier": "2026-12-03T14:14:20.140Z",
@@ -122,7 +122,7 @@
       "formats": [
         "reponse"
       ],
-      "aujourdhui": 3,
+      "aujourdhui": 0,
       "semaine": 15,
       "total": 114,
       "dernier": "2026-12-03T12:26:47.868Z",
@@ -156,7 +156,7 @@
       "formats": [
         "reponse"
       ],
-      "aujourdhui": 1,
+      "aujourdhui": 0,
       "semaine": 13,
       "total": 115,
       "dernier": "2026-12-03T09:01:43.243Z",
@@ -661,7 +661,7 @@
   ],
   "jetons": {
     "v": 2,
-    "verifieLe": "2026-12-02T23:00:45.796Z",
+    "verifieLe": "2026-12-03T23:01:07.388Z",
     "meta": {
       "expireLe": null,
       "restant": null,
@@ -685,7 +685,7 @@
     },
     "threads": {
       "expireLe": "2027-01-30T23:58:32.000Z",
-      "restant": 59,
+      "restant": 58,
       "renouvellement": "automatique",
       "valide": true,
       "type": "USER",
@@ -761,42 +761,42 @@
   },
   "abonnes": {
     "instagram": {
-      "debut": 10122,
-      "fin": 10134,
-      "gain": 12,
+      "debut": 10127,
+      "fin": 10135,
+      "gain": 8,
       "pct": 0.1,
-      "depuis": "2026-11-26",
-      "au": "2026-12-03"
+      "depuis": "2026-11-27",
+      "au": "2026-12-04"
     },
     "facebook": {
       "debut": 42536,
-      "fin": 42545,
-      "gain": 9,
+      "fin": 42542,
+      "gain": 6,
       "pct": 0,
-      "depuis": "2026-11-26",
-      "au": "2026-12-03"
+      "depuis": "2026-11-27",
+      "au": "2026-12-04"
     },
     "bluesky": {
       "debut": 15,
       "fin": 18,
       "gain": 3,
       "pct": 20,
-      "depuis": "2026-11-26",
-      "au": "2026-12-03"
+      "depuis": "2026-11-27",
+      "au": "2026-12-04"
     },
     "threads": {
-      "debut": 1176,
+      "debut": 1178,
       "fin": 1180,
-      "gain": 4,
-      "pct": 0.3,
-      "depuis": "2026-11-26",
-      "au": "2026-12-03"
+      "gain": 2,
+      "pct": 0.2,
+      "depuis": "2026-11-27",
+      "au": "2026-12-04"
     },
     "x": null
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-03T22:21:34.165Z",
+    "genereLe": "2026-12-03T23:01:11.400Z",
     "posts": 20,
     "parReseau": {
       "threads": {
@@ -967,19 +967,19 @@
     "abonnes": {
       "instagram": {
         "debut": 10127,
-        "fin": 10134,
-        "gain": 7,
+        "fin": 10135,
+        "gain": 8,
         "pct": 0.1,
         "depuis": "2026-12-01",
-        "au": "2026-12-03"
+        "au": "2026-12-04"
       },
       "facebook": {
         "debut": 42542,
-        "fin": 42545,
-        "gain": 3,
+        "fin": 42542,
+        "gain": 0,
         "pct": 0,
         "depuis": "2026-12-01",
-        "au": "2026-12-03"
+        "au": "2026-12-04"
       },
       "bluesky": {
         "debut": 16,
@@ -987,7 +987,7 @@
         "gain": 2,
         "pct": 12.5,
         "depuis": "2026-12-01",
-        "au": "2026-12-03"
+        "au": "2026-12-04"
       },
       "threads": {
         "debut": 1179,
@@ -995,7 +995,7 @@
         "gain": 1,
         "pct": 0.1,
         "depuis": "2026-12-01",
-        "au": "2026-12-03"
+        "au": "2026-12-04"
       },
       "x": null
     },
@@ -1006,24 +1006,24 @@
     },
     "conseils": [
       "Le format « reponse » fait 168 fois mieux que « image » (16.8 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json.",
-      "Abonnés : Instagram progresse le plus (+7, +0,1 %).",
+      "Abonnés : Instagram progresse le plus (+8, +0,1 %).",
       "Rapporté aux abonnés, Threads engage 142 fois plus que Facebook (1,42 % contre 0,01 %) : c’est là que chaque post compte le plus.",
       "Les mentions n'apportent rien de mesurable pour l'instant (2.4 contre 10). À laisser tourner encore un mois avant de conclure."
     ]
   },
   "couts": {
     "jour": {
-      "appels": 5,
-      "entree": 49225,
-      "sortie": 5262,
-      "cout": 0.30214,
-      "cle": "2026-12-03"
+      "appels": 0,
+      "entree": 0,
+      "sortie": 0,
+      "cout": 0,
+      "cle": "2026-12-04"
     },
     "semaine": {
-      "appels": 23,
-      "entree": 193193,
-      "sortie": 21294,
-      "cout": 1.198652
+      "appels": 21,
+      "entree": 177324,
+      "sortie": 19575,
+      "cout": 1.100796
     },
     "mois": {
       "appels": 13,
@@ -1032,16 +1032,12 @@
       "cout": 0.7025920000000001,
       "cle": "2026-12"
     },
-    "projection": 7.26,
+    "projection": 5.45,
     "moyenneAppel": 0.054,
     "parModele": {
       "claude-opus-5-5": 13
     },
     "serie": [
-      [
-        "2026-11-20",
-        0.3747
-      ],
       [
         "2026-11-21",
         0.1533
@@ -1093,6 +1089,10 @@
       [
         "2026-12-03",
         0.3021
+      ],
+      [
+        "2026-12-04",
+        0
       ]
     ],
     "depuis": "2026-09-23"

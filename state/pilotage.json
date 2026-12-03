@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-03T19:21:17.587Z",
+  "genereLe": "2026-12-03T20:01:32.466Z",
   "jour": "2026-12-03",
   "reseaux": {
     "instagram": {
@@ -89,7 +89,7 @@
       },
       "formats": null,
       "aujourdhui": 2,
-      "semaine": 15,
+      "semaine": 14,
       "total": 112,
       "dernier": "2026-12-03T14:14:20.140Z",
       "lienDernier": "https://www.facebook.com/1720946116697936/posts/1812700177522529"
@@ -634,7 +634,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 846,
+    "releves": 848,
     "parReseau": {
       "instagram": {
         "posts": 101,
@@ -645,7 +645,7 @@
         "interactionsMoyennes": 0.1
       },
       "facebook": {
-        "posts": 97,
+        "posts": 98,
         "interactionsMoyennes": 1.5
       },
       "threads": {
@@ -706,9 +706,9 @@
     },
     "facebook": {
       "publications": 5,
-      "vues": 17671,
+      "vues": 17719,
       "invisible": false,
-      "depuis": "2026-11-30T08:09:12.026Z"
+      "depuis": "2026-11-30T20:27:43.831Z"
     },
     "alertes": {
       "threads": "2026-11-S3",
@@ -796,16 +796,16 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-03T19:21:22.113Z",
-    "posts": 19,
+    "genereLe": "2026-12-03T20:01:40.465Z",
+    "posts": 20,
     "parReseau": {
       "threads": {
         "posts": 6,
         "moyenne": 16.8
       },
       "facebook": {
-        "posts": 3,
-        "moyenne": 5.7
+        "posts": 4,
+        "moyenne": 4.8
       },
       "instagram": {
         "posts": 4,
@@ -840,8 +840,8 @@
         "moyenne": 11
       },
       "soir": {
-        "posts": 4,
-        "moyenne": 4
+        "posts": 5,
+        "moyenne": 3.6
       },
       "après-midi": {
         "posts": 5,
@@ -883,8 +883,8 @@
       },
       "facebook": {
         "20 h – 21 h 30": {
-          "posts": 1,
-          "moyenne": 14
+          "posts": 2,
+          "moyenne": 8
         },
         "8 h – 9 h 30": {
           "posts": 2,
@@ -906,7 +906,7 @@
         }
       }
     },
-    "interactionsTotal": 130,
+    "interactionsTotal": 132,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36411",
       "channel": "threads",
@@ -953,8 +953,8 @@
         "moyenne": 2.4
       },
       "sans": {
-        "posts": 10,
-        "moyenne": 10.8
+        "posts": 11,
+        "moyenne": 10
       }
     },
     "publies": {
@@ -1008,7 +1008,7 @@
       "Le format « reponse » fait 168 fois mieux que « image » (16.8 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json.",
       "Abonnés : Instagram progresse le plus (+7, +0,1 %).",
       "Rapporté aux abonnés, Threads engage 142 fois plus que Facebook (1,42 % contre 0,01 %) : c’est là que chaque post compte le plus.",
-      "Les mentions n'apportent rien de mesurable pour l'instant (2.4 contre 10.8). À laisser tourner encore un mois avant de conclure."
+      "Les mentions n'apportent rien de mesurable pour l'instant (2.4 contre 10). À laisser tourner encore un mois avant de conclure."
     ]
   },
   "couts": {

@@ -137,8 +137,10 @@ export function creditDeLegende(legende) {
     .replace(/&#(\d+);/g, (e, n) => ENTITES[e] ?? String.fromCodePoint(Number(n)))
     .replace(/&[#\w]+;/g, (e) => ENTITES[e] ?? ' ').replace(/\s+/g, ' ').trim();
   const segments = t.split(/\s[–—-]\s/);
-  const auteur = t.includes('©') ? t.split('©').pop() : segments.length > 1 ? segments.at(-1) : '';
-  const net = String(auteur ?? '').trim().replace(/[.]$/, '');
+  // « © X », sinon « … @X » en fin de légende (usage de la rédaction), sinon « … – X »
+  const arobase = /(?:^|\s)@\s?([^@\s][^@]{1,59})$/.exec(t)?.[1];
+  const auteur = t.includes('©') ? t.split('©').pop() : arobase ?? (segments.length > 1 ? segments.at(-1) : '');
+  const net = String(auteur ?? '').trim().replace(/^cr[ée]dits?(\s+photos?)?(\s+d[’']origine)?\s*:?\s*/i, '').replace(/[.]$/, '').trim();
   return net && net.length <= 60 ? `© ${net}` : '';
 }
 

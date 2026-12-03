@@ -26,6 +26,8 @@ test('crédit de la photo à la une : après « © », sinon après le dernier t
   assert.equal(creditDeLegende('<p>La girafe se nourrit de feuilles &copy; Eric Kilby</p>'), '© Eric Kilby');
   assert.equal(creditDeLegende('<p>Saint-Maixent reste en alerte &#8211; Ville de Saint-Maixent</p>'), '© Ville de Saint-Maixent');
   assert.equal(creditDeLegende('Une photo sans auteur'), '');
+  assert.equal(creditDeLegende('Deux bébés raies visibles à Biarritz @Valerie Hukalo'), '© Valerie Hukalo', 'crédit en « @ » de la rédaction');
+  assert.equal(creditDeLegende('Le moulin © Crédit photo d’origine : Abbadia'), '© Abbadia', '« Crédit photo : » retiré');
   assert.equal(creditDeLegende('Saint-Jean-de-Luz'), '', 'un trait d’union n’est pas un tiret');
   const html = '<img width="1200" src="https://site.fr/u/a.jpg" class="attachment-post-thumbnail wpimage_36449 wp-post-image" alt="">';
   let appele = '';

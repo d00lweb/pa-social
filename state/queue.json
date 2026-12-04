@@ -283,36 +283,19 @@
           {
             "nom": "Zoo de La Palmyre",
             "handle": "zoolapalmyre_officiel",
-            "abonnes": 41578,
+            "abonnes": 41667,
             "preuve": 3,
             "role": "sujet",
-            "echelon": "sujet"
-          },
-          {
-            "nom": "La Charente-Maritime",
-            "handle": "ma_charente_maritime",
-            "abonnes": 34903,
-            "preuve": 3,
-            "role": "territoire",
-            "echelon": "territoire",
-            "thematique": true
+            "echelon": "sujet",
+            "type": "lieu"
           }
         ],
-        "x": [
-          {
-            "nom": "Charente-Maritime",
-            "handle": "departement17",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "territoire",
-            "echelon": "territoire",
-            "thematique": true
-          }
-        ],
+        "x": [],
         "bluesky": [],
         "threads": [],
         "facebook": []
-      }
+      },
+      "comptesV": 3
     },
     "previewSent": false,
     "prevuInitialement": 1796405525521,
@@ -321,9 +304,9 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36452",
     "channel": "facebook",
-    "dueAt": 1796412688810,
+    "dueAt": 1796412581078,
     "status": "pending",
-    "attempts": 0,
+    "attempts": 1,
     "article": {
       "title": "Pop-corn aux girafes : 13 500 personnes réclament l’interdiction au zoo de La Palmyre",
       "link": "https://passion-aquitaine.ouest-france.fr/zoo-palmyre-pop-corn-girafes-petition/",
@@ -410,40 +393,24 @@
           {
             "nom": "Zoo de La Palmyre",
             "handle": "zoolapalmyre_officiel",
-            "abonnes": 41578,
+            "abonnes": 41667,
             "preuve": 3,
             "role": "sujet",
-            "echelon": "sujet"
-          },
-          {
-            "nom": "La Charente-Maritime",
-            "handle": "ma_charente_maritime",
-            "abonnes": 34903,
-            "preuve": 3,
-            "role": "territoire",
-            "echelon": "territoire",
-            "thematique": true
+            "echelon": "sujet",
+            "type": "lieu"
           }
         ],
-        "x": [
-          {
-            "nom": "Charente-Maritime",
-            "handle": "departement17",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "territoire",
-            "echelon": "territoire",
-            "thematique": true
-          }
-        ],
+        "x": [],
         "bluesky": [],
         "threads": [],
         "facebook": []
-      }
+      },
+      "comptesV": 3
     },
     "previewSent": false,
     "prevuInitialement": 1796372645136,
-    "raison": "un autre post occupait déjà ce créneau"
+    "raison": "un autre post occupait déjà ce créneau",
+    "lastError": "Image 503 : https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/girafe-profil-zoo-palmyre.jpg"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36457",

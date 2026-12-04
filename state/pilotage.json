@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-04T14:21:18.275Z",
+  "genereLe": "2026-12-04T15:01:11.336Z",
   "jour": "2026-12-04",
   "reseaux": {
     "instagram": {
@@ -705,7 +705,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 864,
+    "releves": 866,
     "parReseau": {
       "instagram": {
         "posts": 103,
@@ -867,23 +867,23 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-04T14:21:28.560Z",
-    "posts": 28,
+    "genereLe": "2026-12-04T15:01:19.838Z",
+    "posts": 30,
     "parReseau": {
       "threads": {
         "posts": 9,
         "moyenne": 16.1
       },
       "instagram": {
-        "posts": 5,
-        "moyenne": 5.4
+        "posts": 6,
+        "moyenne": 4.7
       },
       "facebook": {
         "posts": 6,
         "moyenne": 3.5
       },
       "bluesky": {
-        "posts": 8,
+        "posts": 9,
         "moyenne": 0.1
       }
     },
@@ -901,7 +901,7 @@
         "moyenne": 0
       },
       "image": {
-        "posts": 1,
+        "posts": 2,
         "moyenne": 0
       }
     },
@@ -915,8 +915,8 @@
         "moyenne": 3.6
       },
       "après-midi": {
-        "posts": 9,
-        "moyenne": 2.2
+        "posts": 11,
+        "moyenne": 1.9
       }
     },
     "parCreneauReseau": {
@@ -944,8 +944,8 @@
           "moyenne": 6.3
         },
         "hors créneau": {
-          "posts": 1,
-          "moyenne": 6
+          "posts": 2,
+          "moyenne": 3.5
         },
         "18 h – 19 h 30": {
           "posts": 1,
@@ -978,10 +978,14 @@
         "18 h – 19 h 30": {
           "posts": 2,
           "moyenne": 0
+        },
+        "hors créneau": {
+          "posts": 1,
+          "moyenne": 0
         }
       }
     },
-    "interactionsTotal": 194,
+    "interactionsTotal": 195,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36411",
       "channel": "threads",
@@ -1004,35 +1008,32 @@
     },
     "moinsBon": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36467",
-      "channel": "facebook",
-      "mediaId": "227437307428711_1812700177522529",
-      "publieLe": "2026-12-03T14:14:20.140Z",
-      "format": null,
+      "channel": "bluesky",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n3riosck6o2s",
+      "publieLe": "2026-12-03T14:34:52.327Z",
+      "format": "image",
       "jalon": 1,
-      "releveLe": "2026-12-04T14:21:18.275Z",
+      "releveLe": "2026-12-04T15:01:11.336Z",
       "likes": 0,
-      "commentairesBruts": 1,
+      "commentairesBruts": 0,
       "partages": 0,
-      "vues": 530,
-      "reactions": 0,
-      "portee": 0,
-      "clics": 6,
+      "vues": null,
       "commentaires": 0,
       "v": 2,
       "titre": "Niort en vigilance, mais laver sa voiture chez soi reste interdit",
-      "lien": "https://www.facebook.com/1720946116697936/posts/1812700177522529",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3riosck6o2s",
       "mention": false,
       "creneau": "après-midi",
       "creneauReseau": "hors créneau"
     },
     "mentions": {
       "avec": {
-        "posts": 9,
-        "moyenne": 2.4
+        "posts": 10,
+        "moyenne": 2.3
       },
       "sans": {
-        "posts": 19,
-        "moyenne": 9.1
+        "posts": 20,
+        "moyenne": 8.6
       }
     },
     "publies": {

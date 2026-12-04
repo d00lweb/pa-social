@@ -2254,5 +2254,1209 @@
     "previewSent": false,
     "prevuInitialement": 1796380030659,
     "raison": "un autre post occupait déjà ce créneau"
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36490",
+    "channel": "instagram",
+    "dueAt": 1796664506658,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Enchaînée dans un cirque près de Paris, une éléphante de 62 ans trouve enfin la paix en Haute-Vienne",
+      "link": "https://passion-aquitaine.ouest-france.fr/elephant-haven-vicky-elephante-saisie-cirque/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36490",
+      "pubDate": "Fri, 04 Dec 2026 06:46:10 +0000",
+      "date": 1796366770000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Haute-Vienne",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/elephant-enclos-feuillage-haute.jpg",
+      "description": "Elephant Haven accueille Vicky, 62 ans, saisie en 2006 dans un cirque francilien puis vingt ans à Gdańsk. Ses anciennes compagnes attendent encore."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Haute-Vienne",
+      "visuel": {
+        "titre": "Enchaînée dans un cirque près de Paris, une éléphante de 62 ans trouve enfin la paix",
+        "surlignage": "62 ans",
+        "description": "Saisie en 2006 dans un cirque francilien, Vicky a passé vingt ans au zoo de Gdańsk. Elle finit sa vie au sanctuaire Elephant Haven, à Bussière-Galant, seul du genre en France.",
+        "texte_alternatif": "Vicky, éléphante d’Asie de 62 ans, finit sa vie au sanctuaire Elephant Haven, à Bussière-Galant en Haute-Vienne, après un cirque près de Paris et vingt ans au zoo de Gdańsk.",
+        "essentiel": [
+          {
+            "gros": "2 000 km",
+            "texte": "le trajet de Vicky depuis le zoo de Gdańsk jusqu’à Bussière-Galant"
+          },
+          {
+            "gros": "3 éléphantes",
+            "texte": "la limite fixée par la préfecture à Elephant Haven, déjà atteinte"
+          },
+          {
+            "gros": "2028",
+            "texte": "fin des animaux sauvages dans les cirques itinérants en France"
+          }
+        ],
+        "sujet": "Vicky, éléphante retraitée en Haute-Vienne",
+        "accroche": "Dans son camion, Vicky vivait seule, enchaînée en permanence, la trompe et une patte paralysées"
+      },
+      "entites": [
+        {
+          "nom": "Elephant Haven",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "One Voice",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Zoo de Gdańsk",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Code Animal",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Cirque Willie Zavatta",
+          "role": "cible",
+          "type": "organisation"
+        },
+        {
+          "nom": "Bussière-Galant",
+          "role": "tutelle",
+          "type": "organisation"
+        },
+        {
+          "nom": "Parc du Reynou",
+          "role": "acteur",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "éléphant",
+        "animalisme",
+        "zoologie"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "parczooreynou"
+      ],
+      "lieu": {
+        "id": "228169691058500",
+        "nom": "Haute-Vienne",
+        "niveau": "departement"
+      },
+      "instagram": {
+        "texte": "Le zoo de Gdańsk n’a plus d’éléphant : 🐘 Vicky est partie finir sa vie en Haute-Vienne\nÀ Gdańsk, on l’appelait Wiki. Seule depuis la mort de sa compagne Katka, l’éléphante de 62 ans a rejoint Gandhi et Delhi au sanctuaire Elephant Haven, à Bussière-Galant.",
+        "hashtags": [
+          "#HauteVienne",
+          "#Elephant",
+          "#BienEtreAnimal"
+        ]
+      },
+      "facebook": {
+        "texte": "À Gdańsk, Vicky a quitté le zoo avec son soigneur de toujours, et elle a salué ses nouvelles compagnes dès qu’elle les a vues 🐘"
+      },
+      "bluesky": {
+        "texte": "🐘 Que deviendront les éléphants de cirque en 2028 ? En Haute-Vienne, le sanctuaire Elephant Haven, seul du genre en France, accueille Vicky, 62 ans. Ses anciennes compagnes Belinda et Pira attendent encore.",
+        "hashtag": "#HauteVienne"
+      },
+      "threads": {
+        "texte": "Plus de 2 000 kilomètres pour une retraite 🐘 C’est le voyage de Vicky, 62 ans, du zoo de Gdańsk jusqu’à Bussière-Galant. Trouvée enchaînée dans un camion près de Paris en 2006, elle rejoint Gandhi et Delhi à Elephant Haven, fermé au public. Le sanctuaire voudrait s’agrandir. Faut-il plus de lieux comme celui-ci ?",
+        "sujet": "Haute-Vienne"
+      },
+      "x": {
+        "texte": "Bussière-Galant, Haute-Vienne : 🐘 Vicky, 62 ans, saisie en 2006 dans un cirque près de Paris, y finit sa vie après vingt ans au zoo de Gdańsk. Elle est la troisième éléphante du sanctuaire."
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17017,
+        "output": 1521
+      },
+      "angles": {
+        "instagram": "détail méconnu",
+        "facebook": "image évocatrice",
+        "bluesky": "question intrigante",
+        "threads": "chiffre ou fait marquant en tête",
+        "x": "lieu en tête"
+      },
+      "lieuSource": {
+        "precis": "Elephant Haven",
+        "ville": "Bussière-Galant",
+        "departement": "Haute-Vienne"
+      },
+      "lieuNom": "Elephant Haven",
+      "commune": "Bussière-Galant",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Elephant Haven",
+            "handle": "elephant_haven_europe",
+            "abonnes": 4664,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 1
+          },
+          {
+            "nom": "Parc du Reynou",
+            "handle": "parczooreynou",
+            "abonnes": 7139,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 2
+          },
+          {
+            "nom": "Code Animal",
+            "handle": "code_animal",
+            "abonnes": 12978,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          }
+        ],
+        "x": [
+          {
+            "nom": "Elephant Haven",
+            "handle": "elephanthaven",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          },
+          {
+            "nom": "One Voice",
+            "handle": "onevoiceanimal",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "One Voice",
+            "handle": "one-voice.fr",
+            "abonnes": 1093,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36490",
+    "channel": "bluesky",
+    "dueAt": 1796455674774,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Enchaînée dans un cirque près de Paris, une éléphante de 62 ans trouve enfin la paix en Haute-Vienne",
+      "link": "https://passion-aquitaine.ouest-france.fr/elephant-haven-vicky-elephante-saisie-cirque/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36490",
+      "pubDate": "Fri, 04 Dec 2026 06:46:10 +0000",
+      "date": 1796366770000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Haute-Vienne",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/elephant-enclos-feuillage-haute.jpg",
+      "description": "Elephant Haven accueille Vicky, 62 ans, saisie en 2006 dans un cirque francilien puis vingt ans à Gdańsk. Ses anciennes compagnes attendent encore."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Haute-Vienne",
+      "visuel": {
+        "titre": "Enchaînée dans un cirque près de Paris, une éléphante de 62 ans trouve enfin la paix",
+        "surlignage": "62 ans",
+        "description": "Saisie en 2006 dans un cirque francilien, Vicky a passé vingt ans au zoo de Gdańsk. Elle finit sa vie au sanctuaire Elephant Haven, à Bussière-Galant, seul du genre en France.",
+        "texte_alternatif": "Vicky, éléphante d’Asie de 62 ans, finit sa vie au sanctuaire Elephant Haven, à Bussière-Galant en Haute-Vienne, après un cirque près de Paris et vingt ans au zoo de Gdańsk.",
+        "essentiel": [
+          {
+            "gros": "2 000 km",
+            "texte": "le trajet de Vicky depuis le zoo de Gdańsk jusqu’à Bussière-Galant"
+          },
+          {
+            "gros": "3 éléphantes",
+            "texte": "la limite fixée par la préfecture à Elephant Haven, déjà atteinte"
+          },
+          {
+            "gros": "2028",
+            "texte": "fin des animaux sauvages dans les cirques itinérants en France"
+          }
+        ],
+        "sujet": "Vicky, éléphante retraitée en Haute-Vienne",
+        "accroche": "Dans son camion, Vicky vivait seule, enchaînée en permanence, la trompe et une patte paralysées"
+      },
+      "entites": [
+        {
+          "nom": "Elephant Haven",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "One Voice",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Zoo de Gdańsk",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Code Animal",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Cirque Willie Zavatta",
+          "role": "cible",
+          "type": "organisation"
+        },
+        {
+          "nom": "Bussière-Galant",
+          "role": "tutelle",
+          "type": "organisation"
+        },
+        {
+          "nom": "Parc du Reynou",
+          "role": "acteur",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "éléphant",
+        "animalisme",
+        "zoologie"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "parczooreynou"
+      ],
+      "lieu": {
+        "id": "228169691058500",
+        "nom": "Haute-Vienne",
+        "niveau": "departement"
+      },
+      "instagram": {
+        "texte": "Le zoo de Gdańsk n’a plus d’éléphant : 🐘 Vicky est partie finir sa vie en Haute-Vienne\nÀ Gdańsk, on l’appelait Wiki. Seule depuis la mort de sa compagne Katka, l’éléphante de 62 ans a rejoint Gandhi et Delhi au sanctuaire Elephant Haven, à Bussière-Galant.",
+        "hashtags": [
+          "#HauteVienne",
+          "#Elephant",
+          "#BienEtreAnimal"
+        ]
+      },
+      "facebook": {
+        "texte": "À Gdańsk, Vicky a quitté le zoo avec son soigneur de toujours, et elle a salué ses nouvelles compagnes dès qu’elle les a vues 🐘"
+      },
+      "bluesky": {
+        "texte": "🐘 Que deviendront les éléphants de cirque en 2028 ? En Haute-Vienne, le sanctuaire Elephant Haven, seul du genre en France, accueille Vicky, 62 ans. Ses anciennes compagnes Belinda et Pira attendent encore.",
+        "hashtag": "#HauteVienne"
+      },
+      "threads": {
+        "texte": "Plus de 2 000 kilomètres pour une retraite 🐘 C’est le voyage de Vicky, 62 ans, du zoo de Gdańsk jusqu’à Bussière-Galant. Trouvée enchaînée dans un camion près de Paris en 2006, elle rejoint Gandhi et Delhi à Elephant Haven, fermé au public. Le sanctuaire voudrait s’agrandir. Faut-il plus de lieux comme celui-ci ?",
+        "sujet": "Haute-Vienne"
+      },
+      "x": {
+        "texte": "Bussière-Galant, Haute-Vienne : 🐘 Vicky, 62 ans, saisie en 2006 dans un cirque près de Paris, y finit sa vie après vingt ans au zoo de Gdańsk. Elle est la troisième éléphante du sanctuaire."
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17017,
+        "output": 1521
+      },
+      "angles": {
+        "instagram": "détail méconnu",
+        "facebook": "image évocatrice",
+        "bluesky": "question intrigante",
+        "threads": "chiffre ou fait marquant en tête",
+        "x": "lieu en tête"
+      },
+      "lieuSource": {
+        "precis": "Elephant Haven",
+        "ville": "Bussière-Galant",
+        "departement": "Haute-Vienne"
+      },
+      "lieuNom": "Elephant Haven",
+      "commune": "Bussière-Galant",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Elephant Haven",
+            "handle": "elephant_haven_europe",
+            "abonnes": 4664,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 1
+          },
+          {
+            "nom": "Parc du Reynou",
+            "handle": "parczooreynou",
+            "abonnes": 7139,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 2
+          },
+          {
+            "nom": "Code Animal",
+            "handle": "code_animal",
+            "abonnes": 12978,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          }
+        ],
+        "x": [
+          {
+            "nom": "Elephant Haven",
+            "handle": "elephanthaven",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          },
+          {
+            "nom": "One Voice",
+            "handle": "onevoiceanimal",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "One Voice",
+            "handle": "one-voice.fr",
+            "abonnes": 1093,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36490",
+    "channel": "facebook",
+    "dueAt": 1796628702593,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Enchaînée dans un cirque près de Paris, une éléphante de 62 ans trouve enfin la paix en Haute-Vienne",
+      "link": "https://passion-aquitaine.ouest-france.fr/elephant-haven-vicky-elephante-saisie-cirque/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36490",
+      "pubDate": "Fri, 04 Dec 2026 06:46:10 +0000",
+      "date": 1796366770000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Haute-Vienne",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/elephant-enclos-feuillage-haute.jpg",
+      "description": "Elephant Haven accueille Vicky, 62 ans, saisie en 2006 dans un cirque francilien puis vingt ans à Gdańsk. Ses anciennes compagnes attendent encore."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Haute-Vienne",
+      "visuel": {
+        "titre": "Enchaînée dans un cirque près de Paris, une éléphante de 62 ans trouve enfin la paix",
+        "surlignage": "62 ans",
+        "description": "Saisie en 2006 dans un cirque francilien, Vicky a passé vingt ans au zoo de Gdańsk. Elle finit sa vie au sanctuaire Elephant Haven, à Bussière-Galant, seul du genre en France.",
+        "texte_alternatif": "Vicky, éléphante d’Asie de 62 ans, finit sa vie au sanctuaire Elephant Haven, à Bussière-Galant en Haute-Vienne, après un cirque près de Paris et vingt ans au zoo de Gdańsk.",
+        "essentiel": [
+          {
+            "gros": "2 000 km",
+            "texte": "le trajet de Vicky depuis le zoo de Gdańsk jusqu’à Bussière-Galant"
+          },
+          {
+            "gros": "3 éléphantes",
+            "texte": "la limite fixée par la préfecture à Elephant Haven, déjà atteinte"
+          },
+          {
+            "gros": "2028",
+            "texte": "fin des animaux sauvages dans les cirques itinérants en France"
+          }
+        ],
+        "sujet": "Vicky, éléphante retraitée en Haute-Vienne",
+        "accroche": "Dans son camion, Vicky vivait seule, enchaînée en permanence, la trompe et une patte paralysées"
+      },
+      "entites": [
+        {
+          "nom": "Elephant Haven",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "One Voice",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Zoo de Gdańsk",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Code Animal",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Cirque Willie Zavatta",
+          "role": "cible",
+          "type": "organisation"
+        },
+        {
+          "nom": "Bussière-Galant",
+          "role": "tutelle",
+          "type": "organisation"
+        },
+        {
+          "nom": "Parc du Reynou",
+          "role": "acteur",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "éléphant",
+        "animalisme",
+        "zoologie"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "parczooreynou"
+      ],
+      "lieu": {
+        "id": "228169691058500",
+        "nom": "Haute-Vienne",
+        "niveau": "departement"
+      },
+      "instagram": {
+        "texte": "Le zoo de Gdańsk n’a plus d’éléphant : 🐘 Vicky est partie finir sa vie en Haute-Vienne\nÀ Gdańsk, on l’appelait Wiki. Seule depuis la mort de sa compagne Katka, l’éléphante de 62 ans a rejoint Gandhi et Delhi au sanctuaire Elephant Haven, à Bussière-Galant.",
+        "hashtags": [
+          "#HauteVienne",
+          "#Elephant",
+          "#BienEtreAnimal"
+        ]
+      },
+      "facebook": {
+        "texte": "À Gdańsk, Vicky a quitté le zoo avec son soigneur de toujours, et elle a salué ses nouvelles compagnes dès qu’elle les a vues 🐘"
+      },
+      "bluesky": {
+        "texte": "🐘 Que deviendront les éléphants de cirque en 2028 ? En Haute-Vienne, le sanctuaire Elephant Haven, seul du genre en France, accueille Vicky, 62 ans. Ses anciennes compagnes Belinda et Pira attendent encore.",
+        "hashtag": "#HauteVienne"
+      },
+      "threads": {
+        "texte": "Plus de 2 000 kilomètres pour une retraite 🐘 C’est le voyage de Vicky, 62 ans, du zoo de Gdańsk jusqu’à Bussière-Galant. Trouvée enchaînée dans un camion près de Paris en 2006, elle rejoint Gandhi et Delhi à Elephant Haven, fermé au public. Le sanctuaire voudrait s’agrandir. Faut-il plus de lieux comme celui-ci ?",
+        "sujet": "Haute-Vienne"
+      },
+      "x": {
+        "texte": "Bussière-Galant, Haute-Vienne : 🐘 Vicky, 62 ans, saisie en 2006 dans un cirque près de Paris, y finit sa vie après vingt ans au zoo de Gdańsk. Elle est la troisième éléphante du sanctuaire."
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17017,
+        "output": 1521
+      },
+      "angles": {
+        "instagram": "détail méconnu",
+        "facebook": "image évocatrice",
+        "bluesky": "question intrigante",
+        "threads": "chiffre ou fait marquant en tête",
+        "x": "lieu en tête"
+      },
+      "lieuSource": {
+        "precis": "Elephant Haven",
+        "ville": "Bussière-Galant",
+        "departement": "Haute-Vienne"
+      },
+      "lieuNom": "Elephant Haven",
+      "commune": "Bussière-Galant",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Elephant Haven",
+            "handle": "elephant_haven_europe",
+            "abonnes": 4664,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 1
+          },
+          {
+            "nom": "Parc du Reynou",
+            "handle": "parczooreynou",
+            "abonnes": 7139,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 2
+          },
+          {
+            "nom": "Code Animal",
+            "handle": "code_animal",
+            "abonnes": 12978,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          }
+        ],
+        "x": [
+          {
+            "nom": "Elephant Haven",
+            "handle": "elephanthaven",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          },
+          {
+            "nom": "One Voice",
+            "handle": "onevoiceanimal",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "One Voice",
+            "handle": "one-voice.fr",
+            "abonnes": 1093,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36490",
+    "channel": "threads",
+    "dueAt": 1796452205269,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Enchaînée dans un cirque près de Paris, une éléphante de 62 ans trouve enfin la paix en Haute-Vienne",
+      "link": "https://passion-aquitaine.ouest-france.fr/elephant-haven-vicky-elephante-saisie-cirque/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36490",
+      "pubDate": "Fri, 04 Dec 2026 06:46:10 +0000",
+      "date": 1796366770000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Haute-Vienne",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/elephant-enclos-feuillage-haute.jpg",
+      "description": "Elephant Haven accueille Vicky, 62 ans, saisie en 2006 dans un cirque francilien puis vingt ans à Gdańsk. Ses anciennes compagnes attendent encore."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Haute-Vienne",
+      "visuel": {
+        "titre": "Enchaînée dans un cirque près de Paris, une éléphante de 62 ans trouve enfin la paix",
+        "surlignage": "62 ans",
+        "description": "Saisie en 2006 dans un cirque francilien, Vicky a passé vingt ans au zoo de Gdańsk. Elle finit sa vie au sanctuaire Elephant Haven, à Bussière-Galant, seul du genre en France.",
+        "texte_alternatif": "Vicky, éléphante d’Asie de 62 ans, finit sa vie au sanctuaire Elephant Haven, à Bussière-Galant en Haute-Vienne, après un cirque près de Paris et vingt ans au zoo de Gdańsk.",
+        "essentiel": [
+          {
+            "gros": "2 000 km",
+            "texte": "le trajet de Vicky depuis le zoo de Gdańsk jusqu’à Bussière-Galant"
+          },
+          {
+            "gros": "3 éléphantes",
+            "texte": "la limite fixée par la préfecture à Elephant Haven, déjà atteinte"
+          },
+          {
+            "gros": "2028",
+            "texte": "fin des animaux sauvages dans les cirques itinérants en France"
+          }
+        ],
+        "sujet": "Vicky, éléphante retraitée en Haute-Vienne",
+        "accroche": "Dans son camion, Vicky vivait seule, enchaînée en permanence, la trompe et une patte paralysées"
+      },
+      "entites": [
+        {
+          "nom": "Elephant Haven",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "One Voice",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Zoo de Gdańsk",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Code Animal",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Cirque Willie Zavatta",
+          "role": "cible",
+          "type": "organisation"
+        },
+        {
+          "nom": "Bussière-Galant",
+          "role": "tutelle",
+          "type": "organisation"
+        },
+        {
+          "nom": "Parc du Reynou",
+          "role": "acteur",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "éléphant",
+        "animalisme",
+        "zoologie"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "parczooreynou"
+      ],
+      "lieu": {
+        "id": "228169691058500",
+        "nom": "Haute-Vienne",
+        "niveau": "departement"
+      },
+      "instagram": {
+        "texte": "Le zoo de Gdańsk n’a plus d’éléphant : 🐘 Vicky est partie finir sa vie en Haute-Vienne\nÀ Gdańsk, on l’appelait Wiki. Seule depuis la mort de sa compagne Katka, l’éléphante de 62 ans a rejoint Gandhi et Delhi au sanctuaire Elephant Haven, à Bussière-Galant.",
+        "hashtags": [
+          "#HauteVienne",
+          "#Elephant",
+          "#BienEtreAnimal"
+        ]
+      },
+      "facebook": {
+        "texte": "À Gdańsk, Vicky a quitté le zoo avec son soigneur de toujours, et elle a salué ses nouvelles compagnes dès qu’elle les a vues 🐘"
+      },
+      "bluesky": {
+        "texte": "🐘 Que deviendront les éléphants de cirque en 2028 ? En Haute-Vienne, le sanctuaire Elephant Haven, seul du genre en France, accueille Vicky, 62 ans. Ses anciennes compagnes Belinda et Pira attendent encore.",
+        "hashtag": "#HauteVienne"
+      },
+      "threads": {
+        "texte": "Plus de 2 000 kilomètres pour une retraite 🐘 C’est le voyage de Vicky, 62 ans, du zoo de Gdańsk jusqu’à Bussière-Galant. Trouvée enchaînée dans un camion près de Paris en 2006, elle rejoint Gandhi et Delhi à Elephant Haven, fermé au public. Le sanctuaire voudrait s’agrandir. Faut-il plus de lieux comme celui-ci ?",
+        "sujet": "Haute-Vienne"
+      },
+      "x": {
+        "texte": "Bussière-Galant, Haute-Vienne : 🐘 Vicky, 62 ans, saisie en 2006 dans un cirque près de Paris, y finit sa vie après vingt ans au zoo de Gdańsk. Elle est la troisième éléphante du sanctuaire."
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17017,
+        "output": 1521
+      },
+      "angles": {
+        "instagram": "détail méconnu",
+        "facebook": "image évocatrice",
+        "bluesky": "question intrigante",
+        "threads": "chiffre ou fait marquant en tête",
+        "x": "lieu en tête"
+      },
+      "lieuSource": {
+        "precis": "Elephant Haven",
+        "ville": "Bussière-Galant",
+        "departement": "Haute-Vienne"
+      },
+      "lieuNom": "Elephant Haven",
+      "commune": "Bussière-Galant",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Elephant Haven",
+            "handle": "elephant_haven_europe",
+            "abonnes": 4664,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 1
+          },
+          {
+            "nom": "Parc du Reynou",
+            "handle": "parczooreynou",
+            "abonnes": 7139,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 2
+          },
+          {
+            "nom": "Code Animal",
+            "handle": "code_animal",
+            "abonnes": 12978,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          }
+        ],
+        "x": [
+          {
+            "nom": "Elephant Haven",
+            "handle": "elephanthaven",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          },
+          {
+            "nom": "One Voice",
+            "handle": "onevoiceanimal",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "One Voice",
+            "handle": "one-voice.fr",
+            "abonnes": 1093,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
+    "channel": "instagram",
+    "dueAt": 1796729655330,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France",
+      "link": "https://passion-aquitaine.ouest-france.fr/chu-bordeaux-premier-palmares-point/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
+      "pubDate": "Fri, 04 Dec 2026 06:52:34 +0000",
+      "date": 1796367154000,
+      "categories": [
+        "Actus",
+        "Bordeaux",
+        "Gironde"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/equipe-chirurgicale-bloc-operatoire.jpg",
+      "description": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Bordeaux",
+      "entites": [],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": {
+        "id": "115838035093755",
+        "nom": "Bordeaux",
+        "niveau": "departement"
+      },
+      "visuel": {
+        "titre": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France",
+        "surlignage": "France",
+        "description": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
+        "texte_alternatif": "Bordeaux : Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France",
+        "sujet": "",
+        "essentiel": [],
+        "accroche": ""
+      },
+      "instagram": {
+        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
+        "hashtags": [
+          "#Bordeaux",
+          "#NouvelleAquitaine",
+          "#Decouverte"
+        ]
+      },
+      "facebook": {
+        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête."
+      },
+      "bluesky": {
+        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
+        "hashtag": "#Bordeaux"
+      },
+      "threads": {
+        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
+        "sujet": "Bordeaux"
+      },
+      "x": {
+        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête."
+      },
+      "source": "regles",
+      "lieuSource": {
+        "precis": "",
+        "ville": "",
+        "departement": "Bordeaux"
+      },
+      "lieuNom": "Bordeaux",
+      "commune": null,
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
+    "channel": "bluesky",
+    "dueAt": 1796468724350,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France",
+      "link": "https://passion-aquitaine.ouest-france.fr/chu-bordeaux-premier-palmares-point/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
+      "pubDate": "Fri, 04 Dec 2026 06:52:34 +0000",
+      "date": 1796367154000,
+      "categories": [
+        "Actus",
+        "Bordeaux",
+        "Gironde"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/equipe-chirurgicale-bloc-operatoire.jpg",
+      "description": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Bordeaux",
+      "entites": [],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": {
+        "id": "115838035093755",
+        "nom": "Bordeaux",
+        "niveau": "departement"
+      },
+      "visuel": {
+        "titre": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France",
+        "surlignage": "France",
+        "description": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
+        "texte_alternatif": "Bordeaux : Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France",
+        "sujet": "",
+        "essentiel": [],
+        "accroche": ""
+      },
+      "instagram": {
+        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
+        "hashtags": [
+          "#Bordeaux",
+          "#NouvelleAquitaine",
+          "#Decouverte"
+        ]
+      },
+      "facebook": {
+        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête."
+      },
+      "bluesky": {
+        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
+        "hashtag": "#Bordeaux"
+      },
+      "threads": {
+        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
+        "sujet": "Bordeaux"
+      },
+      "x": {
+        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête."
+      },
+      "source": "regles",
+      "lieuSource": {
+        "precis": "",
+        "ville": "",
+        "departement": "Bordeaux"
+      },
+      "lieuNom": "Bordeaux",
+      "commune": null,
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
+    "channel": "facebook",
+    "dueAt": 1796671714968,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France",
+      "link": "https://passion-aquitaine.ouest-france.fr/chu-bordeaux-premier-palmares-point/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
+      "pubDate": "Fri, 04 Dec 2026 06:52:34 +0000",
+      "date": 1796367154000,
+      "categories": [
+        "Actus",
+        "Bordeaux",
+        "Gironde"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/equipe-chirurgicale-bloc-operatoire.jpg",
+      "description": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Bordeaux",
+      "entites": [],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": {
+        "id": "115838035093755",
+        "nom": "Bordeaux",
+        "niveau": "departement"
+      },
+      "visuel": {
+        "titre": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France",
+        "surlignage": "France",
+        "description": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
+        "texte_alternatif": "Bordeaux : Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France",
+        "sujet": "",
+        "essentiel": [],
+        "accroche": ""
+      },
+      "instagram": {
+        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
+        "hashtags": [
+          "#Bordeaux",
+          "#NouvelleAquitaine",
+          "#Decouverte"
+        ]
+      },
+      "facebook": {
+        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête."
+      },
+      "bluesky": {
+        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
+        "hashtag": "#Bordeaux"
+      },
+      "threads": {
+        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
+        "sujet": "Bordeaux"
+      },
+      "x": {
+        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête."
+      },
+      "source": "regles",
+      "lieuSource": {
+        "precis": "",
+        "ville": "",
+        "departement": "Bordeaux"
+      },
+      "lieuNom": "Bordeaux",
+      "commune": null,
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
+    "channel": "threads",
+    "dueAt": 1796462689976,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France",
+      "link": "https://passion-aquitaine.ouest-france.fr/chu-bordeaux-premier-palmares-point/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
+      "pubDate": "Fri, 04 Dec 2026 06:52:34 +0000",
+      "date": 1796367154000,
+      "categories": [
+        "Actus",
+        "Bordeaux",
+        "Gironde"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/equipe-chirurgicale-bloc-operatoire.jpg",
+      "description": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Bordeaux",
+      "entites": [],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": {
+        "id": "115838035093755",
+        "nom": "Bordeaux",
+        "niveau": "departement"
+      },
+      "visuel": {
+        "titre": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France",
+        "surlignage": "France",
+        "description": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
+        "texte_alternatif": "Bordeaux : Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France",
+        "sujet": "",
+        "essentiel": [],
+        "accroche": ""
+      },
+      "instagram": {
+        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
+        "hashtags": [
+          "#Bordeaux",
+          "#NouvelleAquitaine",
+          "#Decouverte"
+        ]
+      },
+      "facebook": {
+        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête."
+      },
+      "bluesky": {
+        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
+        "hashtag": "#Bordeaux"
+      },
+      "threads": {
+        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
+        "sujet": "Bordeaux"
+      },
+      "x": {
+        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête."
+      },
+      "source": "regles",
+      "lieuSource": {
+        "precis": "",
+        "ville": "",
+        "departement": "Bordeaux"
+      },
+      "lieuNom": "Bordeaux",
+      "commune": null,
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
   }
 ]

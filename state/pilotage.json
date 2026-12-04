@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-04T06:21:10.409Z",
+  "genereLe": "2026-12-04T07:00:45.376Z",
   "jour": "2026-12-04",
   "reseaux": {
     "instagram": {
@@ -550,6 +550,15 @@
       "titre": "Pop-corn aux girafes : 13 500 personnes réclament l’interdiction au zoo de La Palmyre"
     },
     {
+      "channel": "threads",
+      "dueAt": "2026-12-05T06:30:05.269Z",
+      "prochainPassage": "2026-12-05T07:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Enchaînée dans un cirque près de Paris, une éléphante de 62 ans trouve enfin la paix en Haute-Vienne"
+    },
+    {
       "channel": "facebook",
       "dueAt": "2026-12-05T07:05:53.853Z",
       "prochainPassage": "2026-12-05T07:20:00.000Z",
@@ -557,6 +566,33 @@
       "prevuInitialement": "2026-12-04T19:24:54.473Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Chevreuils et rats taupiers ravagent la moitié des 500 théiers d’un couple en Dordogne"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-05T07:27:54.774Z",
+      "prochainPassage": "2026-12-05T08:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Enchaînée dans un cirque près de Paris, une éléphante de 62 ans trouve enfin la paix en Haute-Vienne"
+    },
+    {
+      "channel": "threads",
+      "dueAt": "2026-12-05T09:24:49.976Z",
+      "prochainPassage": "2026-12-05T10:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-05T11:05:24.350Z",
+      "prochainPassage": "2026-12-05T11:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France"
     },
     {
       "channel": "instagram",
@@ -622,6 +658,15 @@
       "titre": "Haies, mares, fossés : cette appli transforme le smartphone des viticulteurs en outil de biodiversité"
     },
     {
+      "channel": "facebook",
+      "dueAt": "2026-12-07T07:31:42.593Z",
+      "prochainPassage": "2026-12-07T08:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Enchaînée dans un cirque près de Paris, une éléphante de 62 ans trouve enfin la paix en Haute-Vienne"
+    },
+    {
       "channel": "instagram",
       "dueAt": "2026-12-07T11:28:44.771Z",
       "prochainPassage": "2026-12-07T12:00:00.000Z",
@@ -629,6 +674,33 @@
       "prevuInitialement": "2026-12-06T17:04:21.893Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Haies, mares, fossés : cette appli transforme le smartphone des viticulteurs en outil de biodiversité"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-07T17:28:26.658Z",
+      "prochainPassage": "2026-12-07T18:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Enchaînée dans un cirque près de Paris, une éléphante de 62 ans trouve enfin la paix en Haute-Vienne"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-07T19:28:34.968Z",
+      "prochainPassage": "2026-12-07T20:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-08T11:34:15.330Z",
+      "prochainPassage": "2026-12-08T12:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France"
     }
   ],
   "alertes": [],
@@ -795,7 +867,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-04T06:21:13.245Z",
+    "genereLe": "2026-12-04T07:02:26.554Z",
     "posts": 20,
     "parReseau": {
       "threads": {
@@ -1012,29 +1084,29 @@
   },
   "couts": {
     "jour": {
-      "appels": 1,
-      "entree": 1287,
-      "sortie": 62,
-      "cout": 0.003194,
+      "appels": 7,
+      "entree": 101861,
+      "sortie": 9212,
+      "cout": 0.58849,
       "cle": "2026-12-04"
     },
     "semaine": {
-      "appels": 22,
-      "entree": 178611,
-      "sortie": 19637,
-      "cout": 1.10399
+      "appels": 28,
+      "entree": 279185,
+      "sortie": 28787,
+      "cout": 1.689286
     },
     "mois": {
-      "appels": 14,
-      "entree": 114520,
-      "sortie": 12545,
-      "cout": 0.7057860000000001,
+      "appels": 20,
+      "entree": 215094,
+      "sortie": 21695,
+      "cout": 1.291082,
       "cle": "2026-12"
     },
-    "projection": 5.47,
-    "moyenneAppel": 0.0504,
+    "projection": 10.01,
+    "moyenneAppel": 0.0646,
     "parModele": {
-      "claude-opus-5-5": 13,
+      "claude-opus-5-5": 19,
       "claude-sonnet-5-5": 1
     },
     "serie": [
@@ -1092,7 +1164,7 @@
       ],
       [
         "2026-12-04",
-        0.0032
+        0.5885
       ]
     ],
     "depuis": "2026-09-23"

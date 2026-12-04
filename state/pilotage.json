@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-04T08:00:49.180Z",
+  "genereLe": "2026-12-04T08:20:57.097Z",
   "jour": "2026-12-04",
   "reseaux": {
     "instagram": {
@@ -61,7 +61,7 @@
         "reply"
       ],
       "aujourdhui": 1,
-      "semaine": 16,
+      "semaine": 15,
       "total": 118,
       "dernier": "2026-12-04T08:08:25.894Z",
       "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3tdkpzlkm2a"
@@ -89,7 +89,7 @@
       },
       "formats": null,
       "aujourdhui": 1,
-      "semaine": 15,
+      "semaine": 14,
       "total": 113,
       "dernier": "2026-12-04T08:07:51.648Z",
       "lienDernier": "https://www.facebook.com/1720946116697936/posts/1813568430769037"
@@ -157,7 +157,7 @@
         "reponse"
       ],
       "aujourdhui": 0,
-      "semaine": 13,
+      "semaine": 12,
       "total": 115,
       "dernier": "2026-12-03T09:01:43.243Z",
       "lienDernier": null
@@ -731,19 +731,19 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 850,
+    "releves": 854,
     "parReseau": {
       "instagram": {
         "posts": 101,
         "interactionsMoyennes": 11.6
       },
       "bluesky": {
-        "posts": 102,
+        "posts": 103,
         "interactionsMoyennes": 0.1
       },
       "facebook": {
-        "posts": 98,
-        "interactionsMoyennes": 1.5
+        "posts": 99,
+        "interactionsMoyennes": 2.4
       },
       "threads": {
         "posts": 100,
@@ -803,9 +803,9 @@
     },
     "facebook": {
       "publications": 5,
-      "vues": 17719,
+      "vues": 18944,
       "invisible": false,
-      "depuis": "2026-11-30T20:27:43.831Z"
+      "depuis": "2026-12-01T07:29:22.622Z"
     },
     "alertes": {
       "threads": "2026-11-S3",
@@ -893,24 +893,24 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-04T08:08:34.233Z",
-    "posts": 21,
+    "genereLe": "2026-12-04T08:21:03.149Z",
+    "posts": 23,
     "parReseau": {
       "threads": {
         "posts": 7,
         "moyenne": 18.1
       },
       "facebook": {
-        "posts": 4,
-        "moyenne": 4.8
+        "posts": 5,
+        "moyenne": 4.2
       },
       "instagram": {
         "posts": 4,
         "moyenne": 2.8
       },
       "bluesky": {
-        "posts": 6,
-        "moyenne": 0.2
+        "posts": 7,
+        "moyenne": 0.1
       }
     },
     "parFormat": {
@@ -923,7 +923,7 @@
         "moyenne": 0.3
       },
       "reply": {
-        "posts": 1,
+        "posts": 2,
         "moyenne": 0
       },
       "image": {
@@ -933,8 +933,8 @@
     },
     "parCreneau": {
       "matin": {
-        "posts": 11,
-        "moyenne": 12.4
+        "posts": 13,
+        "moyenne": 10.6
       },
       "soir": {
         "posts": 5,
@@ -984,8 +984,8 @@
           "moyenne": 8
         },
         "8 h – 9 h 30": {
-          "posts": 2,
-          "moyenne": 1.5
+          "posts": 3,
+          "moyenne": 1.7
         }
       },
       "bluesky": {
@@ -994,7 +994,7 @@
           "moyenne": 0.5
         },
         "8 h – 9 h 30": {
-          "posts": 2,
+          "posts": 3,
           "moyenne": 0
         },
         "18 h – 19 h 30": {
@@ -1003,7 +1003,7 @@
         }
       }
     },
-    "interactionsTotal": 158,
+    "interactionsTotal": 160,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36411",
       "channel": "threads",
@@ -1025,24 +1025,24 @@
       "creneauReseau": "7 h – 8 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36362",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36452",
       "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n3pan7fvlx2v",
-      "publieLe": "2026-12-02T17:05:29.288Z",
-      "format": "image",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n3qtbvt3dk2g",
+      "publieLe": "2026-12-03T08:11:51.103Z",
+      "format": "reply",
       "jalon": 1,
-      "releveLe": "2026-12-03T18:01:17.824Z",
+      "releveLe": "2026-12-04T08:20:57.097Z",
       "likes": 0,
-      "commentairesBruts": 0,
+      "commentairesBruts": 1,
       "partages": 0,
       "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Bordeaux : la créatine des culturistes vendue pour bien vieillir",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3pan7fvlx2v",
-      "mention": true,
-      "creneau": "soir",
-      "creneauReseau": "18 h – 19 h 30"
+      "titre": "Pop-corn aux girafes : 13 500 personnes réclament l’interdiction au zoo de La Palmyre",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3qtbvt3dk2g",
+      "mention": false,
+      "creneau": "matin",
+      "creneauReseau": "8 h – 9 h 30"
     },
     "mentions": {
       "avec": {
@@ -1050,8 +1050,8 @@
         "moyenne": 2.4
       },
       "sans": {
-        "posts": 12,
-        "moyenne": 11.3
+        "posts": 14,
+        "moyenne": 9.9
       }
     },
     "publies": {
@@ -1105,7 +1105,7 @@
       "Le format « reponse » fait 181 fois mieux que « image » (18.1 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json.",
       "Abonnés : Instagram progresse le plus (+8, +0,1 %).",
       "Rapporté aux abonnés, Threads engage 153 fois plus que Facebook (1,53 % contre 0,01 %) : c’est là que chaque post compte le plus.",
-      "Les mentions n'apportent rien de mesurable pour l'instant (2.4 contre 11.3). À laisser tourner encore un mois avant de conclure."
+      "Les mentions n'apportent rien de mesurable pour l'instant (2.4 contre 9.9). À laisser tourner encore un mois avant de conclure."
     ]
   },
   "couts": {

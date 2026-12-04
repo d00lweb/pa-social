@@ -1,6 +1,24 @@
 {
   "v": 1,
-  "ouverts": {},
+  "ouverts": {
+    "flux": {
+      "type": "flux-indisponible",
+      "depuis": "2026-12-04T18:01:24.460Z",
+      "annonceDes": "2026-12-04T18:01:24.460Z",
+      "message": {
+        "text": "⚠️ <b>Flux du site injoignable</b> · depuis 3 h\nAucun nouvel article n’entre en file ; ce qui est déjà prévu part normalement.\n<i>Flux RSS 503 : https://passion-aquitaine.ouest-france.fr/feed/</i>",
+        "reply_markup": "{\"inline_keyboard\":[[{\"text\":\"Ouvrir le site\",\"url\":\"https://passion-aquitaine.ouest-france.fr/\"}]]}"
+      },
+      "rappel": true,
+      "editable": false,
+      "finLe": null,
+      "donnees": null,
+      "envoye": "2026-12-04T18:01:28.060Z",
+      "rappele": "2026-12-04T18:01:28.060Z",
+      "messageId": 1662,
+      "texteEnvoye": "⚠️ <b>Flux du site injoignable</b> · depuis 3 h\nAucun nouvel article n’entre en file ; ce qui est déjà prévu part normalement.\n<i>Flux RSS 503 : https://passion-aquitaine.ouest-france.fr/feed/</i>"
+    }
+  },
   "attente": [],
   "envoyes": {
     "kit-x:https://passion-aquitaine.ouest-france.fr/?p=36291": "2026-11-23T09:22:31.321Z",

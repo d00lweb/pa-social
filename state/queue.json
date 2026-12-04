@@ -208,241 +208,17 @@
       "lieuNom": "Humble+",
       "commune": "Bordeaux",
       "comptes": {
-        "instagram": [
-          {
-            "nom": "Bordeaux",
-            "handle": "villedebordeaux",
-            "abonnes": 205360,
-            "preuve": 3,
-            "role": "commune",
-            "echelon": "commune",
-            "thematique": true,
-            "nature": "mairie"
-          },
-          {
-            "nom": "Département de la Gironde",
-            "handle": "departementgironde",
-            "abonnes": 29189,
-            "preuve": 3,
-            "role": "territoire",
-            "echelon": "territoire",
-            "thematique": true
-          }
-        ],
-        "x": [
-          {
-            "nom": "Bordeaux",
-            "handle": "Bordeaux",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "commune",
-            "echelon": "commune",
-            "thematique": true,
-            "nature": "mairie"
-          },
-          {
-            "nom": "Gironde",
-            "handle": "gironde",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "territoire",
-            "echelon": "territoire",
-            "thematique": true
-          }
-        ],
-        "bluesky": [
-          {
-            "nom": "Ville de Bordeaux",
-            "handle": "villedebordeaux.bsky.social",
-            "abonnes": 1011,
-            "preuve": 3,
-            "role": "commune",
-            "echelon": "commune",
-            "thematique": true,
-            "nature": "mairie"
-          }
-        ],
-        "threads": [
-          {
-            "nom": "Bordeaux",
-            "handle": "villedebordeaux",
-            "abonnes": 205360,
-            "preuve": 3,
-            "role": "commune",
-            "echelon": "commune",
-            "thematique": true,
-            "nature": "mairie"
-          }
-        ],
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
         "facebook": []
-      }
+      },
+      "comptesV": 3
     },
     "previewSent": false,
     "prevuInitialement": 1796382445274,
     "raison": "un autre post occupait déjà ce créneau"
-  },
-  {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36362",
-    "channel": "facebook",
-    "dueAt": 1796371489984,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "Bordeaux : la créatine des culturistes vendue pour bien vieillir",
-      "link": "https://passion-aquitaine.ouest-france.fr/humble-boutique-bordeaux-bien-vieillir/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36362",
-      "pubDate": "Wed, 02 Dec 2026 06:30:56 +0000",
-      "date": 1796193056000,
-      "categories": [
-        "Actus",
-        "Bordeaux",
-        "Gironde"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/11/humble-bordeaux.jpg",
-      "description": "À Bordeaux, Humble+ vend de la créatine pour bien vieillir, adossée à une allégation européenne pour les plus de 55 ans."
-    },
-    "dossier": {
-      "nature": "actu",
-      "sensible": false,
-      "rubrique": "Bordeaux",
-      "visuel": {
-        "titre": "La créatine des culturistes vendue pour bien vieillir",
-        "surlignage": "créatine",
-        "description": "Une entreprise bordelaise, Humble+, mise sur ce complément connu des salles de sport. Son argument : une allégation européenne qui vise les plus de 55 ans.",
-        "texte_alternatif": "De la créatine, complément prisé des culturistes, que l’entreprise bordelaise Humble+ vend pour bien vieillir, à Bordeaux."
-      },
-      "entites": [
-        {
-          "nom": "Humble+",
-          "role": "sujet",
-          "type": "organisation"
-        }
-      ],
-      "domaines": [
-        "nutrition",
-        "vieillissement",
-        "santé"
-      ],
-      "lieu": {
-        "id": "115838035093755",
-        "nom": "Bordeaux",
-        "niveau": "ville"
-      },
-      "instagram": {
-        "texte": "Longtemps réservée aux culturistes, la 💪 créatine vise désormais les plus de 55 ans à Bordeaux\nL’entreprise bordelaise Humble+ la vend pour bien vieillir. Elle s’appuie sur une allégation européenne destinée aux seniors.",
-        "hashtags": [
-          "#Bordeaux",
-          "#Creatine",
-          "#BienVieillir"
-        ]
-      },
-      "facebook": {
-        "texte": "Le complément star des salles de musculation se retrouve dans le placard des plus de 55 ans, grâce à une marque de Bordeaux 🏋️"
-      },
-      "bluesky": {
-        "texte": "👵 Et si la créatine des culturistes devenait l’alliée des seniors ? À Bordeaux, Humble+ la vend pour bien vieillir, en s’appuyant sur une allégation européenne réservée aux plus de 55 ans.",
-        "hashtag": "#Bordeaux"
-      },
-      "threads": {
-        "texte": "Plus de 55 ans : c’est le public visé par une allégation européenne sur la créatine 🧓 Ce complément, on l’associe d’habitude aux culturistes et aux salles de sport. À Bordeaux, l’entreprise Humble+ en a fait un produit pour bien vieillir. Vous auriez imaginé ce complément dans la routine de vos parents ?",
-        "sujet": "Bordeaux"
-      },
-      "x": {
-        "texte": "À Bordeaux, Humble+ vend la créatine des culturistes comme un produit pour bien vieillir, 💊 adossé à une allégation européenne pour les plus de 55 ans."
-      },
-      "source": "ia",
-      "model": "claude-opus-5-5",
-      "usage": {
-        "input": 7961,
-        "output": 835
-      },
-      "angles": {
-        "instagram": "détail méconnu",
-        "facebook": "image évocatrice",
-        "bluesky": "question intrigante",
-        "threads": "chiffre ou fait marquant en tête",
-        "x": "lieu en tête"
-      },
-      "lieuSource": {
-        "precis": "Humble+",
-        "ville": "Bordeaux",
-        "departement": "Gironde"
-      },
-      "lieuNom": "Humble+",
-      "commune": "Bordeaux",
-      "comptes": {
-        "instagram": [
-          {
-            "nom": "Bordeaux",
-            "handle": "villedebordeaux",
-            "abonnes": 205360,
-            "preuve": 3,
-            "role": "commune",
-            "echelon": "commune",
-            "thematique": true,
-            "nature": "mairie"
-          },
-          {
-            "nom": "Département de la Gironde",
-            "handle": "departementgironde",
-            "abonnes": 29189,
-            "preuve": 3,
-            "role": "territoire",
-            "echelon": "territoire",
-            "thematique": true
-          }
-        ],
-        "x": [
-          {
-            "nom": "Bordeaux",
-            "handle": "Bordeaux",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "commune",
-            "echelon": "commune",
-            "thematique": true,
-            "nature": "mairie"
-          },
-          {
-            "nom": "Gironde",
-            "handle": "gironde",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "territoire",
-            "echelon": "territoire",
-            "thematique": true
-          }
-        ],
-        "bluesky": [
-          {
-            "nom": "Ville de Bordeaux",
-            "handle": "villedebordeaux.bsky.social",
-            "abonnes": 1011,
-            "preuve": 3,
-            "role": "commune",
-            "echelon": "commune",
-            "thematique": true,
-            "nature": "mairie"
-          }
-        ],
-        "threads": [
-          {
-            "nom": "Bordeaux",
-            "handle": "villedebordeaux",
-            "abonnes": 205360,
-            "preuve": 3,
-            "role": "commune",
-            "echelon": "commune",
-            "thematique": true,
-            "nature": "mairie"
-          }
-        ],
-        "facebook": []
-      }
-    },
-    "previewSent": false,
-    "prevuInitialement": 1796329402169,
-    "raison": "le nombre de posts du jour était atteint"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36452",
@@ -967,102 +743,11 @@
         "threads": [],
         "facebook": []
       },
-      "comptesV": 2
+      "comptesV": 3
     },
     "previewSent": false,
     "prevuInitialement": 1796490579054,
     "raison": "un autre post occupait déjà ce créneau"
-  },
-  {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36372",
-    "channel": "bluesky",
-    "dueAt": 1796371703902,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "5 marchés landais pour acheter son foie gras avant Noël",
-      "link": "https://passion-aquitaine.ouest-france.fr/marches-au-gras-landes-foie-gras/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36372",
-      "pubDate": "Thu, 03 Dec 2026 06:30:51 +0000",
-      "date": 1796279451000,
-      "categories": [
-        "Gastronomie",
-        "Landes",
-        "Produits locaux"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/11/marche-foie-gras.jpg",
-      "description": "Dans les Landes, 5 marchés au gras pour acheter son foie gras avant Noël en direct chez l’éleveur, de Mont-de-Marsan à Peyrehorade."
-    },
-    "dossier": {
-      "nature": "actu",
-      "sensible": false,
-      "rubrique": "Landes",
-      "visuel": {
-        "titre": "5 marchés landais pour acheter son foie gras avant Noël",
-        "surlignage": "foie gras",
-        "description": "Des marchés au gras où l’on achète en direct chez l’éleveur, de Mont-de-Marsan à Peyrehorade. Le bon plan pour remplir la table des fêtes avec un produit local.",
-        "texte_alternatif": "Le foie gras des Landes, vendu en direct par les éleveurs sur les marchés au gras, de Mont-de-Marsan à Peyrehorade, avant Noël."
-      },
-      "entites": [],
-      "domaines": [
-        "gastronomie",
-        "agriculture"
-      ],
-      "lieu": null,
-      "instagram": {
-        "texte": "5 marchés au gras dans les Landes pour un 🦆 foie gras acheté en direct chez l’éleveur\nDe Mont-de-Marsan à Peyrehorade, voici où trouver le foie gras landais avant Noël. Producteurs locaux, circuit court et produit de saison au rendez-vous.",
-        "hashtags": [
-          "#Landes",
-          "#FoieGras",
-          "#Gastronomie"
-        ]
-      },
-      "facebook": {
-        "texte": "De Mont-de-Marsan à Peyrehorade, les marchés au gras landais permettent d’acheter son foie gras directement à l’éleveur 🎄"
-      },
-      "bluesky": {
-        "texte": "🦆 Pas besoin de passer par le rayon du supermarché : dans les Landes, des marchés au gras mettent le foie gras en vente directe, de l’éleveur au client, de Mont-de-Marsan à Peyrehorade.",
-        "hashtag": "#Landes"
-      },
-      "threads": {
-        "texte": "Acheter son foie gras de Noël en regardant l’éleveur dans les yeux, c’est possible dans les Landes 🍽️ Cinq marchés au gras accueillent les acheteurs, de Mont-de-Marsan jusqu’à Peyrehorade. De quoi préparer le repas des fêtes avec un produit local, en circuit court, et choisir directement auprès de celui qui l’a produit.",
-        "sujet": "Landes"
-      },
-      "x": {
-        "texte": "Dans les Landes, le foie gras se vend aussi sur des marchés dédiés : les 🦆 marchés au gras, où l’éleveur vend en direct. Cinq rendez-vous de Mont-de-Marsan à Peyrehorade avant Noël."
-      },
-      "source": "ia",
-      "model": "claude-opus-5-5",
-      "usage": {
-        "input": 7971,
-        "output": 865
-      },
-      "angles": {
-        "instagram": "chiffre ou fait marquant en tête",
-        "facebook": "lieu en tête",
-        "bluesky": "effet de surprise",
-        "threads": "bénéfice pour le lecteur",
-        "x": "détail méconnu"
-      },
-      "lieuSource": {
-        "precis": "",
-        "ville": "Mont-de-Marsan",
-        "departement": "Landes"
-      },
-      "lieuNom": "Mont-de-Marsan",
-      "commune": "Mont-de-Marsan",
-      "comptes": {
-        "instagram": [],
-        "x": [],
-        "bluesky": [],
-        "threads": [],
-        "facebook": []
-      },
-      "comptesV": 2
-    },
-    "previewSent": false,
-    "prevuInitialement": 1796317890629,
-    "raison": "le nombre de posts du jour était atteint"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36372",
@@ -1149,7 +834,7 @@
         "threads": [],
         "facebook": []
       },
-      "comptesV": 2
+      "comptesV": 3
     },
     "previewSent": false,
     "prevuInitialement": 1796459344550,
@@ -3451,6 +3136,978 @@
       "comptes": {
         "instagram": [],
         "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36480",
+    "channel": "instagram",
+    "dueAt": 1796749430728,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Saut en parachute, la dune du Pilat a 4 rivales dans le Sud-Ouest",
+      "link": "https://passion-aquitaine.ouest-france.fr/saut-parachute-dune-pilat-sud-ouest/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36480",
+      "pubDate": "Fri, 04 Dec 2026 07:24:26 +0000",
+      "date": 1796369066000,
+      "categories": [
+        "Gironde",
+        "Tourisme",
+        "Visites & loisirs"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/saut-parachute.jpg",
+      "description": "Pour un saut en parachute, la dune du Pilat partage la vedette avec 4 autres spots du Sud-Ouest, de la plage de Soulac aux Pyrénées."
+    },
+    "dossier": {
+      "nature": "evergreen",
+      "sensible": false,
+      "rubrique": "Bassin d’Arcachon",
+      "visuel": {
+        "titre": "Saut en parachute, la dune du Pilat a 4 rivales dans le Sud-Ouest",
+        "surlignage": "dune du Pilat",
+        "description": "De la plage de Soulac aux Pyrénées, cinq centres de parachutisme offrent chacun leur panorama : la dune, l’estuaire, les vignes, la côte landaise ou la montagne.",
+        "texte_alternatif": "La dune du Pilat vue du ciel, à La Teste-de-Buch, l’un des cinq spots de saut en parachute du Sud-Ouest avec Soulac-sur-Mer, La Réole, Mimizan et Lasclaveries.",
+        "essentiel": [
+          {
+            "gros": "4 000 mètres",
+            "texte": "l’altitude d’où l’on saute au-dessus de la dune du Pilat"
+          },
+          {
+            "gros": "50 secondes",
+            "texte": "de chute libre à 200 km/h à La Réole, selon l’école Espace Chute Libre"
+          },
+          {
+            "gros": "250 à 330 €",
+            "texte": "le prix environ d’un saut en parachute en tandem sur les plateformes"
+          }
+        ],
+        "sujet": "Cinq spots de saut en parachute du Sud-Ouest",
+        "accroche": "À Soulac-sur-Mer, une formule de saut en tandem se termine directement sur le sable de l’Atlantique, face au phare de Cordouan"
+      },
+      "entites": [
+        {
+          "nom": "Vertical T'Air",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "XLR Parachutisme",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Espace Chute Libre",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Skydive Mimizan",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Dune du Pilat",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Fédération française de parachutisme",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Phare de Cordouan",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Office de tourisme d'Arcachon",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Comité départemental du tourisme des Landes",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Béarn Pays basque",
+          "role": "source",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "parachutisme",
+        "tourisme"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "dunedupilat",
+        "destination_arcachon",
+        "pharedecordouan"
+      ],
+      "lieu": {
+        "id": "138503822862006",
+        "nom": "Dune du Pilat",
+        "niveau": "precis"
+      },
+      "instagram": {
+        "texte": "Sauter au-dessus de la dune du Pilat, de Cordouan ou face aux Pyrénées : lequel vous tente ?\nCinq centres de parachutisme du Sud-Ouest, de La Teste-de-Buch à Mimizan, offrent chacun un décor unique pour un premier saut en tandem 🪂",
+        "hashtags": [
+          "#DuneDuPilat",
+          "#SautEnParachute",
+          "#SudOuest"
+        ]
+      },
+      "facebook": {
+        "texte": "Cinquante secondes de chute libre à 200 km/h, puis jusqu’à 7 minutes sous voile au-dessus des vignes de l’Entre-deux-Mers 🍇"
+      },
+      "bluesky": {
+        "texte": "Soulac-sur-Mer, La Réole, Mimizan, Lasclaveries : quatre centres de parachutisme disputent la vedette à la dune du Pilat 🪂 Plage, estuaire, Garonne ou montagne, chacun a sa signature vue du ciel.",
+        "hashtag": "#DuneDuPilat"
+      },
+      "threads": {
+        "texte": "La dune du Pilat n’est pas le seul décor de rêve pour sauter en parachute dans le Sud-Ouest. À Soulac-sur-Mer, 🪂 une formule permet même d’atterrir directement sur la plage, avec l’estuaire et le phare de Cordouan sous les pieds. Et près de Pau, à Lasclaveries, on plonge face au pic du Midi d’Ossau.",
+        "sujet": "Parachutisme"
+      },
+      "x": {
+        "texte": "Un saut en tandem au-dessus de la dune du Pilat, de Cordouan ou des Pyrénées : cinq centres du Sud-Ouest, dès 14 ou 15 ans selon le centre, et un bon cadeau valable souvent 12 mois 🎁"
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17128,
+        "output": 1580
+      },
+      "angles": {
+        "instagram": "question intrigante",
+        "facebook": "chiffre ou fait marquant en tête",
+        "bluesky": "lieu en tête",
+        "threads": "effet de surprise",
+        "x": "bénéfice pour le lecteur"
+      },
+      "lieuSource": {
+        "precis": "Dune du Pilat",
+        "ville": "La Teste-de-Buch",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Dune du Pilat",
+      "commune": "La Teste-de-Buch",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Dune du Pilat",
+            "handle": "dunedupilat",
+            "abonnes": 25400,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 1
+          },
+          {
+            "nom": "Fédération française de parachutisme",
+            "handle": "ffparachutisme",
+            "abonnes": 8638,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "nom": "Office de tourisme d'Arcachon",
+            "handle": "villearcachon",
+            "abonnes": 34538,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Gironde Tourisme",
+            "handle": "girondetourisme",
+            "abonnes": 25794,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true,
+            "tourisme": true,
+            "inviter": 4
+          },
+          {
+            "handle": "destination_arcachon",
+            "nom": "Arcachon Tourisme",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "bassin-d-arcachon",
+            "inviter": 5
+          },
+          {
+            "handle": "pharedecordouan",
+            "nom": "Phare de Cordouan",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "ocean-littoral-et-peche"
+          }
+        ],
+        "x": [
+          {
+            "nom": "Dune du Pilat",
+            "handle": "laduneduPilat",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          }
+        ],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36480",
+    "channel": "bluesky",
+    "dueAt": 1796492069119,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Saut en parachute, la dune du Pilat a 4 rivales dans le Sud-Ouest",
+      "link": "https://passion-aquitaine.ouest-france.fr/saut-parachute-dune-pilat-sud-ouest/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36480",
+      "pubDate": "Fri, 04 Dec 2026 07:24:26 +0000",
+      "date": 1796369066000,
+      "categories": [
+        "Gironde",
+        "Tourisme",
+        "Visites & loisirs"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/saut-parachute.jpg",
+      "description": "Pour un saut en parachute, la dune du Pilat partage la vedette avec 4 autres spots du Sud-Ouest, de la plage de Soulac aux Pyrénées."
+    },
+    "dossier": {
+      "nature": "evergreen",
+      "sensible": false,
+      "rubrique": "Bassin d’Arcachon",
+      "visuel": {
+        "titre": "Saut en parachute, la dune du Pilat a 4 rivales dans le Sud-Ouest",
+        "surlignage": "dune du Pilat",
+        "description": "De la plage de Soulac aux Pyrénées, cinq centres de parachutisme offrent chacun leur panorama : la dune, l’estuaire, les vignes, la côte landaise ou la montagne.",
+        "texte_alternatif": "La dune du Pilat vue du ciel, à La Teste-de-Buch, l’un des cinq spots de saut en parachute du Sud-Ouest avec Soulac-sur-Mer, La Réole, Mimizan et Lasclaveries.",
+        "essentiel": [
+          {
+            "gros": "4 000 mètres",
+            "texte": "l’altitude d’où l’on saute au-dessus de la dune du Pilat"
+          },
+          {
+            "gros": "50 secondes",
+            "texte": "de chute libre à 200 km/h à La Réole, selon l’école Espace Chute Libre"
+          },
+          {
+            "gros": "250 à 330 €",
+            "texte": "le prix environ d’un saut en parachute en tandem sur les plateformes"
+          }
+        ],
+        "sujet": "Cinq spots de saut en parachute du Sud-Ouest",
+        "accroche": "À Soulac-sur-Mer, une formule de saut en tandem se termine directement sur le sable de l’Atlantique, face au phare de Cordouan"
+      },
+      "entites": [
+        {
+          "nom": "Vertical T'Air",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "XLR Parachutisme",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Espace Chute Libre",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Skydive Mimizan",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Dune du Pilat",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Fédération française de parachutisme",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Phare de Cordouan",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Office de tourisme d'Arcachon",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Comité départemental du tourisme des Landes",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Béarn Pays basque",
+          "role": "source",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "parachutisme",
+        "tourisme"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "dunedupilat",
+        "destination_arcachon",
+        "pharedecordouan"
+      ],
+      "lieu": {
+        "id": "138503822862006",
+        "nom": "Dune du Pilat",
+        "niveau": "precis"
+      },
+      "instagram": {
+        "texte": "Sauter au-dessus de la dune du Pilat, de Cordouan ou face aux Pyrénées : lequel vous tente ?\nCinq centres de parachutisme du Sud-Ouest, de La Teste-de-Buch à Mimizan, offrent chacun un décor unique pour un premier saut en tandem 🪂",
+        "hashtags": [
+          "#DuneDuPilat",
+          "#SautEnParachute",
+          "#SudOuest"
+        ]
+      },
+      "facebook": {
+        "texte": "Cinquante secondes de chute libre à 200 km/h, puis jusqu’à 7 minutes sous voile au-dessus des vignes de l’Entre-deux-Mers 🍇"
+      },
+      "bluesky": {
+        "texte": "Soulac-sur-Mer, La Réole, Mimizan, Lasclaveries : quatre centres de parachutisme disputent la vedette à la dune du Pilat 🪂 Plage, estuaire, Garonne ou montagne, chacun a sa signature vue du ciel.",
+        "hashtag": "#DuneDuPilat"
+      },
+      "threads": {
+        "texte": "La dune du Pilat n’est pas le seul décor de rêve pour sauter en parachute dans le Sud-Ouest. À Soulac-sur-Mer, 🪂 une formule permet même d’atterrir directement sur la plage, avec l’estuaire et le phare de Cordouan sous les pieds. Et près de Pau, à Lasclaveries, on plonge face au pic du Midi d’Ossau.",
+        "sujet": "Parachutisme"
+      },
+      "x": {
+        "texte": "Un saut en tandem au-dessus de la dune du Pilat, de Cordouan ou des Pyrénées : cinq centres du Sud-Ouest, dès 14 ou 15 ans selon le centre, et un bon cadeau valable souvent 12 mois 🎁"
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17128,
+        "output": 1580
+      },
+      "angles": {
+        "instagram": "question intrigante",
+        "facebook": "chiffre ou fait marquant en tête",
+        "bluesky": "lieu en tête",
+        "threads": "effet de surprise",
+        "x": "bénéfice pour le lecteur"
+      },
+      "lieuSource": {
+        "precis": "Dune du Pilat",
+        "ville": "La Teste-de-Buch",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Dune du Pilat",
+      "commune": "La Teste-de-Buch",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Dune du Pilat",
+            "handle": "dunedupilat",
+            "abonnes": 25400,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 1
+          },
+          {
+            "nom": "Fédération française de parachutisme",
+            "handle": "ffparachutisme",
+            "abonnes": 8638,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "nom": "Office de tourisme d'Arcachon",
+            "handle": "villearcachon",
+            "abonnes": 34538,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Gironde Tourisme",
+            "handle": "girondetourisme",
+            "abonnes": 25794,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true,
+            "tourisme": true,
+            "inviter": 4
+          },
+          {
+            "handle": "destination_arcachon",
+            "nom": "Arcachon Tourisme",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "bassin-d-arcachon",
+            "inviter": 5
+          },
+          {
+            "handle": "pharedecordouan",
+            "nom": "Phare de Cordouan",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "ocean-littoral-et-peche"
+          }
+        ],
+        "x": [
+          {
+            "nom": "Dune du Pilat",
+            "handle": "laduneduPilat",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          }
+        ],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36480",
+    "channel": "facebook",
+    "dueAt": 1796713431625,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Saut en parachute, la dune du Pilat a 4 rivales dans le Sud-Ouest",
+      "link": "https://passion-aquitaine.ouest-france.fr/saut-parachute-dune-pilat-sud-ouest/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36480",
+      "pubDate": "Fri, 04 Dec 2026 07:24:26 +0000",
+      "date": 1796369066000,
+      "categories": [
+        "Gironde",
+        "Tourisme",
+        "Visites & loisirs"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/saut-parachute.jpg",
+      "description": "Pour un saut en parachute, la dune du Pilat partage la vedette avec 4 autres spots du Sud-Ouest, de la plage de Soulac aux Pyrénées."
+    },
+    "dossier": {
+      "nature": "evergreen",
+      "sensible": false,
+      "rubrique": "Bassin d’Arcachon",
+      "visuel": {
+        "titre": "Saut en parachute, la dune du Pilat a 4 rivales dans le Sud-Ouest",
+        "surlignage": "dune du Pilat",
+        "description": "De la plage de Soulac aux Pyrénées, cinq centres de parachutisme offrent chacun leur panorama : la dune, l’estuaire, les vignes, la côte landaise ou la montagne.",
+        "texte_alternatif": "La dune du Pilat vue du ciel, à La Teste-de-Buch, l’un des cinq spots de saut en parachute du Sud-Ouest avec Soulac-sur-Mer, La Réole, Mimizan et Lasclaveries.",
+        "essentiel": [
+          {
+            "gros": "4 000 mètres",
+            "texte": "l’altitude d’où l’on saute au-dessus de la dune du Pilat"
+          },
+          {
+            "gros": "50 secondes",
+            "texte": "de chute libre à 200 km/h à La Réole, selon l’école Espace Chute Libre"
+          },
+          {
+            "gros": "250 à 330 €",
+            "texte": "le prix environ d’un saut en parachute en tandem sur les plateformes"
+          }
+        ],
+        "sujet": "Cinq spots de saut en parachute du Sud-Ouest",
+        "accroche": "À Soulac-sur-Mer, une formule de saut en tandem se termine directement sur le sable de l’Atlantique, face au phare de Cordouan"
+      },
+      "entites": [
+        {
+          "nom": "Vertical T'Air",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "XLR Parachutisme",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Espace Chute Libre",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Skydive Mimizan",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Dune du Pilat",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Fédération française de parachutisme",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Phare de Cordouan",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Office de tourisme d'Arcachon",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Comité départemental du tourisme des Landes",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Béarn Pays basque",
+          "role": "source",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "parachutisme",
+        "tourisme"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "dunedupilat",
+        "destination_arcachon",
+        "pharedecordouan"
+      ],
+      "lieu": {
+        "id": "138503822862006",
+        "nom": "Dune du Pilat",
+        "niveau": "precis"
+      },
+      "instagram": {
+        "texte": "Sauter au-dessus de la dune du Pilat, de Cordouan ou face aux Pyrénées : lequel vous tente ?\nCinq centres de parachutisme du Sud-Ouest, de La Teste-de-Buch à Mimizan, offrent chacun un décor unique pour un premier saut en tandem 🪂",
+        "hashtags": [
+          "#DuneDuPilat",
+          "#SautEnParachute",
+          "#SudOuest"
+        ]
+      },
+      "facebook": {
+        "texte": "Cinquante secondes de chute libre à 200 km/h, puis jusqu’à 7 minutes sous voile au-dessus des vignes de l’Entre-deux-Mers 🍇"
+      },
+      "bluesky": {
+        "texte": "Soulac-sur-Mer, La Réole, Mimizan, Lasclaveries : quatre centres de parachutisme disputent la vedette à la dune du Pilat 🪂 Plage, estuaire, Garonne ou montagne, chacun a sa signature vue du ciel.",
+        "hashtag": "#DuneDuPilat"
+      },
+      "threads": {
+        "texte": "La dune du Pilat n’est pas le seul décor de rêve pour sauter en parachute dans le Sud-Ouest. À Soulac-sur-Mer, 🪂 une formule permet même d’atterrir directement sur la plage, avec l’estuaire et le phare de Cordouan sous les pieds. Et près de Pau, à Lasclaveries, on plonge face au pic du Midi d’Ossau.",
+        "sujet": "Parachutisme"
+      },
+      "x": {
+        "texte": "Un saut en tandem au-dessus de la dune du Pilat, de Cordouan ou des Pyrénées : cinq centres du Sud-Ouest, dès 14 ou 15 ans selon le centre, et un bon cadeau valable souvent 12 mois 🎁"
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17128,
+        "output": 1580
+      },
+      "angles": {
+        "instagram": "question intrigante",
+        "facebook": "chiffre ou fait marquant en tête",
+        "bluesky": "lieu en tête",
+        "threads": "effet de surprise",
+        "x": "bénéfice pour le lecteur"
+      },
+      "lieuSource": {
+        "precis": "Dune du Pilat",
+        "ville": "La Teste-de-Buch",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Dune du Pilat",
+      "commune": "La Teste-de-Buch",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Dune du Pilat",
+            "handle": "dunedupilat",
+            "abonnes": 25400,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 1
+          },
+          {
+            "nom": "Fédération française de parachutisme",
+            "handle": "ffparachutisme",
+            "abonnes": 8638,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "nom": "Office de tourisme d'Arcachon",
+            "handle": "villearcachon",
+            "abonnes": 34538,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Gironde Tourisme",
+            "handle": "girondetourisme",
+            "abonnes": 25794,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true,
+            "tourisme": true,
+            "inviter": 4
+          },
+          {
+            "handle": "destination_arcachon",
+            "nom": "Arcachon Tourisme",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "bassin-d-arcachon",
+            "inviter": 5
+          },
+          {
+            "handle": "pharedecordouan",
+            "nom": "Phare de Cordouan",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "ocean-littoral-et-peche"
+          }
+        ],
+        "x": [
+          {
+            "nom": "Dune du Pilat",
+            "handle": "laduneduPilat",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          }
+        ],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36480",
+    "channel": "threads",
+    "dueAt": 1796477055310,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Saut en parachute, la dune du Pilat a 4 rivales dans le Sud-Ouest",
+      "link": "https://passion-aquitaine.ouest-france.fr/saut-parachute-dune-pilat-sud-ouest/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36480",
+      "pubDate": "Fri, 04 Dec 2026 07:24:26 +0000",
+      "date": 1796369066000,
+      "categories": [
+        "Gironde",
+        "Tourisme",
+        "Visites & loisirs"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/saut-parachute.jpg",
+      "description": "Pour un saut en parachute, la dune du Pilat partage la vedette avec 4 autres spots du Sud-Ouest, de la plage de Soulac aux Pyrénées."
+    },
+    "dossier": {
+      "nature": "evergreen",
+      "sensible": false,
+      "rubrique": "Bassin d’Arcachon",
+      "visuel": {
+        "titre": "Saut en parachute, la dune du Pilat a 4 rivales dans le Sud-Ouest",
+        "surlignage": "dune du Pilat",
+        "description": "De la plage de Soulac aux Pyrénées, cinq centres de parachutisme offrent chacun leur panorama : la dune, l’estuaire, les vignes, la côte landaise ou la montagne.",
+        "texte_alternatif": "La dune du Pilat vue du ciel, à La Teste-de-Buch, l’un des cinq spots de saut en parachute du Sud-Ouest avec Soulac-sur-Mer, La Réole, Mimizan et Lasclaveries.",
+        "essentiel": [
+          {
+            "gros": "4 000 mètres",
+            "texte": "l’altitude d’où l’on saute au-dessus de la dune du Pilat"
+          },
+          {
+            "gros": "50 secondes",
+            "texte": "de chute libre à 200 km/h à La Réole, selon l’école Espace Chute Libre"
+          },
+          {
+            "gros": "250 à 330 €",
+            "texte": "le prix environ d’un saut en parachute en tandem sur les plateformes"
+          }
+        ],
+        "sujet": "Cinq spots de saut en parachute du Sud-Ouest",
+        "accroche": "À Soulac-sur-Mer, une formule de saut en tandem se termine directement sur le sable de l’Atlantique, face au phare de Cordouan"
+      },
+      "entites": [
+        {
+          "nom": "Vertical T'Air",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "XLR Parachutisme",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Espace Chute Libre",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Skydive Mimizan",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Dune du Pilat",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Fédération française de parachutisme",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Phare de Cordouan",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Office de tourisme d'Arcachon",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Comité départemental du tourisme des Landes",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Béarn Pays basque",
+          "role": "source",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "parachutisme",
+        "tourisme"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "dunedupilat",
+        "destination_arcachon",
+        "pharedecordouan"
+      ],
+      "lieu": {
+        "id": "138503822862006",
+        "nom": "Dune du Pilat",
+        "niveau": "precis"
+      },
+      "instagram": {
+        "texte": "Sauter au-dessus de la dune du Pilat, de Cordouan ou face aux Pyrénées : lequel vous tente ?\nCinq centres de parachutisme du Sud-Ouest, de La Teste-de-Buch à Mimizan, offrent chacun un décor unique pour un premier saut en tandem 🪂",
+        "hashtags": [
+          "#DuneDuPilat",
+          "#SautEnParachute",
+          "#SudOuest"
+        ]
+      },
+      "facebook": {
+        "texte": "Cinquante secondes de chute libre à 200 km/h, puis jusqu’à 7 minutes sous voile au-dessus des vignes de l’Entre-deux-Mers 🍇"
+      },
+      "bluesky": {
+        "texte": "Soulac-sur-Mer, La Réole, Mimizan, Lasclaveries : quatre centres de parachutisme disputent la vedette à la dune du Pilat 🪂 Plage, estuaire, Garonne ou montagne, chacun a sa signature vue du ciel.",
+        "hashtag": "#DuneDuPilat"
+      },
+      "threads": {
+        "texte": "La dune du Pilat n’est pas le seul décor de rêve pour sauter en parachute dans le Sud-Ouest. À Soulac-sur-Mer, 🪂 une formule permet même d’atterrir directement sur la plage, avec l’estuaire et le phare de Cordouan sous les pieds. Et près de Pau, à Lasclaveries, on plonge face au pic du Midi d’Ossau.",
+        "sujet": "Parachutisme"
+      },
+      "x": {
+        "texte": "Un saut en tandem au-dessus de la dune du Pilat, de Cordouan ou des Pyrénées : cinq centres du Sud-Ouest, dès 14 ou 15 ans selon le centre, et un bon cadeau valable souvent 12 mois 🎁"
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17128,
+        "output": 1580
+      },
+      "angles": {
+        "instagram": "question intrigante",
+        "facebook": "chiffre ou fait marquant en tête",
+        "bluesky": "lieu en tête",
+        "threads": "effet de surprise",
+        "x": "bénéfice pour le lecteur"
+      },
+      "lieuSource": {
+        "precis": "Dune du Pilat",
+        "ville": "La Teste-de-Buch",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Dune du Pilat",
+      "commune": "La Teste-de-Buch",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Dune du Pilat",
+            "handle": "dunedupilat",
+            "abonnes": 25400,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 1
+          },
+          {
+            "nom": "Fédération française de parachutisme",
+            "handle": "ffparachutisme",
+            "abonnes": 8638,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "nom": "Office de tourisme d'Arcachon",
+            "handle": "villearcachon",
+            "abonnes": 34538,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Gironde Tourisme",
+            "handle": "girondetourisme",
+            "abonnes": 25794,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true,
+            "tourisme": true,
+            "inviter": 4
+          },
+          {
+            "handle": "destination_arcachon",
+            "nom": "Arcachon Tourisme",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "bassin-d-arcachon",
+            "inviter": 5
+          },
+          {
+            "handle": "pharedecordouan",
+            "nom": "Phare de Cordouan",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "ocean-littoral-et-peche"
+          }
+        ],
+        "x": [
+          {
+            "nom": "Dune du Pilat",
+            "handle": "laduneduPilat",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          }
+        ],
         "bluesky": [],
         "threads": [],
         "facebook": []

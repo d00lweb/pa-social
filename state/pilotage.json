@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-04T12:00:38.262Z",
+  "genereLe": "2026-12-04T12:21:44.699Z",
   "jour": "2026-12-04",
   "reseaux": {
     "instagram": {
@@ -157,7 +157,7 @@
         "reponse"
       ],
       "aujourdhui": 0,
-      "semaine": 12,
+      "semaine": 11,
       "total": 115,
       "dernier": "2026-12-03T09:01:43.243Z",
       "lienDernier": null
@@ -470,7 +470,7 @@
   "file": [
     {
       "channel": "instagram",
-      "dueAt": "2026-12-04T12:25:28.247Z",
+      "dueAt": "2026-12-04T12:28:53.118Z",
       "prochainPassage": "2026-12-04T13:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-03T18:25:13.088Z",
@@ -479,7 +479,7 @@
     },
     {
       "channel": "threads",
-      "dueAt": "2026-12-04T12:32:14.840Z",
+      "dueAt": "2026-12-04T12:33:18.623Z",
       "prochainPassage": "2026-12-04T13:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-04T10:27:10.659Z",
@@ -705,7 +705,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 860,
+    "releves": 862,
     "parReseau": {
       "instagram": {
         "posts": 103,
@@ -867,23 +867,23 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-04T12:00:51.722Z",
-    "posts": 24,
+    "genereLe": "2026-12-04T12:21:54.733Z",
+    "posts": 26,
     "parReseau": {
       "threads": {
         "posts": 8,
         "moyenne": 18.1
       },
+      "instagram": {
+        "posts": 5,
+        "moyenne": 5.4
+      },
       "facebook": {
         "posts": 5,
         "moyenne": 4.2
       },
-      "instagram": {
-        "posts": 4,
-        "moyenne": 2.8
-      },
       "bluesky": {
-        "posts": 7,
+        "posts": 8,
         "moyenne": 0.1
       }
     },
@@ -897,7 +897,7 @@
         "moyenne": 0.3
       },
       "reply": {
-        "posts": 2,
+        "posts": 3,
         "moyenne": 0
       },
       "image": {
@@ -915,8 +915,8 @@
         "moyenne": 3.6
       },
       "après-midi": {
-        "posts": 5,
-        "moyenne": 0.8
+        "posts": 7,
+        "moyenne": 2.9
       }
     },
     "parCreneauReseau": {
@@ -939,6 +939,10 @@
         }
       },
       "instagram": {
+        "12 h – 13 h 30": {
+          "posts": 3,
+          "moyenne": 6.3
+        },
         "hors créneau": {
           "posts": 1,
           "moyenne": 6
@@ -946,10 +950,6 @@
         "18 h – 19 h 30": {
           "posts": 1,
           "moyenne": 2
-        },
-        "12 h – 13 h 30": {
-          "posts": 2,
-          "moyenne": 1.5
         }
       },
       "facebook": {
@@ -964,8 +964,8 @@
       },
       "bluesky": {
         "12 h – 13 h 30": {
-          "posts": 2,
-          "moyenne": 0.5
+          "posts": 3,
+          "moyenne": 0.3
         },
         "8 h – 9 h 30": {
           "posts": 3,
@@ -977,7 +977,7 @@
         }
       }
     },
-    "interactionsTotal": 178,
+    "interactionsTotal": 194,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36411",
       "channel": "threads",
@@ -999,24 +999,24 @@
       "creneauReseau": "7 h – 8 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36452",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36457",
       "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n3qtbvt3dk2g",
-      "publieLe": "2026-12-03T08:11:51.103Z",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n3raujrthm2a",
+      "publieLe": "2026-12-03T12:14:54.815Z",
       "format": "reply",
       "jalon": 1,
-      "releveLe": "2026-12-04T08:20:57.097Z",
+      "releveLe": "2026-12-04T12:21:44.699Z",
       "likes": 0,
       "commentairesBruts": 1,
       "partages": 0,
       "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Pop-corn aux girafes : 13 500 personnes réclament l’interdiction au zoo de La Palmyre",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3qtbvt3dk2g",
+      "titre": "Chevreuils et rats taupiers ravagent la moitié des 500 théiers d’un couple en Dordogne",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3raujrthm2a",
       "mention": false,
-      "creneau": "matin",
-      "creneauReseau": "8 h – 9 h 30"
+      "creneau": "après-midi",
+      "creneauReseau": "12 h – 13 h 30"
     },
     "mentions": {
       "avec": {
@@ -1024,8 +1024,8 @@
         "moyenne": 2.4
       },
       "sans": {
-        "posts": 15,
-        "moyenne": 10.4
+        "posts": 17,
+        "moyenne": 10.1
       }
     },
     "publies": {
@@ -1072,8 +1072,8 @@
     },
     "engagement": {
       "threads": 1.53,
-      "facebook": 0.01,
-      "instagram": 0.03
+      "instagram": 0.05,
+      "facebook": 0.01
     },
     "conseils": [
       "Threads : le créneau 7 h – 8 h 30 fait 3,2 fois mieux que 10 h – 11 h 30 (36 contre 11.3 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",

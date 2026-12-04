@@ -2,9 +2,9 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36422",
     "channel": "instagram",
-    "dueAt": 1796387128247,
+    "dueAt": 1796387333118,
     "status": "pending",
-    "attempts": 0,
+    "attempts": 1,
     "article": {
       "title": "Marion Wagon : l’ADN de la fillette tiré d’un cahier de poésie après sa disparition à Agen",
       "link": "https://passion-aquitaine.ouest-france.fr/marion-wagon-adn-fichier-decret/",
@@ -76,47 +76,18 @@
       "lieuNom": "Agen",
       "commune": "Agen",
       "comptes": {
-        "instagram": [
-          {
-            "nom": "Ville d'Agen",
-            "handle": "agen_ville",
-            "abonnes": 12968,
-            "preuve": 3,
-            "role": "commune",
-            "echelon": "commune",
-            "thematique": true,
-            "nature": "mairie"
-          },
-          {
-            "nom": "Bienvenue dans le Lot-et-Garonne ! 🌿",
-            "handle": "lotetgaronneledepartement",
-            "abonnes": 5945,
-            "preuve": 3,
-            "role": "territoire",
-            "echelon": "territoire",
-            "thematique": true
-          }
-        ],
-        "x": [
-          {
-            "nom": "Agen",
-            "handle": "villeagen",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "commune",
-            "echelon": "commune",
-            "thematique": true,
-            "nature": "mairie"
-          }
-        ],
+        "instagram": [],
+        "x": [],
         "bluesky": [],
         "threads": [],
         "facebook": []
-      }
+      },
+      "comptesV": 3
     },
     "previewSent": false,
     "prevuInitialement": 1796322313088,
-    "raison": "le nombre de posts du jour était atteint"
+    "raison": "le nombre de posts du jour était atteint",
+    "lastError": "Image 503 : https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/cahier-poesie-adn.jpg"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36362",
@@ -1156,20 +1127,42 @@
       "comptes": {
         "instagram": [
           {
-            "nom": "Office 🇫🇷 de la biodiversité",
-            "handle": "ofbiodiversite",
-            "abonnes": 52380,
+            "nom": "LPO",
+            "handle": "lpo_officiel",
+            "abonnes": 171908,
             "preuve": 3,
             "role": "theme",
             "echelon": "domaine",
-            "thematique": true
+            "thematique": true,
+            "specifique": false
+          },
+          {
+            "nom": "WWF France",
+            "handle": "wwffrance",
+            "abonnes": 298136,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "domaine",
+            "thematique": true,
+            "specifique": false
+          },
+          {
+            "nom": "Fondation pour la Nature et l’Homme - ONG",
+            "handle": "fondationnh",
+            "abonnes": 73071,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "domaine",
+            "thematique": true,
+            "specifique": false
           }
         ],
         "x": [],
         "bluesky": [],
         "threads": [],
         "facebook": []
-      }
+      },
+      "comptesV": 3
     },
     "previewSent": false,
     "prevuInitialement": 1796576661893,
@@ -1271,20 +1264,42 @@
       "comptes": {
         "instagram": [
           {
-            "nom": "Office 🇫🇷 de la biodiversité",
-            "handle": "ofbiodiversite",
-            "abonnes": 52380,
+            "nom": "LPO",
+            "handle": "lpo_officiel",
+            "abonnes": 171908,
             "preuve": 3,
             "role": "theme",
             "echelon": "domaine",
-            "thematique": true
+            "thematique": true,
+            "specifique": false
+          },
+          {
+            "nom": "WWF France",
+            "handle": "wwffrance",
+            "abonnes": 298136,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "domaine",
+            "thematique": true,
+            "specifique": false
+          },
+          {
+            "nom": "Fondation pour la Nature et l’Homme - ONG",
+            "handle": "fondationnh",
+            "abonnes": 73071,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "domaine",
+            "thematique": true,
+            "specifique": false
           }
         ],
         "x": [],
         "bluesky": [],
         "threads": [],
         "facebook": []
-      }
+      },
+      "comptesV": 3
     },
     "previewSent": false,
     "prevuInitialement": 1796387294525,
@@ -1386,20 +1401,42 @@
       "comptes": {
         "instagram": [
           {
-            "nom": "Office 🇫🇷 de la biodiversité",
-            "handle": "ofbiodiversite",
-            "abonnes": 52380,
+            "nom": "LPO",
+            "handle": "lpo_officiel",
+            "abonnes": 171908,
             "preuve": 3,
             "role": "theme",
             "echelon": "domaine",
-            "thematique": true
+            "thematique": true,
+            "specifique": false
+          },
+          {
+            "nom": "WWF France",
+            "handle": "wwffrance",
+            "abonnes": 298136,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "domaine",
+            "thematique": true,
+            "specifique": false
+          },
+          {
+            "nom": "Fondation pour la Nature et l’Homme - ONG",
+            "handle": "fondationnh",
+            "abonnes": 73071,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "domaine",
+            "thematique": true,
+            "specifique": false
           }
         ],
         "x": [],
         "bluesky": [],
         "threads": [],
         "facebook": []
-      }
+      },
+      "comptesV": 3
     },
     "previewSent": false,
     "prevuInitialement": 1796544812306,
@@ -1408,9 +1445,9 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36459",
     "channel": "threads",
-    "dueAt": 1796387534840,
+    "dueAt": 1796387598623,
     "status": "pending",
-    "attempts": 0,
+    "attempts": 1,
     "article": {
       "title": "Haies, mares, fossés : cette appli transforme le smartphone des viticulteurs en outil de biodiversité",
       "link": "https://passion-aquitaine.ouest-france.fr/application-biodiversite-viticulture-diaeg/",
@@ -1501,24 +1538,47 @@
       "comptes": {
         "instagram": [
           {
-            "nom": "Office 🇫🇷 de la biodiversité",
-            "handle": "ofbiodiversite",
-            "abonnes": 52380,
+            "nom": "LPO",
+            "handle": "lpo_officiel",
+            "abonnes": 171908,
             "preuve": 3,
             "role": "theme",
             "echelon": "domaine",
-            "thematique": true
+            "thematique": true,
+            "specifique": false
+          },
+          {
+            "nom": "WWF France",
+            "handle": "wwffrance",
+            "abonnes": 298136,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "domaine",
+            "thematique": true,
+            "specifique": false
+          },
+          {
+            "nom": "Fondation pour la Nature et l’Homme - ONG",
+            "handle": "fondationnh",
+            "abonnes": 73071,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "domaine",
+            "thematique": true,
+            "specifique": false
           }
         ],
         "x": [],
         "bluesky": [],
         "threads": [],
         "facebook": []
-      }
+      },
+      "comptesV": 3
     },
     "previewSent": false,
     "prevuInitialement": 1796380030659,
-    "raison": "un autre post occupait déjà ce créneau"
+    "raison": "un autre post occupait déjà ce créneau",
+    "lastError": "Image 503 : https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/viticulteurs.jpg"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36490",

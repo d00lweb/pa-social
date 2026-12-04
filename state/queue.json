@@ -1445,9 +1445,9 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36459",
     "channel": "threads",
-    "dueAt": 1796390761455,
+    "dueAt": 1796455451079,
     "status": "pending",
-    "attempts": 1,
+    "attempts": 2,
     "article": {
       "title": "Haies, mares, fossés : cette appli transforme le smartphone des viticulteurs en outil de biodiversité",
       "link": "https://passion-aquitaine.ouest-france.fr/application-biodiversite-viticulture-diaeg/",
@@ -1577,7 +1577,7 @@
     },
     "previewSent": false,
     "prevuInitialement": 1796380030659,
-    "raison": "son créneau était passé",
+    "raison": "l’heure n’était pas dans les créneaux du réseau",
     "lastError": "Image 503 : https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/viticulteurs.jpg"
   },
   {
@@ -2230,7 +2230,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36490",
     "channel": "threads",
-    "dueAt": 1796452205269,
+    "dueAt": 1796462825900,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2440,7 +2440,9 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1796452205269,
+    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
@@ -2705,7 +2707,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
     "channel": "threads",
-    "dueAt": 1796462689976,
+    "dueAt": 1796476013781,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2786,7 +2788,9 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1796462689976,
+    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36480",
@@ -3522,7 +3526,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36480",
     "channel": "threads",
-    "dueAt": 1796477055310,
+    "dueAt": 1796538235092,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -3760,6 +3764,8 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1796477055310,
+    "raison": "un autre post occupait déjà ce créneau"
   }
 ]

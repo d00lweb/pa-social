@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-04T13:01:24.028Z",
+  "genereLe": "2026-12-04T13:21:24.680Z",
   "jour": "2026-12-04",
   "reseaux": {
     "instagram": {
@@ -469,15 +469,6 @@
   ],
   "file": [
     {
-      "channel": "threads",
-      "dueAt": "2026-12-04T13:26:01.455Z",
-      "prochainPassage": "2026-12-04T14:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-04T10:27:10.659Z",
-      "raison": "son créneau était passé",
-      "titre": "Haies, mares, fossés : cette appli transforme le smartphone des viticulteurs en outil de biodiversité"
-    },
-    {
       "channel": "bluesky",
       "dueAt": "2026-12-04T17:24:27.987Z",
       "prochainPassage": "2026-12-04T18:00:00.000Z",
@@ -505,15 +496,6 @@
       "titre": "Pop-corn aux girafes : 13 500 personnes réclament l’interdiction au zoo de La Palmyre"
     },
     {
-      "channel": "threads",
-      "dueAt": "2026-12-05T06:30:05.269Z",
-      "prochainPassage": "2026-12-05T07:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Enchaînée dans un cirque près de Paris, une éléphante de 62 ans trouve enfin la paix en Haute-Vienne"
-    },
-    {
       "channel": "facebook",
       "dueAt": "2026-12-05T07:05:53.853Z",
       "prochainPassage": "2026-12-05T07:20:00.000Z",
@@ -521,6 +503,15 @@
       "prevuInitialement": "2026-12-04T19:24:54.473Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Chevreuils et rats taupiers ravagent la moitié des 500 théiers d’un couple en Dordogne"
+    },
+    {
+      "channel": "threads",
+      "dueAt": "2026-12-05T07:24:11.079Z",
+      "prochainPassage": "2026-12-05T08:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-04T10:27:10.659Z",
+      "raison": "l’heure n’était pas dans les créneaux du réseau",
+      "titre": "Haies, mares, fossés : cette appli transforme le smartphone des viticulteurs en outil de biodiversité"
     },
     {
       "channel": "bluesky",
@@ -533,12 +524,12 @@
     },
     {
       "channel": "threads",
-      "dueAt": "2026-12-05T09:24:49.976Z",
+      "dueAt": "2026-12-05T09:27:05.900Z",
       "prochainPassage": "2026-12-05T10:00:00.000Z",
       "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France"
+      "prevuInitialement": "2026-12-05T06:30:05.269Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Enchaînée dans un cirque près de Paris, une éléphante de 62 ans trouve enfin la paix en Haute-Vienne"
     },
     {
       "channel": "bluesky",
@@ -560,12 +551,12 @@
     },
     {
       "channel": "threads",
-      "dueAt": "2026-12-05T13:24:15.310Z",
-      "prochainPassage": "2026-12-05T14:00:00.000Z",
-      "nature": "evergreen",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Saut en parachute, la dune du Pilat a 4 rivales dans le Sud-Ouest"
+      "dueAt": "2026-12-05T13:06:53.781Z",
+      "prochainPassage": "2026-12-05T13:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-05T09:24:49.976Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France"
     },
     {
       "channel": "instagram",
@@ -593,6 +584,15 @@
       "prevuInitialement": "2026-12-05T08:29:04.550Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "5 marchés landais pour acheter son foie gras avant Noël"
+    },
+    {
+      "channel": "threads",
+      "dueAt": "2026-12-06T06:23:55.092Z",
+      "prochainPassage": "2026-12-06T07:00:00.000Z",
+      "nature": "evergreen",
+      "prevuInitialement": "2026-12-05T13:24:15.310Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Saut en parachute, la dune du Pilat a 4 rivales dans le Sud-Ouest"
     },
     {
       "channel": "facebook",
@@ -867,7 +867,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-04T13:01:33.758Z",
+    "genereLe": "2026-12-04T13:21:33.564Z",
     "posts": 27,
     "parReseau": {
       "threads": {

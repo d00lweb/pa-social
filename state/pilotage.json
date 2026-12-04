@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-04T14:01:29.217Z",
+  "genereLe": "2026-12-04T14:21:18.275Z",
   "jour": "2026-12-04",
   "reseaux": {
     "instagram": {
@@ -705,7 +705,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 863,
+    "releves": 864,
     "parReseau": {
       "instagram": {
         "posts": 103,
@@ -777,9 +777,9 @@
     },
     "facebook": {
       "publications": 5,
-      "vues": 18944,
+      "vues": 16693,
       "invisible": false,
-      "depuis": "2026-12-01T07:29:22.622Z"
+      "depuis": "2026-12-01T20:16:47.115Z"
     },
     "alertes": {
       "threads": "2026-11-S3",
@@ -867,8 +867,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-04T14:01:35.032Z",
-    "posts": 27,
+    "genereLe": "2026-12-04T14:21:28.560Z",
+    "posts": 28,
     "parReseau": {
       "threads": {
         "posts": 9,
@@ -879,8 +879,8 @@
         "moyenne": 5.4
       },
       "facebook": {
-        "posts": 5,
-        "moyenne": 4.2
+        "posts": 6,
+        "moyenne": 3.5
       },
       "bluesky": {
         "posts": 8,
@@ -915,8 +915,8 @@
         "moyenne": 3.6
       },
       "après-midi": {
-        "posts": 8,
-        "moyenne": 2.5
+        "posts": 9,
+        "moyenne": 2.2
       }
     },
     "parCreneauReseau": {
@@ -960,6 +960,10 @@
         "8 h – 9 h 30": {
           "posts": 3,
           "moyenne": 1.7
+        },
+        "hors créneau": {
+          "posts": 1,
+          "moyenne": 0
         }
       },
       "bluesky": {
@@ -999,24 +1003,27 @@
       "creneauReseau": "7 h – 8 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36372",
-      "channel": "threads",
-      "mediaId": "18208217857376566",
-      "publieLe": "2026-12-03T12:26:47.868Z",
-      "format": "reponse",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36467",
+      "channel": "facebook",
+      "mediaId": "227437307428711_1812700177522529",
+      "publieLe": "2026-12-03T14:14:20.140Z",
+      "format": null,
       "jalon": 1,
-      "releveLe": "2026-12-04T13:01:24.028Z",
+      "releveLe": "2026-12-04T14:21:18.275Z",
       "likes": 0,
       "commentairesBruts": 1,
       "partages": 0,
-      "vues": 407,
+      "vues": 530,
+      "reactions": 0,
+      "portee": 0,
+      "clics": 6,
       "commentaires": 0,
       "v": 2,
-      "titre": "5 marchés landais pour acheter son foie gras avant Noël",
-      "lien": "https://www.threads.com/@lovaquitaine/post/DgfH1rxoCiJ",
+      "titre": "Niort en vigilance, mais laver sa voiture chez soi reste interdit",
+      "lien": "https://www.facebook.com/1720946116697936/posts/1812700177522529",
       "mention": false,
       "creneau": "après-midi",
-      "creneauReseau": "13 h – 14 h 30"
+      "creneauReseau": "hors créneau"
     },
     "mentions": {
       "avec": {
@@ -1024,8 +1031,8 @@
         "moyenne": 2.4
       },
       "sans": {
-        "posts": 18,
-        "moyenne": 9.6
+        "posts": 19,
+        "moyenne": 9.1
       }
     },
     "publies": {

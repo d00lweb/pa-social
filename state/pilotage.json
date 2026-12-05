@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-05T07:01:04.626Z",
+  "genereLe": "2026-12-05T07:21:03.253Z",
   "jour": "2026-12-05",
   "reseaux": {
     "instagram": {
@@ -469,15 +469,6 @@
   ],
   "file": [
     {
-      "channel": "threads",
-      "dueAt": "2026-12-05T07:24:11.079Z",
-      "prochainPassage": "2026-12-05T08:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-04T10:27:10.659Z",
-      "raison": "l’heure n’était pas dans les créneaux du réseau",
-      "titre": "Haies, mares, fossés : cette appli transforme le smartphone des viticulteurs en outil de biodiversité"
-    },
-    {
       "channel": "facebook",
       "dueAt": "2026-12-05T08:07:03.930Z",
       "prochainPassage": "2026-12-05T08:20:00.000Z",
@@ -703,7 +694,15 @@
       "titre": "Saut en parachute, la dune du Pilat a 4 rivales dans le Sud-Ouest"
     }
   ],
-  "alertes": [],
+  "alertes": [
+    {
+      "channel": "threads",
+      "statut": "failed",
+      "titre": "Haies, mares, fossés : cette appli transforme le smartphone des viticulteurs en outil de biodiversité",
+      "raison": "Image 503 : https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/viticulteurs.jpg",
+      "quand": "2026-12-05T07:24:11.079Z"
+    }
+  ],
   "mesures": {
     "releves": 867,
     "parReseau": {
@@ -867,7 +866,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-05T07:01:12.364Z",
+    "genereLe": "2026-12-05T07:21:10.759Z",
     "posts": 31,
     "parReseau": {
       "threads": {

@@ -1,6 +1,32 @@
 {
   "v": 1,
-  "ouverts": {},
+  "ouverts": {
+    "ratee:https://passion-aquitaine.ouest-france.fr/?p=36459": {
+      "type": "publication-ratee",
+      "depuis": "2026-12-05T07:21:09.425Z",
+      "annonceDes": "2026-12-05T07:21:09.425Z",
+      "message": {
+        "text": "⚠️ <b>Pas parti sur Threads</b> · Haies, mares, fossés : cette appli transforme le smartphone des viticulteurs en outil de biodiversité\n• Threads : l’image de l’article ne répond plus sur le site\nÉcris à Claude, dans le dashboard : « Relance l’article bloqué sur les réseaux sociaux ».",
+        "reply_markup": "{\"inline_keyboard\":[[{\"text\":\"Ouvrir l’article\",\"url\":\"https://passion-aquitaine.ouest-france.fr/application-biodiversite-viticulture-diaeg/\"}],[{\"text\":\"📋 Phrase pour Claude\",\"copy_text\":{\"text\":\"Relance l’article bloqué sur les réseaux sociaux\"}}]]}"
+      },
+      "rappel": false,
+      "editable": true,
+      "finLe": "2026-12-12T07:21:09.425Z",
+      "donnees": {
+        "reseaux": [
+          {
+            "id": "threads",
+            "nom": "Threads",
+            "raison": "l’image de l’article ne répond plus sur le site"
+          }
+        ]
+      },
+      "envoye": "2026-12-05T07:21:10.769Z",
+      "rappele": "2026-12-05T07:21:10.769Z",
+      "messageId": 1664,
+      "texteEnvoye": "⚠️ <b>Pas parti sur Threads</b> · Haies, mares, fossés : cette appli transforme le smartphone des viticulteurs en outil de biodiversité\n• Threads : l’image de l’article ne répond plus sur le site\nÉcris à Claude, dans le dashboard : « Relance l’article bloqué sur les réseaux sociaux »."
+    }
+  },
   "attente": [],
   "envoyes": {
     "kit-x:https://passion-aquitaine.ouest-france.fr/?p=36291": "2026-11-23T09:22:31.321Z",

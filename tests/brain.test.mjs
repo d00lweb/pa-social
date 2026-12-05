@@ -78,7 +78,7 @@ test('légende Instagram : lignes vides préservées, 3 hashtags en fin', async 
   const d = { ...good(), source: 'ia' };
   d.instagram.texte = 'Accroche\n\nSuite';
   const lines = buildCaption(d, 'desc').split('\n');
-  assert.deepEqual(lines, ['Accroche', '⠀', 'Suite', '⠀', '➡️ Article complet sur le site Passion Aquitaine', '⠀', '#Bordeaux #Matrimoine #Histoire']);
+  assert.deepEqual(lines, ['Accroche', '⠀', 'Suite', '⠀', '➡️ Article complet : lien en bio', '⠀', '#Bordeaux #Matrimoine #Histoire']);
   d.instagram.texte = 'Accroche\nSuite';
   assert.deepEqual(buildCaption(d, 'desc').split('\n').slice(0, 3), ['Accroche', '⠀', 'Suite']);
 });

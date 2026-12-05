@@ -43,7 +43,7 @@ export function buildCaption(dossier, description) {
   const raw = ed.instagramCaptionSource === 'ai' ? (dossier.instagram?.texte?.trim() || description) : description;
   // une ligne blanche (U+2800) entre chaque paragraphe
   const text = raw.split('\n').map((l) => l.trim()).filter(Boolean).join(`\n${BLANK_LINE}\n`);
-  return [text, BLANK_LINE, '➡️ Article complet sur le site Passion Aquitaine', BLANK_LINE, dossier.instagram.hashtags.join(' ')].join('\n');
+  return [text, BLANK_LINE, '➡️ Article complet : lien en bio', BLANK_LINE, dossier.instagram.hashtags.join(' ')].join('\n');
 }
 
 // Rendu des 3 visuels + garde-fous de contenu ; GuardError si l'article ne peut pas être publié

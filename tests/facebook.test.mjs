@@ -100,6 +100,11 @@ test('Facebook : aucune date dans le texte, et l’emoji colle au sujet', async 
   assert.equal(sansDate('À partir du 3 octobre, le musée ouvre la nuit.'), 'Le musée ouvre la nuit.');
   assert.equal(sansDate('Dès le 4 mai, les navettes reprennent.'), 'Les navettes reprennent.');
   assert.equal(sansDate('Depuis 2019, la fréquentation a doublé.'), 'La fréquentation a doublé.');
+  // 03/12/2026 : « …hors du fichier national mi- » publié sur Facebook
+  assert.equal(sansDate('L’ADN restait hors du fichier national mi-novembre.'), 'L’ADN restait hors du fichier national.');
+  assert.equal(sansDate('Les travaux reprennent début décembre.'), 'Les travaux reprennent.');
+  assert.equal(sansDate('Fin d’août, la plage rouvre.'), 'La plage rouvre.');
+  assert.equal(sansDate('Une fin heureuse pour les mais de la Garonne.'), 'Une fin heureuse pour les mais de la Garonne.');
   // les nombres qui font l'intérêt restent, et « mai » ne doit pas manger « mais »
   assert.equal(sansDate('Son brunch passe à 29 euros, mais la formule reste la même.'), 'Son brunch passe à 29 euros, mais la formule reste la même.');
   assert.equal(sansDate('Le musée du Louvre ouvre le samedi.'), 'Le musée du Louvre ouvre le samedi.');

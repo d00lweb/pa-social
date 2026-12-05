@@ -24,8 +24,9 @@ const clip = (s, n) => ([...s].length <= n ? s : `${[...s].slice(0, n - 1).join(
 const MOIS = 'janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre';
 export function sansDate(texte) {
   return String(texte ?? '')
-    // « mai » ne doit pas manger « mais » : la fin du mois est une frontière de mot
-    .replace(new RegExp(`\\b(?:\\d{1,2}(?:er)?\\s+)?(?:${MOIS})\\b(?:\\s+\\d{4})?`, 'gi'), '')
+    // « mai » ne doit pas manger « mais » : la fin du mois est une frontière de mot ; « mi-novembre »,
+    // « début décembre » partent en entier (le 03/12/2026, une légende finissait par « mi- »)
+    .replace(new RegExp(`\\b(?:mi-|(?:début|fin|courant)\\s+(?:de\\s+|d['’])?)?(?:\\d{1,2}(?:er)?\\s+)?(?:${MOIS})\\b(?:\\s+\\d{4})?`, 'gi'), '')
     .replace(/\b(?:en|dès|depuis)\s+(?:19|20)\d{2}\b/gi, '')
     // la préposition laissée seule par la date part avec elle : « À partir du , le musée… »
     // (pas de \b ici : il ne reconnaît pas le « À » accenté en tête de phrase)

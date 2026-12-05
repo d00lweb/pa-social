@@ -4270,9 +4270,9 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36500",
     "channel": "instagram",
-    "dueAt": 1796461920112,
+    "dueAt": 1796463041849,
     "status": "pending",
-    "attempts": 0,
+    "attempts": 1,
     "article": {
       "title": "À Angoulême, une reine d’Angleterre remplace une statue fondue sous l’Occupation",
       "link": "https://passion-aquitaine.ouest-france.fr/statue-isabelle-angouleme-socle-bouillaud/",
@@ -4452,7 +4452,8 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "lastError": "Image 503 : https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/gisant-medieval-reine-angouleme.jpg"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36500",
@@ -4831,9 +4832,9 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36500",
     "channel": "threads",
-    "dueAt": 1796461605470,
+    "dueAt": 1796463041849,
     "status": "pending",
-    "attempts": 0,
+    "attempts": 1,
     "article": {
       "title": "À Angoulême, une reine d’Angleterre remplace une statue fondue sous l’Occupation",
       "link": "https://passion-aquitaine.ouest-france.fr/statue-isabelle-angouleme-socle-bouillaud/",
@@ -5013,6 +5014,7 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "lastError": "Image non accessible publiquement (503 text/html; charset=UTF-8) : https://passion-aquitaine.ouest-france.fr/social/20261205-62bb0459-th.jpg"
   }
 ]

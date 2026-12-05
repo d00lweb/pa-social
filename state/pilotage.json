@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-05T08:20:38.237Z",
+  "genereLe": "2026-12-05T09:00:41.849Z",
   "jour": "2026-12-05",
   "reseaux": {
     "instagram": {
@@ -453,18 +453,18 @@
   ],
   "file": [
     {
-      "channel": "threads",
-      "dueAt": "2026-12-05T09:06:45.470Z",
-      "prochainPassage": "2026-12-05T09:20:00.000Z",
+      "channel": "instagram",
+      "dueAt": "2026-12-05T09:30:41.849Z",
+      "prochainPassage": "2026-12-05T10:00:00.000Z",
       "nature": "actu_chaude",
       "prevuInitialement": null,
       "raison": null,
       "titre": "À Angoulême, une reine d’Angleterre remplace une statue fondue sous l’Occupation"
     },
     {
-      "channel": "instagram",
-      "dueAt": "2026-12-05T09:12:00.112Z",
-      "prochainPassage": "2026-12-05T09:20:00.000Z",
+      "channel": "threads",
+      "dueAt": "2026-12-05T09:30:41.849Z",
+      "prochainPassage": "2026-12-05T10:00:00.000Z",
       "nature": "actu_chaude",
       "prevuInitialement": null,
       "raison": null,
@@ -904,7 +904,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-05T08:26:25.126Z",
+    "genereLe": "2026-12-05T09:06:53.103Z",
     "posts": 33,
     "parReseau": {
       "threads": {
@@ -1129,30 +1129,30 @@
   },
   "couts": {
     "jour": {
-      "appels": 4,
-      "entree": 47697,
-      "sortie": 5322,
-      "cout": 0.293606,
+      "appels": 5,
+      "entree": 48984,
+      "sortie": 5376,
+      "cout": 0.29672,
       "cle": "2026-12-05"
     },
     "semaine": {
-      "appels": 36,
-      "entree": 356983,
-      "sortie": 36589,
-      "cout": 2.143384
+      "appels": 37,
+      "entree": 358270,
+      "sortie": 36643,
+      "cout": 2.146498
     },
     "mois": {
-      "appels": 29,
-      "entree": 300855,
-      "sortie": 30420,
-      "cout": 1.795492,
+      "appels": 30,
+      "entree": 302142,
+      "sortie": 30474,
+      "cout": 1.798606,
       "cle": "2026-12"
     },
-    "projection": 11.13,
-    "moyenneAppel": 0.0619,
+    "projection": 11.15,
+    "moyenneAppel": 0.06,
     "parModele": {
       "claude-opus-5-5": 24,
-      "claude-sonnet-5-5": 5
+      "claude-sonnet-5-5": 6
     },
     "serie": [
       [
@@ -1209,7 +1209,7 @@
       ],
       [
         "2026-12-05",
-        0.2936
+        0.2967
       ]
     ],
     "depuis": "2026-09-23"

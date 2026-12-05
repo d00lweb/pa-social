@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parseCommand, applyDecision, shortId, needsValidation, targets, isPaused } from '../src/core/control.mjs';
+import { parseCommand, applyDecision, shortId, needsValidation, targets, isPaused, annulerListe } from '../src/core/control.mjs';
 import { buildPreviewText, previewButtons } from '../src/channels/preview.mjs';
 
 const item = (guid, channel, status) => ({ guid, channel, status, dueAt: 0, article: { title: 'T', link: 'https://x' } });
@@ -29,6 +29,20 @@ test('décisions : valider, refuser, régénérer, déjà traité', () => {
   assert.equal(queue[0].status, 'refused');
   assert.equal(applyDecision(queue, id, 'n').done, false);
   assert.equal(applyDecision(queue, 'inconnu', 'v').done, false);
+});
+
+test('annulations : seules les entrées encore en file de l’article listé, adresse avec ou sans barre finale', () => {
+  const de = (guid, channel, status, link) => ({ ...item(guid, channel, status), article: { title: 'T', link } });
+  const queue = [
+    de('g1', 'instagram', 'pending', 'https://site/a/'), de('g1', 'threads', 'awaiting', 'https://site/a/'),
+    de('g1', 'bluesky', 'failed', 'https://site/a/'), de('g2', 'instagram', 'pending', 'https://site/b/'),
+  ];
+  const annules = annulerListe(queue, ['https://site/a', '', null]);
+  assert.deepEqual(annules.map((q) => q.channel), ['instagram', 'threads']);
+  assert.deepEqual(queue.map((q) => q.status), ['refused', 'refused', 'failed', 'pending']);
+  assert.equal(annulerListe(queue, ['https://site/a/']).length, 0); // déjà annulé : rien de plus, pas de second message
+  assert.equal(annulerListe(queue, ['g2']).length, 1); // par guid
+  assert.equal(annulerListe(queue, []).length, 0);
 });
 
 test('réglages : Telegram prioritaire sur la configuration', () => {

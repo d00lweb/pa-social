@@ -116,6 +116,7 @@ export function partageStory({ rang, seul = false, titre, lienPost, comptes = []
 // Raison d'un échec, en mots simples
 export function raisonCourte(err) {
   const m = String(err?.message ?? err ?? '');
+  if (/^Image (?:(?:429|5\d\d) |injoignable )|^Image non accessible publiquement \((?:429|5\d\d|délai)\b/.test(m)) return 'le site a refusé la photo au robot pendant deux jours (anti-robot ou surcharge de l’hébergeur)';
   if (/^Image \d{3}/.test(m)) return 'l’image de l’article ne répond plus sur le site';
   if (Array.isArray(err?.problems) && err.problems.length) return court(err.problems.join(' ; '), 140);
   if (/access token|session has expired|oauthexception/i.test(m)) return 'jeton refusé par le réseau';
@@ -185,6 +186,15 @@ export function pauseAuto(nom, id, detail) {
     boutons: [[copie(`/reprise ${id}`, `/reprise ${id}`)]],
   });
 }
+
+// Photos refusées au robot (anti-robot de l'hébergeur, surcharge) alors que le flux répond : rien n'est perdu
+export const siteRefuse = (attente, detail) => gabarit({
+  famille: 'probleme',
+  quoi: 'Le site refuse les photos au robot',
+  sujet: `${attente} publication${attente > 1 ? 's' : ''} en attente`,
+  lignes: ['Anti-robot de l’hébergeur ou surcharge. Les publications sont reportées d’heure en heure, sans perdre d’essai, et partiront seules dès que le site répond. Rien à faire.', `<i>${esc(court(detail, 200))}</i>`],
+  boutons: [[lien('Ouvrir le site', 'https://passion-aquitaine.ouest-france.fr/')]],
+});
 
 export const flux = (heures, detail) => gabarit({
   famille: 'probleme',

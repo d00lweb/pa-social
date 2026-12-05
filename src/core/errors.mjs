@@ -20,6 +20,10 @@ export class DeferError extends Error {
 export const jetonInvalide = (err) => err?.code === 190
   || /access token|session has expired|oauthexception/i.test(err?.message ?? '');
 
+// Le site refuse ou ne répond pas au robot (anti-robot de l'hébergeur, surcharge : 429, 5xx, délai).
+// L'article n'y est pour rien : le 04/12/2026, trois refus en vingt heures en perdaient un. Reporté sans essai.
+export const siteIndisponible = (err) => /^Image (?:(?:429|5\d\d) :|injoignable )|^Image non accessible publiquement \((?:429|5\d\d|délai)\b/.test(err?.message ?? '');
+
 // Un réseau recopie parfois le jeton refusé dans son message d'erreur. Ce qui est gardé dans state/
 // (dépôt public) ou écrit dans un journal ne doit jamais le contenir.
 export const sansSecret = (texte) => String(texte ?? '').replace(/[A-Za-z0-9_]{32,}|[0-9]{8,}:[A-Za-z0-9_-]{30,}/g, '[…]');

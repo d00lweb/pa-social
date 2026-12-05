@@ -82,7 +82,7 @@
       "id": "flux-indisponible",
       "famille": "alerte",
       "titre": "Flux du site injoignable",
-      "quand": "flux en panne depuis 3 h",
+      "quand": "flux en panne depuis 3 h, ou photos refusées au robot depuis 3 h (publications reportées)",
       "frequence": "rare ; un message, un rappel par semaine au plus, puis « réglé »",
       "copiable": true,
       "module": "index.mjs",

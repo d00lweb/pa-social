@@ -23,6 +23,15 @@ export function targets(arg) {
   return NETWORKS.includes(arg) ? [arg] : [];
 }
 
+// Annulations (config/annulations.json) : ce qui reste en file pour ces articles ne part plus ; adresse ou guid
+const sansBarre = (s) => String(s ?? '').trim().replace(/\/+$/, '');
+export function annulerListe(queue, adresses = []) {
+  const cles = new Set(adresses.map(sansBarre).filter(Boolean));
+  const items = queue.filter((q) => OPEN.includes(q.status) && (cles.has(sansBarre(q.guid)) || cles.has(sansBarre(q.article?.link))));
+  for (const q of items) q.status = 'refused';
+  return items;
+}
+
 // v = valider, n = refuser/annuler, g = régénérer ; renvoie les entrées concernées
 export function applyDecision(queue, id, action) {
   const open = queue.filter((q) => shortId(q.guid) === id && OPEN.includes(q.status));

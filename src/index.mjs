@@ -1,9 +1,9 @@
 import { readFileSync } from 'node:fs';
 import { config, DRY_RUN, DRY_RUN_LATEST, enabledChannels, fromRoot } from './core/config.mjs';
-import { GuardError, DeferError, jetonInvalide, sansSecret } from './core/errors.mjs';
+import { GuardError, DeferError, jetonInvalide, siteIndisponible, sansSecret } from './core/errors.mjs';
 import { loadHistory, saveHistory, loadQueue, saveQueue, loadJson, saveJson, hasPublished, lastPublishedAt } from './core/state.mjs';
 import { planDueAt, recheck, countToday, nextDay, passageDe, ordonnerFile, dayKey } from './core/scheduler.mjs';
-import { NETWORKS, NAMES, shortId, parseCommand, defaultControls, isPaused, needsValidation, targets, applyDecision } from './core/control.mjs';
+import { NETWORKS, NAMES, shortId, parseCommand, defaultControls, isPaused, needsValidation, targets, applyDecision, annulerListe } from './core/control.mjs';
 import { fetchItems, lireFlux, matchArticle } from './sources/rss.mjs';
 import { buildDossier, rubriqueJustifiee } from './brain/dossier.mjs';
 import { resoudreComptes, noterDates, jugementTags, appliquerRepos } from './brain/comptes.mjs';
@@ -22,7 +22,7 @@ import { capturer as capturerApercu } from './measure/apercus.mjs';
 import { loadMemory, saveMemory, remember, retenirMentions } from './brain/memory.mjs';
 import { telegramEnabled, send, sendPhotos, getUpdates, answerCallback, clearButtons, envoyerMessage, editText } from './channels/telegram.mjs';
 import { buildPreviewText, previewButtons } from './channels/preview.mjs';
-import { esc, publicationRatee, raisonCourte, jetonRefuse, pauseAuto, flux as fluxMessage, passageEnEchec, messageRegle } from './channels/messages.mjs';
+import { esc, publicationRatee, raisonCourte, jetonRefuse, pauseAuto, flux as fluxMessage, siteRefuse, passageEnEchec, messageRegle } from './channels/messages.mjs';
 import { signaler, regler, ajouterCause, retirerCause, distribuer, ouverts, etatDesProblemes, activerDisque } from './channels/problemes.mjs';
 import { partagerStories, attendreEtPartager } from './channels/stories.mjs';
 import * as instagram from './channels/instagram.mjs';
@@ -39,6 +39,10 @@ const TZ = config.timezone;
 const OPEN = ['awaiting', 'pending'];
 // reports successifs pour cause de jeton refusé avant d'abandonner une publication (2 jours environ)
 const REPORTS_JETON_MAX = 48;
+// reports successifs pour cause de site qui refuse le robot (une heure chacun : 2 jours environ)
+const REPORTS_SITE_MAX = 48;
+// un refus du site qui dure moins que ça reste muet
+const SITE_ALERTE_MINUTES = 180;
 // délai laissé au rédacteur IA pour revenir avant de publier une version de secours
 const ATTENTE_IA_MAX = 6 * HOUR;
 const ed = JSON.parse(readFileSync(fromRoot('config/editorial.json'), 'utf8'));
@@ -367,6 +371,23 @@ async function sendPreviews({ queue, memory, history, now }) {
   }
 }
 
+// Articles annulés par l'équipe (config/annulations.json) : un message par article, ce qui est publié reste en ligne
+async function annuler({ queue }) {
+  let liste;
+  try {
+    liste = JSON.parse(readFileSync(fromRoot('config/annulations.json'), 'utf8')).articles ?? [];
+  } catch (e) {
+    if (e.code !== 'ENOENT') console.error(`Annulations illisibles : ${e.message}`);
+    return;
+  }
+  const items = annulerListe(queue, liste.map((a) => a?.adresse));
+  for (const guid of new Set(items.map((i) => i.guid))) {
+    const du = items.filter((i) => i.guid === guid);
+    console.log(`Annulé : ${du[0].article.title} (${du.map((i) => i.channel).join(', ')})`);
+    await say(`❌ <b>Annulé</b>, ne sera plus publié\n${esc(du[0].article.title)}\n${du.map((i) => NAMES[i.channel]).join(', ')}\nCe qui est déjà publié reste en ligne.`);
+  }
+}
+
 // Non validé à temps : l'article est trop ancien pour être publié
 async function expire({ queue, now }) {
   const expired = queue.filter((q) => q.status === 'awaiting' && now - q.article.date > config.maxAgeHours * HOUR);
@@ -394,7 +415,7 @@ function ordonner({ queue, history, controls }) {
 
 // Posts de ce passage : au plus un par réseau actif et non en pause, publiés dans l'ordre de leur
 // minute de départ, fixée à l'avance par ordonnerFile. Le robot attend cette minute, puis publie.
-async function execute({ history, queue, memory, controls, now, items: articles = [] }) {
+async function execute({ history, queue, memory, controls, now, items: articles = [], fluxOk = true }) {
   let failed = 0;
   const aPublier = enabledChannels()
     .filter((channel) => !isPaused(controls, channel.id))
@@ -457,10 +478,8 @@ async function execute({ history, queue, memory, controls, now, items: articles 
       const dossierPub = channel.id === 'instagram' && item.dossier.comptes?.instagram
         ? { ...item.dossier, comptes: { ...item.dossier.comptes, instagram: appliquerRepos(item.dossier.comptes.instagram, memory?.tagsDates ?? {}, Date.now()) } }
         : item.dossier;
-      // Facebook : history (visuel Instagram réutilisable), quand (le jour fixe le format), dernier essai (en lien)
-      const pkg = await impl.prepare(item.article, {
-        dossier: dossierPub, history, quand: Math.max(Date.now(), item.dueAt), dernierEssai: item.attempts >= config.retry.maxAttempts - 1,
-      });
+      // Facebook : history (visuel Instagram réutilisable), quand (le jour fixe le format) ; plus de repli en lien au dernier essai (05/12/2026)
+      const pkg = await impl.prepare(item.article, { dossier: dossierPub, history, quand: Math.max(Date.now(), item.dueAt) });
       // minute de départ fixée à l'avance par ordonnerFile : on l'attend, les visuels déjà prêts
       const attente = item.dueAt - Date.now();
       if (attente > 0) {
@@ -503,6 +522,7 @@ async function execute({ history, queue, memory, controls, now, items: articles 
       if (impl.publishedLabel) console.log(`Kit ${channel.id} envoyé`);
       // plus de « publication faite » sur Telegram (22/11/2026) ; un jeton qui publie de nouveau est réglé
       await retirerCause(`jeton:${jetonDe(channel.id)}`, channel.id, { message: messageRegle(`Jeton ${JETONS[jetonDe(channel.id)] ?? NAMES[channel.id]} : les publications reprennent.`) });
+      await regler('site', { message: messageRegle('Le site fournit de nouveau les photos : les publications reprennent.') });
     } catch (err) {
       if (err instanceof DeferError) {
         item.dueAt = now + HOUR;
@@ -541,6 +561,21 @@ async function execute({ history, queue, memory, controls, now, items: articles 
         console.log(`Image remplacée sur le site : « ${item.article.title} » reprend l'image du flux, nouvel essai au prochain passage`);
         continue;
       }
+      // Site qui refuse le robot (anti-robot de l'hébergeur, surcharge) : reporté d'une heure sans compter
+      // d'essai, abandonné au bout de 2 jours. Un message si ça dure 3 h (le flux en panne a déjà le sien).
+      if (siteIndisponible(err)) {
+        item.lastError = sansSecret(err.message);
+        item.reportsSite = (item.reportsSite ?? 0) + 1;
+        if (item.reportsSite >= REPORTS_SITE_MAX) {
+          failed++;
+          item.status = 'failed';
+          await signalerRatee(item, channel, err);
+        } else item.dueAt = now + HOUR;
+        console.error(`Site indisponible pour ${channel.id} (${err.message}) → ${item.status === 'failed' ? 'abandonné' : `reporté à ${paris(item.dueAt)}`}`);
+        const attente = queue.filter((q) => q.status === 'pending' && q.reportsSite).length;
+        if (fluxOk && attente) await signaler('site', { type: 'flux-indisponible', message: siteRefuse(attente, err.message), delaiMinutes: SITE_ALERTE_MINUTES });
+        continue;
+      }
       failed++;
       item.attempts += 1;
       item.lastError = sansSecret(err.message);
@@ -566,6 +601,8 @@ async function execute({ history, queue, memory, controls, now, items: articles 
       }
     }
   }
+  // plus rien en attente à cause du site (publié, annulé ou abandonné) : le problème se ferme sans bruit
+  if (!queue.some((q) => q.status === 'pending' && q.reportsSite)) await regler('site', { silencieux: true });
   return failed;
 }
 
@@ -592,7 +629,7 @@ async function main() {
     alerter: (heures, detail) => signaler('flux', { type: 'flux-indisponible', message: fluxMessage(heures, detail), delaiMinutes: 0 }),
     retabli: () => regler('flux', { message: messageRegle('Le flux du site répond de nouveau : les nouveaux articles entrent en file.') }),
   });
-  const ctx = { now, history, queue, memory, controls, tg, items };
+  const ctx = { now, history, queue, memory, controls, tg, items, fluxOk };
 
   // RELANCE=mots du titre : remet un ancien article dans la file (déclenchement manuel du workflow)
   const relance = process.env.RELANCE?.trim();
@@ -610,6 +647,7 @@ async function main() {
   let failed = 0;
   try {
     await handleTelegram(ctx);
+    await annuler(ctx);
     // partage en story du dernier carrousel, s'il est dû (deux messages Telegram, 03/12/2026)
     await partagerStories({ history, now: Date.now() }).catch((e) => console.error(`Partage en story : ${e.message}`));
     await plan(items, ctx);

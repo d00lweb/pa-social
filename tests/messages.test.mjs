@@ -83,6 +83,12 @@ test('article pas parti : un message pour tous les réseaux, et la phrase pour C
   assert.equal((m.text.match(/^• /gm) ?? []).length, 3, 'une ligne par réseau');
   assert.match(m.text, /Relance l’article bloqué sur les réseaux sociaux/);
   assert.equal(M.raisonCourte(new Error('Image 404 : https://site.fr/x.jpg')), 'l’image de l’article ne répond plus sur le site');
+  for (const m of ['Image 503 : https://site.fr/x.jpg', 'Image injoignable (délai dépassé) : https://site.fr/x.jpg', 'Image non accessible publiquement (429 text/html) : https://site.fr/s/x.jpg']) {
+    assert.match(M.raisonCourte(new Error(m)), /refusé la photo au robot/, m);
+  }
+  const s = M.siteRefuse(3, 'Image 503 : https://site.fr/x.jpg');
+  assert.match(s.text, /3 publications en attente/);
+  assert.match(s.text, /sans perdre d’essai/);
   assert.equal(M.raisonCourte({ message: 'x', problems: ['titre trop long'] }), 'titre trop long');
   assert.equal(M.raisonCourte(new Error('Invalid OAuth access token')), 'jeton refusé par le réseau');
 });

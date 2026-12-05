@@ -99,9 +99,9 @@ async function visuel(article, dossier, { history, renderer: shared, log }) {
   return { imageUrl: `${base()}/${name}`, files: [{ name, buffer: rendu.buffer }] };
 }
 
-// `quand` : l'instant de la publication, qui fixe le format du jour ; `dernierEssai` : on publie en lien
-// plutôt que de perdre l'article ; `fabriquer` : remplaçable par les tests
-export async function prepare(article, { dossier, history = [], quand = Date.now(), dernierEssai = false, canal = config.channels.facebook, renderer, log = console.log, fabriquer = visuel } = {}) {
+// `quand` : l'instant de la publication, qui fixe le format du jour ; `fabriquer` : remplaçable par les tests.
+// Plus de repli en lien au dernier essai (05/12/2026) : un jour « photo », c'est la photo ou rien.
+export async function prepare(article, { dossier, history = [], quand = Date.now(), canal = config.channels.facebook, renderer, log = console.log, fabriquer = visuel } = {}) {
   const texte = dossier.facebook?.texte?.trim();
   if (!texte) throw new GuardError(article, ['texte Facebook vide']);
   // le lien est porté par la carte d'aperçu ou par le commentaire : dans le texte, il ferait doublon
@@ -119,10 +119,6 @@ export async function prepare(article, { dossier, history = [], quand = Date.now
     return { ...commun, mode: 'lien', text: texte, lien: lienMarque(article.link, 'lien', canal), files: [] };
   };
   if (formatPrevu !== 'photo') return lien();
-  if (dernierEssai) {
-    log('   Facebook : dernier essai, publication avec lien plutôt que la photo');
-    return lien();
-  }
 
   let image;
   try {

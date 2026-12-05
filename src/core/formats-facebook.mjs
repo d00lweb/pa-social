@@ -9,7 +9,8 @@ const JOUR = 86400e3;
 const FORME_JOUR = /^\d{4}-\d{2}-\d{2}$/;
 const minuitUtc = (j) => Date.parse(`${j}T00:00:00Z`);
 
-export const formatParDefaut = (canal = config.channels.facebook) => (FORMATS_FACEBOOK.includes(canal?.format) ? canal.format : 'lien');
+// réglage absent ou mal écrit : la photo (décision du 05/12/2026 : plus de lien)
+export const formatParDefaut = (canal = config.channels.facebook) => (FORMATS_FACEBOOK.includes(canal?.format) ? canal.format : 'photo');
 
 // Le test tel que la configuration le décrit ; null s'il est coupé ou mal écrit (rien ne change alors)
 export function testFacebook(canal = config.channels.facebook) {

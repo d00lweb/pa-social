@@ -107,7 +107,9 @@ export async function uploadFiles(files, { host, user, pass, dir }) {
 // Meta télécharge l'image : elle doit être servie publiquement en JPEG
 export async function assertPublic(url) {
   // sans délai, une réponse qui ne vient jamais fige toute l'exécution
-  const res = await fetch(url, { cache: 'no-store', redirect: 'manual', signal: AbortSignal.timeout(20000) });
+  const res = await fetch(url, { cache: 'no-store', redirect: 'manual', signal: AbortSignal.timeout(20000) }).catch((e) => {
+    throw new Error(`Image non accessible publiquement (délai, ${e.name === 'TimeoutError' ? 'aucune réponse en 20 s' : e.cause?.code ?? e.message}) : ${url}`);
+  });
   await res.body?.cancel();
   const type = res.headers.get('content-type') ?? '';
   if (!res.ok || !type.startsWith('image/')) {

@@ -1,4 +1,5 @@
-name: Publication Instagram
+# nom affiché dans GitHub et ses courriels ; o2switch déclenche par le nom du fichier (publish.yml)
+name: Publication réseaux sociaux
 
 on:
   # Mesuré le 18/09/2026 : GitHub n'exécute qu'une faible part des passages programmés — 2 dans la

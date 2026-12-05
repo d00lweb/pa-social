@@ -18,7 +18,10 @@ export const STORY = { width: 1080, height: 1920, ratios: [0.5625, 0.66, 0.8, 0.
 const MARGE = 0.03; // air autour du sujet, en part de la fenêtre
 
 export async function loadSource(url) {
-  const res = await fetch(url, { headers: { 'User-Agent': UA } });
+  // délai : une réponse qui ne vient jamais figeait le passage ; site injoignable = reporté (siteIndisponible)
+  const res = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(60000) }).catch((e) => {
+    throw new Error(`Image injoignable (${e.name === 'TimeoutError' ? 'délai dépassé' : e.cause?.code ?? e.message}) : ${url}`);
+  });
   if (!res.ok) throw new Error(`Image ${res.status} : ${url}`);
   const input = Buffer.from(await res.arrayBuffer());
   // orientation EXIF appliquée, sans perte

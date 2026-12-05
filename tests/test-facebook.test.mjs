@@ -32,7 +32,9 @@ const visuelFactice = (imageUrl = 'https://site.fr/social/20261122-abcd1234-fb.j
 
 test('test Facebook : trois semaines, photo et lien à tour de rôle', () => {
   assert.deepEqual(testFacebook(FB), { debut: '2026-11-23', fin: '2026-12-13', formats: ['photo', 'lien'], jours: 21 });
-  assert.equal(formatParDefaut(FB), 'lien', 'hors test, la publication avec lien');
+  assert.equal(formatParDefaut(FB), 'lien', 'hors test, le format réglé');
+  assert.equal(formatParDefaut({ format: 'carte' }), 'photo', 'réglage mal écrit : la photo, jamais le lien');
+  assert.equal(formatParDefaut({}), 'photo', 'réglage absent : la photo');
 });
 
 test('configuration réelle : quelle qu’elle soit, un format connu chaque jour', () => {
@@ -94,7 +96,7 @@ test('test Facebook : une configuration mal écrite ne change rien', () => {
   assert.equal(casse({ fin: '2026-11-01' }), 'lien', 'fin avant le début');
   assert.equal(casse({ debut: '23/11/2026' }), 'lien', 'date mal écrite');
   assert.equal(casse({ alternance: 'semaine' }), 'lien', 'règle inconnue');
-  assert.equal(formatFacebook(paris('2026-11-23T09:00:00'), { ...FB, test: undefined, format: 'reel' }, TZ), 'lien');
+  assert.equal(formatFacebook(paris('2026-11-23T09:00:00'), { ...FB, test: undefined, format: 'reel' }, TZ), 'photo', 'format réglé inconnu : la photo, jamais le lien (05/12/2026)');
 });
 
 // Paramètres de campagne de Piano, jamais utm_ : Facebook ne lit plus nos articles quand l'adresse en porte un (22/11/2026)
@@ -144,12 +146,12 @@ test('jour photo sans photo possible : l’article part quand même, en lien, et
   assert.equal(sansImage.mode, 'lien', 'le format réellement publié est celui qu’on enregistre');
   assert.equal(sansImage.formatPrevu, 'photo', 'le format du jour reste connu');
   assert.match(sansImage.lien, /at_campaign=fb-lien$/);
-  // dernier des trois essais : en lien plutôt que perdre l'article
+  // plus de repli en lien au dernier essai (05/12/2026) : l'ancienne option est ignorée, la photo est tentée
   let fabrique = false;
   const dernier = await prepare(article, { dossier, quand: paris('2026-11-23T09:27:00'), canal: FB, log: muet, dernierEssai: true, fabriquer: async () => { fabrique = true; return {}; } });
-  assert.equal(dernier.mode, 'lien');
-  assert.equal(fabrique, false, 'aucun visuel tenté');
-  // une autre erreur (réseau, dépôt) suit le cours normal des essais
+  assert.equal(dernier.mode, 'photo');
+  assert.equal(fabrique, true, 'le visuel est tenté');
+  // site qui refuse la photo : l'erreur remonte telle quelle, le robot la reporte sans compter d'essai
   await assert.rejects(prepare(article, { dossier, quand: paris('2026-11-23T09:27:00'), canal: FB, log: muet, fabriquer: async () => { throw new Error('Image 503 : https://site.fr/a.jpg'); } }), /Image 503/);
 });
 

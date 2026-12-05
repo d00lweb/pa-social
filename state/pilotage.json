@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-05T09:00:41.849Z",
+  "genereLe": "2026-12-05T09:20:43.180Z",
   "jour": "2026-12-05",
   "reseaux": {
     "instagram": {
@@ -157,7 +157,7 @@
         "reponse"
       ],
       "aujourdhui": 0,
-      "semaine": 11,
+      "semaine": 10,
       "total": 115,
       "dernier": "2026-12-03T09:01:43.243Z",
       "lienDernier": null
@@ -454,8 +454,8 @@
   "file": [
     {
       "channel": "instagram",
-      "dueAt": "2026-12-05T09:30:41.849Z",
-      "prochainPassage": "2026-12-05T10:00:00.000Z",
+      "dueAt": "2026-12-05T10:23:53.953Z",
+      "prochainPassage": "2026-12-05T11:00:00.000Z",
       "nature": "actu_chaude",
       "prevuInitialement": null,
       "raison": null,
@@ -463,8 +463,8 @@
     },
     {
       "channel": "threads",
-      "dueAt": "2026-12-05T09:30:41.849Z",
-      "prochainPassage": "2026-12-05T10:00:00.000Z",
+      "dueAt": "2026-12-05T10:34:37.051Z",
+      "prochainPassage": "2026-12-05T11:00:00.000Z",
       "nature": "actu_chaude",
       "prevuInitialement": null,
       "raison": null,
@@ -489,15 +489,6 @@
       "titre": "À Angoulême, une reine d’Angleterre remplace une statue fondue sous l’Occupation"
     },
     {
-      "channel": "instagram",
-      "dueAt": "2026-12-05T12:27:37.657Z",
-      "prochainPassage": "2026-12-05T13:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-03T18:25:13.088Z",
-      "raison": "l’heure n’était pas dans les créneaux du réseau",
-      "titre": "Marion Wagon : l’ADN de la fillette tiré d’un cahier de poésie après sa disparition à Agen"
-    },
-    {
       "channel": "threads",
       "dueAt": "2026-12-05T12:32:22.160Z",
       "prochainPassage": "2026-12-05T13:00:00.000Z",
@@ -514,6 +505,15 @@
       "prevuInitialement": "2026-12-05T07:27:54.774Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Enchaînée dans un cirque près de Paris, une éléphante de 62 ans trouve enfin la paix en Haute-Vienne"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-05T17:14:25.391Z",
+      "prochainPassage": "2026-12-05T17:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-03T18:25:13.088Z",
+      "raison": "trop proche du post précédent",
+      "titre": "Marion Wagon : l’ADN de la fillette tiré d’un cahier de poésie après sa disparition à Agen"
     },
     {
       "channel": "threads",
@@ -742,7 +742,7 @@
     }
   ],
   "mesures": {
-    "releves": 872,
+    "releves": 873,
     "parReseau": {
       "instagram": {
         "posts": 103,
@@ -865,7 +865,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-05T08:20:38.237Z"
+    "derniere": "2026-12-05T09:20:43.180Z"
   },
   "abonnes": {
     "instagram": {
@@ -904,12 +904,12 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-05T09:06:53.103Z",
-    "posts": 33,
+    "genereLe": "2026-12-05T09:20:54.818Z",
+    "posts": 34,
     "parReseau": {
       "threads": {
-        "posts": 10,
-        "moyenne": 14.8
+        "posts": 11,
+        "moyenne": 13.7
       },
       "instagram": {
         "posts": 6,
@@ -926,8 +926,8 @@
     },
     "parFormat": {
       "reponse": {
-        "posts": 10,
-        "moyenne": 14.8
+        "posts": 11,
+        "moyenne": 13.7
       },
       "card": {
         "posts": 4,
@@ -944,8 +944,8 @@
     },
     "parCreneau": {
       "matin": {
-        "posts": 17,
-        "moyenne": 9.4
+        "posts": 18,
+        "moyenne": 9
       },
       "soir": {
         "posts": 5,
@@ -963,8 +963,8 @@
           "moyenne": 27.8
         },
         "10 h – 11 h 30": {
-          "posts": 3,
-          "moyenne": 11.3
+          "posts": 4,
+          "moyenne": 9.3
         },
         "hors créneau": {
           "posts": 1,
@@ -1022,7 +1022,7 @@
         }
       }
     },
-    "interactionsTotal": 198,
+    "interactionsTotal": 201,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36411",
       "channel": "threads",
@@ -1069,8 +1069,8 @@
         "moyenne": 2.4
       },
       "sans": {
-        "posts": 22,
-        "moyenne": 7.8
+        "posts": 23,
+        "moyenne": 7.6
       }
     },
     "publies": {
@@ -1116,15 +1116,15 @@
       "x": null
     },
     "engagement": {
-      "threads": 1.25,
+      "threads": 1.16,
       "instagram": 0.05,
       "facebook": 0.01
     },
     "conseils": [
-      "Threads : le créneau 7 h – 8 h 30 fait 2,5 fois mieux que 10 h – 11 h 30 (27.8 contre 11.3 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Le format « reponse » fait 148 fois mieux que « image » (14.8 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json.",
+      "Threads : le créneau 7 h – 8 h 30 fait 3 fois mieux que 10 h – 11 h 30 (27.8 contre 9.3 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Le format « reponse » fait 137 fois mieux que « image » (13.7 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json.",
       "Abonnés : Threads progresse le plus (+3, +0,3 %).",
-      "Rapporté aux abonnés, Threads engage 125 fois plus que Facebook (1,25 % contre 0,01 %) : c’est là que chaque post compte le plus."
+      "Rapporté aux abonnés, Threads engage 116 fois plus que Facebook (1,16 % contre 0,01 %) : c’est là que chaque post compte le plus."
     ]
   },
   "couts": {

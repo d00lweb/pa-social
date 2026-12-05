@@ -86,9 +86,11 @@ test('article pas parti : un message pour tous les réseaux, et la phrase pour C
   for (const m of ['Image 503 : https://site.fr/x.jpg', 'Image injoignable (délai dépassé) : https://site.fr/x.jpg', 'Image non accessible publiquement (429 text/html) : https://site.fr/s/x.jpg']) {
     assert.match(M.raisonCourte(new Error(m)), /refusé la photo au robot/, m);
   }
-  const s = M.siteRefuse(3, 'Image 503 : https://site.fr/x.jpg');
-  assert.match(s.text, /3 publications en attente/);
-  assert.match(s.text, /sans perdre d’essai/);
+  const s = M.picRefus({ depuis: '2026-12-05T08:20:00Z', n: 3, exemples: [{ le: '2026-12-05T08:20:00Z', statut: '503', url: 'https://passion-aquitaine.ouest-france.fr/feed/' }] }, 2);
+  assert.match(s.text, /3 refus depuis 09 h 20/);
+  assert.match(s.text, /09 h 20 · 503 · \/feed\//);
+  assert.match(s.text, /2 publications en attente/);
+  assert.match(s.text, /avant minuit/);
   assert.equal(M.raisonCourte({ message: 'x', problems: ['titre trop long'] }), 'titre trop long');
   assert.equal(M.raisonCourte(new Error('Invalid OAuth access token')), 'jeton refusé par le réseau');
 });

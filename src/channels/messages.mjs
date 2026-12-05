@@ -187,12 +187,19 @@ export function pauseAuto(nom, id, detail) {
   });
 }
 
-// Photos refusées au robot (anti-robot de l'hébergeur, surcharge) alors que le flux répond : rien n'est perdu
-export const siteRefuse = (attente, detail) => gabarit({
+// Pic de refus de l'hébergeur (503, 429, délai) vus par le robot : tout de suite, avec les heures et adresses exactes
+// que l'hébergeur demande le jour même (ses journaux repartent à zéro à minuit). Rien n'est perdu côté publications.
+const heureParis = (iso) => new Date(iso).toLocaleTimeString('fr-FR', { timeZone: 'Europe/Paris', hour: '2-digit', minute: '2-digit' }).replace(':', ' h ');
+const cheminSite = (u) => String(u).replace(/^https:\/\/passion-aquitaine\.ouest-france\.fr/, '');
+export const picRefus = ({ depuis, n, exemples }, attente = 0) => gabarit({
   famille: 'probleme',
-  quoi: 'Le site refuse les photos au robot',
-  sujet: `${attente} publication${attente > 1 ? 's' : ''} en attente`,
-  lignes: ['Anti-robot de l’hébergeur ou surcharge. Les publications sont reportées d’heure en heure, sans perdre d’essai, et partiront seules dès que le site répond. Rien à faire.', `<i>${esc(court(detail, 200))}</i>`],
+  quoi: 'Pic de refus de l’hébergeur (503)',
+  sujet: `${n} refus depuis ${heureParis(depuis)}`,
+  lignes: [
+    ...exemples.map((x) => `• ${heureParis(x.le)} · ${esc(x.statut)} · ${esc(court(cheminSite(x.url), 80))}`),
+    attente ? `${attente} publication${attente > 1 ? 's' : ''} en attente : elles partiront seules dès que le site répond.` : 'Les publications partiront seules dès que le site répond.',
+    'Le message pour o2switch est prêt dans le dashboard, Paramètres › Entretien, carte « Blocages de l’hébergeur ». À envoyer avant minuit.',
+  ],
   boutons: [[lien('Ouvrir le site', 'https://passion-aquitaine.ouest-france.fr/')]],
 });
 

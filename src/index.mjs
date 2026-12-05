@@ -22,7 +22,7 @@ import { capturer as capturerApercu } from './measure/apercus.mjs';
 import { loadMemory, saveMemory, remember, retenirMentions } from './brain/memory.mjs';
 import { telegramEnabled, send, sendPhotos, getUpdates, answerCallback, clearButtons, envoyerMessage, editText } from './channels/telegram.mjs';
 import { buildPreviewText, previewButtons } from './channels/preview.mjs';
-import { esc, publicationRatee, raisonCourte, jetonRefuse, pauseAuto, flux as fluxMessage, siteRefuse, passageEnEchec, messageRegle } from './channels/messages.mjs';
+import { esc, publicationRatee, raisonCourte, jetonRefuse, pauseAuto, flux as fluxMessage, picRefus, passageEnEchec, messageRegle } from './channels/messages.mjs';
 import { signaler, regler, ajouterCause, retirerCause, distribuer, ouverts, etatDesProblemes, activerDisque } from './channels/problemes.mjs';
 import { partagerStories, attendreEtPartager } from './channels/stories.mjs';
 import * as instagram from './channels/instagram.mjs';
@@ -31,6 +31,7 @@ import * as bluesky from './channels/bluesky.mjs';
 import * as facebook from './channels/facebook.mjs';
 import * as threads from './channels/threads.mjs';
 import { FORMATS_FACEBOOK } from './core/formats-facebook.mjs';
+import { noter as noterRefus, pic as picDeRefus } from './core/refus.mjs';
 
 const CHANNELS = { instagram, x, bluesky, facebook, threads };
 const DEFAULT_RSS = 'https://passion-aquitaine.ouest-france.fr/feed/';
@@ -41,8 +42,6 @@ const OPEN = ['awaiting', 'pending'];
 const REPORTS_JETON_MAX = 48;
 // reports successifs pour cause de site qui refuse le robot (une heure chacun : 2 jours environ)
 const REPORTS_SITE_MAX = 48;
-// un refus du site qui dure moins que ça reste muet
-const SITE_ALERTE_MINUTES = 180;
 // délai laissé au rédacteur IA pour revenir avant de publier une version de secours
 const ATTENTE_IA_MAX = 6 * HOUR;
 const ed = JSON.parse(readFileSync(fromRoot('config/editorial.json'), 'utf8'));
@@ -415,7 +414,7 @@ function ordonner({ queue, history, controls }) {
 
 // Posts de ce passage : au plus un par réseau actif et non en pause, publiés dans l'ordre de leur
 // minute de départ, fixée à l'avance par ordonnerFile. Le robot attend cette minute, puis publie.
-async function execute({ history, queue, memory, controls, now, items: articles = [], fluxOk = true }) {
+async function execute({ history, queue, memory, controls, now, items: articles = [], refus = [] }) {
   let failed = 0;
   const aPublier = enabledChannels()
     .filter((channel) => !isPaused(controls, channel.id))
@@ -522,7 +521,6 @@ async function execute({ history, queue, memory, controls, now, items: articles 
       if (impl.publishedLabel) console.log(`Kit ${channel.id} envoyé`);
       // plus de « publication faite » sur Telegram (22/11/2026) ; un jeton qui publie de nouveau est réglé
       await retirerCause(`jeton:${jetonDe(channel.id)}`, channel.id, { message: messageRegle(`Jeton ${JETONS[jetonDe(channel.id)] ?? NAMES[channel.id]} : les publications reprennent.`) });
-      await regler('site', { message: messageRegle('Le site fournit de nouveau les photos : les publications reprennent.') });
     } catch (err) {
       if (err instanceof DeferError) {
         item.dueAt = now + HOUR;
@@ -562,7 +560,7 @@ async function execute({ history, queue, memory, controls, now, items: articles 
         continue;
       }
       // Site qui refuse le robot (anti-robot de l'hébergeur, surcharge) : reporté d'une heure sans compter
-      // d'essai, abandonné au bout de 2 jours. Un message si ça dure 3 h (le flux en panne a déjà le sien).
+      // d'essai, abandonné au bout de 2 jours. Le refus est noté (state/refus.json) : un pic fait un message.
       if (siteIndisponible(err)) {
         item.lastError = sansSecret(err.message);
         item.reportsSite = (item.reportsSite ?? 0) + 1;
@@ -572,8 +570,7 @@ async function execute({ history, queue, memory, controls, now, items: articles 
           await signalerRatee(item, channel, err);
         } else item.dueAt = now + HOUR;
         console.error(`Site indisponible pour ${channel.id} (${err.message}) → ${item.status === 'failed' ? 'abandonné' : `reporté à ${paris(item.dueAt)}`}`);
-        const attente = queue.filter((q) => q.status === 'pending' && q.reportsSite).length;
-        if (fluxOk && attente) await signaler('site', { type: 'flux-indisponible', message: siteRefuse(attente, err.message), delaiMinutes: SITE_ALERTE_MINUTES });
+        noterRefus(refus, { le: new Date().toISOString(), source: channel.id, message: err.message });
         continue;
       }
       failed++;
@@ -601,8 +598,6 @@ async function execute({ history, queue, memory, controls, now, items: articles 
       }
     }
   }
-  // plus rien en attente à cause du site (publié, annulé ou abandonné) : le problème se ferme sans bruit
-  if (!queue.some((q) => q.status === 'pending' && q.reportsSite)) await regler('site', { silencieux: true });
   return failed;
 }
 
@@ -616,20 +611,22 @@ async function main() {
   // début du passage (:00 ou :20) : borne l'attente des messages de partage en story
   const debutPassage = passageDe(Date.now());
 
-  const [history, queue, memory, controls, tg] = await Promise.all([
-    loadHistory(), loadQueue(), loadMemory(), loadJson('controls.json', defaultControls()), loadJson('telegram.json', { offset: 0 }),
+  const [history, queue, memory, controls, tg, refus] = await Promise.all([
+    loadHistory(), loadQueue(), loadMemory(), loadJson('controls.json', defaultControls()), loadJson('telegram.json', { offset: 0 }), loadJson('refus.json', []),
   ]);
   controls.paused ??= {};
   controls.validation ??= {};
   const now = Date.now();
   // flux du site en panne : le passage continue sans nouveaux articles (voir lireFlux)
-  const { items, ok: fluxOk } = await lireFlux(url, memory, {
+  const { items, ok: fluxOk, erreur: erreurFlux } = await lireFlux(url, memory, {
     now,
     // l'alerte ne part qu'après 3 h de panne : pas de délai de plus
     alerter: (heures, detail) => signaler('flux', { type: 'flux-indisponible', message: fluxMessage(heures, detail), delaiMinutes: 0 }),
     retabli: () => regler('flux', { message: messageRegle('Le flux du site répond de nouveau : les nouveaux articles entrent en file.') }),
   });
-  const ctx = { now, history, queue, memory, controls, tg, items, fluxOk };
+  // flux refusé par l'hébergeur (503, 429, délai) : noté pour la rédaction, qui le transmet le jour même
+  if (!fluxOk) noterRefus(refus, { le: new Date(now).toISOString(), source: 'flux', message: erreurFlux });
+  const ctx = { now, history, queue, memory, controls, tg, items, fluxOk, refus };
 
   // RELANCE=mots du titre : remet un ancien article dans la file (déclenchement manuel du workflow)
   const relance = process.env.RELANCE?.trim();
@@ -656,6 +653,11 @@ async function main() {
     await expire(ctx);
     prune(queue, ctx.now);
     failed = await execute(ctx);
+    // refus de l'hébergeur : un pic (2 dans l'heure) = un message tout de suite ; « réglé » après une heure sans refus
+    const picEnCours = picDeRefus(refus, Date.now());
+    if (picEnCours) await signaler('refus', { type: 'flux-indisponible', message: picRefus(picEnCours, queue.filter((q) => q.status === 'pending' && q.reportsSite).length), delaiMinutes: 0 });
+    else await regler('refus', { message: messageRegle('Le site répond de nouveau au robot.') });
+    await regler('site', { silencieux: true }); // ancien message « photos refusées » (05/12 matin), remplacé par « refus »
     // ce qui a été reporté pendant le passage (échec, quota) retrouve aussitôt une heure valable
     ordonner(ctx);
 
@@ -694,7 +696,7 @@ async function main() {
     // ce passage est allé au bout : un arrêt signalé plus tôt est réglé
     await regler('passage', { message: messageRegle('La publication automatique repart.') });
   } finally {
-    await Promise.all([saveHistory(history), saveQueue(queue), saveMemory(memory), saveJson('controls.json', controls), saveJson('telegram.json', tg)]);
+    await Promise.all([saveHistory(history), saveQueue(queue), saveMemory(memory), saveJson('controls.json', controls), saveJson('telegram.json', tg), saveJson('refus.json', refus)]);
     // problèmes : un message chacun, un rappel par semaine au plus, « réglé » à la fin, rien la nuit
     if (!DRY_RUN) await distribuer({ envoyer: envoyerMessage, editer: editText }).catch((e) => console.error(`Telegram (problèmes) : ${e.message}`));
   }

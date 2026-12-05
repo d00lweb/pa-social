@@ -48,7 +48,7 @@ test('flux en panne : un second essai, puis le passage continue sans nouveaux ar
   // première panne : rien d'envoyé, la panne est datée
   let essais = 0;
   const r = await lireFlux('u', memory, opts(t0, async () => { essais++; throw new Error('Flux RSS 500 : https://site/feed/'); }));
-  assert.deepEqual(r, { items: [], ok: false });
+  assert.deepEqual(r, { items: [], ok: false, erreur: 'Flux RSS 500 : https://site/feed/' }, 'l’erreur est rendue : le refus de l’hébergeur est noté');
   assert.equal(essais, 2, 'un second essai avant de renoncer');
   assert.equal(memory.fluxEnPanneDepuis, t0);
   assert.equal(alertes.length, 0, 'pas d’alerte pour une panne passagère');

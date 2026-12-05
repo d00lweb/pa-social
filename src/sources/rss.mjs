@@ -107,7 +107,7 @@ export async function lireFlux(url, memory, { now = Date.now(), lire = fetchItem
     memory.fluxAlerte = jour;
     await alerter(heures, erreur.message);
   }
-  return { items: [], ok: false };
+  return { items: [], ok: false, erreur: erreur?.message ?? '' };
 }
 
 export async function fetchItems(url) {

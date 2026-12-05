@@ -82,7 +82,7 @@
       "id": "flux-indisponible",
       "famille": "alerte",
       "titre": "Flux du site injoignable",
-      "quand": "flux en panne depuis 3 h, ou photos refusées au robot depuis 3 h (publications reportées)",
+      "quand": "flux en panne depuis 3 h ; pic de refus de l’hébergeur (2 refus 503, 429 ou délai dans l’heure, sur le flux ou les photos) : tout de suite, avec les heures et adresses à transmettre",
       "frequence": "rare ; un message, un rappel par semaine au plus, puis « réglé »",
       "copiable": true,
       "module": "index.mjs",

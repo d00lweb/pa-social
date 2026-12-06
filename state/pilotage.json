@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-06T09:20:44.845Z",
+  "genereLe": "2026-12-06T10:00:36.571Z",
   "jour": "2026-12-06",
   "reseaux": {
     "instagram": {
@@ -562,6 +562,15 @@
       "titre": "Privé d’eau fin mai, ce village girondin attend un data center géant de 730 000 foyers"
     },
     {
+      "channel": "threads",
+      "dueAt": "2026-12-07T12:26:08.159Z",
+      "prochainPassage": "2026-12-07T13:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Singes volés à Lescar et La Palmyre, quatre restent introuvables"
+    },
+    {
       "channel": "instagram",
       "dueAt": "2026-12-07T17:04:51.906Z",
       "prochainPassage": "2026-12-07T17:20:00.000Z",
@@ -569,6 +578,15 @@
       "prevuInitialement": "2026-12-05T17:09:39.054Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "5 marchés landais pour acheter son foie gras avant Noël"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-07T17:08:36.119Z",
+      "prochainPassage": "2026-12-07T17:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Singes volés à Lescar et La Palmyre, quatre restent introuvables"
     },
     {
       "channel": "facebook",
@@ -688,6 +706,15 @@
       "titre": "Privé d’eau fin mai, ce village girondin attend un data center géant de 730 000 foyers"
     },
     {
+      "channel": "facebook",
+      "dueAt": "2026-12-11T07:30:51.124Z",
+      "prochainPassage": "2026-12-11T08:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Singes volés à Lescar et La Palmyre, quatre restent introuvables"
+    },
+    {
       "channel": "instagram",
       "dueAt": "2026-12-11T12:23:19.731Z",
       "prochainPassage": "2026-12-11T13:00:00.000Z",
@@ -704,6 +731,15 @@
       "prevuInitialement": null,
       "raison": null,
       "titre": "Privé d’eau fin mai, ce village girondin attend un data center géant de 730 000 foyers"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-12T12:25:56.712Z",
+      "prochainPassage": "2026-12-12T13:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Singes volés à Lescar et La Palmyre, quatre restent introuvables"
     }
   ],
   "alertes": [
@@ -878,7 +914,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-06T09:20:49.587Z",
+    "genereLe": "2026-12-06T10:01:26.419Z",
     "posts": 37,
     "parReseau": {
       "threads": {
@@ -1103,29 +1139,29 @@
   },
   "couts": {
     "jour": {
-      "appels": 7,
-      "entree": 86680,
-      "sortie": 8945,
-      "cout": 0.519262,
+      "appels": 9,
+      "entree": 121390,
+      "sortie": 12715,
+      "cout": 0.733502,
       "cle": "2026-12-06"
     },
     "semaine": {
-      "appels": 45,
-      "entree": 439779,
-      "sortie": 44821,
-      "cout": 2.62284
+      "appels": 47,
+      "entree": 474489,
+      "sortie": 48591,
+      "cout": 2.8370799999999994
     },
     "mois": {
-      "appels": 39,
-      "entree": 391655,
-      "sortie": 39542,
-      "cout": 2.324764,
+      "appels": 41,
+      "entree": 426365,
+      "sortie": 43312,
+      "cout": 2.5390040000000003,
       "cle": "2026-12"
     },
-    "projection": 12.01,
-    "moyenneAppel": 0.0596,
+    "projection": 13.12,
+    "moyenneAppel": 0.0619,
     "parModele": {
-      "claude-opus-5-5": 29,
+      "claude-opus-5-5": 31,
       "claude-sonnet-5-5": 10
     },
     "serie": [
@@ -1183,7 +1219,7 @@
       ],
       [
         "2026-12-06",
-        0.5193
+        0.7335
       ]
     ],
     "depuis": "2026-09-23"

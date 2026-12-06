@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-06T06:21:10.354Z",
+  "genereLe": "2026-12-06T07:00:39.013Z",
   "jour": "2026-12-06",
   "reseaux": {
     "instagram": {
@@ -510,6 +510,15 @@
       "titre": "5 marchés landais pour acheter son foie gras avant Noël"
     },
     {
+      "channel": "threads",
+      "dueAt": "2026-12-07T06:23:10.613Z",
+      "prochainPassage": "2026-12-07T07:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Pourquoi toutes les lettres au Père Noël arrivent à Libourne"
+    },
+    {
       "channel": "facebook",
       "dueAt": "2026-12-07T07:10:35.644Z",
       "prochainPassage": "2026-12-07T07:20:00.000Z",
@@ -517,6 +526,15 @@
       "prevuInitialement": "2026-12-05T20:27:32.902Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Malgré un accord avec l’Inde, les grands crus de Bordeaux devront patienter au moins 7 ans"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-07T08:29:59.515Z",
+      "prochainPassage": "2026-12-07T09:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Pourquoi toutes les lettres au Père Noël arrivent à Libourne"
     },
     {
       "channel": "instagram",
@@ -618,6 +636,15 @@
       "titre": "Près de Bordeaux, un village de Noël gratuit marie vin et sushis"
     },
     {
+      "channel": "facebook",
+      "dueAt": "2026-12-10T08:06:10.128Z",
+      "prochainPassage": "2026-12-10T08:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Pourquoi toutes les lettres au Père Noël arrivent à Libourne"
+    },
+    {
       "channel": "instagram",
       "dueAt": "2026-12-10T11:10:42.478Z",
       "prochainPassage": "2026-12-10T11:20:00.000Z",
@@ -634,6 +661,15 @@
       "prevuInitialement": null,
       "raison": null,
       "titre": "Près de Bordeaux, un village de Noël gratuit marie vin et sushis"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-11T12:23:19.731Z",
+      "prochainPassage": "2026-12-11T13:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Pourquoi toutes les lettres au Père Noël arrivent à Libourne"
     }
   ],
   "alertes": [
@@ -808,7 +844,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-06T06:21:14.837Z",
+    "genereLe": "2026-12-06T07:01:30.922Z",
     "posts": 35,
     "parReseau": {
       "threads": {
@@ -1033,29 +1069,29 @@
   },
   "couts": {
     "jour": {
-      "appels": 3,
-      "entree": 34952,
-      "sortie": 3876,
-      "cout": 0.214114,
+      "appels": 5,
+      "entree": 68374,
+      "sortie": 7395,
+      "cout": 0.418182,
       "cle": "2026-12-06"
     },
     "semaine": {
-      "appels": 41,
-      "entree": 388051,
-      "sortie": 39752,
-      "cout": 2.317692
+      "appels": 43,
+      "entree": 421473,
+      "sortie": 43271,
+      "cout": 2.52176
     },
     "mois": {
-      "appels": 35,
-      "entree": 339927,
-      "sortie": 34473,
-      "cout": 2.019616,
+      "appels": 37,
+      "entree": 373349,
+      "sortie": 37992,
+      "cout": 2.223684,
       "cle": "2026-12"
     },
-    "projection": 10.43,
-    "moyenneAppel": 0.0577,
+    "projection": 11.49,
+    "moyenneAppel": 0.0601,
     "parModele": {
-      "claude-opus-5-5": 26,
+      "claude-opus-5-5": 28,
       "claude-sonnet-5-5": 9
     },
     "serie": [
@@ -1113,7 +1149,7 @@
       ],
       [
         "2026-12-06",
-        0.2141
+        0.4182
       ]
     ],
     "depuis": "2026-09-23"

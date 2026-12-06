@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-06T08:20:49.314Z",
+  "genereLe": "2026-12-06T09:01:04.747Z",
   "jour": "2026-12-06",
   "reseaux": {
     "instagram": {
@@ -89,7 +89,7 @@
       },
       "formats": null,
       "aujourdhui": 1,
-      "semaine": 14,
+      "semaine": 13,
       "total": 116,
       "dernier": "2026-12-06T07:25:16.099Z",
       "lienDernier": "https://www.facebook.com/1720946116697936/posts/1816136860512194"
@@ -716,7 +716,7 @@
     }
   ],
   "mesures": {
-    "releves": 880,
+    "releves": 882,
     "parReseau": {
       "instagram": {
         "posts": 105,
@@ -727,7 +727,7 @@
         "interactionsMoyennes": 0.1
       },
       "facebook": {
-        "posts": 102,
+        "posts": 103,
         "interactionsMoyennes": 2.4
       },
       "threads": {
@@ -878,8 +878,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-06T08:29:14.916Z",
-    "posts": 36,
+    "genereLe": "2026-12-06T09:01:08.468Z",
+    "posts": 37,
     "parReseau": {
       "threads": {
         "posts": 11,
@@ -894,7 +894,7 @@
         "moyenne": 2.9
       },
       "bluesky": {
-        "posts": 11,
+        "posts": 12,
         "moyenne": 0.1
       }
     },
@@ -908,7 +908,7 @@
         "moyenne": 0.3
       },
       "reply": {
-        "posts": 4,
+        "posts": 5,
         "moyenne": 0
       },
       "image": {
@@ -918,8 +918,8 @@
     },
     "parCreneau": {
       "matin": {
-        "posts": 19,
-        "moyenne": 8.6
+        "posts": 20,
+        "moyenne": 8.2
       },
       "soir": {
         "posts": 5,
@@ -983,7 +983,7 @@
           "moyenne": 0.3
         },
         "8 h – 9 h 30": {
-          "posts": 4,
+          "posts": 5,
           "moyenne": 0
         },
         "18 h – 19 h 30": {
@@ -1018,24 +1018,24 @@
       "creneauReseau": "7 h – 8 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36463",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36459",
       "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n3tnjyrsfb2f",
-      "publieLe": "2026-12-04T11:06:59.177Z",
-      "format": "image",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n3vuzjehty2f",
+      "publieLe": "2026-12-05T08:26:15.725Z",
+      "format": "reply",
       "jalon": 1,
-      "releveLe": "2026-12-05T11:21:06.622Z",
+      "releveLe": "2026-12-06T09:01:04.747Z",
       "likes": 0,
-      "commentairesBruts": 0,
+      "commentairesBruts": 1,
       "partages": 0,
       "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Malgré un accord avec l’Inde, les grands crus de Bordeaux devront patienter au moins 7 ans",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3tnjyrsfb2f",
+      "titre": "Haies, mares, fossés : cette appli transforme le smartphone des viticulteurs en outil de biodiversité",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3vuzjehty2f",
       "mention": false,
-      "creneau": "après-midi",
-      "creneauReseau": "12 h – 13 h 30"
+      "creneau": "matin",
+      "creneauReseau": "8 h – 9 h 30"
     },
     "mentions": {
       "avec": {
@@ -1043,8 +1043,8 @@
         "moyenne": 2.4
       },
       "sans": {
-        "posts": 25,
-        "moyenne": 7.1
+        "posts": 26,
+        "moyenne": 6.8
       }
     },
     "publies": {

@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-06T12:20:41.341Z",
+  "genereLe": "2026-12-06T13:00:49.339Z",
   "jour": "2026-12-06",
   "reseaux": {
     "instagram": {
@@ -708,7 +708,7 @@
     }
   ],
   "mesures": {
-    "releves": 887,
+    "releves": 888,
     "parReseau": {
       "instagram": {
         "posts": 106,
@@ -870,12 +870,12 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-06T12:37:22.919Z",
-    "posts": 41,
+    "genereLe": "2026-12-06T13:00:55.684Z",
+    "posts": 42,
     "parReseau": {
       "threads": {
-        "posts": 12,
-        "moyenne": 12.8
+        "posts": 13,
+        "moyenne": 43.5
       },
       "instagram": {
         "posts": 7,
@@ -892,8 +892,8 @@
     },
     "parFormat": {
       "reponse": {
-        "posts": 12,
-        "moyenne": 12.8
+        "posts": 13,
+        "moyenne": 43.5
       },
       "card": {
         "posts": 5,
@@ -909,6 +909,10 @@
       }
     },
     "parCreneau": {
+      "après-midi": {
+        "posts": 15,
+        "moyenne": 29
+      },
       "matin": {
         "posts": 22,
         "moyenne": 7.8
@@ -916,14 +920,14 @@
       "soir": {
         "posts": 5,
         "moyenne": 3.6
-      },
-      "après-midi": {
-        "posts": 14,
-        "moyenne": 1.7
       }
     },
     "parCreneauReseau": {
       "threads": {
+        "13 h – 14 h 30": {
+          "posts": 3,
+          "moyenne": 137
+        },
         "7 h – 8 h 30": {
           "posts": 4,
           "moyenne": 27.8
@@ -935,10 +939,6 @@
         "hors créneau": {
           "posts": 1,
           "moyenne": 3
-        },
-        "13 h – 14 h 30": {
-          "posts": 2,
-          "moyenne": 0
         }
       },
       "instagram": {
@@ -988,26 +988,26 @@
         }
       }
     },
-    "interactionsTotal": 213,
+    "interactionsTotal": 624,
     "meilleur": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36411",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36490",
       "channel": "threads",
-      "mediaId": "17916954210489660",
-      "publieLe": "2026-12-02T07:11:28.333Z",
+      "mediaId": "18346037233261130",
+      "publieLe": "2026-12-05T12:35:43.806Z",
       "format": "reponse",
       "jalon": 1,
-      "releveLe": "2026-12-03T07:20:46.569Z",
-      "likes": 71,
-      "commentairesBruts": 1,
-      "partages": 2,
-      "vues": 4668,
-      "commentaires": 0,
+      "releveLe": "2026-12-06T13:00:49.339Z",
+      "likes": 391,
+      "commentairesBruts": 9,
+      "partages": 12,
+      "vues": 6799,
+      "commentaires": 8,
       "v": 2,
-      "titre": "Né de son grand-père : le premier ourson de la vallée d’Aspe depuis 2004",
-      "lien": "https://www.threads.com/@lovaquitaine/post/Dgb-xPzlv4E",
+      "titre": "Enchaînée dans un cirque près de Paris, une éléphante de 62 ans trouve enfin la paix en Haute-Vienne",
+      "lien": "https://www.threads.com/@lovaquitaine/post/DgkSXrNlDjE",
       "mention": false,
-      "creneau": "matin",
-      "creneauReseau": "7 h – 8 h 30"
+      "creneau": "après-midi",
+      "creneauReseau": "13 h – 14 h 30"
     },
     "moinsBon": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36500",
@@ -1035,8 +1035,8 @@
         "moyenne": 2.5
       },
       "sans": {
-        "posts": 29,
-        "moyenne": 6.3
+        "posts": 30,
+        "moyenne": 19.8
       }
     },
     "publies": {
@@ -1082,15 +1082,15 @@
       "x": null
     },
     "engagement": {
-      "threads": 1.08,
+      "threads": 3.68,
       "instagram": 0.05,
       "facebook": 0.01
     },
     "conseils": [
-      "Threads : le créneau 7 h – 8 h 30 fait 3,5 fois mieux que 10 h – 11 h 30 (27.8 contre 8 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Le format « reponse » fait 128 fois mieux que « image » (12.8 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json.",
+      "Threads : le créneau 13 h – 14 h 30 fait 17,1 fois mieux que 10 h – 11 h 30 (137 contre 8 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Le format « reponse » fait 435 fois mieux que « image » (43.5 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json.",
       "Abonnés : Threads progresse le plus (+3, +0,3 %) ; Facebook recule (−3), à surveiller.",
-      "Rapporté aux abonnés, Threads engage 108 fois plus que Facebook (1,08 % contre 0,01 %) : c’est là que chaque post compte le plus."
+      "Rapporté aux abonnés, Threads engage 368 fois plus que Facebook (3,68 % contre 0,01 %) : c’est là que chaque post compte le plus."
     ]
   },
   "couts": {

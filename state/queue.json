@@ -1757,62 +1757,249 @@
       "nature": "actu",
       "sensible": false,
       "rubrique": "Bordeaux",
-      "entites": [],
+      "visuel": {
+        "titre": "Bordeaux détrône Toulouse et redevient le premier hôpital public de France",
+        "surlignage": "premier hôpital public",
+        "description": "Le CHU de Bordeaux reprend la tête du palmarès du Point, qu’il avait perdue après 2020. En parallèle, ses urgences de Saint-André doivent déménager à Pessac.",
+        "texte_alternatif": "Le CHU de Bordeaux, en Gironde, retrouve la première place du palmarès des hôpitaux publics du Point, devant le CHU de Toulouse.",
+        "essentiel": [
+          {
+            "gros": "137 000",
+            "texte": "passages aux urgences du CHU de Bordeaux en 2024, selon une députée de Gironde"
+          },
+          {
+            "gros": "16 000",
+            "texte": "professionnels du CHU de Bordeaux répartis dans quatre hôpitaux"
+          },
+          {
+            "gros": "Pessac",
+            "texte": "où doivent partir les urgences de l’hôpital Saint-André, au centre de Bordeaux"
+          }
+        ],
+        "sujet": "Le CHU de Bordeaux en tête du palmarès du Point",
+        "accroche": "Les futurs internes les mieux classés de France ont aussi choisi Bordeaux, alors que le CHU n’était que cinquième l’an dernier."
+      },
+      "entites": [
+        {
+          "nom": "CHU de Bordeaux",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "CHU de Toulouse",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Hospices civils de Lyon",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Hôpital Saint-André",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Hôpital Haut-Lévêque",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Hôpital Pellegrin",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Hôpital Xavier-Arnozan",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Edwige Diaz",
+          "role": "acteur",
+          "type": "personne"
+        },
+        {
+          "nom": "Ministère de la Santé",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Pessac",
+          "role": "sujet",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "hôpital",
+        "santé"
+      ],
       "tags": {
         "ton": "normal",
-        "commune": false,
+        "commune": true,
         "tourisme": false
       },
       "comptes_theme": [],
       "lieu": {
         "id": "115838035093755",
         "nom": "Bordeaux",
-        "niveau": "departement"
-      },
-      "visuel": {
-        "titre": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France",
-        "surlignage": "France",
-        "description": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
-        "texte_alternatif": "Bordeaux : Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France",
-        "sujet": "",
-        "essentiel": [],
-        "accroche": ""
+        "niveau": "ville"
       },
       "instagram": {
-        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
+        "texte": "🏥 Toulouse perd sa couronne : le CHU de Bordeaux redevient le premier hôpital public de France\nUne première place qu’il n’avait plus tenue depuis 2020. Mais à Bordeaux, l’autre chantier se joue aux urgences : celles de Saint-André doivent rejoindre un bâtiment neuf à Pessac.",
         "hashtags": [
           "#Bordeaux",
-          "#NouvelleAquitaine",
-          "#Decouverte"
+          "#CHUdeBordeaux",
+          "#Santé"
         ]
       },
       "facebook": {
-        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête."
+        "texte": "Pour se faire soigner, la Gironde abrite de nouveau le premier hôpital public de France 🩺"
       },
       "bluesky": {
-        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
+        "texte": "Le palmarès du Point ne vient pas d’une autorité de santé 🏆 Le CHU de Bordeaux y repasse premier devant Toulouse, mais le classement compte aussi plus de 130 listes par spécialité.",
         "hashtag": "#Bordeaux"
       },
       "threads": {
-        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
+        "texte": "Quatre hôpitaux, plus de 16 000 soignants, et une première marche du podium retrouvée : le CHU de Bordeaux redevient le premier hôpital public de France selon Le Point. Pendant ce temps, les urgences de Saint-André, en plein centre-ville, se préparent à partir vers Pessac 🚑",
         "sujet": "Bordeaux"
       },
       "x": {
-        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête."
+        "texte": "🥇 Qui soigne le mieux en France ? Selon Le Point, c’est de nouveau le CHU de Bordeaux, qui passe devant Toulouse et Lyon pour la première fois depuis 2020."
       },
-      "source": "regles",
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 16846,
+        "output": 2351
+      },
+      "angles": {
+        "instagram": "effet de surprise",
+        "facebook": "bénéfice pour le lecteur",
+        "bluesky": "détail méconnu",
+        "threads": "image évocatrice",
+        "x": "question intrigante"
+      },
       "lieuSource": {
-        "precis": "",
-        "ville": "",
-        "departement": "Bordeaux"
+        "precis": "CHU de Bordeaux",
+        "ville": "Bordeaux",
+        "departement": "Gironde"
       },
-      "lieuNom": "Bordeaux",
-      "commune": null,
+      "lieuNom": "CHU de Bordeaux",
+      "commune": "Bordeaux",
       "comptes": {
-        "instagram": [],
-        "x": [],
-        "bluesky": [],
-        "threads": [],
+        "instagram": [
+          {
+            "nom": "CHU de Bordeaux",
+            "handle": "chu.bordeauxfeed",
+            "abonnes": 14021,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Ministère de la Santé",
+            "handle": "minvws",
+            "abonnes": 32770,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 205360,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie",
+            "inviter": 3
+          }
+        ],
+        "x": [
+          {
+            "nom": "Hospices civils de Lyon",
+            "handle": "chudelyon",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Edwige Diaz",
+            "handle": "diaz_edwige",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "personne"
+          },
+          {
+            "nom": "Ministère de la Santé",
+            "handle": "MinVWS",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "CHU de Bordeaux",
+            "handle": "chu-bordeaux.fr",
+            "abonnes": 924,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "CHU de Toulouse",
+            "handle": "chudetoulouse.bsky.social",
+            "abonnes": 254,
+            "preuve": 1,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Hospices civils de Lyon",
+            "handle": "hospicescivilslyon.bsky.social",
+            "abonnes": 593,
+            "preuve": 1,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "CHU de Bordeaux",
+            "handle": "chu.bordeauxfeed",
+            "abonnes": 14021,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Ministère de la Santé",
+            "handle": "minvws",
+            "abonnes": 32770,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
         "facebook": []
       },
       "comptesV": 3
@@ -1845,62 +2032,249 @@
       "nature": "actu",
       "sensible": false,
       "rubrique": "Bordeaux",
-      "entites": [],
+      "visuel": {
+        "titre": "Bordeaux détrône Toulouse et redevient le premier hôpital public de France",
+        "surlignage": "premier hôpital public",
+        "description": "Le CHU de Bordeaux reprend la tête du palmarès du Point, qu’il avait perdue après 2020. En parallèle, ses urgences de Saint-André doivent déménager à Pessac.",
+        "texte_alternatif": "Le CHU de Bordeaux, en Gironde, retrouve la première place du palmarès des hôpitaux publics du Point, devant le CHU de Toulouse.",
+        "essentiel": [
+          {
+            "gros": "137 000",
+            "texte": "passages aux urgences du CHU de Bordeaux en 2024, selon une députée de Gironde"
+          },
+          {
+            "gros": "16 000",
+            "texte": "professionnels du CHU de Bordeaux répartis dans quatre hôpitaux"
+          },
+          {
+            "gros": "Pessac",
+            "texte": "où doivent partir les urgences de l’hôpital Saint-André, au centre de Bordeaux"
+          }
+        ],
+        "sujet": "Le CHU de Bordeaux en tête du palmarès du Point",
+        "accroche": "Les futurs internes les mieux classés de France ont aussi choisi Bordeaux, alors que le CHU n’était que cinquième l’an dernier."
+      },
+      "entites": [
+        {
+          "nom": "CHU de Bordeaux",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "CHU de Toulouse",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Hospices civils de Lyon",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Hôpital Saint-André",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Hôpital Haut-Lévêque",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Hôpital Pellegrin",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Hôpital Xavier-Arnozan",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Edwige Diaz",
+          "role": "acteur",
+          "type": "personne"
+        },
+        {
+          "nom": "Ministère de la Santé",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Pessac",
+          "role": "sujet",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "hôpital",
+        "santé"
+      ],
       "tags": {
         "ton": "normal",
-        "commune": false,
+        "commune": true,
         "tourisme": false
       },
       "comptes_theme": [],
       "lieu": {
         "id": "115838035093755",
         "nom": "Bordeaux",
-        "niveau": "departement"
-      },
-      "visuel": {
-        "titre": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France",
-        "surlignage": "France",
-        "description": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
-        "texte_alternatif": "Bordeaux : Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France",
-        "sujet": "",
-        "essentiel": [],
-        "accroche": ""
+        "niveau": "ville"
       },
       "instagram": {
-        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
+        "texte": "🏥 Toulouse perd sa couronne : le CHU de Bordeaux redevient le premier hôpital public de France\nUne première place qu’il n’avait plus tenue depuis 2020. Mais à Bordeaux, l’autre chantier se joue aux urgences : celles de Saint-André doivent rejoindre un bâtiment neuf à Pessac.",
         "hashtags": [
           "#Bordeaux",
-          "#NouvelleAquitaine",
-          "#Decouverte"
+          "#CHUdeBordeaux",
+          "#Santé"
         ]
       },
       "facebook": {
-        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête."
+        "texte": "Pour se faire soigner, la Gironde abrite de nouveau le premier hôpital public de France 🩺"
       },
       "bluesky": {
-        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
+        "texte": "Le palmarès du Point ne vient pas d’une autorité de santé 🏆 Le CHU de Bordeaux y repasse premier devant Toulouse, mais le classement compte aussi plus de 130 listes par spécialité.",
         "hashtag": "#Bordeaux"
       },
       "threads": {
-        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
+        "texte": "Quatre hôpitaux, plus de 16 000 soignants, et une première marche du podium retrouvée : le CHU de Bordeaux redevient le premier hôpital public de France selon Le Point. Pendant ce temps, les urgences de Saint-André, en plein centre-ville, se préparent à partir vers Pessac 🚑",
         "sujet": "Bordeaux"
       },
       "x": {
-        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête."
+        "texte": "🥇 Qui soigne le mieux en France ? Selon Le Point, c’est de nouveau le CHU de Bordeaux, qui passe devant Toulouse et Lyon pour la première fois depuis 2020."
       },
-      "source": "regles",
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 16846,
+        "output": 2351
+      },
+      "angles": {
+        "instagram": "effet de surprise",
+        "facebook": "bénéfice pour le lecteur",
+        "bluesky": "détail méconnu",
+        "threads": "image évocatrice",
+        "x": "question intrigante"
+      },
       "lieuSource": {
-        "precis": "",
-        "ville": "",
-        "departement": "Bordeaux"
+        "precis": "CHU de Bordeaux",
+        "ville": "Bordeaux",
+        "departement": "Gironde"
       },
-      "lieuNom": "Bordeaux",
-      "commune": null,
+      "lieuNom": "CHU de Bordeaux",
+      "commune": "Bordeaux",
       "comptes": {
-        "instagram": [],
-        "x": [],
-        "bluesky": [],
-        "threads": [],
+        "instagram": [
+          {
+            "nom": "CHU de Bordeaux",
+            "handle": "chu.bordeauxfeed",
+            "abonnes": 14021,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Ministère de la Santé",
+            "handle": "minvws",
+            "abonnes": 32770,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 205360,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie",
+            "inviter": 3
+          }
+        ],
+        "x": [
+          {
+            "nom": "Hospices civils de Lyon",
+            "handle": "chudelyon",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Edwige Diaz",
+            "handle": "diaz_edwige",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "personne"
+          },
+          {
+            "nom": "Ministère de la Santé",
+            "handle": "MinVWS",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "CHU de Bordeaux",
+            "handle": "chu-bordeaux.fr",
+            "abonnes": 924,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "CHU de Toulouse",
+            "handle": "chudetoulouse.bsky.social",
+            "abonnes": 254,
+            "preuve": 1,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Hospices civils de Lyon",
+            "handle": "hospicescivilslyon.bsky.social",
+            "abonnes": 593,
+            "preuve": 1,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "CHU de Bordeaux",
+            "handle": "chu.bordeauxfeed",
+            "abonnes": 14021,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Ministère de la Santé",
+            "handle": "minvws",
+            "abonnes": 32770,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
         "facebook": []
       },
       "comptesV": 3
@@ -1933,156 +2307,255 @@
       "nature": "actu",
       "sensible": false,
       "rubrique": "Bordeaux",
-      "entites": [],
+      "visuel": {
+        "titre": "Bordeaux détrône Toulouse et redevient le premier hôpital public de France",
+        "surlignage": "premier hôpital public",
+        "description": "Le CHU de Bordeaux reprend la tête du palmarès du Point, qu’il avait perdue après 2020. En parallèle, ses urgences de Saint-André doivent déménager à Pessac.",
+        "texte_alternatif": "Le CHU de Bordeaux, en Gironde, retrouve la première place du palmarès des hôpitaux publics du Point, devant le CHU de Toulouse.",
+        "essentiel": [
+          {
+            "gros": "137 000",
+            "texte": "passages aux urgences du CHU de Bordeaux en 2024, selon une députée de Gironde"
+          },
+          {
+            "gros": "16 000",
+            "texte": "professionnels du CHU de Bordeaux répartis dans quatre hôpitaux"
+          },
+          {
+            "gros": "Pessac",
+            "texte": "où doivent partir les urgences de l’hôpital Saint-André, au centre de Bordeaux"
+          }
+        ],
+        "sujet": "Le CHU de Bordeaux en tête du palmarès du Point",
+        "accroche": "Les futurs internes les mieux classés de France ont aussi choisi Bordeaux, alors que le CHU n’était que cinquième l’an dernier."
+      },
+      "entites": [
+        {
+          "nom": "CHU de Bordeaux",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "CHU de Toulouse",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Hospices civils de Lyon",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Hôpital Saint-André",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Hôpital Haut-Lévêque",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Hôpital Pellegrin",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Hôpital Xavier-Arnozan",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Edwige Diaz",
+          "role": "acteur",
+          "type": "personne"
+        },
+        {
+          "nom": "Ministère de la Santé",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Pessac",
+          "role": "sujet",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "hôpital",
+        "santé"
+      ],
       "tags": {
         "ton": "normal",
-        "commune": false,
+        "commune": true,
         "tourisme": false
       },
       "comptes_theme": [],
       "lieu": {
         "id": "115838035093755",
         "nom": "Bordeaux",
-        "niveau": "departement"
-      },
-      "visuel": {
-        "titre": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France",
-        "surlignage": "France",
-        "description": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
-        "texte_alternatif": "Bordeaux : Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France",
-        "sujet": "",
-        "essentiel": [],
-        "accroche": ""
+        "niveau": "ville"
       },
       "instagram": {
-        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
+        "texte": "🏥 Toulouse perd sa couronne : le CHU de Bordeaux redevient le premier hôpital public de France\nUne première place qu’il n’avait plus tenue depuis 2020. Mais à Bordeaux, l’autre chantier se joue aux urgences : celles de Saint-André doivent rejoindre un bâtiment neuf à Pessac.",
         "hashtags": [
           "#Bordeaux",
-          "#NouvelleAquitaine",
-          "#Decouverte"
+          "#CHUdeBordeaux",
+          "#Santé"
         ]
       },
       "facebook": {
-        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête."
+        "texte": "Pour se faire soigner, la Gironde abrite de nouveau le premier hôpital public de France 🩺"
       },
       "bluesky": {
-        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
+        "texte": "Le palmarès du Point ne vient pas d’une autorité de santé 🏆 Le CHU de Bordeaux y repasse premier devant Toulouse, mais le classement compte aussi plus de 130 listes par spécialité.",
         "hashtag": "#Bordeaux"
       },
       "threads": {
-        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
+        "texte": "Quatre hôpitaux, plus de 16 000 soignants, et une première marche du podium retrouvée : le CHU de Bordeaux redevient le premier hôpital public de France selon Le Point. Pendant ce temps, les urgences de Saint-André, en plein centre-ville, se préparent à partir vers Pessac 🚑",
         "sujet": "Bordeaux"
       },
       "x": {
-        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête."
+        "texte": "🥇 Qui soigne le mieux en France ? Selon Le Point, c’est de nouveau le CHU de Bordeaux, qui passe devant Toulouse et Lyon pour la première fois depuis 2020."
       },
-      "source": "regles",
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 16846,
+        "output": 2351
+      },
+      "angles": {
+        "instagram": "effet de surprise",
+        "facebook": "bénéfice pour le lecteur",
+        "bluesky": "détail méconnu",
+        "threads": "image évocatrice",
+        "x": "question intrigante"
+      },
       "lieuSource": {
-        "precis": "",
-        "ville": "",
-        "departement": "Bordeaux"
+        "precis": "CHU de Bordeaux",
+        "ville": "Bordeaux",
+        "departement": "Gironde"
       },
-      "lieuNom": "Bordeaux",
-      "commune": null,
+      "lieuNom": "CHU de Bordeaux",
+      "commune": "Bordeaux",
       "comptes": {
-        "instagram": [],
-        "x": [],
-        "bluesky": [],
-        "threads": [],
+        "instagram": [
+          {
+            "nom": "CHU de Bordeaux",
+            "handle": "chu.bordeauxfeed",
+            "abonnes": 14021,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Ministère de la Santé",
+            "handle": "minvws",
+            "abonnes": 32770,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 205360,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie",
+            "inviter": 3
+          }
+        ],
+        "x": [
+          {
+            "nom": "Hospices civils de Lyon",
+            "handle": "chudelyon",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Edwige Diaz",
+            "handle": "diaz_edwige",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "personne"
+          },
+          {
+            "nom": "Ministère de la Santé",
+            "handle": "MinVWS",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "CHU de Bordeaux",
+            "handle": "chu-bordeaux.fr",
+            "abonnes": 924,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "CHU de Toulouse",
+            "handle": "chudetoulouse.bsky.social",
+            "abonnes": 254,
+            "preuve": 1,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Hospices civils de Lyon",
+            "handle": "hospicescivilslyon.bsky.social",
+            "abonnes": 593,
+            "preuve": 1,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "CHU de Bordeaux",
+            "handle": "chu.bordeauxfeed",
+            "abonnes": 14021,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Ministère de la Santé",
+            "handle": "minvws",
+            "abonnes": 32770,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
         "facebook": []
       },
       "comptesV": 3
     },
     "previewSent": false,
     "prevuInitialement": 1796671714968,
-    "raison": "un autre post occupait déjà ce créneau"
-  },
-  {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
-    "channel": "threads",
-    "dueAt": 1796537524293,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France",
-      "link": "https://passion-aquitaine.ouest-france.fr/chu-bordeaux-premier-palmares-point/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
-      "pubDate": "Fri, 04 Dec 2026 06:52:34 +0000",
-      "date": 1796367154000,
-      "categories": [
-        "Actus",
-        "Bordeaux",
-        "Gironde"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/equipe-chirurgicale-bloc-operatoire.jpg",
-      "description": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac."
-    },
-    "dossier": {
-      "nature": "actu",
-      "sensible": false,
-      "rubrique": "Bordeaux",
-      "entites": [],
-      "tags": {
-        "ton": "normal",
-        "commune": false,
-        "tourisme": false
-      },
-      "comptes_theme": [],
-      "lieu": {
-        "id": "115838035093755",
-        "nom": "Bordeaux",
-        "niveau": "departement"
-      },
-      "visuel": {
-        "titre": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France",
-        "surlignage": "France",
-        "description": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
-        "texte_alternatif": "Bordeaux : Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France",
-        "sujet": "",
-        "essentiel": [],
-        "accroche": ""
-      },
-      "instagram": {
-        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
-        "hashtags": [
-          "#Bordeaux",
-          "#NouvelleAquitaine",
-          "#Decouverte"
-        ]
-      },
-      "facebook": {
-        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête."
-      },
-      "bluesky": {
-        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
-        "hashtag": "#Bordeaux"
-      },
-      "threads": {
-        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête depuis 2020. Ses urgences de Saint-André, elles, doivent partir à Pessac.",
-        "sujet": "Bordeaux"
-      },
-      "x": {
-        "texte": "Premier du palmarès du Point, le CHU de Bordeaux n’y était plus en tête."
-      },
-      "source": "regles",
-      "lieuSource": {
-        "precis": "",
-        "ville": "",
-        "departement": "Bordeaux"
-      },
-      "lieuNom": "Bordeaux",
-      "commune": null,
-      "comptes": {
-        "instagram": [],
-        "x": [],
-        "bluesky": [],
-        "threads": [],
-        "facebook": []
-      },
-      "comptesV": 3
-    },
-    "previewSent": false,
-    "prevuInitialement": 1796462689976,
     "raison": "un autre post occupait déjà ce créneau"
   },
   {

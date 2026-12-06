@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-06T17:00:45.911Z",
+  "genereLe": "2026-12-06T17:16:50.557Z",
   "jour": "2026-12-06",
   "reseaux": {
     "instagram": {
@@ -722,7 +722,7 @@
     }
   ],
   "mesures": {
-    "releves": 888,
+    "releves": 889,
     "parReseau": {
       "instagram": {
         "posts": 106,
@@ -884,8 +884,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-06T17:10:34.934Z",
-    "posts": 42,
+    "genereLe": "2026-12-06T17:16:54.649Z",
+    "posts": 43,
     "parReseau": {
       "threads": {
         "posts": 13,
@@ -900,7 +900,7 @@
         "moyenne": 2.9
       },
       "bluesky": {
-        "posts": 13,
+        "posts": 14,
         "moyenne": 0.1
       }
     },
@@ -910,7 +910,7 @@
         "moyenne": 43.5
       },
       "card": {
-        "posts": 5,
+        "posts": 6,
         "moyenne": 0.2
       },
       "reply": {
@@ -932,8 +932,8 @@
         "moyenne": 7.8
       },
       "soir": {
-        "posts": 5,
-        "moyenne": 3.6
+        "posts": 6,
+        "moyenne": 3
       }
     },
     "parCreneauReseau": {
@@ -993,7 +993,7 @@
           "moyenne": 0
         },
         "18 h – 19 h 30": {
-          "posts": 2,
+          "posts": 3,
           "moyenne": 0
         },
         "hors créneau": {
@@ -1024,29 +1024,29 @@
       "creneauReseau": "13 h – 14 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36500",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36490",
       "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n3w6cyhfj72e",
-      "publieLe": "2026-12-05T11:12:36.921Z",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n3ws35dyag2t",
+      "publieLe": "2026-12-05T17:06:08.530Z",
       "format": "card",
       "jalon": 1,
-      "releveLe": "2026-12-06T11:21:04.077Z",
+      "releveLe": "2026-12-06T17:16:50.557Z",
       "likes": 0,
       "commentairesBruts": 0,
       "partages": 0,
       "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "À Angoulême, une reine d’Angleterre remplace une statue fondue sous l’Occupation",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3w6cyhfj72e",
-      "mention": false,
-      "creneau": "après-midi",
-      "creneauReseau": "12 h – 13 h 30"
+      "titre": "Enchaînée dans un cirque près de Paris, une éléphante de 62 ans trouve enfin la paix en Haute-Vienne",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3ws35dyag2t",
+      "mention": true,
+      "creneau": "soir",
+      "creneauReseau": "18 h – 19 h 30"
     },
     "mentions": {
       "avec": {
-        "posts": 12,
-        "moyenne": 2.5
+        "posts": 13,
+        "moyenne": 2.3
       },
       "sans": {
         "posts": 30,

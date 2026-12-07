@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-07T07:00:36.802Z",
+  "genereLe": "2026-12-07T07:20:38.336Z",
   "jour": "2026-12-07",
   "reseaux": {
     "instagram": {
@@ -24,11 +24,11 @@
         "end": 7
       },
       "formats": null,
-      "aujourdhui": 0,
-      "semaine": 11,
-      "total": 118,
-      "dernier": "2026-12-06T17:10:32.496Z",
-      "lienDernier": "https://www.instagram.com/p/DgnW-GRDOZ6/"
+      "aujourdhui": 1,
+      "semaine": 12,
+      "total": 119,
+      "dernier": "2026-12-07T07:34:07.886Z",
+      "lienDernier": "https://www.instagram.com/p/Dgo5zFECQ9S/"
     },
     "bluesky": {
       "actif": true,
@@ -60,11 +60,11 @@
         "image",
         "reply"
       ],
-      "aujourdhui": 0,
-      "semaine": 19,
-      "total": 125,
-      "dernier": "2026-12-06T17:04:12.376Z",
-      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3zcglk5q42e"
+      "aujourdhui": 1,
+      "semaine": 20,
+      "total": 126,
+      "dernier": "2026-12-07T07:28:43.041Z",
+      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n42sqho67u2f"
     },
     "facebook": {
       "actif": true,
@@ -164,6 +164,30 @@
     }
   },
   "articles": [
+    {
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36527",
+      "titre": "Le maire RN de Fréjus exclut le foie gras du marché de Noël, les Landes craignent que ça fasse école",
+      "lien": "https://passion-aquitaine.ouest-france.fr/foie-gras-marche-frejus-landes/",
+      "at": "2026-12-07T07:34:07.886Z",
+      "reseaux": {
+        "bluesky": {
+          "texte": "🦆 🇩🇪 Le foie gras de remplacement servi à Fréjus vient d’Allemagne, et légalement ce n’est pas du foie gras. Dans les #Landes, terre de la filière dont la région produit 56 %, la décision du maire RN inquiète.\n@fchevalier.bsky.social",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261207-b0ef2339-bsky.jpg",
+          "mode": "card",
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-12-07T07:28:43.041Z"
+        },
+        "instagram": {
+          "texte": "56 % du foie gras de canard français vient de Nouvelle-Aquitaine, et Fréjus vient de le chasser de son marché de Noël.\n⠀\nÀ la place, un « Happy Foie » sans gavage. Dans les Landes, où le président du Cifog dirige une conserverie à Montaut, on craint l’effet domino 🦆 Bon à savoir : la filière annonce près de 14 000 tonnes pour les fêtes, 1 000 de moins que l’an dernier.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Landes #FoieGras #Gastronomie",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261207-b0ef2339-1.jpg",
+          "mode": null,
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-12-07T07:34:07.886Z"
+        }
+      }
+    },
     {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36463",
       "titre": "Malgré un accord avec l’Inde, les grands crus de Bordeaux devront patienter au moins 7 ans",
@@ -315,57 +339,29 @@
           "publieLe": "2026-12-06T17:04:12.376Z"
         }
       }
-    },
-    {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36362",
-      "titre": "Bordeaux : la créatine des culturistes vendue pour bien vieillir",
-      "lien": "https://passion-aquitaine.ouest-france.fr/humble-boutique-bordeaux-bien-vieillir/",
-      "at": "2026-12-06T12:25:46.952Z",
-      "reseaux": {
-        "threads": {
-          "texte": "Plus de 55 ans : c’est le public visé par une allégation européenne sur la créatine 🧓 Ce complément, on l’associe d’habitude aux culturistes et aux salles de sport. À Bordeaux, l’entreprise Humble+ en a fait un produit pour bien vieillir. Vous auriez imaginé ce complément dans la routine de vos parents ?\n@villedebordeaux",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261202-e410485a-th.jpg",
-          "mode": "reponse",
-          "reponse": "📖 L'article complet : https://passion-aquitaine.ouest-france.fr/humble-boutique-bordeaux-bien-vieillir/",
-          "sujet": "Bordeaux",
-          "publieLe": "2026-12-02T12:16:14.684Z"
-        },
-        "x": {
-          "texte": "À #Bordeaux, Humble+ vend la créatine des culturistes comme un produit pour bien vieillir, 💊 adossé à une allégation européenne pour les plus de 55 ans.",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261202-e410485a-x.jpg",
-          "mode": "reponse",
-          "reponse": "📖 L'article complet : https://passion-aquitaine.ouest-france.fr/humble-boutique-bordeaux-bien-vieillir/",
-          "sujet": null,
-          "publieLe": "2026-12-02T15:03:48.510Z"
-        },
-        "bluesky": {
-          "texte": "👵 Et si la créatine des culturistes devenait l’alliée des seniors ? À #Bordeaux, Humble+ la vend pour bien vieillir, en s’appuyant sur une allégation européenne réservée aux plus de 55 ans.\n@villedebordeaux.bsky.social\n➡️ Lire l’article",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261202-e410485a-bsky.jpg",
-          "mode": "image",
-          "reponse": null,
-          "sujet": null,
-          "publieLe": "2026-12-02T17:05:29.288Z"
-        },
-        "facebook": {
-          "texte": "Le complément star des salles de musculation se retrouve dans le placard des plus de 55 ans, grâce à une marque de Bordeaux 🏋️\nL’article est en premier commentaire.",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261202-e410485a-fb.jpg",
-          "mode": "photo",
-          "reponse": "👉 Tous les détails : https://passion-aquitaine.ouest-france.fr/humble-boutique-bordeaux-bien-vieillir/?at_medium=social&at_campaign=fb-photo",
-          "sujet": null,
-          "publieLe": "2026-12-04T08:07:51.648Z"
-        },
-        "instagram": {
-          "texte": "Longtemps réservée aux culturistes, la 💪 créatine vise désormais les plus de 55 ans à Bordeaux\n⠀\nL’entreprise bordelaise Humble+ la vend pour bien vieillir. Elle s’appuie sur une allégation européenne destinée aux seniors.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Bordeaux #Creatine #BienVieillir",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261202-e410485a-1.jpg",
-          "mode": null,
-          "reponse": null,
-          "sujet": null,
-          "publieLe": "2026-12-06T12:25:46.952Z"
-        }
-      }
     }
   ],
   "publications": [
+    {
+      "channel": "instagram",
+      "at": "2026-12-07T07:34:07.886Z",
+      "titre": "Le maire RN de Fréjus exclut le foie gras du marché de Noël, les Landes craignent que ça fasse école",
+      "lien": "https://passion-aquitaine.ouest-france.fr/foie-gras-marche-frejus-landes/",
+      "lienPost": "https://www.instagram.com/p/Dgo5zFECQ9S/",
+      "format": null,
+      "texte": "56 % du foie gras de canard français vient de Nouvelle-Aquitaine, et Fréjus vient de le chasser de son marché de Noël.\n⠀\nÀ la place, un « Happy Foie » sans gavage. Dans les Landes, où le président du Cifog dirige une conserverie à Montaut, on craint l’effet domino 🦆 Bon à savoir : la filière annonce près de 14 000 tonnes pour les fêtes, 1 000 de moins que l’an dernier.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Landes #FoieGras #Gastronomie",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261207-b0ef2339-1.jpg"
+    },
+    {
+      "channel": "bluesky",
+      "at": "2026-12-07T07:28:43.041Z",
+      "titre": "Le maire RN de Fréjus exclut le foie gras du marché de Noël, les Landes craignent que ça fasse école",
+      "lien": "https://passion-aquitaine.ouest-france.fr/foie-gras-marche-frejus-landes/",
+      "lienPost": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n42sqho67u2f",
+      "format": "card",
+      "texte": "🦆 🇩🇪 Le foie gras de remplacement servi à Fréjus vient d’Allemagne, et légalement ce n’est pas du foie gras. Dans les #Landes, terre de la filière dont la région produit 56 %, la décision du maire RN inquiète.\n@fchevalier.bsky.social",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261207-b0ef2339-bsky.jpg"
+    },
     {
       "channel": "facebook",
       "at": "2026-12-07T07:11:55.493Z",
@@ -445,47 +441,9 @@
       "format": "card",
       "texte": "Soulac-sur-Mer, La Réole, Mimizan, Lasclaveries : quatre centres de #parachutisme disputent la vedette à la #DuneDuPilat 🪂 Plage, estuaire, Garonne ou montagne, chacun a sa signature vue du ciel.",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261204-6dcacb5c-bsky.jpg"
-    },
-    {
-      "channel": "threads",
-      "at": "2026-12-06T10:28:27.409Z",
-      "titre": "Saut en parachute, la dune du Pilat a 4 rivales dans le Sud-Ouest",
-      "lien": "https://passion-aquitaine.ouest-france.fr/saut-parachute-dune-pilat-sud-ouest/",
-      "lienPost": "https://www.threads.com/@lovaquitaine/post/Dgmolg-m9ok",
-      "format": "reponse",
-      "texte": "La dune du Pilat n’est pas le seul décor de rêve pour sauter en parachute dans le Sud-Ouest. À Soulac-sur-Mer, 🪂 une formule permet même d’atterrir directement sur la plage, avec l’estuaire et le phare de Cordouan sous les pieds. Et près de Pau, à Lasclaveries, on plonge face au pic du Midi d’Ossau.",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261204-6dcacb5c-th.jpg"
-    },
-    {
-      "channel": "bluesky",
-      "at": "2026-12-06T08:29:05.819Z",
-      "titre": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France",
-      "lien": "https://passion-aquitaine.ouest-france.fr/chu-bordeaux-premier-palmares-point/",
-      "lienPost": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3yfnii3dt2k",
-      "format": "reply",
-      "texte": "Le palmarès du Point ne vient pas d’une autorité de #santé 🏆 Le @chu-bordeaux.fr y repasse premier devant Toulouse, mais le classement compte aussi plus de 130 listes par spécialité.\n@chudetoulouse.bsky.social @hospicescivilslyon.bsky.social",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261204-cf8b2527-bsky.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "bluesky",
-      "dueAt": "2026-12-07T07:28:40.359Z",
-      "prochainPassage": "2026-12-07T08:00:00.000Z",
-      "nature": "actu_chaude",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Le maire RN de Fréjus exclut le foie gras du marché de Noël, les Landes craignent que ça fasse école"
-    },
-    {
-      "channel": "instagram",
-      "dueAt": "2026-12-07T07:33:35.623Z",
-      "prochainPassage": "2026-12-07T08:00:00.000Z",
-      "nature": "actu_chaude",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Le maire RN de Fréjus exclut le foie gras du marché de Noël, les Landes craignent que ça fasse école"
-    },
     {
       "channel": "threads",
       "dueAt": "2026-12-07T08:12:20.855Z",
@@ -890,7 +848,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-07T06:01:16.378Z"
+    "derniere": "2026-12-07T07:20:38.336Z"
   },
   "abonnes": {
     "instagram": {
@@ -929,7 +887,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-07T07:11:57.439Z",
+    "genereLe": "2026-12-07T07:34:10.277Z",
     "posts": 44,
     "parReseau": {
       "threads": {
@@ -1101,9 +1059,9 @@
     "publies": {
       "threads": 17,
       "x": 7,
-      "instagram": 9,
+      "instagram": 10,
       "facebook": 12,
-      "bluesky": 17
+      "bluesky": 18
     },
     "abonnes": {
       "instagram": {
@@ -1154,30 +1112,30 @@
   },
   "couts": {
     "jour": {
-      "appels": 6,
-      "entree": 89103,
-      "sortie": 9559,
-      "cout": 0.544268,
+      "appels": 8,
+      "entree": 91825,
+      "sortie": 9677,
+      "cout": 0.550892,
       "cle": "2026-12-07"
     },
     "semaine": {
-      "appels": 50,
-      "entree": 519329,
-      "sortie": 53039,
-      "cout": 3.0926739999999997
+      "appels": 52,
+      "entree": 522051,
+      "sortie": 53157,
+      "cout": 3.099298
     },
     "mois": {
-      "appels": 50,
-      "entree": 519329,
-      "sortie": 53039,
-      "cout": 3.0926739999999997,
+      "appels": 52,
+      "entree": 522051,
+      "sortie": 53157,
+      "cout": 3.099298,
       "cle": "2026-12"
     },
-    "projection": 13.7,
-    "moyenneAppel": 0.0619,
+    "projection": 13.73,
+    "moyenneAppel": 0.0596,
     "parModele": {
       "claude-opus-5-5": 36,
-      "claude-sonnet-5-5": 14
+      "claude-sonnet-5-5": 16
     },
     "serie": [
       [
@@ -1234,7 +1192,7 @@
       ],
       [
         "2026-12-07",
-        0.5443
+        0.5509
       ]
     ],
     "depuis": "2026-09-23"

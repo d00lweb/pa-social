@@ -84,3 +84,12 @@ test('2ᵉ photo : une photo sans crédit ne part pas, ni la même image redimen
   const outils = { lire: async () => ({ images }), charger: async (src) => ({ src, width: 1200 }), cadrer: async (s) => ({ buffer: s.src }) };
   assert.equal(await secondePhoto({ link: 'x', image: 'https://site.fr/u/titre-scaled.jpg' }, outils), null);
 });
+
+test('dossier écrit avant le carrousel à 3 slides : reconnu, et lui seul (07/12/2026)', async () => {
+  const { avantCarrousel3 } = await import('../src/brain/dossier.mjs');
+  assert.equal(avantCarrousel3({ source: 'ia', visuel: { description: 'x' } }), true, 'ancien dossier du rédacteur');
+  assert.equal(avantCarrousel3({ source: 'ia', visuel: { essentiel: [{}, {}, {}], sujet: 's' } }), false, 'déjà au nouveau format');
+  assert.equal(avantCarrousel3({ source: 'ia', promptVersion: 17, visuel: {} }), false, 'gardé à 2 slides par le rédacteur actuel');
+  assert.equal(avantCarrousel3({ source: 'regles', visuel: {} }), false, 'secours : déjà retenté par ailleurs');
+  assert.equal(avantCarrousel3(null), false);
+});

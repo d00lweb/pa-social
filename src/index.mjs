@@ -5,7 +5,7 @@ import { loadHistory, saveHistory, loadQueue, saveQueue, loadJson, saveJson, has
 import { planDueAt, recheck, countToday, nextDay, passageDe, ordonnerFile, dayKey } from './core/scheduler.mjs';
 import { NETWORKS, NAMES, shortId, parseCommand, defaultControls, isPaused, needsValidation, targets, applyDecision, annulerListe } from './core/control.mjs';
 import { fetchItems, lireFlux, matchArticle } from './sources/rss.mjs';
-import { buildDossier, rubriqueJustifiee } from './brain/dossier.mjs';
+import { buildDossier, rubriqueJustifiee, avantCarrousel3 } from './brain/dossier.mjs';
 import { resoudreComptes, noterDates, jugementTags, appliquerRepos } from './brain/comptes.mjs';
 import { lireEnseignes, enregistrerEnseignes, enseigner, exclure, oublier, texteEnseignes } from './brain/enseignes.mjs';
 import { resoudreLieu, lieuNomme } from './brain/lieux.mjs';
@@ -460,6 +460,16 @@ async function execute({ history, queue, memory, controls, now, items: articles 
         console.error(`   Rubrique « ${item.dossier.rubrique} » non justifiée par l'article : dossier réécrit`);
         delete item.dossier.comptes;
         item.dossier = { ...item.dossier, source: 'a-refaire' };
+      }
+      // Dossier écrit avant le carrousel à 3 slides : l'article partait des jours plus tard avec l'ancien
+      // carrousel (07/12/2026). Réécrit avant Instagram ; si le rédacteur échoue, l'ancien dossier part.
+      if (channel.id === 'instagram' && avantCarrousel3(item.dossier) && process.env.ANTHROPIC_API_KEY) {
+        const frais = await buildDossier(item.article, { memory });
+        if (frais.source === 'ia') {
+          console.log('   Dossier écrit avant le carrousel à 3 slides : réécrit avant Instagram');
+          item.dossier = frais;
+          for (const autre of queue) if (autre.guid === item.guid && autre !== item) autre.dossier = frais;
+        } else console.log('   Dossier écrit avant le carrousel à 3 slides : rédacteur indisponible, ancien carrousel');
       }
       if (item.dossier.source !== 'ia' && process.env.ANTHROPIC_API_KEY) {
         const frais = await buildDossier(item.article, { memory, useCache: !rubriqueFausse });

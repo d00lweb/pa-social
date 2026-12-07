@@ -60,6 +60,12 @@ export function rubriqueJustifiee(article, rubrique) {
   return rubriquesPermises(article).some((p) => fold(p) === r) || source.includes(r);
 }
 
+// Dossier du rédacteur écrit avant le carrousel à 3 slides (03/12/2026) : ni « L'essentiel » ni version.
+// Depuis, chaque dossier porte sa version : un dossier gardé à 2 slides n'est plus confondu avec un ancien.
+export function avantCarrousel3(dossier) {
+  return dossier?.source === 'ia' && !dossier.promptVersion && !Array.isArray(dossier.visuel?.essentiel);
+}
+
 // Dossier de publication d'un article : IA contrôlée, sinon règles de secours
 // `modele` et `effort` ne servent qu'aux essais comparatifs (scripts/essai-modele.mjs) : la
 // production prend ceux de config/editorial.json, pour que l'essai passe par le même code qu'elle.
@@ -149,6 +155,7 @@ export async function buildDossier(article, { memory, useCache = false, log = co
       const final = {
         ...d,
         source: 'ia',
+        promptVersion: ed.promptVersion,
         model: result.model,
         usage: { input: result.usage.input_tokens, output: result.usage.output_tokens },
         angles,

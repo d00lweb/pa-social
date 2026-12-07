@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-07T18:22:49.219Z",
+  "genereLe": "2026-12-07T19:02:58.319Z",
   "jour": "2026-12-07",
   "reseaux": {
     "instagram": {
@@ -515,6 +515,15 @@
       "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais"
     },
     {
+      "channel": "threads",
+      "dueAt": "2026-12-08T12:31:26.454Z",
+      "prochainPassage": "2026-12-08T13:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Près de 1000 logements menacés pour finir la Sagrada Família, les riverains résistent"
+    },
+    {
       "channel": "instagram",
       "dueAt": "2026-12-08T17:04:26.882Z",
       "prochainPassage": "2026-12-08T17:20:00.000Z",
@@ -522,6 +531,15 @@
       "prevuInitialement": "2026-12-06T11:11:22.430Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Malgré un accord avec l’Inde, les grands crus de Bordeaux devront patienter au moins 7 ans"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-08T17:12:51.728Z",
+      "prochainPassage": "2026-12-08T17:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Près de 1000 logements menacés pour finir la Sagrada Família, les riverains résistent"
     },
     {
       "channel": "facebook",
@@ -668,6 +686,15 @@
       "titre": "Singes volés à Lescar et La Palmyre, quatre restent introuvables"
     },
     {
+      "channel": "facebook",
+      "dueAt": "2026-12-12T19:11:33.288Z",
+      "prochainPassage": "2026-12-12T19:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Près de 1000 logements menacés pour finir la Sagrada Família, les riverains résistent"
+    },
+    {
       "channel": "instagram",
       "dueAt": "2026-12-13T11:31:03.894Z",
       "prochainPassage": "2026-12-13T12:00:00.000Z",
@@ -675,6 +702,15 @@
       "prevuInitialement": null,
       "raison": null,
       "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-13T17:33:55.568Z",
+      "prochainPassage": "2026-12-13T18:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Près de 1000 logements menacés pour finir la Sagrada Família, les riverains résistent"
     }
   ],
   "alertes": [
@@ -849,7 +885,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-07T18:22:52.439Z",
+    "genereLe": "2026-12-07T19:03:40.682Z",
     "posts": 52,
     "parReseau": {
       "threads": {
@@ -1074,29 +1110,29 @@
   },
   "couts": {
     "jour": {
-      "appels": 9,
-      "entree": 93260,
-      "sortie": 9732,
-      "cout": 0.554312,
+      "appels": 12,
+      "entree": 144671,
+      "sortie": 12804,
+      "cout": 0.821396,
       "cle": "2026-12-07"
     },
     "semaine": {
-      "appels": 53,
-      "entree": 523486,
-      "sortie": 53212,
-      "cout": 3.1027180000000003
+      "appels": 56,
+      "entree": 574897,
+      "sortie": 56284,
+      "cout": 3.369802
     },
     "mois": {
-      "appels": 53,
-      "entree": 523486,
-      "sortie": 53212,
-      "cout": 3.102718,
+      "appels": 56,
+      "entree": 574897,
+      "sortie": 56284,
+      "cout": 3.369802,
       "cle": "2026-12"
     },
-    "projection": 13.74,
-    "moyenneAppel": 0.0585,
+    "projection": 14.92,
+    "moyenneAppel": 0.0602,
     "parModele": {
-      "claude-opus-5-5": 36,
+      "claude-opus-5-5": 39,
       "claude-sonnet-5-5": 17
     },
     "serie": [
@@ -1154,7 +1190,7 @@
       ],
       [
         "2026-12-07",
-        0.5543
+        0.8214
       ]
     ],
     "depuis": "2026-09-23"

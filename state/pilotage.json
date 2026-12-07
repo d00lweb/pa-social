@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-07T11:20:50.092Z",
+  "genereLe": "2026-12-07T12:00:51.887Z",
   "jour": "2026-12-07",
   "reseaux": {
     "instagram": {
@@ -25,7 +25,7 @@
       },
       "formats": null,
       "aujourdhui": 2,
-      "semaine": 13,
+      "semaine": 12,
       "total": 120,
       "dernier": "2026-12-07T11:25:27.671Z",
       "lienDernier": "https://www.instagram.com/p/DgpURa_Dhjl/"
@@ -157,7 +157,7 @@
         "reponse"
       ],
       "aujourdhui": 0,
-      "semaine": 8,
+      "semaine": 7,
       "total": 115,
       "dernier": "2026-12-03T09:01:43.243Z",
       "lienDernier": null
@@ -688,11 +688,11 @@
     }
   ],
   "mesures": {
-    "releves": 899,
+    "releves": 901,
     "parReseau": {
       "instagram": {
-        "posts": 107,
-        "interactionsMoyennes": 11.7
+        "posts": 108,
+        "interactionsMoyennes": 11.6
       },
       "bluesky": {
         "posts": 107,
@@ -850,8 +850,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-07T11:28:44.968Z",
-    "posts": 47,
+    "genereLe": "2026-12-07T12:00:57.744Z",
+    "posts": 48,
     "parReseau": {
       "threads": {
         "posts": 15,
@@ -866,7 +866,7 @@
         "moyenne": 4.6
       },
       "bluesky": {
-        "posts": 15,
+        "posts": 16,
         "moyenne": 0.1
       }
     },
@@ -876,8 +876,8 @@
         "moyenne": 43.9
       },
       "card": {
-        "posts": 6,
-        "moyenne": 0.2
+        "posts": 7,
+        "moyenne": 0.1
       },
       "reply": {
         "posts": 6,
@@ -890,8 +890,8 @@
     },
     "parCreneau": {
       "après-midi": {
-        "posts": 15,
-        "moyenne": 29
+        "posts": 16,
+        "moyenne": 27.2
       },
       "matin": {
         "posts": 26,
@@ -951,7 +951,7 @@
       },
       "bluesky": {
         "12 h – 13 h 30": {
-          "posts": 5,
+          "posts": 6,
           "moyenne": 0.2
         },
         "8 h – 9 h 30": {
@@ -991,23 +991,23 @@
     },
     "moinsBon": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36480",
-      "channel": "threads",
-      "mediaId": "17913231864669667",
-      "publieLe": "2026-12-06T10:28:27.409Z",
-      "format": "reponse",
+      "channel": "bluesky",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n3ypvj4ci42a",
+      "publieLe": "2026-12-06T11:32:31.586Z",
+      "format": "card",
       "jalon": 1,
-      "releveLe": "2026-12-07T11:01:24.453Z",
+      "releveLe": "2026-12-07T12:00:51.887Z",
       "likes": 0,
-      "commentairesBruts": 1,
+      "commentairesBruts": 0,
       "partages": 0,
-      "vues": 768,
+      "vues": null,
       "commentaires": 0,
       "v": 2,
       "titre": "Saut en parachute, la dune du Pilat a 4 rivales dans le Sud-Ouest",
-      "lien": "https://www.threads.com/@lovaquitaine/post/Dgmolg-m9ok",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3ypvj4ci42a",
       "mention": false,
-      "creneau": "matin",
-      "creneauReseau": "10 h – 11 h 30"
+      "creneau": "après-midi",
+      "creneauReseau": "12 h – 13 h 30"
     },
     "mentions": {
       "avec": {
@@ -1015,8 +1015,8 @@
         "moyenne": 8.3
       },
       "sans": {
-        "posts": 32,
-        "moyenne": 23.5
+        "posts": 33,
+        "moyenne": 22.8
       }
     },
     "publies": {

@@ -1477,22 +1477,24 @@
     }
   },
   "2026-12-07": {
-    "appels": 1,
-    "entree": 1287,
-    "sortie": 75,
+    "appels": 6,
+    "entree": 89103,
+    "sortie": 9559,
     "cacheLu": 0,
     "cacheEcrit": 0,
-    "cout": 0.003324,
+    "cout": 0.544268,
     "parModele": {
-      "claude-sonnet-5-5": 1
+      "claude-sonnet-5-5": 1,
+      "claude-opus-5-5": 5
     },
     "parUsage": {
-      "cadrage": 1
+      "cadrage": 1,
+      "dossier": 5
     },
     "parOrigine": {
       "robot": {
-        "appels": 1,
-        "cout": 0.003324
+        "appels": 6,
+        "cout": 0.544268
       }
     }
   }

@@ -184,7 +184,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36372",
     "channel": "instagram",
-    "dueAt": 1796663091906,
+    "dueAt": 1796727878280,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -270,12 +270,12 @@
     },
     "previewSent": false,
     "prevuInitialement": 1796490579054,
-    "raison": "un autre post occupait déjà ce créneau"
+    "raison": "le nombre de posts du jour était atteint"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36463",
     "channel": "instagram",
-    "dueAt": 1796731575407,
+    "dueAt": 1796749466882,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -383,119 +383,9 @@
     "raison": "un autre post occupait déjà ce créneau"
   },
   {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36463",
-    "channel": "facebook",
-    "dueAt": 1796627435644,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "Malgré un accord avec l’Inde, les grands crus de Bordeaux devront patienter au moins 7 ans",
-      "link": "https://passion-aquitaine.ouest-france.fr/grands-crus-bordeaux-inde-taxes/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36463",
-      "pubDate": "Thu, 03 Dec 2026 06:56:04 +0000",
-      "date": 1796280964000,
-      "categories": [
-        "Actus",
-        "Bordeaux",
-        "Économie",
-        "Gastronomie",
-        "Gironde",
-        "Vins & spiritueux"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/verre-vin-drapeaux-bordeaux.jpg",
-      "description": "Taxés à 150 % en Inde, les grands crus de Bordeaux devront patienter : 75 % à l’entrée en vigueur de l’accord, 20 % seulement au bout de sept ans."
-    },
-    "dossier": {
-      "nature": "actu",
-      "sensible": false,
-      "rubrique": "Bordeaux",
-      "visuel": {
-        "titre": "Malgré un accord avec l’Inde, les grands crus devront patienter au moins 7 ans",
-        "surlignage": "grands crus",
-        "description": "Aujourd’hui taxés à 150 % en Inde, les grands crus bordelais verront ce droit tomber à 75 % à l’entrée en vigueur de l’accord, puis à 20 % seulement au bout de sept ans.",
-        "texte_alternatif": "Les grands crus de Bordeaux, taxés à 150 % en Inde, devront attendre au moins sept ans pour profiter pleinement d’un accord commercial avec ce pays."
-      },
-      "entites": [],
-      "domaines": [
-        "vin",
-        "export",
-        "économie"
-      ],
-      "lieu": {
-        "id": "115838035093755",
-        "nom": "Bordeaux",
-        "niveau": "ville"
-      },
-      "instagram": {
-        "texte": "Bordeaux et ses grands crus visent l’Inde, mais la route sera longue 🍷\nTaxés aujourd’hui à 150 % sur le marché indien, les vins bordelais passeront à 75 % à l’entrée en vigueur de l’accord. Il faudra attendre sept ans pour descendre à 20 %.",
-        "hashtags": [
-          "#Bordeaux",
-          "#GrandsCrus",
-          "#VinDeBordeaux"
-        ]
-      },
-      "facebook": {
-        "texte": "En Inde, une bouteille de grand cru de Bordeaux supporte encore une taxe de 150 %, soit plus que son propre prix 🍾"
-      },
-      "bluesky": {
-        "texte": "Pour les amateurs de vin en Inde, l’accord promet des grands crus de Bordeaux moins chers, mais pas tout de suite : la taxe de 150 % passera à 75 %, puis à 20 % seulement après sept ans 📉",
-        "hashtag": "#Bordeaux"
-      },
-      "threads": {
-        "texte": "🍇 Un accord commercial, ça ne veut pas dire baisse immédiate. Les grands crus de Bordeaux sont taxés à 150 % en Inde. Avec l’accord, ce taux tombera à 75 % dès son entrée en vigueur, mais il faudra patienter sept ans pour atteindre 20 %. Une décennie presque pour ouvrir vraiment ce marché : la patience, les vignerons connaissent, non ?",
-        "sujet": "Bordeaux"
-      },
-      "x": {
-        "texte": "Des bouteilles bordelaises qui vieillissent à la frontière indienne ⏳ Taxés à 150 % en Inde, les grands crus de Bordeaux passeront à 75 % avec l’accord, puis à 20 % seulement au bout de sept ans."
-      },
-      "source": "ia",
-      "model": "claude-opus-5-5",
-      "usage": {
-        "input": 8013,
-        "output": 916
-      },
-      "angles": {
-        "instagram": "lieu en tête",
-        "facebook": "effet de surprise",
-        "bluesky": "bénéfice pour le lecteur",
-        "threads": "détail méconnu",
-        "x": "image évocatrice"
-      },
-      "lieuSource": {
-        "precis": "",
-        "ville": "Bordeaux",
-        "departement": "Gironde"
-      },
-      "lieuNom": "Bordeaux",
-      "commune": "Bordeaux",
-      "comptes": {
-        "instagram": [
-          {
-            "nom": "Vins de Bordeaux",
-            "handle": "vinsdebordeaux",
-            "abonnes": 53971,
-            "preuve": 3,
-            "role": "theme",
-            "echelon": "domaine",
-            "thematique": true,
-            "specifique": true
-          }
-        ],
-        "x": [],
-        "bluesky": [],
-        "threads": [],
-        "facebook": []
-      },
-      "comptesV": 3
-    },
-    "previewSent": false,
-    "prevuInitialement": 1796502452902,
-    "raison": "un autre post occupait déjà ce créneau"
-  },
-  {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36459",
     "channel": "instagram",
-    "dueAt": 1796750978775,
+    "dueAt": 1796815950565,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -632,7 +522,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36459",
     "channel": "facebook",
-    "dueAt": 1796671800918,
+    "dueAt": 1796717523716,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -764,7 +654,7 @@
     },
     "previewSent": false,
     "prevuInitialement": 1796544812306,
-    "raison": "un autre post occupait déjà ce créneau"
+    "raison": "le nombre de posts du jour était atteint"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36459",
@@ -907,7 +797,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36490",
     "channel": "instagram",
-    "dueAt": 1796815892965,
+    "dueAt": 1796839528758,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1124,7 +1014,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36490",
     "channel": "facebook",
-    "dueAt": 1796715035438,
+    "dueAt": 1796761710563,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1341,7 +1231,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
     "channel": "instagram",
-    "dueAt": 1796840783944,
+    "dueAt": 1796901030016,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1616,7 +1506,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
     "channel": "facebook",
-    "dueAt": 1796757036507,
+    "dueAt": 1796804787020,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1891,7 +1781,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36480",
     "channel": "instagram",
-    "dueAt": 1796901042478,
+    "dueAt": 1796922305572,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2136,7 +2026,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36480",
     "channel": "facebook",
-    "dueAt": 1796801236955,
+    "dueAt": 1796844452931,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2381,7 +2271,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36414",
     "channel": "instagram",
-    "dueAt": 1796923516146,
+    "dueAt": 1796992178711,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2568,12 +2458,14 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1796923516146,
+    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36414",
     "channel": "facebook",
-    "dueAt": 1796843006836,
+    "dueAt": 1796891263296,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2760,12 +2652,14 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1796843006836,
+    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36439",
     "channel": "instagram",
-    "dueAt": 1796991799731,
+    "dueAt": 1797009001080,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2985,12 +2879,14 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1796991799731,
+    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36439",
     "channel": "bluesky",
-    "dueAt": 1796632199515,
+    "dueAt": 1796642916664,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -3210,12 +3106,14 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1796632199515,
+    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36439",
     "channel": "facebook",
-    "dueAt": 1796889970128,
+    "dueAt": 1796934320889,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -3435,12 +3333,14 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1796889970128,
+    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36505",
     "channel": "instagram",
-    "dueAt": 1797013651128,
+    "dueAt": 1797074805716,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -3642,12 +3542,14 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1797013651128,
+    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36505",
     "channel": "bluesky",
-    "dueAt": 1796645419048,
+    "dueAt": 1796663038373,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -3849,12 +3751,14 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1796645419048,
+    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36505",
     "channel": "facebook",
-    "dueAt": 1796934204056,
+    "dueAt": 1796972985223,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -4056,12 +3960,14 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1796934204056,
+    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36505",
     "channel": "threads",
-    "dueAt": 1796635615625,
+    "dueAt": 1796638128071,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -4263,12 +4169,14 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1796635615625,
+    "raison": "trop proche du post précédent"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36517",
     "channel": "instagram",
-    "dueAt": 1797078356712,
+    "dueAt": 1797098786588,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -4423,12 +4331,14 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1797078356712,
+    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36517",
     "channel": "bluesky",
-    "dueAt": 1796663316119,
+    "dueAt": 1796717189282,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -4583,12 +4493,14 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1796663316119,
+    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36517",
     "channel": "facebook",
-    "dueAt": 1796974251124,
+    "dueAt": 1797017420785,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -4743,12 +4655,14 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1796974251124,
+    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36517",
     "channel": "threads",
-    "dueAt": 1796646368159,
+    "dueAt": 1796711466889,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -4898,6 +4812,1260 @@
         ],
         "x": [],
         "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false,
+    "prevuInitialement": 1796646368159,
+    "raison": "le nombre de posts du jour était atteint"
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
+    "channel": "instagram",
+    "dueAt": 1797161463894,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Le chocolat de Bayonne est né dans un quartier longtemps landais",
+      "link": "https://passion-aquitaine.ouest-france.fr/le-chocolat-de-bayonne-est-ne-dans-un-quartier-longtemps-landais/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
+      "pubDate": "Mon, 07 Dec 2026 06:30:11 +0000",
+      "date": 1796625011000,
+      "categories": [
+        "Bayonne",
+        "Gastronomie",
+        "Pays basque",
+        "Produits locaux",
+        "Pyrénées-Atlantiques"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/maison-cazenave-chocolat.jpg",
+      "description": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Pays basque",
+      "entites": [],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "visuel": {
+        "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais",
+        "surlignage": "Bayonne",
+        "description": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal.",
+        "texte_alternatif": "Pays basque : Le chocolat de Bayonne est né dans un quartier longtemps landais",
+        "sujet": "",
+        "essentiel": [],
+        "accroche": ""
+      },
+      "instagram": {
+        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫",
+        "hashtags": [
+          "#PaysBasque",
+          "#Gastronomie",
+          "#NouvelleAquitaine"
+        ]
+      },
+      "facebook": {
+        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫"
+      },
+      "bluesky": {
+        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫",
+        "hashtag": "#PaysBasque"
+      },
+      "threads": {
+        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫",
+        "sujet": "Pays basque"
+      },
+      "x": {
+        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫"
+      },
+      "source": "regles",
+      "lieuSource": {
+        "precis": "",
+        "ville": "",
+        "departement": "Pays basque"
+      },
+      "lieuNom": "Pays basque",
+      "commune": null,
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
+    "channel": "bluesky",
+    "dueAt": 1796732734557,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Le chocolat de Bayonne est né dans un quartier longtemps landais",
+      "link": "https://passion-aquitaine.ouest-france.fr/le-chocolat-de-bayonne-est-ne-dans-un-quartier-longtemps-landais/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
+      "pubDate": "Mon, 07 Dec 2026 06:30:11 +0000",
+      "date": 1796625011000,
+      "categories": [
+        "Bayonne",
+        "Gastronomie",
+        "Pays basque",
+        "Produits locaux",
+        "Pyrénées-Atlantiques"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/maison-cazenave-chocolat.jpg",
+      "description": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Pays basque",
+      "entites": [],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "visuel": {
+        "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais",
+        "surlignage": "Bayonne",
+        "description": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal.",
+        "texte_alternatif": "Pays basque : Le chocolat de Bayonne est né dans un quartier longtemps landais",
+        "sujet": "",
+        "essentiel": [],
+        "accroche": ""
+      },
+      "instagram": {
+        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫",
+        "hashtags": [
+          "#PaysBasque",
+          "#Gastronomie",
+          "#NouvelleAquitaine"
+        ]
+      },
+      "facebook": {
+        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫"
+      },
+      "bluesky": {
+        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫",
+        "hashtag": "#PaysBasque"
+      },
+      "threads": {
+        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫",
+        "sujet": "Pays basque"
+      },
+      "x": {
+        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫"
+      },
+      "source": "regles",
+      "lieuSource": {
+        "precis": "",
+        "ville": "",
+        "departement": "Pays basque"
+      },
+      "lieuNom": "Pays basque",
+      "commune": null,
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
+    "channel": "facebook",
+    "dueAt": 1797060886566,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Le chocolat de Bayonne est né dans un quartier longtemps landais",
+      "link": "https://passion-aquitaine.ouest-france.fr/le-chocolat-de-bayonne-est-ne-dans-un-quartier-longtemps-landais/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
+      "pubDate": "Mon, 07 Dec 2026 06:30:11 +0000",
+      "date": 1796625011000,
+      "categories": [
+        "Bayonne",
+        "Gastronomie",
+        "Pays basque",
+        "Produits locaux",
+        "Pyrénées-Atlantiques"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/maison-cazenave-chocolat.jpg",
+      "description": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Pays basque",
+      "entites": [],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "visuel": {
+        "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais",
+        "surlignage": "Bayonne",
+        "description": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal.",
+        "texte_alternatif": "Pays basque : Le chocolat de Bayonne est né dans un quartier longtemps landais",
+        "sujet": "",
+        "essentiel": [],
+        "accroche": ""
+      },
+      "instagram": {
+        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫",
+        "hashtags": [
+          "#PaysBasque",
+          "#Gastronomie",
+          "#NouvelleAquitaine"
+        ]
+      },
+      "facebook": {
+        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫"
+      },
+      "bluesky": {
+        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫",
+        "hashtag": "#PaysBasque"
+      },
+      "threads": {
+        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫",
+        "sujet": "Pays basque"
+      },
+      "x": {
+        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫"
+      },
+      "source": "regles",
+      "lieuSource": {
+        "precis": "",
+        "ville": "",
+        "departement": "Pays basque"
+      },
+      "lieuNom": "Pays basque",
+      "commune": null,
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
+    "channel": "threads",
+    "dueAt": 1796725492912,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Le chocolat de Bayonne est né dans un quartier longtemps landais",
+      "link": "https://passion-aquitaine.ouest-france.fr/le-chocolat-de-bayonne-est-ne-dans-un-quartier-longtemps-landais/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
+      "pubDate": "Mon, 07 Dec 2026 06:30:11 +0000",
+      "date": 1796625011000,
+      "categories": [
+        "Bayonne",
+        "Gastronomie",
+        "Pays basque",
+        "Produits locaux",
+        "Pyrénées-Atlantiques"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/maison-cazenave-chocolat.jpg",
+      "description": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Pays basque",
+      "entites": [],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "visuel": {
+        "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais",
+        "surlignage": "Bayonne",
+        "description": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal.",
+        "texte_alternatif": "Pays basque : Le chocolat de Bayonne est né dans un quartier longtemps landais",
+        "sujet": "",
+        "essentiel": [],
+        "accroche": ""
+      },
+      "instagram": {
+        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫",
+        "hashtags": [
+          "#PaysBasque",
+          "#Gastronomie",
+          "#NouvelleAquitaine"
+        ]
+      },
+      "facebook": {
+        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫"
+      },
+      "bluesky": {
+        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫",
+        "hashtag": "#PaysBasque"
+      },
+      "threads": {
+        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫",
+        "sujet": "Pays basque"
+      },
+      "x": {
+        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫"
+      },
+      "source": "regles",
+      "lieuSource": {
+        "precis": "",
+        "ville": "",
+        "departement": "Pays basque"
+      },
+      "lieuNom": "Pays basque",
+      "commune": null,
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36527",
+    "channel": "instagram",
+    "dueAt": 1796628815623,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Le maire RN de Fréjus exclut le foie gras du marché de Noël, les Landes craignent que ça fasse école",
+      "link": "https://passion-aquitaine.ouest-france.fr/foie-gras-marche-frejus-landes/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36527",
+      "pubDate": "Mon, 07 Dec 2026 06:55:28 +0000",
+      "date": 1796626528000,
+      "categories": [
+        "Actus",
+        "Gastronomie",
+        "Landes",
+        "Produits locaux"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/conserves-foie-gras-canard.jpg",
+      "description": "Le maire RN de Fréjus a retiré le foie gras de son marché de Noël. En Nouvelle-Aquitaine, qui en produit 56 %, la filière est présidée depuis les Landes."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "rubrique": "Landes",
+      "visuel": {
+        "titre": "Le maire RN de Fréjus exclut le foie gras du marché de Noël, les Landes craignent la suite",
+        "surlignage": "foie gras",
+        "description": "Fréjus a remplacé le foie gras par un substitut sans gavage sur son marché de Noël. Dans les Landes, où la filière a son président, on redoute que d’autres mairies suivent.",
+        "texte_alternatif": "Du foie gras de canard en bocaux et en conserves, produit phare des Landes, au cœur de la polémique née de son retrait du marché de Noël de Fréjus.",
+        "essentiel": [
+          {
+            "gros": "56 %",
+            "texte": "part du foie gras de canard français produite en Nouvelle-Aquitaine en 2024"
+          },
+          {
+            "gros": "14 000 tonnes",
+            "texte": "foie gras prévu pour les fêtes par le Cifog, 1 000 de moins que l’an dernier"
+          },
+          {
+            "gros": "40 %",
+            "texte": "chiffre d’affaires de la Maison Paris, à Pomarez, réalisé sur Noël"
+          }
+        ],
+        "sujet": "Foie gras banni du marché de Noël de Fréjus",
+        "accroche": "À sa place, le Happy Foie, venu d’Allemagne et sans gavage : il n’a même pas droit au nom de foie gras selon le code rural."
+      },
+      "entites": [
+        {
+          "nom": "Cifog",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Maison Lafitte",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Fabien Chevalier",
+          "role": "acteur",
+          "type": "personne"
+        },
+        {
+          "nom": "Maison Paris",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Fréjus",
+          "role": "cible",
+          "type": "organisation"
+        },
+        {
+          "nom": "David Rachline",
+          "role": "cible",
+          "type": "personne"
+        },
+        {
+          "nom": "Montaut",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Pomarez",
+          "role": "sujet",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "gastronomie",
+        "élevage",
+        "agriculture"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "qualitelandes",
+        "landeschalossetourisme",
+        "foiegrasperigord"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "56 % du foie gras de canard français vient de Nouvelle-Aquitaine, et Fréjus vient de le chasser de son marché de Noël.\nÀ la place, un « Happy Foie » sans gavage. Dans les Landes, où le président du Cifog dirige une conserverie à Montaut, on craint l’effet domino 🦆 Bon à savoir : la filière annonce près de 14 000 tonnes pour les fêtes, 1 000 de moins que l’an dernier.",
+        "hashtags": [
+          "#Landes",
+          "#FoieGras",
+          "#Gastronomie"
+        ]
+      },
+      "facebook": {
+        "texte": "À Fréjus, le marché de Noël a troqué le foie gras contre un substitut sans gavage venu d’Allemagne 🦆"
+      },
+      "bluesky": {
+        "texte": "🦆 🇩🇪 Le foie gras de remplacement servi à Fréjus vient d’Allemagne, et légalement ce n’est pas du foie gras. Dans les Landes, terre de la filière dont la région produit 56 %, la décision du maire RN inquiète.",
+        "hashtag": "#Landes"
+      },
+      "threads": {
+        "texte": "Avant les fêtes, un point utile sur le foie gras 🎄 Le Cifog prévoit près de 14 000 tonnes cette année, 1 000 de moins que l’an dernier, à cause de la grippe aviaire et des chaleurs. Et dans les Landes, le prix du maïs pourrait renchérir chaque canard de 70 centimes à 1,20 euro l’an prochain. Pendant ce temps, Fréjus a retiré le produit de son marché de Noël.",
+        "sujet": "Landes"
+      },
+      "x": {
+        "texte": "Le code rural classe le foie gras au « patrimoine culturel et gastronomique protégé » ⚖️ Fréjus l’a pourtant retiré de son marché de Noël, et les Landes craignent que d’autres mairies suivent."
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17499,
+        "output": 1487
+      },
+      "angles": {
+        "instagram": "chiffre ou fait marquant en tête",
+        "facebook": "lieu en tête",
+        "bluesky": "effet de surprise",
+        "threads": "bénéfice pour le lecteur",
+        "x": "détail méconnu"
+      },
+      "lieuSource": {
+        "precis": "Maison Lafitte",
+        "ville": "Montaut",
+        "departement": "Landes"
+      },
+      "lieuNom": "Maison Lafitte",
+      "commune": "Montaut",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Montaut",
+            "handle": "commune.montaut",
+            "abonnes": 389,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 1
+          },
+          {
+            "handle": "qualitelandes",
+            "nom": "Qualité Landes",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "gastronomie-et-produits-du-terroir",
+            "inviter": 2
+          },
+          {
+            "handle": "foiegrasperigord",
+            "nom": "Foie gras du Périgord",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "gastronomie-et-produits-du-terroir",
+            "inviter": 3
+          }
+        ],
+        "x": [
+          {
+            "nom": "Montaut",
+            "handle": "Montaut40",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          },
+          {
+            "nom": "Fabien Chevalier",
+            "handle": "fabienchevalier",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "personne"
+          },
+          {
+            "nom": "David Rachline",
+            "handle": "david_rachline",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "cible",
+            "echelon": "sujet",
+            "type": "personne"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Fabien Chevalier",
+            "handle": "fchevalier.bsky.social",
+            "abonnes": 250,
+            "preuve": 1,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "personne"
+          }
+        ],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36527",
+    "channel": "bluesky",
+    "dueAt": 1796628520359,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Le maire RN de Fréjus exclut le foie gras du marché de Noël, les Landes craignent que ça fasse école",
+      "link": "https://passion-aquitaine.ouest-france.fr/foie-gras-marche-frejus-landes/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36527",
+      "pubDate": "Mon, 07 Dec 2026 06:55:28 +0000",
+      "date": 1796626528000,
+      "categories": [
+        "Actus",
+        "Gastronomie",
+        "Landes",
+        "Produits locaux"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/conserves-foie-gras-canard.jpg",
+      "description": "Le maire RN de Fréjus a retiré le foie gras de son marché de Noël. En Nouvelle-Aquitaine, qui en produit 56 %, la filière est présidée depuis les Landes."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "rubrique": "Landes",
+      "visuel": {
+        "titre": "Le maire RN de Fréjus exclut le foie gras du marché de Noël, les Landes craignent la suite",
+        "surlignage": "foie gras",
+        "description": "Fréjus a remplacé le foie gras par un substitut sans gavage sur son marché de Noël. Dans les Landes, où la filière a son président, on redoute que d’autres mairies suivent.",
+        "texte_alternatif": "Du foie gras de canard en bocaux et en conserves, produit phare des Landes, au cœur de la polémique née de son retrait du marché de Noël de Fréjus.",
+        "essentiel": [
+          {
+            "gros": "56 %",
+            "texte": "part du foie gras de canard français produite en Nouvelle-Aquitaine en 2024"
+          },
+          {
+            "gros": "14 000 tonnes",
+            "texte": "foie gras prévu pour les fêtes par le Cifog, 1 000 de moins que l’an dernier"
+          },
+          {
+            "gros": "40 %",
+            "texte": "chiffre d’affaires de la Maison Paris, à Pomarez, réalisé sur Noël"
+          }
+        ],
+        "sujet": "Foie gras banni du marché de Noël de Fréjus",
+        "accroche": "À sa place, le Happy Foie, venu d’Allemagne et sans gavage : il n’a même pas droit au nom de foie gras selon le code rural."
+      },
+      "entites": [
+        {
+          "nom": "Cifog",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Maison Lafitte",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Fabien Chevalier",
+          "role": "acteur",
+          "type": "personne"
+        },
+        {
+          "nom": "Maison Paris",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Fréjus",
+          "role": "cible",
+          "type": "organisation"
+        },
+        {
+          "nom": "David Rachline",
+          "role": "cible",
+          "type": "personne"
+        },
+        {
+          "nom": "Montaut",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Pomarez",
+          "role": "sujet",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "gastronomie",
+        "élevage",
+        "agriculture"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "qualitelandes",
+        "landeschalossetourisme",
+        "foiegrasperigord"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "56 % du foie gras de canard français vient de Nouvelle-Aquitaine, et Fréjus vient de le chasser de son marché de Noël.\nÀ la place, un « Happy Foie » sans gavage. Dans les Landes, où le président du Cifog dirige une conserverie à Montaut, on craint l’effet domino 🦆 Bon à savoir : la filière annonce près de 14 000 tonnes pour les fêtes, 1 000 de moins que l’an dernier.",
+        "hashtags": [
+          "#Landes",
+          "#FoieGras",
+          "#Gastronomie"
+        ]
+      },
+      "facebook": {
+        "texte": "À Fréjus, le marché de Noël a troqué le foie gras contre un substitut sans gavage venu d’Allemagne 🦆"
+      },
+      "bluesky": {
+        "texte": "🦆 🇩🇪 Le foie gras de remplacement servi à Fréjus vient d’Allemagne, et légalement ce n’est pas du foie gras. Dans les Landes, terre de la filière dont la région produit 56 %, la décision du maire RN inquiète.",
+        "hashtag": "#Landes"
+      },
+      "threads": {
+        "texte": "Avant les fêtes, un point utile sur le foie gras 🎄 Le Cifog prévoit près de 14 000 tonnes cette année, 1 000 de moins que l’an dernier, à cause de la grippe aviaire et des chaleurs. Et dans les Landes, le prix du maïs pourrait renchérir chaque canard de 70 centimes à 1,20 euro l’an prochain. Pendant ce temps, Fréjus a retiré le produit de son marché de Noël.",
+        "sujet": "Landes"
+      },
+      "x": {
+        "texte": "Le code rural classe le foie gras au « patrimoine culturel et gastronomique protégé » ⚖️ Fréjus l’a pourtant retiré de son marché de Noël, et les Landes craignent que d’autres mairies suivent."
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17499,
+        "output": 1487
+      },
+      "angles": {
+        "instagram": "chiffre ou fait marquant en tête",
+        "facebook": "lieu en tête",
+        "bluesky": "effet de surprise",
+        "threads": "bénéfice pour le lecteur",
+        "x": "détail méconnu"
+      },
+      "lieuSource": {
+        "precis": "Maison Lafitte",
+        "ville": "Montaut",
+        "departement": "Landes"
+      },
+      "lieuNom": "Maison Lafitte",
+      "commune": "Montaut",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Montaut",
+            "handle": "commune.montaut",
+            "abonnes": 389,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 1
+          },
+          {
+            "handle": "qualitelandes",
+            "nom": "Qualité Landes",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "gastronomie-et-produits-du-terroir",
+            "inviter": 2
+          },
+          {
+            "handle": "foiegrasperigord",
+            "nom": "Foie gras du Périgord",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "gastronomie-et-produits-du-terroir",
+            "inviter": 3
+          }
+        ],
+        "x": [
+          {
+            "nom": "Montaut",
+            "handle": "Montaut40",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          },
+          {
+            "nom": "Fabien Chevalier",
+            "handle": "fabienchevalier",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "personne"
+          },
+          {
+            "nom": "David Rachline",
+            "handle": "david_rachline",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "cible",
+            "echelon": "sujet",
+            "type": "personne"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Fabien Chevalier",
+            "handle": "fchevalier.bsky.social",
+            "abonnes": 250,
+            "preuve": 1,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "personne"
+          }
+        ],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36527",
+    "channel": "facebook",
+    "dueAt": 1796639509542,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Le maire RN de Fréjus exclut le foie gras du marché de Noël, les Landes craignent que ça fasse école",
+      "link": "https://passion-aquitaine.ouest-france.fr/foie-gras-marche-frejus-landes/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36527",
+      "pubDate": "Mon, 07 Dec 2026 06:55:28 +0000",
+      "date": 1796626528000,
+      "categories": [
+        "Actus",
+        "Gastronomie",
+        "Landes",
+        "Produits locaux"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/conserves-foie-gras-canard.jpg",
+      "description": "Le maire RN de Fréjus a retiré le foie gras de son marché de Noël. En Nouvelle-Aquitaine, qui en produit 56 %, la filière est présidée depuis les Landes."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "rubrique": "Landes",
+      "visuel": {
+        "titre": "Le maire RN de Fréjus exclut le foie gras du marché de Noël, les Landes craignent la suite",
+        "surlignage": "foie gras",
+        "description": "Fréjus a remplacé le foie gras par un substitut sans gavage sur son marché de Noël. Dans les Landes, où la filière a son président, on redoute que d’autres mairies suivent.",
+        "texte_alternatif": "Du foie gras de canard en bocaux et en conserves, produit phare des Landes, au cœur de la polémique née de son retrait du marché de Noël de Fréjus.",
+        "essentiel": [
+          {
+            "gros": "56 %",
+            "texte": "part du foie gras de canard français produite en Nouvelle-Aquitaine en 2024"
+          },
+          {
+            "gros": "14 000 tonnes",
+            "texte": "foie gras prévu pour les fêtes par le Cifog, 1 000 de moins que l’an dernier"
+          },
+          {
+            "gros": "40 %",
+            "texte": "chiffre d’affaires de la Maison Paris, à Pomarez, réalisé sur Noël"
+          }
+        ],
+        "sujet": "Foie gras banni du marché de Noël de Fréjus",
+        "accroche": "À sa place, le Happy Foie, venu d’Allemagne et sans gavage : il n’a même pas droit au nom de foie gras selon le code rural."
+      },
+      "entites": [
+        {
+          "nom": "Cifog",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Maison Lafitte",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Fabien Chevalier",
+          "role": "acteur",
+          "type": "personne"
+        },
+        {
+          "nom": "Maison Paris",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Fréjus",
+          "role": "cible",
+          "type": "organisation"
+        },
+        {
+          "nom": "David Rachline",
+          "role": "cible",
+          "type": "personne"
+        },
+        {
+          "nom": "Montaut",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Pomarez",
+          "role": "sujet",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "gastronomie",
+        "élevage",
+        "agriculture"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "qualitelandes",
+        "landeschalossetourisme",
+        "foiegrasperigord"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "56 % du foie gras de canard français vient de Nouvelle-Aquitaine, et Fréjus vient de le chasser de son marché de Noël.\nÀ la place, un « Happy Foie » sans gavage. Dans les Landes, où le président du Cifog dirige une conserverie à Montaut, on craint l’effet domino 🦆 Bon à savoir : la filière annonce près de 14 000 tonnes pour les fêtes, 1 000 de moins que l’an dernier.",
+        "hashtags": [
+          "#Landes",
+          "#FoieGras",
+          "#Gastronomie"
+        ]
+      },
+      "facebook": {
+        "texte": "À Fréjus, le marché de Noël a troqué le foie gras contre un substitut sans gavage venu d’Allemagne 🦆"
+      },
+      "bluesky": {
+        "texte": "🦆 🇩🇪 Le foie gras de remplacement servi à Fréjus vient d’Allemagne, et légalement ce n’est pas du foie gras. Dans les Landes, terre de la filière dont la région produit 56 %, la décision du maire RN inquiète.",
+        "hashtag": "#Landes"
+      },
+      "threads": {
+        "texte": "Avant les fêtes, un point utile sur le foie gras 🎄 Le Cifog prévoit près de 14 000 tonnes cette année, 1 000 de moins que l’an dernier, à cause de la grippe aviaire et des chaleurs. Et dans les Landes, le prix du maïs pourrait renchérir chaque canard de 70 centimes à 1,20 euro l’an prochain. Pendant ce temps, Fréjus a retiré le produit de son marché de Noël.",
+        "sujet": "Landes"
+      },
+      "x": {
+        "texte": "Le code rural classe le foie gras au « patrimoine culturel et gastronomique protégé » ⚖️ Fréjus l’a pourtant retiré de son marché de Noël, et les Landes craignent que d’autres mairies suivent."
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17499,
+        "output": 1487
+      },
+      "angles": {
+        "instagram": "chiffre ou fait marquant en tête",
+        "facebook": "lieu en tête",
+        "bluesky": "effet de surprise",
+        "threads": "bénéfice pour le lecteur",
+        "x": "détail méconnu"
+      },
+      "lieuSource": {
+        "precis": "Maison Lafitte",
+        "ville": "Montaut",
+        "departement": "Landes"
+      },
+      "lieuNom": "Maison Lafitte",
+      "commune": "Montaut",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Montaut",
+            "handle": "commune.montaut",
+            "abonnes": 389,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 1
+          },
+          {
+            "handle": "qualitelandes",
+            "nom": "Qualité Landes",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "gastronomie-et-produits-du-terroir",
+            "inviter": 2
+          },
+          {
+            "handle": "foiegrasperigord",
+            "nom": "Foie gras du Périgord",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "gastronomie-et-produits-du-terroir",
+            "inviter": 3
+          }
+        ],
+        "x": [
+          {
+            "nom": "Montaut",
+            "handle": "Montaut40",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          },
+          {
+            "nom": "Fabien Chevalier",
+            "handle": "fabienchevalier",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "personne"
+          },
+          {
+            "nom": "David Rachline",
+            "handle": "david_rachline",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "cible",
+            "echelon": "sujet",
+            "type": "personne"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Fabien Chevalier",
+            "handle": "fchevalier.bsky.social",
+            "abonnes": 250,
+            "preuve": 1,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "personne"
+          }
+        ],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36527",
+    "channel": "threads",
+    "dueAt": 1796631140855,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Le maire RN de Fréjus exclut le foie gras du marché de Noël, les Landes craignent que ça fasse école",
+      "link": "https://passion-aquitaine.ouest-france.fr/foie-gras-marche-frejus-landes/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36527",
+      "pubDate": "Mon, 07 Dec 2026 06:55:28 +0000",
+      "date": 1796626528000,
+      "categories": [
+        "Actus",
+        "Gastronomie",
+        "Landes",
+        "Produits locaux"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/conserves-foie-gras-canard.jpg",
+      "description": "Le maire RN de Fréjus a retiré le foie gras de son marché de Noël. En Nouvelle-Aquitaine, qui en produit 56 %, la filière est présidée depuis les Landes."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "rubrique": "Landes",
+      "visuel": {
+        "titre": "Le maire RN de Fréjus exclut le foie gras du marché de Noël, les Landes craignent la suite",
+        "surlignage": "foie gras",
+        "description": "Fréjus a remplacé le foie gras par un substitut sans gavage sur son marché de Noël. Dans les Landes, où la filière a son président, on redoute que d’autres mairies suivent.",
+        "texte_alternatif": "Du foie gras de canard en bocaux et en conserves, produit phare des Landes, au cœur de la polémique née de son retrait du marché de Noël de Fréjus.",
+        "essentiel": [
+          {
+            "gros": "56 %",
+            "texte": "part du foie gras de canard français produite en Nouvelle-Aquitaine en 2024"
+          },
+          {
+            "gros": "14 000 tonnes",
+            "texte": "foie gras prévu pour les fêtes par le Cifog, 1 000 de moins que l’an dernier"
+          },
+          {
+            "gros": "40 %",
+            "texte": "chiffre d’affaires de la Maison Paris, à Pomarez, réalisé sur Noël"
+          }
+        ],
+        "sujet": "Foie gras banni du marché de Noël de Fréjus",
+        "accroche": "À sa place, le Happy Foie, venu d’Allemagne et sans gavage : il n’a même pas droit au nom de foie gras selon le code rural."
+      },
+      "entites": [
+        {
+          "nom": "Cifog",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Maison Lafitte",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Fabien Chevalier",
+          "role": "acteur",
+          "type": "personne"
+        },
+        {
+          "nom": "Maison Paris",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Fréjus",
+          "role": "cible",
+          "type": "organisation"
+        },
+        {
+          "nom": "David Rachline",
+          "role": "cible",
+          "type": "personne"
+        },
+        {
+          "nom": "Montaut",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Pomarez",
+          "role": "sujet",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "gastronomie",
+        "élevage",
+        "agriculture"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "qualitelandes",
+        "landeschalossetourisme",
+        "foiegrasperigord"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "56 % du foie gras de canard français vient de Nouvelle-Aquitaine, et Fréjus vient de le chasser de son marché de Noël.\nÀ la place, un « Happy Foie » sans gavage. Dans les Landes, où le président du Cifog dirige une conserverie à Montaut, on craint l’effet domino 🦆 Bon à savoir : la filière annonce près de 14 000 tonnes pour les fêtes, 1 000 de moins que l’an dernier.",
+        "hashtags": [
+          "#Landes",
+          "#FoieGras",
+          "#Gastronomie"
+        ]
+      },
+      "facebook": {
+        "texte": "À Fréjus, le marché de Noël a troqué le foie gras contre un substitut sans gavage venu d’Allemagne 🦆"
+      },
+      "bluesky": {
+        "texte": "🦆 🇩🇪 Le foie gras de remplacement servi à Fréjus vient d’Allemagne, et légalement ce n’est pas du foie gras. Dans les Landes, terre de la filière dont la région produit 56 %, la décision du maire RN inquiète.",
+        "hashtag": "#Landes"
+      },
+      "threads": {
+        "texte": "Avant les fêtes, un point utile sur le foie gras 🎄 Le Cifog prévoit près de 14 000 tonnes cette année, 1 000 de moins que l’an dernier, à cause de la grippe aviaire et des chaleurs. Et dans les Landes, le prix du maïs pourrait renchérir chaque canard de 70 centimes à 1,20 euro l’an prochain. Pendant ce temps, Fréjus a retiré le produit de son marché de Noël.",
+        "sujet": "Landes"
+      },
+      "x": {
+        "texte": "Le code rural classe le foie gras au « patrimoine culturel et gastronomique protégé » ⚖️ Fréjus l’a pourtant retiré de son marché de Noël, et les Landes craignent que d’autres mairies suivent."
+      },
+      "source": "ia",
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17499,
+        "output": 1487
+      },
+      "angles": {
+        "instagram": "chiffre ou fait marquant en tête",
+        "facebook": "lieu en tête",
+        "bluesky": "effet de surprise",
+        "threads": "bénéfice pour le lecteur",
+        "x": "détail méconnu"
+      },
+      "lieuSource": {
+        "precis": "Maison Lafitte",
+        "ville": "Montaut",
+        "departement": "Landes"
+      },
+      "lieuNom": "Maison Lafitte",
+      "commune": "Montaut",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Montaut",
+            "handle": "commune.montaut",
+            "abonnes": 389,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 1
+          },
+          {
+            "handle": "qualitelandes",
+            "nom": "Qualité Landes",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "gastronomie-et-produits-du-terroir",
+            "inviter": 2
+          },
+          {
+            "handle": "foiegrasperigord",
+            "nom": "Foie gras du Périgord",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "gastronomie-et-produits-du-terroir",
+            "inviter": 3
+          }
+        ],
+        "x": [
+          {
+            "nom": "Montaut",
+            "handle": "Montaut40",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          },
+          {
+            "nom": "Fabien Chevalier",
+            "handle": "fabienchevalier",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "personne"
+          },
+          {
+            "nom": "David Rachline",
+            "handle": "david_rachline",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "cible",
+            "echelon": "sujet",
+            "type": "personne"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Fabien Chevalier",
+            "handle": "fchevalier.bsky.social",
+            "abonnes": 250,
+            "preuve": 1,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "personne"
+          }
+        ],
         "threads": [],
         "facebook": []
       },

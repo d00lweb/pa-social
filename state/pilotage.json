@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-07T12:21:02.685Z",
+  "genereLe": "2026-12-07T13:00:47.319Z",
   "jour": "2026-12-07",
   "reseaux": {
     "instagram": {
@@ -61,7 +61,7 @@
         "reply"
       ],
       "aujourdhui": 2,
-      "semaine": 20,
+      "semaine": 19,
       "total": 127,
       "dernier": "2026-12-07T11:28:38.540Z",
       "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n43a5ioggc2a"
@@ -688,14 +688,14 @@
     }
   ],
   "mesures": {
-    "releves": 901,
+    "releves": 904,
     "parReseau": {
       "instagram": {
         "posts": 108,
         "interactionsMoyennes": 11.6
       },
       "bluesky": {
-        "posts": 107,
+        "posts": 108,
         "interactionsMoyennes": 0.1
       },
       "facebook": {
@@ -850,20 +850,20 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-07T12:21:06.116Z",
-    "posts": 48,
+    "genereLe": "2026-12-07T13:00:53.408Z",
+    "posts": 50,
     "parReseau": {
       "threads": {
-        "posts": 15,
-        "moyenne": 43.9
+        "posts": 16,
+        "moyenne": 41.3
       },
       "facebook": {
         "posts": 10,
         "moyenne": 18.3
       },
       "instagram": {
-        "posts": 7,
-        "moyenne": 4.6
+        "posts": 8,
+        "moyenne": 4.5
       },
       "bluesky": {
         "posts": 16,
@@ -872,8 +872,8 @@
     },
     "parFormat": {
       "reponse": {
-        "posts": 15,
-        "moyenne": 43.9
+        "posts": 16,
+        "moyenne": 41.3
       },
       "card": {
         "posts": 7,
@@ -890,8 +890,8 @@
     },
     "parCreneau": {
       "après-midi": {
-        "posts": 16,
-        "moyenne": 27.2
+        "posts": 18,
+        "moyenne": 24.4
       },
       "matin": {
         "posts": 26,
@@ -905,8 +905,8 @@
     "parCreneauReseau": {
       "threads": {
         "13 h – 14 h 30": {
-          "posts": 3,
-          "moyenne": 137
+          "posts": 4,
+          "moyenne": 103
         },
         "7 h – 8 h 30": {
           "posts": 5,
@@ -923,8 +923,8 @@
       },
       "instagram": {
         "12 h – 13 h 30": {
-          "posts": 3,
-          "moyenne": 6.3
+          "posts": 4,
+          "moyenne": 5.8
         },
         "hors créneau": {
           "posts": 3,
@@ -968,7 +968,7 @@
         }
       }
     },
-    "interactionsTotal": 875,
+    "interactionsTotal": 880,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36490",
       "channel": "threads",
@@ -1015,8 +1015,8 @@
         "moyenne": 8.3
       },
       "sans": {
-        "posts": 33,
-        "moyenne": 22.8
+        "posts": 35,
+        "moyenne": 21.6
       }
     },
     "publies": {
@@ -1062,15 +1062,15 @@
       "x": null
     },
     "engagement": {
-      "threads": 3.71,
+      "threads": 3.49,
       "facebook": 0.04,
-      "instagram": 0.05
+      "instagram": 0.04
     },
     "conseils": [
-      "Threads : le créneau 13 h – 14 h 30 fait 20,4 fois mieux que 10 h – 11 h 30 (137 contre 6.7 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Le format « reponse » fait 439 fois mieux que « image » (43.9 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json.",
+      "Threads : le créneau 13 h – 14 h 30 fait 15,4 fois mieux que 10 h – 11 h 30 (103 contre 6.7 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Le format « reponse » fait 413 fois mieux que « image » (41.3 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json.",
       "Abonnés : Threads progresse le plus (+4, +0,3 %) ; Facebook recule (−3), à surveiller.",
-      "Rapporté aux abonnés, Threads engage 92,8 fois plus que Facebook (3,71 % contre 0,04 %) : c’est là que chaque post compte le plus."
+      "Rapporté aux abonnés, Threads engage 87,3 fois plus que Instagram (3,49 % contre 0,04 %) : c’est là que chaque post compte le plus."
     ]
   },
   "couts": {

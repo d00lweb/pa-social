@@ -1475,5 +1475,25 @@
         "cout": 0.742904
       }
     }
+  },
+  "2026-12-07": {
+    "appels": 1,
+    "entree": 1287,
+    "sortie": 75,
+    "cacheLu": 0,
+    "cacheEcrit": 0,
+    "cout": 0.003324,
+    "parModele": {
+      "claude-sonnet-5-5": 1
+    },
+    "parUsage": {
+      "cadrage": 1
+    },
+    "parOrigine": {
+      "robot": {
+        "appels": 1,
+        "cout": 0.003324
+      }
+    }
   }
 }

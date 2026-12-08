@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-08T06:21:54.469Z",
+  "genereLe": "2026-12-08T07:00:42.513Z",
   "jour": "2026-12-08",
   "reseaux": {
     "instagram": {
@@ -123,7 +123,7 @@
         "reponse"
       ],
       "aujourdhui": 1,
-      "semaine": 20,
+      "semaine": 19,
       "total": 125,
       "dernier": "2026-12-08T06:33:47.077Z",
       "lienDernier": "https://www.threads.com/@lovaquitaine/post/DgrXaj_FtMx"
@@ -526,6 +526,15 @@
       "titre": "Enchaînée dans un cirque près de Paris, une éléphante de 62 ans trouve enfin la paix en Haute-Vienne"
     },
     {
+      "channel": "threads",
+      "dueAt": "2026-12-09T06:26:43.123Z",
+      "prochainPassage": "2026-12-09T07:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "À Rochefort, la LPO protège les oiseaux dans une fonderie à canon"
+    },
+    {
       "channel": "facebook",
       "dueAt": "2026-12-09T08:26:27.020Z",
       "prochainPassage": "2026-12-09T09:00:00.000Z",
@@ -533,6 +542,33 @@
       "prevuInitialement": "2026-12-07T19:28:34.968Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-09T08:29:32.117Z",
+      "prochainPassage": "2026-12-09T09:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "À Rochefort, la LPO protège les oiseaux dans une fonderie à canon"
+    },
+    {
+      "channel": "threads",
+      "dueAt": "2026-12-09T10:27:48.697Z",
+      "prochainPassage": "2026-12-09T11:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-09T11:28:15.471Z",
+      "prochainPassage": "2026-12-09T12:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois"
     },
     {
       "channel": "instagram",
@@ -670,6 +706,15 @@
       "titre": "Près de 1000 logements menacés pour finir la Sagrada Família, les riverains résistent"
     },
     {
+      "channel": "facebook",
+      "dueAt": "2026-12-13T08:23:22.970Z",
+      "prochainPassage": "2026-12-13T09:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "À Rochefort, la LPO protège les oiseaux dans une fonderie à canon"
+    },
+    {
       "channel": "instagram",
       "dueAt": "2026-12-13T11:31:03.894Z",
       "prochainPassage": "2026-12-13T12:00:00.000Z",
@@ -686,6 +731,33 @@
       "prevuInitialement": null,
       "raison": null,
       "titre": "Près de 1000 logements menacés pour finir la Sagrada Família, les riverains résistent"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-13T19:27:13.990Z",
+      "prochainPassage": "2026-12-13T20:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-14T11:06:34.687Z",
+      "prochainPassage": "2026-12-14T11:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "À Rochefort, la LPO protège les oiseaux dans une fonderie à canon"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-14T17:24:24.762Z",
+      "prochainPassage": "2026-12-14T18:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois"
     }
   ],
   "alertes": [
@@ -698,7 +770,7 @@
     }
   ],
   "mesures": {
-    "releves": 909,
+    "releves": 911,
     "parReseau": {
       "instagram": {
         "posts": 109,
@@ -713,7 +785,7 @@
         "interactionsMoyennes": 3
       },
       "threads": {
-        "posts": 105,
+        "posts": 106,
         "interactionsMoyennes": 11.1
       }
     }
@@ -860,12 +932,12 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-08T06:33:49.820Z",
-    "posts": 53,
+    "genereLe": "2026-12-08T07:01:39.134Z",
+    "posts": 54,
     "parReseau": {
       "threads": {
-        "posts": 16,
-        "moyenne": 41.3
+        "posts": 17,
+        "moyenne": 38.8
       },
       "facebook": {
         "posts": 11,
@@ -882,8 +954,8 @@
     },
     "parFormat": {
       "reponse": {
-        "posts": 16,
-        "moyenne": 41.3
+        "posts": 17,
+        "moyenne": 38.8
       },
       "card": {
         "posts": 7,
@@ -904,8 +976,8 @@
         "moyenne": 24.4
       },
       "matin": {
-        "posts": 26,
-        "moyenne": 16.2
+        "posts": 27,
+        "moyenne": 15.6
       },
       "soir": {
         "posts": 9,
@@ -919,8 +991,8 @@
           "moyenne": 103
         },
         "7 h – 8 h 30": {
-          "posts": 5,
-          "moyenne": 41
+          "posts": 6,
+          "moyenne": 34
         },
         "10 h – 11 h 30": {
           "posts": 6,
@@ -978,7 +1050,7 @@
         }
       }
     },
-    "interactionsTotal": 889,
+    "interactionsTotal": 888,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36490",
       "channel": "threads",
@@ -1000,29 +1072,29 @@
       "creneauReseau": "13 h – 14 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36480",
-      "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n3ypvj4ci42a",
-      "publieLe": "2026-12-06T11:32:31.586Z",
-      "format": "card",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36439",
+      "channel": "threads",
+      "mediaId": "18109597736427731",
+      "publieLe": "2026-12-07T06:27:32.075Z",
+      "format": "reponse",
       "jalon": 1,
-      "releveLe": "2026-12-07T12:00:51.887Z",
+      "releveLe": "2026-12-08T07:00:42.513Z",
       "likes": 0,
-      "commentairesBruts": 0,
+      "commentairesBruts": 1,
       "partages": 0,
-      "vues": null,
+      "vues": 567,
       "commentaires": 0,
       "v": 2,
-      "titre": "Saut en parachute, la dune du Pilat a 4 rivales dans le Sud-Ouest",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n3ypvj4ci42a",
-      "mention": false,
-      "creneau": "après-midi",
-      "creneauReseau": "12 h – 13 h 30"
+      "titre": "Pourquoi toutes les lettres au Père Noël arrivent à Libourne",
+      "lien": "https://www.threads.com/@lovaquitaine/post/Dgoxtf7G4SL",
+      "mention": true,
+      "creneau": "matin",
+      "creneauReseau": "7 h – 8 h 30"
     },
     "mentions": {
       "avec": {
-        "posts": 16,
-        "moyenne": 8.1
+        "posts": 17,
+        "moyenne": 7.6
       },
       "sans": {
         "posts": 37,
@@ -1072,42 +1144,42 @@
       "x": null
     },
     "engagement": {
-      "threads": 3.49,
+      "threads": 3.28,
       "facebook": 0.04,
       "instagram": 0.05
     },
     "conseils": [
       "Threads : le créneau 13 h – 14 h 30 fait 15,4 fois mieux que 10 h – 11 h 30 (103 contre 6.7 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Facebook : le créneau 8 h – 9 h 30 fait 4,3 fois mieux que 20 h – 21 h 30 (27.3 contre 6.3 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Le format « reponse » fait 413 fois mieux que « image » (41.3 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json.",
+      "Le format « reponse » fait 388 fois mieux que « image » (38.8 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json.",
       "Abonnés : Threads progresse le plus (+4, +0,3 %) ; Facebook recule (−2), à surveiller."
     ]
   },
   "couts": {
     "jour": {
-      "appels": 1,
-      "entree": 1287,
-      "sortie": 57,
-      "cout": 0.003144,
+      "appels": 4,
+      "entree": 53173,
+      "sortie": 4128,
+      "cout": 0.292108,
       "cle": "2026-12-08"
     },
     "semaine": {
-      "appels": 52,
-      "entree": 536127,
-      "sortie": 51825,
-      "cout": 3.1223979999999996
+      "appels": 55,
+      "entree": 588013,
+      "sortie": 55896,
+      "cout": 3.4113619999999996
     },
     "mois": {
-      "appels": 57,
-      "entree": 576184,
-      "sortie": 56341,
-      "cout": 3.3729459999999998,
+      "appels": 60,
+      "entree": 628070,
+      "sortie": 60412,
+      "cout": 3.6619099999999998,
       "cle": "2026-12"
     },
-    "projection": 13.07,
-    "moyenneAppel": 0.0592,
+    "projection": 14.19,
+    "moyenneAppel": 0.061,
     "parModele": {
-      "claude-opus-5-5": 39,
+      "claude-opus-5-5": 42,
       "claude-sonnet-5-5": 18
     },
     "serie": [
@@ -1165,7 +1237,7 @@
       ],
       [
         "2026-12-08",
-        0.0031
+        0.2921
       ]
     ],
     "depuis": "2026-09-23"

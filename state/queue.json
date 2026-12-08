@@ -4925,5 +4925,1585 @@
       "comptesV": 3
     },
     "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36511",
+    "channel": "instagram",
+    "dueAt": 1797246394687,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "À Rochefort, la LPO protège les oiseaux dans une fonderie à canon",
+      "link": "https://passion-aquitaine.ouest-france.fr/rochefort-fonderie-canons-lpo-monument-historique/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36511",
+      "pubDate": "Tue, 08 Dec 2026 06:30:44 +0000",
+      "date": 1796711444000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Charente-Maritime",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/fonderies-rochefort-lpo.jpg",
+      "description": "À Rochefort, la fonderie où Louis XIV faisait couler ses canons abrite le siège national de la LPO et est aujou’d’hui monument historique."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Rochefort",
+      "visuel": {
+        "titre": "La LPO protège les oiseaux dans une fonderie à canon",
+        "surlignage": "fonderie à canon",
+        "description": "Construite en 1668 pour couler l’artillerie des vaisseaux de Louis XIV, l’ancienne fonderie de l’arsenal abrite le siège national de la LPO. Elle vient d’être inscrite aux monuments historiques.",
+        "texte_alternatif": "L’ancienne fonderie royale de l’arsenal de Rochefort, rue du Docteur-Pujos, où la Ligue pour la protection des oiseaux a installé son siège national, désormais monument historique.",
+        "essentiel": [
+          {
+            "gros": "1668",
+            "texte": "année où sort de terre la fonderie de l’arsenal de Rochefort"
+          },
+          {
+            "gros": "20 octobre 2026",
+            "texte": "arrêté inscrivant l’ancienne fonderie au titre des monuments historiques"
+          },
+          {
+            "gros": "2009",
+            "texte": "inauguration du siège national de la LPO dans l’ancienne friche"
+          }
+        ],
+        "sujet": "Une fonderie royale devenue siège de la LPO",
+        "accroche": "Née en 1912 pour sauver les macareux des Sept-Îles, la LPO attendait depuis 2009 que son siège soit protégé."
+      },
+      "entites": [
+        {
+          "nom": "LPO",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Rochefort",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Rochefort Océan",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Corderie royale",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Hermione",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Fort Boyard",
+          "role": "theme",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "ornithologie",
+        "patrimoine"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "lpo_officiel",
+        "rochefortocean",
+        "lacorderieroyale_cim",
+        "fondationdupatrimoine"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "🐦 Des canons pour les vaisseaux de Louis XIV, puis des défenseurs des oiseaux : même adresse à Rochefort.\nL’ancienne fonderie de l’arsenal, bâtie en 1668, abrite le siège national de la LPO et devient monument historique. Ses abords forment un refuge LPO ouvert au public lors des Journées du patrimoine.",
+        "hashtags": [
+          "#Rochefort",
+          "#LPO",
+          "#Patrimoine"
+        ]
+      },
+      "facebook": {
+        "texte": "Rue du Docteur-Pujos à Rochefort, les visiteurs des Journées du patrimoine découvrent un refuge LPO 🕊️"
+      },
+      "bluesky": {
+        "texte": "À Rochefort, sous les oiseaux peints de la façade du siège de la LPO, 🪶 des fondeurs coulaient jadis l’artillerie des vaisseaux du roi. Le bâtiment de 1668 vient d’entrer aux monuments historiques.",
+        "hashtag": "#Rochefort"
+      },
+      "threads": {
+        "texte": "Imaginez les fours, les fosses de métal en fusion, les canons qui partent armer la flotte du Roi-Soleil. Aujourd’hui, dans ces mêmes murs de Rochefort, des naturalistes veillent sur les macareux et les hirondelles. La LPO a racheté la friche, l’a restaurée, et l’ancienne fonderie est désormais monument historique 🕊️",
+        "sujet": "Rochefort"
+      },
+      "x": {
+        "texte": "💣 Que fabriquait-on dans le siège national de la LPO ? Des canons pour Louis XIV. La fonderie de l’arsenal de Rochefort, bâtie en 1668, est désormais monument historique."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17368,
+        "output": 1383
+      },
+      "angles": {
+        "instagram": "effet de surprise",
+        "facebook": "bénéfice pour le lecteur",
+        "bluesky": "détail méconnu",
+        "threads": "image évocatrice",
+        "x": "question intrigante"
+      },
+      "lieuSource": {
+        "precis": "Ancienne fonderie de l'arsenal de Rochefort",
+        "ville": "Rochefort",
+        "departement": "Charente-Maritime"
+      },
+      "lieuNom": "Ancienne fonderie de l'arsenal de Rochefort",
+      "commune": "Rochefort",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Rochefort",
+            "handle": "villederochefort",
+            "abonnes": 7743,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 1
+          },
+          {
+            "nom": "Rochefort Océan",
+            "handle": "rochefortagglo",
+            "abonnes": 2374,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Corderie royale",
+            "handle": "lacorderieroyale_cim",
+            "abonnes": 3169,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 4
+          },
+          {
+            "nom": "Rochefort Tourisme",
+            "handle": "rocheforttourisme",
+            "abonnes": 2096,
+            "preuve": 2,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "tourisme",
+            "inviter": 3
+          },
+          {
+            "handle": "rochefortocean",
+            "nom": "Rochefort Océan",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "la-rochelle",
+            "inviter": 5
+          },
+          {
+            "handle": "fondationdupatrimoine",
+            "nom": "Fondation du patrimoine",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "patrimoine-et-archeologie"
+          },
+          {
+            "handle": "lpo_officiel",
+            "nom": "LPO (siège à Rochefort)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "oiseaux-et-biodiversite"
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36511",
+    "channel": "bluesky",
+    "dueAt": 1796804972117,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "À Rochefort, la LPO protège les oiseaux dans une fonderie à canon",
+      "link": "https://passion-aquitaine.ouest-france.fr/rochefort-fonderie-canons-lpo-monument-historique/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36511",
+      "pubDate": "Tue, 08 Dec 2026 06:30:44 +0000",
+      "date": 1796711444000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Charente-Maritime",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/fonderies-rochefort-lpo.jpg",
+      "description": "À Rochefort, la fonderie où Louis XIV faisait couler ses canons abrite le siège national de la LPO et est aujou’d’hui monument historique."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Rochefort",
+      "visuel": {
+        "titre": "La LPO protège les oiseaux dans une fonderie à canon",
+        "surlignage": "fonderie à canon",
+        "description": "Construite en 1668 pour couler l’artillerie des vaisseaux de Louis XIV, l’ancienne fonderie de l’arsenal abrite le siège national de la LPO. Elle vient d’être inscrite aux monuments historiques.",
+        "texte_alternatif": "L’ancienne fonderie royale de l’arsenal de Rochefort, rue du Docteur-Pujos, où la Ligue pour la protection des oiseaux a installé son siège national, désormais monument historique.",
+        "essentiel": [
+          {
+            "gros": "1668",
+            "texte": "année où sort de terre la fonderie de l’arsenal de Rochefort"
+          },
+          {
+            "gros": "20 octobre 2026",
+            "texte": "arrêté inscrivant l’ancienne fonderie au titre des monuments historiques"
+          },
+          {
+            "gros": "2009",
+            "texte": "inauguration du siège national de la LPO dans l’ancienne friche"
+          }
+        ],
+        "sujet": "Une fonderie royale devenue siège de la LPO",
+        "accroche": "Née en 1912 pour sauver les macareux des Sept-Îles, la LPO attendait depuis 2009 que son siège soit protégé."
+      },
+      "entites": [
+        {
+          "nom": "LPO",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Rochefort",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Rochefort Océan",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Corderie royale",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Hermione",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Fort Boyard",
+          "role": "theme",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "ornithologie",
+        "patrimoine"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "lpo_officiel",
+        "rochefortocean",
+        "lacorderieroyale_cim",
+        "fondationdupatrimoine"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "🐦 Des canons pour les vaisseaux de Louis XIV, puis des défenseurs des oiseaux : même adresse à Rochefort.\nL’ancienne fonderie de l’arsenal, bâtie en 1668, abrite le siège national de la LPO et devient monument historique. Ses abords forment un refuge LPO ouvert au public lors des Journées du patrimoine.",
+        "hashtags": [
+          "#Rochefort",
+          "#LPO",
+          "#Patrimoine"
+        ]
+      },
+      "facebook": {
+        "texte": "Rue du Docteur-Pujos à Rochefort, les visiteurs des Journées du patrimoine découvrent un refuge LPO 🕊️"
+      },
+      "bluesky": {
+        "texte": "À Rochefort, sous les oiseaux peints de la façade du siège de la LPO, 🪶 des fondeurs coulaient jadis l’artillerie des vaisseaux du roi. Le bâtiment de 1668 vient d’entrer aux monuments historiques.",
+        "hashtag": "#Rochefort"
+      },
+      "threads": {
+        "texte": "Imaginez les fours, les fosses de métal en fusion, les canons qui partent armer la flotte du Roi-Soleil. Aujourd’hui, dans ces mêmes murs de Rochefort, des naturalistes veillent sur les macareux et les hirondelles. La LPO a racheté la friche, l’a restaurée, et l’ancienne fonderie est désormais monument historique 🕊️",
+        "sujet": "Rochefort"
+      },
+      "x": {
+        "texte": "💣 Que fabriquait-on dans le siège national de la LPO ? Des canons pour Louis XIV. La fonderie de l’arsenal de Rochefort, bâtie en 1668, est désormais monument historique."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17368,
+        "output": 1383
+      },
+      "angles": {
+        "instagram": "effet de surprise",
+        "facebook": "bénéfice pour le lecteur",
+        "bluesky": "détail méconnu",
+        "threads": "image évocatrice",
+        "x": "question intrigante"
+      },
+      "lieuSource": {
+        "precis": "Ancienne fonderie de l'arsenal de Rochefort",
+        "ville": "Rochefort",
+        "departement": "Charente-Maritime"
+      },
+      "lieuNom": "Ancienne fonderie de l'arsenal de Rochefort",
+      "commune": "Rochefort",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Rochefort",
+            "handle": "villederochefort",
+            "abonnes": 7743,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 1
+          },
+          {
+            "nom": "Rochefort Océan",
+            "handle": "rochefortagglo",
+            "abonnes": 2374,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Corderie royale",
+            "handle": "lacorderieroyale_cim",
+            "abonnes": 3169,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 4
+          },
+          {
+            "nom": "Rochefort Tourisme",
+            "handle": "rocheforttourisme",
+            "abonnes": 2096,
+            "preuve": 2,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "tourisme",
+            "inviter": 3
+          },
+          {
+            "handle": "rochefortocean",
+            "nom": "Rochefort Océan",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "la-rochelle",
+            "inviter": 5
+          },
+          {
+            "handle": "fondationdupatrimoine",
+            "nom": "Fondation du patrimoine",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "patrimoine-et-archeologie"
+          },
+          {
+            "handle": "lpo_officiel",
+            "nom": "LPO (siège à Rochefort)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "oiseaux-et-biodiversite"
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36511",
+    "channel": "facebook",
+    "dueAt": 1797150202970,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "À Rochefort, la LPO protège les oiseaux dans une fonderie à canon",
+      "link": "https://passion-aquitaine.ouest-france.fr/rochefort-fonderie-canons-lpo-monument-historique/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36511",
+      "pubDate": "Tue, 08 Dec 2026 06:30:44 +0000",
+      "date": 1796711444000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Charente-Maritime",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/fonderies-rochefort-lpo.jpg",
+      "description": "À Rochefort, la fonderie où Louis XIV faisait couler ses canons abrite le siège national de la LPO et est aujou’d’hui monument historique."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Rochefort",
+      "visuel": {
+        "titre": "La LPO protège les oiseaux dans une fonderie à canon",
+        "surlignage": "fonderie à canon",
+        "description": "Construite en 1668 pour couler l’artillerie des vaisseaux de Louis XIV, l’ancienne fonderie de l’arsenal abrite le siège national de la LPO. Elle vient d’être inscrite aux monuments historiques.",
+        "texte_alternatif": "L’ancienne fonderie royale de l’arsenal de Rochefort, rue du Docteur-Pujos, où la Ligue pour la protection des oiseaux a installé son siège national, désormais monument historique.",
+        "essentiel": [
+          {
+            "gros": "1668",
+            "texte": "année où sort de terre la fonderie de l’arsenal de Rochefort"
+          },
+          {
+            "gros": "20 octobre 2026",
+            "texte": "arrêté inscrivant l’ancienne fonderie au titre des monuments historiques"
+          },
+          {
+            "gros": "2009",
+            "texte": "inauguration du siège national de la LPO dans l’ancienne friche"
+          }
+        ],
+        "sujet": "Une fonderie royale devenue siège de la LPO",
+        "accroche": "Née en 1912 pour sauver les macareux des Sept-Îles, la LPO attendait depuis 2009 que son siège soit protégé."
+      },
+      "entites": [
+        {
+          "nom": "LPO",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Rochefort",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Rochefort Océan",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Corderie royale",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Hermione",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Fort Boyard",
+          "role": "theme",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "ornithologie",
+        "patrimoine"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "lpo_officiel",
+        "rochefortocean",
+        "lacorderieroyale_cim",
+        "fondationdupatrimoine"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "🐦 Des canons pour les vaisseaux de Louis XIV, puis des défenseurs des oiseaux : même adresse à Rochefort.\nL’ancienne fonderie de l’arsenal, bâtie en 1668, abrite le siège national de la LPO et devient monument historique. Ses abords forment un refuge LPO ouvert au public lors des Journées du patrimoine.",
+        "hashtags": [
+          "#Rochefort",
+          "#LPO",
+          "#Patrimoine"
+        ]
+      },
+      "facebook": {
+        "texte": "Rue du Docteur-Pujos à Rochefort, les visiteurs des Journées du patrimoine découvrent un refuge LPO 🕊️"
+      },
+      "bluesky": {
+        "texte": "À Rochefort, sous les oiseaux peints de la façade du siège de la LPO, 🪶 des fondeurs coulaient jadis l’artillerie des vaisseaux du roi. Le bâtiment de 1668 vient d’entrer aux monuments historiques.",
+        "hashtag": "#Rochefort"
+      },
+      "threads": {
+        "texte": "Imaginez les fours, les fosses de métal en fusion, les canons qui partent armer la flotte du Roi-Soleil. Aujourd’hui, dans ces mêmes murs de Rochefort, des naturalistes veillent sur les macareux et les hirondelles. La LPO a racheté la friche, l’a restaurée, et l’ancienne fonderie est désormais monument historique 🕊️",
+        "sujet": "Rochefort"
+      },
+      "x": {
+        "texte": "💣 Que fabriquait-on dans le siège national de la LPO ? Des canons pour Louis XIV. La fonderie de l’arsenal de Rochefort, bâtie en 1668, est désormais monument historique."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17368,
+        "output": 1383
+      },
+      "angles": {
+        "instagram": "effet de surprise",
+        "facebook": "bénéfice pour le lecteur",
+        "bluesky": "détail méconnu",
+        "threads": "image évocatrice",
+        "x": "question intrigante"
+      },
+      "lieuSource": {
+        "precis": "Ancienne fonderie de l'arsenal de Rochefort",
+        "ville": "Rochefort",
+        "departement": "Charente-Maritime"
+      },
+      "lieuNom": "Ancienne fonderie de l'arsenal de Rochefort",
+      "commune": "Rochefort",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Rochefort",
+            "handle": "villederochefort",
+            "abonnes": 7743,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 1
+          },
+          {
+            "nom": "Rochefort Océan",
+            "handle": "rochefortagglo",
+            "abonnes": 2374,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Corderie royale",
+            "handle": "lacorderieroyale_cim",
+            "abonnes": 3169,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 4
+          },
+          {
+            "nom": "Rochefort Tourisme",
+            "handle": "rocheforttourisme",
+            "abonnes": 2096,
+            "preuve": 2,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "tourisme",
+            "inviter": 3
+          },
+          {
+            "handle": "rochefortocean",
+            "nom": "Rochefort Océan",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "la-rochelle",
+            "inviter": 5
+          },
+          {
+            "handle": "fondationdupatrimoine",
+            "nom": "Fondation du patrimoine",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "patrimoine-et-archeologie"
+          },
+          {
+            "handle": "lpo_officiel",
+            "nom": "LPO (siège à Rochefort)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "oiseaux-et-biodiversite"
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36511",
+    "channel": "threads",
+    "dueAt": 1796797603123,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "À Rochefort, la LPO protège les oiseaux dans une fonderie à canon",
+      "link": "https://passion-aquitaine.ouest-france.fr/rochefort-fonderie-canons-lpo-monument-historique/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36511",
+      "pubDate": "Tue, 08 Dec 2026 06:30:44 +0000",
+      "date": 1796711444000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Charente-Maritime",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/fonderies-rochefort-lpo.jpg",
+      "description": "À Rochefort, la fonderie où Louis XIV faisait couler ses canons abrite le siège national de la LPO et est aujou’d’hui monument historique."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Rochefort",
+      "visuel": {
+        "titre": "La LPO protège les oiseaux dans une fonderie à canon",
+        "surlignage": "fonderie à canon",
+        "description": "Construite en 1668 pour couler l’artillerie des vaisseaux de Louis XIV, l’ancienne fonderie de l’arsenal abrite le siège national de la LPO. Elle vient d’être inscrite aux monuments historiques.",
+        "texte_alternatif": "L’ancienne fonderie royale de l’arsenal de Rochefort, rue du Docteur-Pujos, où la Ligue pour la protection des oiseaux a installé son siège national, désormais monument historique.",
+        "essentiel": [
+          {
+            "gros": "1668",
+            "texte": "année où sort de terre la fonderie de l’arsenal de Rochefort"
+          },
+          {
+            "gros": "20 octobre 2026",
+            "texte": "arrêté inscrivant l’ancienne fonderie au titre des monuments historiques"
+          },
+          {
+            "gros": "2009",
+            "texte": "inauguration du siège national de la LPO dans l’ancienne friche"
+          }
+        ],
+        "sujet": "Une fonderie royale devenue siège de la LPO",
+        "accroche": "Née en 1912 pour sauver les macareux des Sept-Îles, la LPO attendait depuis 2009 que son siège soit protégé."
+      },
+      "entites": [
+        {
+          "nom": "LPO",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Rochefort",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Rochefort Océan",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Corderie royale",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Hermione",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Fort Boyard",
+          "role": "theme",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "ornithologie",
+        "patrimoine"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "lpo_officiel",
+        "rochefortocean",
+        "lacorderieroyale_cim",
+        "fondationdupatrimoine"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "🐦 Des canons pour les vaisseaux de Louis XIV, puis des défenseurs des oiseaux : même adresse à Rochefort.\nL’ancienne fonderie de l’arsenal, bâtie en 1668, abrite le siège national de la LPO et devient monument historique. Ses abords forment un refuge LPO ouvert au public lors des Journées du patrimoine.",
+        "hashtags": [
+          "#Rochefort",
+          "#LPO",
+          "#Patrimoine"
+        ]
+      },
+      "facebook": {
+        "texte": "Rue du Docteur-Pujos à Rochefort, les visiteurs des Journées du patrimoine découvrent un refuge LPO 🕊️"
+      },
+      "bluesky": {
+        "texte": "À Rochefort, sous les oiseaux peints de la façade du siège de la LPO, 🪶 des fondeurs coulaient jadis l’artillerie des vaisseaux du roi. Le bâtiment de 1668 vient d’entrer aux monuments historiques.",
+        "hashtag": "#Rochefort"
+      },
+      "threads": {
+        "texte": "Imaginez les fours, les fosses de métal en fusion, les canons qui partent armer la flotte du Roi-Soleil. Aujourd’hui, dans ces mêmes murs de Rochefort, des naturalistes veillent sur les macareux et les hirondelles. La LPO a racheté la friche, l’a restaurée, et l’ancienne fonderie est désormais monument historique 🕊️",
+        "sujet": "Rochefort"
+      },
+      "x": {
+        "texte": "💣 Que fabriquait-on dans le siège national de la LPO ? Des canons pour Louis XIV. La fonderie de l’arsenal de Rochefort, bâtie en 1668, est désormais monument historique."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17368,
+        "output": 1383
+      },
+      "angles": {
+        "instagram": "effet de surprise",
+        "facebook": "bénéfice pour le lecteur",
+        "bluesky": "détail méconnu",
+        "threads": "image évocatrice",
+        "x": "question intrigante"
+      },
+      "lieuSource": {
+        "precis": "Ancienne fonderie de l'arsenal de Rochefort",
+        "ville": "Rochefort",
+        "departement": "Charente-Maritime"
+      },
+      "lieuNom": "Ancienne fonderie de l'arsenal de Rochefort",
+      "commune": "Rochefort",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Rochefort",
+            "handle": "villederochefort",
+            "abonnes": 7743,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 1
+          },
+          {
+            "nom": "Rochefort Océan",
+            "handle": "rochefortagglo",
+            "abonnes": 2374,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Corderie royale",
+            "handle": "lacorderieroyale_cim",
+            "abonnes": 3169,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 4
+          },
+          {
+            "nom": "Rochefort Tourisme",
+            "handle": "rocheforttourisme",
+            "abonnes": 2096,
+            "preuve": 2,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "tourisme",
+            "inviter": 3
+          },
+          {
+            "handle": "rochefortocean",
+            "nom": "Rochefort Océan",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "la-rochelle",
+            "inviter": 5
+          },
+          {
+            "handle": "fondationdupatrimoine",
+            "nom": "Fondation du patrimoine",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "patrimoine-et-archeologie"
+          },
+          {
+            "handle": "lpo_officiel",
+            "nom": "LPO (siège à Rochefort)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "oiseaux-et-biodiversite"
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36550",
+    "channel": "instagram",
+    "dueAt": 1797269064762,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois",
+      "link": "https://passion-aquitaine.ouest-france.fr/chien-chasse-chute-carriere-haute-vienne/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36550",
+      "pubDate": "Tue, 08 Dec 2026 06:52:41 +0000",
+      "date": 1796712761000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Haute-Vienne",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/pompiers-chien-secouru-compreignac.jpg",
+      "description": "Un chien de chasse a chuté d’une trentaine de mètres dans une carrière noyée de Haute-Vienne. Le deuxième en un mois à Compreignac, après une labrador."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Haute-Vienne",
+      "visuel": {
+        "titre": "Tombé de 30 mètres, il est le deuxième chien miraculé en un mois",
+        "surlignage": "30 mètres",
+        "description": "Un bruno du Jura a chuté dans une carrière noyée de Compreignac en pleine partie de chasse. Les pompiers du Sdis 87 l’ont remonté indemne, moins d’un mois après une labrador.",
+        "texte_alternatif": "Des pompiers spécialisés remontent un chien de chasse tombé dans une carrière noyée à Compreignac, en Haute-Vienne.",
+        "essentiel": [
+          {
+            "gros": "Indemne",
+            "texte": "le bruno du Jura remonté sans blessure par les pompiers à Compreignac"
+          },
+          {
+            "gros": "10 novembre",
+            "texte": "une labrador déjà secourue dans une carrière de Compreignac"
+          },
+          {
+            "gros": "28 février",
+            "texte": "fin de la saison de chasse en Haute-Vienne, chiens courants dans les bois"
+          }
+        ],
+        "sujet": "Un chien de chasse sauvé d’une carrière noyée",
+        "accroche": "À Rochechouart, une beagle était tombée là où un astéroïde a frappé il y a environ 200 millions d’années."
+      },
+      "entites": [
+        {
+          "nom": "Sdis 87",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Compreignac",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Rochechouart",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Fédération nationale des chasseurs",
+          "role": "source",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "chasse",
+        "chien",
+        "secours"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "sapeurs_pompiers_de_france"
+      ],
+      "lieu": {
+        "id": "228169691058500",
+        "nom": "Haute-Vienne",
+        "niveau": "departement"
+      },
+      "instagram": {
+        "texte": "Un bruno du Jura sur un palier, au-dessus de l’eau, après une chute d’une trentaine de mètres.\nÀ Compreignac, en Haute-Vienne, les pompiers des milieux périlleux et des plongeurs l’ont remonté indemne. Bon à savoir pour les chasseurs : la saison court jusqu’au 28 février, et les carrières restent des pièges pour les chiens 🐕",
+        "hashtags": [
+          "#HauteVienne",
+          "#ChienDeChasse",
+          "#Pompiers"
+        ]
+      },
+      "facebook": {
+        "texte": "Avant ce bruno du Jura, une labrador était déjà tombée dans une carrière de Compreignac 🐶"
+      },
+      "bluesky": {
+        "texte": "Un chien de chasse immobile sur une corniche de paroi, l’eau en contrebas 🪢 En Haute-Vienne, à Compreignac, cordes et plongeurs ont été déployés pour le remonter, indemne, une heure après sa chute.",
+        "hashtag": "#HauteVienne"
+      },
+      "threads": {
+        "texte": "Deux chiens tombés dans des carrières de la même commune en moins d’un mois. À Compreignac, les pompiers du Sdis 87 ont remonté dimanche un bruno du Jura, après une labrador en novembre 🧗 Les deux ont retrouvé leur maître en bonne santé. Et la chasse dure jusqu’au 28 février. Faut-il mieux signaler ces carrières noyées ?",
+        "sujet": "Haute-Vienne"
+      },
+      "x": {
+        "texte": "Une trentaine de mètres de chute dans une carrière noyée, et pas une blessure : un bruno du Jura a été remonté par les pompiers à Compreignac, deuxième chien sauvé en un mois 🐕"
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17310,
+        "output": 1293
+      },
+      "angles": {
+        "instagram": "bénéfice pour le lecteur",
+        "facebook": "détail méconnu",
+        "bluesky": "image évocatrice",
+        "threads": "question intrigante",
+        "x": "chiffre ou fait marquant en tête"
+      },
+      "lieuSource": {
+        "precis": "Carrière de Compreignac",
+        "ville": "Compreignac",
+        "departement": "Haute-Vienne"
+      },
+      "lieuNom": "Carrière de Compreignac",
+      "commune": "Compreignac",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Sdis 87",
+            "handle": "sdis87",
+            "abonnes": 12144,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Fédération nationale des chasseurs",
+            "handle": "chasseurssachantchasser",
+            "abonnes": 38124,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "handle": "sapeurs_pompiers_de_france",
+            "nom": "Sapeurs-pompiers de France",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "meteo-incendies-et-foret",
+            "nonInvite": true
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36550",
+    "channel": "bluesky",
+    "dueAt": 1796815695471,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois",
+      "link": "https://passion-aquitaine.ouest-france.fr/chien-chasse-chute-carriere-haute-vienne/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36550",
+      "pubDate": "Tue, 08 Dec 2026 06:52:41 +0000",
+      "date": 1796712761000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Haute-Vienne",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/pompiers-chien-secouru-compreignac.jpg",
+      "description": "Un chien de chasse a chuté d’une trentaine de mètres dans une carrière noyée de Haute-Vienne. Le deuxième en un mois à Compreignac, après une labrador."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Haute-Vienne",
+      "visuel": {
+        "titre": "Tombé de 30 mètres, il est le deuxième chien miraculé en un mois",
+        "surlignage": "30 mètres",
+        "description": "Un bruno du Jura a chuté dans une carrière noyée de Compreignac en pleine partie de chasse. Les pompiers du Sdis 87 l’ont remonté indemne, moins d’un mois après une labrador.",
+        "texte_alternatif": "Des pompiers spécialisés remontent un chien de chasse tombé dans une carrière noyée à Compreignac, en Haute-Vienne.",
+        "essentiel": [
+          {
+            "gros": "Indemne",
+            "texte": "le bruno du Jura remonté sans blessure par les pompiers à Compreignac"
+          },
+          {
+            "gros": "10 novembre",
+            "texte": "une labrador déjà secourue dans une carrière de Compreignac"
+          },
+          {
+            "gros": "28 février",
+            "texte": "fin de la saison de chasse en Haute-Vienne, chiens courants dans les bois"
+          }
+        ],
+        "sujet": "Un chien de chasse sauvé d’une carrière noyée",
+        "accroche": "À Rochechouart, une beagle était tombée là où un astéroïde a frappé il y a environ 200 millions d’années."
+      },
+      "entites": [
+        {
+          "nom": "Sdis 87",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Compreignac",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Rochechouart",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Fédération nationale des chasseurs",
+          "role": "source",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "chasse",
+        "chien",
+        "secours"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "sapeurs_pompiers_de_france"
+      ],
+      "lieu": {
+        "id": "228169691058500",
+        "nom": "Haute-Vienne",
+        "niveau": "departement"
+      },
+      "instagram": {
+        "texte": "Un bruno du Jura sur un palier, au-dessus de l’eau, après une chute d’une trentaine de mètres.\nÀ Compreignac, en Haute-Vienne, les pompiers des milieux périlleux et des plongeurs l’ont remonté indemne. Bon à savoir pour les chasseurs : la saison court jusqu’au 28 février, et les carrières restent des pièges pour les chiens 🐕",
+        "hashtags": [
+          "#HauteVienne",
+          "#ChienDeChasse",
+          "#Pompiers"
+        ]
+      },
+      "facebook": {
+        "texte": "Avant ce bruno du Jura, une labrador était déjà tombée dans une carrière de Compreignac 🐶"
+      },
+      "bluesky": {
+        "texte": "Un chien de chasse immobile sur une corniche de paroi, l’eau en contrebas 🪢 En Haute-Vienne, à Compreignac, cordes et plongeurs ont été déployés pour le remonter, indemne, une heure après sa chute.",
+        "hashtag": "#HauteVienne"
+      },
+      "threads": {
+        "texte": "Deux chiens tombés dans des carrières de la même commune en moins d’un mois. À Compreignac, les pompiers du Sdis 87 ont remonté dimanche un bruno du Jura, après une labrador en novembre 🧗 Les deux ont retrouvé leur maître en bonne santé. Et la chasse dure jusqu’au 28 février. Faut-il mieux signaler ces carrières noyées ?",
+        "sujet": "Haute-Vienne"
+      },
+      "x": {
+        "texte": "Une trentaine de mètres de chute dans une carrière noyée, et pas une blessure : un bruno du Jura a été remonté par les pompiers à Compreignac, deuxième chien sauvé en un mois 🐕"
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17310,
+        "output": 1293
+      },
+      "angles": {
+        "instagram": "bénéfice pour le lecteur",
+        "facebook": "détail méconnu",
+        "bluesky": "image évocatrice",
+        "threads": "question intrigante",
+        "x": "chiffre ou fait marquant en tête"
+      },
+      "lieuSource": {
+        "precis": "Carrière de Compreignac",
+        "ville": "Compreignac",
+        "departement": "Haute-Vienne"
+      },
+      "lieuNom": "Carrière de Compreignac",
+      "commune": "Compreignac",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Sdis 87",
+            "handle": "sdis87",
+            "abonnes": 12144,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Fédération nationale des chasseurs",
+            "handle": "chasseurssachantchasser",
+            "abonnes": 38124,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "handle": "sapeurs_pompiers_de_france",
+            "nom": "Sapeurs-pompiers de France",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "meteo-incendies-et-foret",
+            "nonInvite": true
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36550",
+    "channel": "facebook",
+    "dueAt": 1797190033990,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois",
+      "link": "https://passion-aquitaine.ouest-france.fr/chien-chasse-chute-carriere-haute-vienne/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36550",
+      "pubDate": "Tue, 08 Dec 2026 06:52:41 +0000",
+      "date": 1796712761000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Haute-Vienne",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/pompiers-chien-secouru-compreignac.jpg",
+      "description": "Un chien de chasse a chuté d’une trentaine de mètres dans une carrière noyée de Haute-Vienne. Le deuxième en un mois à Compreignac, après une labrador."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Haute-Vienne",
+      "visuel": {
+        "titre": "Tombé de 30 mètres, il est le deuxième chien miraculé en un mois",
+        "surlignage": "30 mètres",
+        "description": "Un bruno du Jura a chuté dans une carrière noyée de Compreignac en pleine partie de chasse. Les pompiers du Sdis 87 l’ont remonté indemne, moins d’un mois après une labrador.",
+        "texte_alternatif": "Des pompiers spécialisés remontent un chien de chasse tombé dans une carrière noyée à Compreignac, en Haute-Vienne.",
+        "essentiel": [
+          {
+            "gros": "Indemne",
+            "texte": "le bruno du Jura remonté sans blessure par les pompiers à Compreignac"
+          },
+          {
+            "gros": "10 novembre",
+            "texte": "une labrador déjà secourue dans une carrière de Compreignac"
+          },
+          {
+            "gros": "28 février",
+            "texte": "fin de la saison de chasse en Haute-Vienne, chiens courants dans les bois"
+          }
+        ],
+        "sujet": "Un chien de chasse sauvé d’une carrière noyée",
+        "accroche": "À Rochechouart, une beagle était tombée là où un astéroïde a frappé il y a environ 200 millions d’années."
+      },
+      "entites": [
+        {
+          "nom": "Sdis 87",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Compreignac",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Rochechouart",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Fédération nationale des chasseurs",
+          "role": "source",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "chasse",
+        "chien",
+        "secours"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "sapeurs_pompiers_de_france"
+      ],
+      "lieu": {
+        "id": "228169691058500",
+        "nom": "Haute-Vienne",
+        "niveau": "departement"
+      },
+      "instagram": {
+        "texte": "Un bruno du Jura sur un palier, au-dessus de l’eau, après une chute d’une trentaine de mètres.\nÀ Compreignac, en Haute-Vienne, les pompiers des milieux périlleux et des plongeurs l’ont remonté indemne. Bon à savoir pour les chasseurs : la saison court jusqu’au 28 février, et les carrières restent des pièges pour les chiens 🐕",
+        "hashtags": [
+          "#HauteVienne",
+          "#ChienDeChasse",
+          "#Pompiers"
+        ]
+      },
+      "facebook": {
+        "texte": "Avant ce bruno du Jura, une labrador était déjà tombée dans une carrière de Compreignac 🐶"
+      },
+      "bluesky": {
+        "texte": "Un chien de chasse immobile sur une corniche de paroi, l’eau en contrebas 🪢 En Haute-Vienne, à Compreignac, cordes et plongeurs ont été déployés pour le remonter, indemne, une heure après sa chute.",
+        "hashtag": "#HauteVienne"
+      },
+      "threads": {
+        "texte": "Deux chiens tombés dans des carrières de la même commune en moins d’un mois. À Compreignac, les pompiers du Sdis 87 ont remonté dimanche un bruno du Jura, après une labrador en novembre 🧗 Les deux ont retrouvé leur maître en bonne santé. Et la chasse dure jusqu’au 28 février. Faut-il mieux signaler ces carrières noyées ?",
+        "sujet": "Haute-Vienne"
+      },
+      "x": {
+        "texte": "Une trentaine de mètres de chute dans une carrière noyée, et pas une blessure : un bruno du Jura a été remonté par les pompiers à Compreignac, deuxième chien sauvé en un mois 🐕"
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17310,
+        "output": 1293
+      },
+      "angles": {
+        "instagram": "bénéfice pour le lecteur",
+        "facebook": "détail méconnu",
+        "bluesky": "image évocatrice",
+        "threads": "question intrigante",
+        "x": "chiffre ou fait marquant en tête"
+      },
+      "lieuSource": {
+        "precis": "Carrière de Compreignac",
+        "ville": "Compreignac",
+        "departement": "Haute-Vienne"
+      },
+      "lieuNom": "Carrière de Compreignac",
+      "commune": "Compreignac",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Sdis 87",
+            "handle": "sdis87",
+            "abonnes": 12144,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Fédération nationale des chasseurs",
+            "handle": "chasseurssachantchasser",
+            "abonnes": 38124,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "handle": "sapeurs_pompiers_de_france",
+            "nom": "Sapeurs-pompiers de France",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "meteo-incendies-et-foret",
+            "nonInvite": true
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36550",
+    "channel": "threads",
+    "dueAt": 1796812068697,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois",
+      "link": "https://passion-aquitaine.ouest-france.fr/chien-chasse-chute-carriere-haute-vienne/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36550",
+      "pubDate": "Tue, 08 Dec 2026 06:52:41 +0000",
+      "date": 1796712761000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Haute-Vienne",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/pompiers-chien-secouru-compreignac.jpg",
+      "description": "Un chien de chasse a chuté d’une trentaine de mètres dans une carrière noyée de Haute-Vienne. Le deuxième en un mois à Compreignac, après une labrador."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Haute-Vienne",
+      "visuel": {
+        "titre": "Tombé de 30 mètres, il est le deuxième chien miraculé en un mois",
+        "surlignage": "30 mètres",
+        "description": "Un bruno du Jura a chuté dans une carrière noyée de Compreignac en pleine partie de chasse. Les pompiers du Sdis 87 l’ont remonté indemne, moins d’un mois après une labrador.",
+        "texte_alternatif": "Des pompiers spécialisés remontent un chien de chasse tombé dans une carrière noyée à Compreignac, en Haute-Vienne.",
+        "essentiel": [
+          {
+            "gros": "Indemne",
+            "texte": "le bruno du Jura remonté sans blessure par les pompiers à Compreignac"
+          },
+          {
+            "gros": "10 novembre",
+            "texte": "une labrador déjà secourue dans une carrière de Compreignac"
+          },
+          {
+            "gros": "28 février",
+            "texte": "fin de la saison de chasse en Haute-Vienne, chiens courants dans les bois"
+          }
+        ],
+        "sujet": "Un chien de chasse sauvé d’une carrière noyée",
+        "accroche": "À Rochechouart, une beagle était tombée là où un astéroïde a frappé il y a environ 200 millions d’années."
+      },
+      "entites": [
+        {
+          "nom": "Sdis 87",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Compreignac",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Rochechouart",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Fédération nationale des chasseurs",
+          "role": "source",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "chasse",
+        "chien",
+        "secours"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "sapeurs_pompiers_de_france"
+      ],
+      "lieu": {
+        "id": "228169691058500",
+        "nom": "Haute-Vienne",
+        "niveau": "departement"
+      },
+      "instagram": {
+        "texte": "Un bruno du Jura sur un palier, au-dessus de l’eau, après une chute d’une trentaine de mètres.\nÀ Compreignac, en Haute-Vienne, les pompiers des milieux périlleux et des plongeurs l’ont remonté indemne. Bon à savoir pour les chasseurs : la saison court jusqu’au 28 février, et les carrières restent des pièges pour les chiens 🐕",
+        "hashtags": [
+          "#HauteVienne",
+          "#ChienDeChasse",
+          "#Pompiers"
+        ]
+      },
+      "facebook": {
+        "texte": "Avant ce bruno du Jura, une labrador était déjà tombée dans une carrière de Compreignac 🐶"
+      },
+      "bluesky": {
+        "texte": "Un chien de chasse immobile sur une corniche de paroi, l’eau en contrebas 🪢 En Haute-Vienne, à Compreignac, cordes et plongeurs ont été déployés pour le remonter, indemne, une heure après sa chute.",
+        "hashtag": "#HauteVienne"
+      },
+      "threads": {
+        "texte": "Deux chiens tombés dans des carrières de la même commune en moins d’un mois. À Compreignac, les pompiers du Sdis 87 ont remonté dimanche un bruno du Jura, après une labrador en novembre 🧗 Les deux ont retrouvé leur maître en bonne santé. Et la chasse dure jusqu’au 28 février. Faut-il mieux signaler ces carrières noyées ?",
+        "sujet": "Haute-Vienne"
+      },
+      "x": {
+        "texte": "Une trentaine de mètres de chute dans une carrière noyée, et pas une blessure : un bruno du Jura a été remonté par les pompiers à Compreignac, deuxième chien sauvé en un mois 🐕"
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17310,
+        "output": 1293
+      },
+      "angles": {
+        "instagram": "bénéfice pour le lecteur",
+        "facebook": "détail méconnu",
+        "bluesky": "image évocatrice",
+        "threads": "question intrigante",
+        "x": "chiffre ou fait marquant en tête"
+      },
+      "lieuSource": {
+        "precis": "Carrière de Compreignac",
+        "ville": "Compreignac",
+        "departement": "Haute-Vienne"
+      },
+      "lieuNom": "Carrière de Compreignac",
+      "commune": "Compreignac",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Sdis 87",
+            "handle": "sdis87",
+            "abonnes": 12144,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Fédération nationale des chasseurs",
+            "handle": "chasseurssachantchasser",
+            "abonnes": 38124,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "handle": "sapeurs_pompiers_de_france",
+            "nom": "Sapeurs-pompiers de France",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "meteo-incendies-et-foret",
+            "nonInvite": true
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
   }
 ]

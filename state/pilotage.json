@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-08T17:26:17.900Z",
+  "genereLe": "2026-12-08T18:00:44.023Z",
   "jour": "2026-12-08",
   "reseaux": {
     "instagram": {
@@ -60,11 +60,11 @@
         "image",
         "reply"
       ],
-      "aujourdhui": 2,
-      "semaine": 20,
-      "total": 130,
-      "dernier": "2026-12-08T10:31:31.095Z",
-      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n45ngbloaa2f"
+      "aujourdhui": 3,
+      "semaine": 21,
+      "total": 131,
+      "dernier": "2026-12-08T18:07:19.410Z",
+      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n46gvcrnhi2f"
     },
     "facebook": {
       "actif": true,
@@ -165,6 +165,30 @@
   },
   "articles": [
     {
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
+      "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais",
+      "lien": "https://passion-aquitaine.ouest-france.fr/le-chocolat-de-bayonne-est-ne-dans-un-quartier-longtemps-landais/",
+      "at": "2026-12-08T18:07:19.410Z",
+      "reseaux": {
+        "threads": {
+          "texte": "🌉 Saint-Esprit, rive droite de l’Adour : c’est là, et pas dans le vieux @bayonnemaville, que le chocolat a pris racine. Au XVIIe siècle, des Juifs séfarades fuyant l’Inquisition y travaillent la fève. Interdits de vivre dans la cité fortifiée, ils voient leur chocolat traverser le pont jusqu’aux tables bourgeoises.",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261207-ede3c896-th.jpg",
+          "mode": "reponse",
+          "reponse": "🔎 Pour tout savoir : https://passion-aquitaine.ouest-france.fr/le-chocolat-de-bayonne-est-ne-dans-un-quartier-longtemps-landais/",
+          "sujet": "Bayonne",
+          "publieLe": "2026-12-08T10:28:47.170Z"
+        },
+        "bluesky": {
+          "texte": "16 livres de #chocolat offertes au maréchal Vauban : à #Bayonne, la douceur venait pourtant de Saint-Esprit, faubourg landais où des familles séfarades travaillaient la fève de cacao 🫘\n➡️ Lire l’article",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261207-ede3c896-bsky.jpg",
+          "mode": "image",
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-12-08T18:07:19.410Z"
+        }
+      }
+    },
+    {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36531",
       "titre": "À Pessac, cette étrange bibliothèque conserve 10 km de morceaux des océans",
       "lien": "https://passion-aquitaine.ouest-france.fr/carotheque-oceanique-pessac-10-km-sediments/",
@@ -245,22 +269,6 @@
       }
     },
     {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
-      "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais",
-      "lien": "https://passion-aquitaine.ouest-france.fr/le-chocolat-de-bayonne-est-ne-dans-un-quartier-longtemps-landais/",
-      "at": "2026-12-08T10:28:47.170Z",
-      "reseaux": {
-        "threads": {
-          "texte": "🌉 Saint-Esprit, rive droite de l’Adour : c’est là, et pas dans le vieux @bayonnemaville, que le chocolat a pris racine. Au XVIIe siècle, des Juifs séfarades fuyant l’Inquisition y travaillent la fève. Interdits de vivre dans la cité fortifiée, ils voient leur chocolat traverser le pont jusqu’aux tables bourgeoises.",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261207-ede3c896-th.jpg",
-          "mode": "reponse",
-          "reponse": "🔎 Pour tout savoir : https://passion-aquitaine.ouest-france.fr/le-chocolat-de-bayonne-est-ne-dans-un-quartier-longtemps-landais/",
-          "sujet": "Bayonne",
-          "publieLe": "2026-12-08T10:28:47.170Z"
-        }
-      }
-    },
-    {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36459",
       "titre": "Haies, mares, fossés : cette appli transforme le smartphone des viticulteurs en outil de biodiversité",
       "lien": "https://passion-aquitaine.ouest-france.fr/application-biodiversite-viticulture-diaeg/",
@@ -334,6 +342,16 @@
     }
   ],
   "publications": [
+    {
+      "channel": "bluesky",
+      "at": "2026-12-08T18:07:19.410Z",
+      "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais",
+      "lien": "https://passion-aquitaine.ouest-france.fr/le-chocolat-de-bayonne-est-ne-dans-un-quartier-longtemps-landais/",
+      "lienPost": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n46gvcrnhi2f",
+      "format": "image",
+      "texte": "16 livres de #chocolat offertes au maréchal Vauban : à #Bayonne, la douceur venait pourtant de Saint-Esprit, faubourg landais où des familles séfarades travaillaient la fève de cacao 🫘\n➡️ Lire l’article",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261207-ede3c896-bsky.jpg"
+    },
     {
       "channel": "facebook",
       "at": "2026-12-08T11:27:40.797Z",
@@ -423,28 +441,9 @@
       "format": "reponse",
       "texte": "ℹ️ Lescar, près de Pau : à l’Exotic Park, onze petits singes réapprennent la confiance. Fin octobre, des voleurs avaient emporté treize ouistitis et tamarins, déjà sauvés autrefois d’une cave. Trois personnes ont été mises en examen et restent présumées innocentes. Deux ouistitis manquent toujours, et à La Palmyre, deux bébés tamarins volés cet été n’ont jamais reparu. Le directeur soupçonne une commande passée à l’avance.",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261206-aa6107df-th.jpg"
-    },
-    {
-      "channel": "bluesky",
-      "at": "2026-12-07T17:04:00.264Z",
-      "titre": "Privé d’eau fin mai, ce village girondin attend un data center géant de 730 000 foyers",
-      "lien": "https://passion-aquitaine.ouest-france.fr/data-center-gauriaguet-gironde-eau-electricite/",
-      "lienPost": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n43sv63lur2f",
-      "format": "reply",
-      "texte": "🚰 Un village de #Gironde qui a manqué d’eau peut-il accueillir un data center ? À #Gauriaguet, le campus prévu consommerait l’eau de 209 000 personnes selon une estimation associative. La présidente de l’intercommunalité s’interroge.",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261206-19a7a0a6-bsky.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "bluesky",
-      "dueAt": "2026-12-08T18:07:17.302Z",
-      "prochainPassage": "2026-12-08T18:20:00.000Z",
-      "nature": "evergreen",
-      "prevuInitialement": "2026-12-08T12:25:34.557Z",
-      "raison": "trop proche du post précédent",
-      "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais"
-    },
     {
       "channel": "threads",
       "dueAt": "2026-12-09T06:11:40.069Z",
@@ -885,7 +884,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-08T16:54:36.000Z"
+    "derniere": "2026-12-08T18:00:44.023Z"
   },
   "abonnes": {
     "instagram": {
@@ -924,7 +923,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-08T17:26:52.613Z",
+    "genereLe": "2026-12-08T18:07:31.078Z",
     "posts": 63,
     "parReseau": {
       "threads": {
@@ -1098,7 +1097,7 @@
       "x": 7,
       "instagram": 13,
       "facebook": 15,
-      "bluesky": 22
+      "bluesky": 23
     },
     "abonnes": {
       "instagram": {

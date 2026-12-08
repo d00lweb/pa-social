@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-08T17:00:39.544Z",
+  "genereLe": "2026-12-08T17:26:17.900Z",
   "jour": "2026-12-08",
   "reseaux": {
     "instagram": {
@@ -536,6 +536,24 @@
       "titre": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France"
     },
     {
+      "channel": "threads",
+      "dueAt": "2026-12-10T06:34:51.224Z",
+      "prochainPassage": "2026-12-10T07:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-10T07:29:24.521Z",
+      "prochainPassage": "2026-12-10T08:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande"
+    },
+    {
       "channel": "facebook",
       "dueAt": "2026-12-10T07:34:28.860Z",
       "prochainPassage": "2026-12-10T08:00:00.000Z",
@@ -707,6 +725,15 @@
       "titre": "À Rochefort, la LPO protège les oiseaux dans une fonderie à canon"
     },
     {
+      "channel": "facebook",
+      "dueAt": "2026-12-14T20:09:37.052Z",
+      "prochainPassage": "2026-12-14T20:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande"
+    },
+    {
       "channel": "instagram",
       "dueAt": "2026-12-15T12:25:48.937Z",
       "prochainPassage": "2026-12-15T13:00:00.000Z",
@@ -714,6 +741,15 @@
       "prevuInitialement": "2026-12-14T17:24:24.762Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-15T17:23:36.004Z",
+      "prochainPassage": "2026-12-15T18:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande"
     }
   ],
   "alertes": [
@@ -726,7 +762,7 @@
     }
   ],
   "mesures": {
-    "releves": 926,
+    "releves": 927,
     "parReseau": {
       "instagram": {
         "posts": 111,
@@ -888,8 +924,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-08T17:00:43.026Z",
-    "posts": 62,
+    "genereLe": "2026-12-08T17:26:52.613Z",
+    "posts": 63,
     "parReseau": {
       "threads": {
         "posts": 19,
@@ -904,8 +940,8 @@
         "moyenne": 4.7
       },
       "bluesky": {
-        "posts": 19,
-        "moyenne": 0.1
+        "posts": 20,
+        "moyenne": 0.2
       }
     },
     "parFormat": {
@@ -913,12 +949,12 @@
         "posts": 19,
         "moyenne": 35.7
       },
+      "reply": {
+        "posts": 8,
+        "moyenne": 0.3
+      },
       "card": {
         "posts": 9,
-        "moyenne": 0.1
-      },
-      "reply": {
-        "posts": 7,
         "moyenne": 0.1
       },
       "image": {
@@ -936,8 +972,8 @@
         "moyenne": 13.6
       },
       "soir": {
-        "posts": 9,
-        "moyenne": 3
+        "posts": 10,
+        "moyenne": 2.8
       }
     },
     "parCreneauReseau": {
@@ -989,8 +1025,8 @@
       },
       "bluesky": {
         "18 h – 19 h 30": {
-          "posts": 4,
-          "moyenne": 0.3
+          "posts": 5,
+          "moyenne": 0.4
         },
         "12 h – 13 h 30": {
           "posts": 7,
@@ -1006,7 +1042,7 @@
         }
       }
     },
-    "interactionsTotal": 923,
+    "interactionsTotal": 924,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36490",
       "channel": "threads",
@@ -1053,8 +1089,8 @@
         "moyenne": 6.7
       },
       "sans": {
-        "posts": 42,
-        "moyenne": 18.8
+        "posts": 43,
+        "moyenne": 18.4
       }
     },
     "publies": {
@@ -1113,29 +1149,29 @@
   },
   "couts": {
     "jour": {
-      "appels": 12,
-      "entree": 128327,
-      "sortie": 11149,
-      "cout": 0.719582,
+      "appels": 14,
+      "entree": 161542,
+      "sortie": 13995,
+      "cout": 0.909362,
       "cle": "2026-12-08"
     },
     "semaine": {
-      "appels": 63,
-      "entree": 663167,
-      "sortie": 62917,
-      "cout": 3.8388359999999997
+      "appels": 65,
+      "entree": 696382,
+      "sortie": 65763,
+      "cout": 4.0286159999999995
     },
     "mois": {
-      "appels": 68,
-      "entree": 703224,
-      "sortie": 67433,
-      "cout": 4.089384,
+      "appels": 70,
+      "entree": 736439,
+      "sortie": 70279,
+      "cout": 4.279164,
       "cle": "2026-12"
     },
-    "projection": 15.85,
-    "moyenneAppel": 0.0601,
+    "projection": 16.58,
+    "moyenneAppel": 0.0611,
     "parModele": {
-      "claude-opus-5-5": 46,
+      "claude-opus-5-5": 48,
       "claude-sonnet-5-5": 22
     },
     "serie": [
@@ -1193,7 +1229,7 @@
       ],
       [
         "2026-12-08",
-        0.7196
+        0.9094
       ]
     ],
     "depuis": "2026-09-23"

@@ -6517,5 +6517,881 @@
     "previewSent": false,
     "prevuInitialement": 1796812068697,
     "raison": "un autre post occupait déjà ce créneau"
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36567",
+    "channel": "instagram",
+    "dueAt": 1797355416004,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande",
+      "link": "https://passion-aquitaine.ouest-france.fr/naval-group-rampart-ruelle-angouleme/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36567",
+      "pubDate": "Tue, 08 Dec 2026 17:24:21 +0000",
+      "date": 1796750661000,
+      "categories": [
+        "Actus",
+        "Charente",
+        "Économie"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/lanceur-roquette-rampart-naval-2.jpg",
+      "description": "Testé en mer cet automne, le lanceur Rampart de Naval Group doit être produit à Ruelle, près d’Angoulême. Il lui manque encore un premier contrat."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Angoulême",
+      "visuel": {
+        "titre": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande",
+        "surlignage": "arme anti-drones",
+        "description": "Testé en mer cet automne, le lanceur Rampart de Naval Group doit être produit en série à Ruelle-sur-Touvre. Mais la future ligne charentaise attend toujours un premier contrat.",
+        "texte_alternatif": "Le lanceur anti-drones Rampart de Naval Group, conçu sur le site de Ruelle-sur-Touvre près d’Angoulême, attend encore son premier contrat.",
+        "essentiel": [
+          {
+            "gros": "20 roquettes",
+            "texte": "par module du lanceur Rampart, des roquettes de 68 mm à guidage laser de Thales"
+          },
+          {
+            "gros": "Près de 1 000",
+            "texte": "salariés sur le site Naval Group d’Angoulême-Ruelle, au bord de la Touvre"
+          },
+          {
+            "gros": "Début 2027",
+            "texte": "date à laquelle Naval Group annonce Rampart prêt pour la production en série"
+          }
+        ],
+        "sujet": "Rampart, le lanceur anti-drones sans acheteur",
+        "accroche": "Au XVIIIe siècle, les forges de la Touvre coulaient les canons de la Marine royale. Le même site guette aujourd’hui sa commande."
+      },
+      "entites": [
+        {
+          "nom": "Naval Group",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Rampart",
+          "role": "sujet",
+          "type": "evenement"
+        },
+        {
+          "nom": "Ruelle-sur-Touvre",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Thales",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Marine nationale",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Edge",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Thales Belgium",
+          "role": "acteur",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "défense",
+        "industrie"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "grandangouleme"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Quatre modules de 20 roquettes chacun, et toujours aucun acheteur pour ce lanceur conçu en Charente\nÀ Ruelle-sur-Touvre, près d’Angoulême, Naval Group veut produire en série Rampart, son arme anti-drones 🚀 testée en mer depuis le porte-hélicoptères Tonnerre. Le site de près de 1 000 salariés attend un premier contrat.",
+        "hashtags": [
+          "#Angoulême",
+          "#NavalGroup",
+          "#Charente"
+        ]
+      },
+      "facebook": {
+        "texte": "À Ruelle, près d’Angoulême, une ligne de production attend un lanceur anti-drones que personne n’a commandé 🚢"
+      },
+      "bluesky": {
+        "texte": "🛡️ Une arme anti-drones a tiré en mer, sa chaîne de production est prête à Angoulême… mais aucune commande ferme n’est signée. Naval Group attend encore un premier contrat pour Rampart.",
+        "hashtag": "#Angoulême"
+      },
+      "threads": {
+        "texte": "Près d’Angoulême, un nouveau lanceur pourrait créer une ligne de fabrication 🏭 À Ruelle-sur-Touvre, Naval Group a développé Rampart, une arme contre les drones et les petits bateaux sans pilote. Testée en mer cet automne, elle doit être prête pour la série début 2027. Reste à décrocher un premier contrat, de la France ou d’un pays étranger, pour lancer la production sur place.",
+        "sujet": "Angoulême"
+      },
+      "x": {
+        "texte": "Les forges de la Touvre coulaient jadis les canons de la Marine royale. Aujourd’hui, ⚓ le site Naval Group de Ruelle attend la première commande de Rampart, son lanceur anti-drones."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 16621,
+        "output": 1419
+      },
+      "angles": {
+        "instagram": "chiffre ou fait marquant en tête",
+        "facebook": "lieu en tête",
+        "bluesky": "effet de surprise",
+        "threads": "bénéfice pour le lecteur",
+        "x": "détail méconnu"
+      },
+      "lieuSource": {
+        "precis": "Site Naval Group d'Angoulême-Ruelle",
+        "ville": "Ruelle-sur-Touvre",
+        "departement": "Charente"
+      },
+      "lieuNom": "Site Naval Group d'Angoulême-Ruelle",
+      "commune": "Ruelle-sur-Touvre",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Naval Group",
+            "handle": "navalgroup",
+            "abonnes": 36784,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Marine nationale",
+            "handle": "marinenationale",
+            "abonnes": 308597,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Ruelle-sur-Touvre",
+            "handle": "ville_ruelle_sur_touvre",
+            "abonnes": 968,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 3
+          }
+        ],
+        "x": [
+          {
+            "nom": "Naval Group",
+            "handle": "navalgroup",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Marine nationale",
+            "handle": "MarineNationale",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Naval Group",
+            "handle": "naval-group.com",
+            "abonnes": 629,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Marine nationale",
+            "handle": "marinenationale.bsky.social",
+            "abonnes": 1114,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36567",
+    "channel": "bluesky",
+    "dueAt": 1796887764521,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande",
+      "link": "https://passion-aquitaine.ouest-france.fr/naval-group-rampart-ruelle-angouleme/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36567",
+      "pubDate": "Tue, 08 Dec 2026 17:24:21 +0000",
+      "date": 1796750661000,
+      "categories": [
+        "Actus",
+        "Charente",
+        "Économie"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/lanceur-roquette-rampart-naval-2.jpg",
+      "description": "Testé en mer cet automne, le lanceur Rampart de Naval Group doit être produit à Ruelle, près d’Angoulême. Il lui manque encore un premier contrat."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Angoulême",
+      "visuel": {
+        "titre": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande",
+        "surlignage": "arme anti-drones",
+        "description": "Testé en mer cet automne, le lanceur Rampart de Naval Group doit être produit en série à Ruelle-sur-Touvre. Mais la future ligne charentaise attend toujours un premier contrat.",
+        "texte_alternatif": "Le lanceur anti-drones Rampart de Naval Group, conçu sur le site de Ruelle-sur-Touvre près d’Angoulême, attend encore son premier contrat.",
+        "essentiel": [
+          {
+            "gros": "20 roquettes",
+            "texte": "par module du lanceur Rampart, des roquettes de 68 mm à guidage laser de Thales"
+          },
+          {
+            "gros": "Près de 1 000",
+            "texte": "salariés sur le site Naval Group d’Angoulême-Ruelle, au bord de la Touvre"
+          },
+          {
+            "gros": "Début 2027",
+            "texte": "date à laquelle Naval Group annonce Rampart prêt pour la production en série"
+          }
+        ],
+        "sujet": "Rampart, le lanceur anti-drones sans acheteur",
+        "accroche": "Au XVIIIe siècle, les forges de la Touvre coulaient les canons de la Marine royale. Le même site guette aujourd’hui sa commande."
+      },
+      "entites": [
+        {
+          "nom": "Naval Group",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Rampart",
+          "role": "sujet",
+          "type": "evenement"
+        },
+        {
+          "nom": "Ruelle-sur-Touvre",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Thales",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Marine nationale",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Edge",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Thales Belgium",
+          "role": "acteur",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "défense",
+        "industrie"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "grandangouleme"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Quatre modules de 20 roquettes chacun, et toujours aucun acheteur pour ce lanceur conçu en Charente\nÀ Ruelle-sur-Touvre, près d’Angoulême, Naval Group veut produire en série Rampart, son arme anti-drones 🚀 testée en mer depuis le porte-hélicoptères Tonnerre. Le site de près de 1 000 salariés attend un premier contrat.",
+        "hashtags": [
+          "#Angoulême",
+          "#NavalGroup",
+          "#Charente"
+        ]
+      },
+      "facebook": {
+        "texte": "À Ruelle, près d’Angoulême, une ligne de production attend un lanceur anti-drones que personne n’a commandé 🚢"
+      },
+      "bluesky": {
+        "texte": "🛡️ Une arme anti-drones a tiré en mer, sa chaîne de production est prête à Angoulême… mais aucune commande ferme n’est signée. Naval Group attend encore un premier contrat pour Rampart.",
+        "hashtag": "#Angoulême"
+      },
+      "threads": {
+        "texte": "Près d’Angoulême, un nouveau lanceur pourrait créer une ligne de fabrication 🏭 À Ruelle-sur-Touvre, Naval Group a développé Rampart, une arme contre les drones et les petits bateaux sans pilote. Testée en mer cet automne, elle doit être prête pour la série début 2027. Reste à décrocher un premier contrat, de la France ou d’un pays étranger, pour lancer la production sur place.",
+        "sujet": "Angoulême"
+      },
+      "x": {
+        "texte": "Les forges de la Touvre coulaient jadis les canons de la Marine royale. Aujourd’hui, ⚓ le site Naval Group de Ruelle attend la première commande de Rampart, son lanceur anti-drones."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 16621,
+        "output": 1419
+      },
+      "angles": {
+        "instagram": "chiffre ou fait marquant en tête",
+        "facebook": "lieu en tête",
+        "bluesky": "effet de surprise",
+        "threads": "bénéfice pour le lecteur",
+        "x": "détail méconnu"
+      },
+      "lieuSource": {
+        "precis": "Site Naval Group d'Angoulême-Ruelle",
+        "ville": "Ruelle-sur-Touvre",
+        "departement": "Charente"
+      },
+      "lieuNom": "Site Naval Group d'Angoulême-Ruelle",
+      "commune": "Ruelle-sur-Touvre",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Naval Group",
+            "handle": "navalgroup",
+            "abonnes": 36784,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Marine nationale",
+            "handle": "marinenationale",
+            "abonnes": 308597,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Ruelle-sur-Touvre",
+            "handle": "ville_ruelle_sur_touvre",
+            "abonnes": 968,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 3
+          }
+        ],
+        "x": [
+          {
+            "nom": "Naval Group",
+            "handle": "navalgroup",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Marine nationale",
+            "handle": "MarineNationale",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Naval Group",
+            "handle": "naval-group.com",
+            "abonnes": 629,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Marine nationale",
+            "handle": "marinenationale.bsky.social",
+            "abonnes": 1114,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36567",
+    "channel": "facebook",
+    "dueAt": 1797278977052,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande",
+      "link": "https://passion-aquitaine.ouest-france.fr/naval-group-rampart-ruelle-angouleme/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36567",
+      "pubDate": "Tue, 08 Dec 2026 17:24:21 +0000",
+      "date": 1796750661000,
+      "categories": [
+        "Actus",
+        "Charente",
+        "Économie"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/lanceur-roquette-rampart-naval-2.jpg",
+      "description": "Testé en mer cet automne, le lanceur Rampart de Naval Group doit être produit à Ruelle, près d’Angoulême. Il lui manque encore un premier contrat."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Angoulême",
+      "visuel": {
+        "titre": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande",
+        "surlignage": "arme anti-drones",
+        "description": "Testé en mer cet automne, le lanceur Rampart de Naval Group doit être produit en série à Ruelle-sur-Touvre. Mais la future ligne charentaise attend toujours un premier contrat.",
+        "texte_alternatif": "Le lanceur anti-drones Rampart de Naval Group, conçu sur le site de Ruelle-sur-Touvre près d’Angoulême, attend encore son premier contrat.",
+        "essentiel": [
+          {
+            "gros": "20 roquettes",
+            "texte": "par module du lanceur Rampart, des roquettes de 68 mm à guidage laser de Thales"
+          },
+          {
+            "gros": "Près de 1 000",
+            "texte": "salariés sur le site Naval Group d’Angoulême-Ruelle, au bord de la Touvre"
+          },
+          {
+            "gros": "Début 2027",
+            "texte": "date à laquelle Naval Group annonce Rampart prêt pour la production en série"
+          }
+        ],
+        "sujet": "Rampart, le lanceur anti-drones sans acheteur",
+        "accroche": "Au XVIIIe siècle, les forges de la Touvre coulaient les canons de la Marine royale. Le même site guette aujourd’hui sa commande."
+      },
+      "entites": [
+        {
+          "nom": "Naval Group",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Rampart",
+          "role": "sujet",
+          "type": "evenement"
+        },
+        {
+          "nom": "Ruelle-sur-Touvre",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Thales",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Marine nationale",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Edge",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Thales Belgium",
+          "role": "acteur",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "défense",
+        "industrie"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "grandangouleme"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Quatre modules de 20 roquettes chacun, et toujours aucun acheteur pour ce lanceur conçu en Charente\nÀ Ruelle-sur-Touvre, près d’Angoulême, Naval Group veut produire en série Rampart, son arme anti-drones 🚀 testée en mer depuis le porte-hélicoptères Tonnerre. Le site de près de 1 000 salariés attend un premier contrat.",
+        "hashtags": [
+          "#Angoulême",
+          "#NavalGroup",
+          "#Charente"
+        ]
+      },
+      "facebook": {
+        "texte": "À Ruelle, près d’Angoulême, une ligne de production attend un lanceur anti-drones que personne n’a commandé 🚢"
+      },
+      "bluesky": {
+        "texte": "🛡️ Une arme anti-drones a tiré en mer, sa chaîne de production est prête à Angoulême… mais aucune commande ferme n’est signée. Naval Group attend encore un premier contrat pour Rampart.",
+        "hashtag": "#Angoulême"
+      },
+      "threads": {
+        "texte": "Près d’Angoulême, un nouveau lanceur pourrait créer une ligne de fabrication 🏭 À Ruelle-sur-Touvre, Naval Group a développé Rampart, une arme contre les drones et les petits bateaux sans pilote. Testée en mer cet automne, elle doit être prête pour la série début 2027. Reste à décrocher un premier contrat, de la France ou d’un pays étranger, pour lancer la production sur place.",
+        "sujet": "Angoulême"
+      },
+      "x": {
+        "texte": "Les forges de la Touvre coulaient jadis les canons de la Marine royale. Aujourd’hui, ⚓ le site Naval Group de Ruelle attend la première commande de Rampart, son lanceur anti-drones."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 16621,
+        "output": 1419
+      },
+      "angles": {
+        "instagram": "chiffre ou fait marquant en tête",
+        "facebook": "lieu en tête",
+        "bluesky": "effet de surprise",
+        "threads": "bénéfice pour le lecteur",
+        "x": "détail méconnu"
+      },
+      "lieuSource": {
+        "precis": "Site Naval Group d'Angoulême-Ruelle",
+        "ville": "Ruelle-sur-Touvre",
+        "departement": "Charente"
+      },
+      "lieuNom": "Site Naval Group d'Angoulême-Ruelle",
+      "commune": "Ruelle-sur-Touvre",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Naval Group",
+            "handle": "navalgroup",
+            "abonnes": 36784,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Marine nationale",
+            "handle": "marinenationale",
+            "abonnes": 308597,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Ruelle-sur-Touvre",
+            "handle": "ville_ruelle_sur_touvre",
+            "abonnes": 968,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 3
+          }
+        ],
+        "x": [
+          {
+            "nom": "Naval Group",
+            "handle": "navalgroup",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Marine nationale",
+            "handle": "MarineNationale",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Naval Group",
+            "handle": "naval-group.com",
+            "abonnes": 629,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Marine nationale",
+            "handle": "marinenationale.bsky.social",
+            "abonnes": 1114,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36567",
+    "channel": "threads",
+    "dueAt": 1796884491224,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande",
+      "link": "https://passion-aquitaine.ouest-france.fr/naval-group-rampart-ruelle-angouleme/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36567",
+      "pubDate": "Tue, 08 Dec 2026 17:24:21 +0000",
+      "date": 1796750661000,
+      "categories": [
+        "Actus",
+        "Charente",
+        "Économie"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/lanceur-roquette-rampart-naval-2.jpg",
+      "description": "Testé en mer cet automne, le lanceur Rampart de Naval Group doit être produit à Ruelle, près d’Angoulême. Il lui manque encore un premier contrat."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Angoulême",
+      "visuel": {
+        "titre": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande",
+        "surlignage": "arme anti-drones",
+        "description": "Testé en mer cet automne, le lanceur Rampart de Naval Group doit être produit en série à Ruelle-sur-Touvre. Mais la future ligne charentaise attend toujours un premier contrat.",
+        "texte_alternatif": "Le lanceur anti-drones Rampart de Naval Group, conçu sur le site de Ruelle-sur-Touvre près d’Angoulême, attend encore son premier contrat.",
+        "essentiel": [
+          {
+            "gros": "20 roquettes",
+            "texte": "par module du lanceur Rampart, des roquettes de 68 mm à guidage laser de Thales"
+          },
+          {
+            "gros": "Près de 1 000",
+            "texte": "salariés sur le site Naval Group d’Angoulême-Ruelle, au bord de la Touvre"
+          },
+          {
+            "gros": "Début 2027",
+            "texte": "date à laquelle Naval Group annonce Rampart prêt pour la production en série"
+          }
+        ],
+        "sujet": "Rampart, le lanceur anti-drones sans acheteur",
+        "accroche": "Au XVIIIe siècle, les forges de la Touvre coulaient les canons de la Marine royale. Le même site guette aujourd’hui sa commande."
+      },
+      "entites": [
+        {
+          "nom": "Naval Group",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Rampart",
+          "role": "sujet",
+          "type": "evenement"
+        },
+        {
+          "nom": "Ruelle-sur-Touvre",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Thales",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Marine nationale",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Edge",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Thales Belgium",
+          "role": "acteur",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "défense",
+        "industrie"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "grandangouleme"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Quatre modules de 20 roquettes chacun, et toujours aucun acheteur pour ce lanceur conçu en Charente\nÀ Ruelle-sur-Touvre, près d’Angoulême, Naval Group veut produire en série Rampart, son arme anti-drones 🚀 testée en mer depuis le porte-hélicoptères Tonnerre. Le site de près de 1 000 salariés attend un premier contrat.",
+        "hashtags": [
+          "#Angoulême",
+          "#NavalGroup",
+          "#Charente"
+        ]
+      },
+      "facebook": {
+        "texte": "À Ruelle, près d’Angoulême, une ligne de production attend un lanceur anti-drones que personne n’a commandé 🚢"
+      },
+      "bluesky": {
+        "texte": "🛡️ Une arme anti-drones a tiré en mer, sa chaîne de production est prête à Angoulême… mais aucune commande ferme n’est signée. Naval Group attend encore un premier contrat pour Rampart.",
+        "hashtag": "#Angoulême"
+      },
+      "threads": {
+        "texte": "Près d’Angoulême, un nouveau lanceur pourrait créer une ligne de fabrication 🏭 À Ruelle-sur-Touvre, Naval Group a développé Rampart, une arme contre les drones et les petits bateaux sans pilote. Testée en mer cet automne, elle doit être prête pour la série début 2027. Reste à décrocher un premier contrat, de la France ou d’un pays étranger, pour lancer la production sur place.",
+        "sujet": "Angoulême"
+      },
+      "x": {
+        "texte": "Les forges de la Touvre coulaient jadis les canons de la Marine royale. Aujourd’hui, ⚓ le site Naval Group de Ruelle attend la première commande de Rampart, son lanceur anti-drones."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 16621,
+        "output": 1419
+      },
+      "angles": {
+        "instagram": "chiffre ou fait marquant en tête",
+        "facebook": "lieu en tête",
+        "bluesky": "effet de surprise",
+        "threads": "bénéfice pour le lecteur",
+        "x": "détail méconnu"
+      },
+      "lieuSource": {
+        "precis": "Site Naval Group d'Angoulême-Ruelle",
+        "ville": "Ruelle-sur-Touvre",
+        "departement": "Charente"
+      },
+      "lieuNom": "Site Naval Group d'Angoulême-Ruelle",
+      "commune": "Ruelle-sur-Touvre",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Naval Group",
+            "handle": "navalgroup",
+            "abonnes": 36784,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Marine nationale",
+            "handle": "marinenationale",
+            "abonnes": 308597,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Ruelle-sur-Touvre",
+            "handle": "ville_ruelle_sur_touvre",
+            "abonnes": 968,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 3
+          }
+        ],
+        "x": [
+          {
+            "nom": "Naval Group",
+            "handle": "navalgroup",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Marine nationale",
+            "handle": "MarineNationale",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Naval Group",
+            "handle": "naval-group.com",
+            "abonnes": 629,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Marine nationale",
+            "handle": "marinenationale.bsky.social",
+            "abonnes": 1114,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
   }
 ]

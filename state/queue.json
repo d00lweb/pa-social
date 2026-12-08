@@ -3646,61 +3646,213 @@
       "description": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal."
     },
     "dossier": {
-      "nature": "actu",
+      "nature": "evergreen",
       "sensible": false,
       "rubrique": "Pays basque",
-      "entites": [],
-      "tags": {
-        "ton": "normal",
-        "commune": false,
-        "tourisme": false
-      },
-      "comptes_theme": [],
-      "lieu": null,
       "visuel": {
         "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais",
-        "surlignage": "Bayonne",
-        "description": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal.",
-        "texte_alternatif": "Pays basque : Le chocolat de Bayonne est né dans un quartier longtemps landais",
-        "sujet": "",
-        "essentiel": [],
-        "accroche": ""
+        "surlignage": "longtemps landais",
+        "description": "Au XVIIe siècle, des Juifs séfarades fuyant l’Inquisition s’installent à Saint-Esprit, sur la rive droite de l’Adour, et y apportent l’art de transformer la fève de cacao.",
+        "texte_alternatif": "Le chocolat mousseux de Bayonne, servi sous les arceaux de la rue du Port-Neuf, est né dans le quartier Saint-Esprit, au Pays basque.",
+        "essentiel": [
+          {
+            "gros": "1857",
+            "texte": "Saint-Esprit, commune des Landes à la Révolution, annexé par Bayonne en 1857"
+          },
+          {
+            "gros": "16 livres",
+            "texte": "de chocolat offertes par Bayonne au maréchal Vauban, selon Atout France"
+          },
+          {
+            "gros": "1809",
+            "texte": "le chocolat de Bayonne figure sur la première carte gastronomique de France"
+          }
+        ],
+        "sujet": "Saint-Esprit, berceau du chocolat de Bayonne",
+        "accroche": "En 1951, l’Atelier du chocolat a ramené le chocolat sur la rive de Saint-Esprit, trois siècles après ses débuts."
+      },
+      "entites": [
+        {
+          "nom": "Académie du chocolat de Bayonne",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Cazenave",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Pariès",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Atelier du chocolat",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Daranatz",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Monsieur Txokola",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Chocolat Pascal",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Bayonne fête son chocolat",
+          "role": "acteur",
+          "type": "evenement"
+        },
+        {
+          "nom": "Bayonne",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Atout France",
+          "role": "source",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "chocolat",
+        "gastronomie",
+        "patrimoine"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "visitbayonne",
+        "enpaysbasque_euskalherrian"
+      ],
+      "lieu": {
+        "id": "106251232746712",
+        "nom": "Bayonne",
+        "niveau": "ville"
       },
       "instagram": {
-        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫",
+        "texte": "Une tasse de chocolat mousseux sous les arceaux, des toasts beurrés et une histoire venue de l’autre rive de l’Adour 🍫\nÀ Bayonne, ce savoir-faire est né à Saint-Esprit, chez des familles séfarades venues d’Espagne et du Portugal. Six maisons de l’Académie du chocolat le perpétuent, dont Cazenave, fondée en 1854.",
         "hashtags": [
-          "#PaysBasque",
-          "#Gastronomie",
-          "#NouvelleAquitaine"
+          "#Bayonne",
+          "#ChocolatDeBayonne",
+          "#PaysBasque"
         ]
       },
       "facebook": {
-        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫"
+        "texte": "Un faubourg longtemps rattaché aux Landes serait-il le vrai berceau du chocolat de Bayonne ? ☕"
       },
       "bluesky": {
-        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫",
-        "hashtag": "#PaysBasque"
+        "texte": "16 livres de chocolat offertes au maréchal Vauban : à Bayonne, la douceur venait pourtant de Saint-Esprit, faubourg landais où des familles séfarades travaillaient la fève de cacao 🫘",
+        "hashtag": "#Bayonne"
       },
       "threads": {
-        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫",
+        "texte": "🌉 Saint-Esprit, rive droite de l’Adour : c’est là, et pas dans le vieux Bayonne, que le chocolat a pris racine. Au XVIIe siècle, des Juifs séfarades fuyant l’Inquisition y travaillent la fève. Interdits de vivre dans la cité fortifiée, ils voient leur chocolat traverser le pont jusqu’aux tables bourgeoises.",
         "sujet": "Pays basque"
       },
       "x": {
-        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫"
+        "texte": "Le chocolat de Bayonne a grandi dans les Landes, ou presque 📜 Il est né à Saint-Esprit, faubourg devenu commune landaise à la Révolution, que Bayonne n’a annexé qu’en 1857."
       },
-      "source": "regles",
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17910,
+        "output": 3205
+      },
+      "angles": {
+        "instagram": "image évocatrice",
+        "facebook": "question intrigante",
+        "bluesky": "chiffre ou fait marquant en tête",
+        "threads": "lieu en tête",
+        "x": "effet de surprise"
+      },
       "lieuSource": {
-        "precis": "",
-        "ville": "",
-        "departement": "Pays basque"
+        "precis": "Saint-Esprit",
+        "ville": "Bayonne",
+        "departement": "Pyrénées-Atlantiques"
       },
-      "lieuNom": "Pays basque",
-      "commune": null,
+      "lieuNom": "Saint-Esprit",
+      "commune": "Bayonne",
       "comptes": {
-        "instagram": [],
-        "x": [],
+        "instagram": [
+          {
+            "nom": "Bayonne",
+            "handle": "bayonnemaville",
+            "abonnes": 57222,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Atout France",
+            "handle": "explorefrance",
+            "abonnes": 317508,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Visit Bayonne",
+            "handle": "visitbayonne",
+            "abonnes": 34596,
+            "preuve": 2,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "tourisme",
+            "inviter": 3
+          },
+          {
+            "handle": "enpaysbasque_euskalherrian",
+            "nom": "Office de tourisme Pays basque",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "pays-basque",
+            "inviter": 4
+          }
+        ],
+        "x": [
+          {
+            "nom": "Bayonne",
+            "handle": "VilleDeBayonne",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
         "bluesky": [],
-        "threads": [],
+        "threads": [
+          {
+            "nom": "Bayonne",
+            "handle": "bayonnemaville",
+            "abonnes": 57222,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
         "facebook": []
       },
       "comptesV": 3
@@ -3732,61 +3884,213 @@
       "description": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal."
     },
     "dossier": {
-      "nature": "actu",
+      "nature": "evergreen",
       "sensible": false,
       "rubrique": "Pays basque",
-      "entites": [],
-      "tags": {
-        "ton": "normal",
-        "commune": false,
-        "tourisme": false
-      },
-      "comptes_theme": [],
-      "lieu": null,
       "visuel": {
         "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais",
-        "surlignage": "Bayonne",
-        "description": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal.",
-        "texte_alternatif": "Pays basque : Le chocolat de Bayonne est né dans un quartier longtemps landais",
-        "sujet": "",
-        "essentiel": [],
-        "accroche": ""
+        "surlignage": "longtemps landais",
+        "description": "Au XVIIe siècle, des Juifs séfarades fuyant l’Inquisition s’installent à Saint-Esprit, sur la rive droite de l’Adour, et y apportent l’art de transformer la fève de cacao.",
+        "texte_alternatif": "Le chocolat mousseux de Bayonne, servi sous les arceaux de la rue du Port-Neuf, est né dans le quartier Saint-Esprit, au Pays basque.",
+        "essentiel": [
+          {
+            "gros": "1857",
+            "texte": "Saint-Esprit, commune des Landes à la Révolution, annexé par Bayonne en 1857"
+          },
+          {
+            "gros": "16 livres",
+            "texte": "de chocolat offertes par Bayonne au maréchal Vauban, selon Atout France"
+          },
+          {
+            "gros": "1809",
+            "texte": "le chocolat de Bayonne figure sur la première carte gastronomique de France"
+          }
+        ],
+        "sujet": "Saint-Esprit, berceau du chocolat de Bayonne",
+        "accroche": "En 1951, l’Atelier du chocolat a ramené le chocolat sur la rive de Saint-Esprit, trois siècles après ses débuts."
+      },
+      "entites": [
+        {
+          "nom": "Académie du chocolat de Bayonne",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Cazenave",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Pariès",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Atelier du chocolat",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Daranatz",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Monsieur Txokola",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Chocolat Pascal",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Bayonne fête son chocolat",
+          "role": "acteur",
+          "type": "evenement"
+        },
+        {
+          "nom": "Bayonne",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Atout France",
+          "role": "source",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "chocolat",
+        "gastronomie",
+        "patrimoine"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "visitbayonne",
+        "enpaysbasque_euskalherrian"
+      ],
+      "lieu": {
+        "id": "106251232746712",
+        "nom": "Bayonne",
+        "niveau": "ville"
       },
       "instagram": {
-        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫",
+        "texte": "Une tasse de chocolat mousseux sous les arceaux, des toasts beurrés et une histoire venue de l’autre rive de l’Adour 🍫\nÀ Bayonne, ce savoir-faire est né à Saint-Esprit, chez des familles séfarades venues d’Espagne et du Portugal. Six maisons de l’Académie du chocolat le perpétuent, dont Cazenave, fondée en 1854.",
         "hashtags": [
-          "#PaysBasque",
-          "#Gastronomie",
-          "#NouvelleAquitaine"
+          "#Bayonne",
+          "#ChocolatDeBayonne",
+          "#PaysBasque"
         ]
       },
       "facebook": {
-        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫"
+        "texte": "Un faubourg longtemps rattaché aux Landes serait-il le vrai berceau du chocolat de Bayonne ? ☕"
       },
       "bluesky": {
-        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫",
-        "hashtag": "#PaysBasque"
+        "texte": "16 livres de chocolat offertes au maréchal Vauban : à Bayonne, la douceur venait pourtant de Saint-Esprit, faubourg landais où des familles séfarades travaillaient la fève de cacao 🫘",
+        "hashtag": "#Bayonne"
       },
       "threads": {
-        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫",
+        "texte": "🌉 Saint-Esprit, rive droite de l’Adour : c’est là, et pas dans le vieux Bayonne, que le chocolat a pris racine. Au XVIIe siècle, des Juifs séfarades fuyant l’Inquisition y travaillent la fève. Interdits de vivre dans la cité fortifiée, ils voient leur chocolat traverser le pont jusqu’aux tables bourgeoises.",
         "sujet": "Pays basque"
       },
       "x": {
-        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫"
+        "texte": "Le chocolat de Bayonne a grandi dans les Landes, ou presque 📜 Il est né à Saint-Esprit, faubourg devenu commune landaise à la Révolution, que Bayonne n’a annexé qu’en 1857."
       },
-      "source": "regles",
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17910,
+        "output": 3205
+      },
+      "angles": {
+        "instagram": "image évocatrice",
+        "facebook": "question intrigante",
+        "bluesky": "chiffre ou fait marquant en tête",
+        "threads": "lieu en tête",
+        "x": "effet de surprise"
+      },
       "lieuSource": {
-        "precis": "",
-        "ville": "",
-        "departement": "Pays basque"
+        "precis": "Saint-Esprit",
+        "ville": "Bayonne",
+        "departement": "Pyrénées-Atlantiques"
       },
-      "lieuNom": "Pays basque",
-      "commune": null,
+      "lieuNom": "Saint-Esprit",
+      "commune": "Bayonne",
       "comptes": {
-        "instagram": [],
-        "x": [],
+        "instagram": [
+          {
+            "nom": "Bayonne",
+            "handle": "bayonnemaville",
+            "abonnes": 57222,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Atout France",
+            "handle": "explorefrance",
+            "abonnes": 317508,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Visit Bayonne",
+            "handle": "visitbayonne",
+            "abonnes": 34596,
+            "preuve": 2,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "tourisme",
+            "inviter": 3
+          },
+          {
+            "handle": "enpaysbasque_euskalherrian",
+            "nom": "Office de tourisme Pays basque",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "pays-basque",
+            "inviter": 4
+          }
+        ],
+        "x": [
+          {
+            "nom": "Bayonne",
+            "handle": "VilleDeBayonne",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
         "bluesky": [],
-        "threads": [],
+        "threads": [
+          {
+            "nom": "Bayonne",
+            "handle": "bayonnemaville",
+            "abonnes": 57222,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
         "facebook": []
       },
       "comptesV": 3
@@ -3818,61 +4122,213 @@
       "description": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal."
     },
     "dossier": {
-      "nature": "actu",
+      "nature": "evergreen",
       "sensible": false,
       "rubrique": "Pays basque",
-      "entites": [],
-      "tags": {
-        "ton": "normal",
-        "commune": false,
-        "tourisme": false
-      },
-      "comptes_theme": [],
-      "lieu": null,
       "visuel": {
         "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais",
-        "surlignage": "Bayonne",
-        "description": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal.",
-        "texte_alternatif": "Pays basque : Le chocolat de Bayonne est né dans un quartier longtemps landais",
-        "sujet": "",
-        "essentiel": [],
-        "accroche": ""
+        "surlignage": "longtemps landais",
+        "description": "Au XVIIe siècle, des Juifs séfarades fuyant l’Inquisition s’installent à Saint-Esprit, sur la rive droite de l’Adour, et y apportent l’art de transformer la fève de cacao.",
+        "texte_alternatif": "Le chocolat mousseux de Bayonne, servi sous les arceaux de la rue du Port-Neuf, est né dans le quartier Saint-Esprit, au Pays basque.",
+        "essentiel": [
+          {
+            "gros": "1857",
+            "texte": "Saint-Esprit, commune des Landes à la Révolution, annexé par Bayonne en 1857"
+          },
+          {
+            "gros": "16 livres",
+            "texte": "de chocolat offertes par Bayonne au maréchal Vauban, selon Atout France"
+          },
+          {
+            "gros": "1809",
+            "texte": "le chocolat de Bayonne figure sur la première carte gastronomique de France"
+          }
+        ],
+        "sujet": "Saint-Esprit, berceau du chocolat de Bayonne",
+        "accroche": "En 1951, l’Atelier du chocolat a ramené le chocolat sur la rive de Saint-Esprit, trois siècles après ses débuts."
+      },
+      "entites": [
+        {
+          "nom": "Académie du chocolat de Bayonne",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Cazenave",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Pariès",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Atelier du chocolat",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Daranatz",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Monsieur Txokola",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Chocolat Pascal",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Bayonne fête son chocolat",
+          "role": "acteur",
+          "type": "evenement"
+        },
+        {
+          "nom": "Bayonne",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Atout France",
+          "role": "source",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "chocolat",
+        "gastronomie",
+        "patrimoine"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "visitbayonne",
+        "enpaysbasque_euskalherrian"
+      ],
+      "lieu": {
+        "id": "106251232746712",
+        "nom": "Bayonne",
+        "niveau": "ville"
       },
       "instagram": {
-        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫",
+        "texte": "Une tasse de chocolat mousseux sous les arceaux, des toasts beurrés et une histoire venue de l’autre rive de l’Adour 🍫\nÀ Bayonne, ce savoir-faire est né à Saint-Esprit, chez des familles séfarades venues d’Espagne et du Portugal. Six maisons de l’Académie du chocolat le perpétuent, dont Cazenave, fondée en 1854.",
         "hashtags": [
-          "#PaysBasque",
-          "#Gastronomie",
-          "#NouvelleAquitaine"
+          "#Bayonne",
+          "#ChocolatDeBayonne",
+          "#PaysBasque"
         ]
       },
       "facebook": {
-        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫"
+        "texte": "Un faubourg longtemps rattaché aux Landes serait-il le vrai berceau du chocolat de Bayonne ? ☕"
       },
       "bluesky": {
-        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫",
-        "hashtag": "#PaysBasque"
+        "texte": "16 livres de chocolat offertes au maréchal Vauban : à Bayonne, la douceur venait pourtant de Saint-Esprit, faubourg landais où des familles séfarades travaillaient la fève de cacao 🫘",
+        "hashtag": "#Bayonne"
       },
       "threads": {
-        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫",
+        "texte": "🌉 Saint-Esprit, rive droite de l’Adour : c’est là, et pas dans le vieux Bayonne, que le chocolat a pris racine. Au XVIIe siècle, des Juifs séfarades fuyant l’Inquisition y travaillent la fève. Interdits de vivre dans la cité fortifiée, ils voient leur chocolat traverser le pont jusqu’aux tables bourgeoises.",
         "sujet": "Pays basque"
       },
       "x": {
-        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫"
+        "texte": "Le chocolat de Bayonne a grandi dans les Landes, ou presque 📜 Il est né à Saint-Esprit, faubourg devenu commune landaise à la Révolution, que Bayonne n’a annexé qu’en 1857."
       },
-      "source": "regles",
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17910,
+        "output": 3205
+      },
+      "angles": {
+        "instagram": "image évocatrice",
+        "facebook": "question intrigante",
+        "bluesky": "chiffre ou fait marquant en tête",
+        "threads": "lieu en tête",
+        "x": "effet de surprise"
+      },
       "lieuSource": {
-        "precis": "",
-        "ville": "",
-        "departement": "Pays basque"
+        "precis": "Saint-Esprit",
+        "ville": "Bayonne",
+        "departement": "Pyrénées-Atlantiques"
       },
-      "lieuNom": "Pays basque",
-      "commune": null,
+      "lieuNom": "Saint-Esprit",
+      "commune": "Bayonne",
       "comptes": {
-        "instagram": [],
-        "x": [],
+        "instagram": [
+          {
+            "nom": "Bayonne",
+            "handle": "bayonnemaville",
+            "abonnes": 57222,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Atout France",
+            "handle": "explorefrance",
+            "abonnes": 317508,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Visit Bayonne",
+            "handle": "visitbayonne",
+            "abonnes": 34596,
+            "preuve": 2,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "tourisme",
+            "inviter": 3
+          },
+          {
+            "handle": "enpaysbasque_euskalherrian",
+            "nom": "Office de tourisme Pays basque",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "pays-basque",
+            "inviter": 4
+          }
+        ],
+        "x": [
+          {
+            "nom": "Bayonne",
+            "handle": "VilleDeBayonne",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
         "bluesky": [],
-        "threads": [],
+        "threads": [
+          {
+            "nom": "Bayonne",
+            "handle": "bayonnemaville",
+            "abonnes": 57222,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
         "facebook": []
       },
       "comptesV": 3
@@ -3880,90 +4336,6 @@
     "previewSent": false,
     "prevuInitialement": 1797060886566,
     "raison": "un autre post occupait déjà ce créneau"
-  },
-  {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
-    "channel": "threads",
-    "dueAt": 1796725492912,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "Le chocolat de Bayonne est né dans un quartier longtemps landais",
-      "link": "https://passion-aquitaine.ouest-france.fr/le-chocolat-de-bayonne-est-ne-dans-un-quartier-longtemps-landais/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
-      "pubDate": "Mon, 07 Dec 2026 06:30:11 +0000",
-      "date": 1796625011000,
-      "categories": [
-        "Bayonne",
-        "Gastronomie",
-        "Pays basque",
-        "Produits locaux",
-        "Pyrénées-Atlantiques"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/maison-cazenave-chocolat.jpg",
-      "description": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal."
-    },
-    "dossier": {
-      "nature": "actu",
-      "sensible": false,
-      "rubrique": "Pays basque",
-      "entites": [],
-      "tags": {
-        "ton": "normal",
-        "commune": false,
-        "tourisme": false
-      },
-      "comptes_theme": [],
-      "lieu": null,
-      "visuel": {
-        "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais",
-        "surlignage": "Bayonne",
-        "description": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal.",
-        "texte_alternatif": "Pays basque : Le chocolat de Bayonne est né dans un quartier longtemps landais",
-        "sujet": "",
-        "essentiel": [],
-        "accroche": ""
-      },
-      "instagram": {
-        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫",
-        "hashtags": [
-          "#PaysBasque",
-          "#Gastronomie",
-          "#NouvelleAquitaine"
-        ]
-      },
-      "facebook": {
-        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫"
-      },
-      "bluesky": {
-        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫",
-        "hashtag": "#PaysBasque"
-      },
-      "threads": {
-        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫",
-        "sujet": "Pays basque"
-      },
-      "x": {
-        "texte": "Le chocolat de Bayonne est né à Saint-Esprit, quartier longtemps landais, chez des réfugiés venus d’Espagne et du Portugal 🍫"
-      },
-      "source": "regles",
-      "lieuSource": {
-        "precis": "",
-        "ville": "",
-        "departement": "Pays basque"
-      },
-      "lieuNom": "Pays basque",
-      "commune": null,
-      "comptes": {
-        "instagram": [],
-        "x": [],
-        "bluesky": [],
-        "threads": [],
-        "facebook": []
-      },
-      "comptesV": 3
-    },
-    "previewSent": false
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36536",
@@ -6236,264 +6608,6 @@
     "previewSent": false,
     "prevuInitialement": 1796812068697,
     "raison": "un autre post occupait déjà ce créneau"
-  },
-  {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36531",
-    "channel": "bluesky",
-    "dueAt": 1796725888741,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "À Pessac, cette étrange bibliothèque conserve 10 km de morceaux des océans",
-      "link": "https://passion-aquitaine.ouest-france.fr/carotheque-oceanique-pessac-10-km-sediments/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36531",
-      "pubDate": "Tue, 08 Dec 2026 07:26:24 +0000",
-      "date": 1796714784000,
-      "categories": [
-        "Actus",
-        "Environnement",
-        "Gironde",
-        "Nature",
-        "Océan & plages"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/carotte_sediments.jpg",
-      "description": "À Pessac existe une carothèque qui conserve 10 km de sédiments océaniques pour étudier le climat passé. Découvrez-la le 12 décembre 2026."
-    },
-    "dossier": {
-      "nature": "actu_chaude",
-      "sensible": false,
-      "rubrique": "Bordeaux",
-      "visuel": {
-        "titre": "À Pessac, cette étrange bibliothèque conserve 10 km de morceaux des océans",
-        "surlignage": "10 km",
-        "description": "Au laboratoire EPOC de l’Université de Bordeaux, une carothèque garde des sédiments venus de tous les océans du globe. Ces archives racontent l’histoire du climat et s’ouvrent au public le 12 décembre.",
-        "texte_alternatif": "La carothèque océanique de l’Université de Bordeaux, à Pessac, conserve environ 10 kilomètres de sédiments prélevés au fond de tous les océans pour étudier le climat passé.",
-        "essentiel": [
-          {
-            "gros": "600",
-            "texte": "plus de 600 prélèvements dans tous les océans du globe conservés à la carothèque"
-          },
-          {
-            "gros": "30 000 euros",
-            "texte": "le coût d’une journée de mission en mer pour prélever ces sédiments"
-          },
-          {
-            "gros": "4 °C",
-            "texte": "la température de conservation des carottes contre bactéries et champignons"
-          }
-        ],
-        "sujet": "Une carothèque qui garde la mémoire des océans",
-        "accroche": "Chaque année, les missions océanographiques ajoutent plus de 500 mètres de fond marin à ces rayonnages"
-      },
-      "entites": [
-        {
-          "nom": "Université de Bordeaux",
-          "role": "sujet",
-          "type": "organisation"
-        },
-        {
-          "nom": "EPOC",
-          "role": "acteur",
-          "type": "organisation"
-        },
-        {
-          "nom": "Abderrazak El Albani",
-          "role": "acteur",
-          "type": "personne"
-        },
-        {
-          "nom": "Université de Poitiers",
-          "role": "acteur",
-          "type": "organisation"
-        },
-        {
-          "nom": "Pessac",
-          "role": "theme",
-          "type": "lieu"
-        }
-      ],
-      "domaines": [
-        "océanographie",
-        "climat",
-        "science"
-      ],
-      "tags": {
-        "ton": "normal",
-        "commune": true,
-        "tourisme": true
-      },
-      "comptes_theme": [
-        "universitedebordeaux",
-        "capsciences",
-        "ifremer_officiel"
-      ],
-      "lieu": null,
-      "instagram": {
-        "texte": "Six heures de « temps-bateau » pour une seule carotte de fond marin : à Pessac, 10 km de sédiments dorment en rayonnage 🌊\nAu laboratoire EPOC de l’Université de Bordeaux, ces archives des océans révèlent les températures d’il y a des millions d’années. Journée portes ouvertes le samedi 12 décembre, de 10 h à 16 h, bâtiment B18N du campus Bordes, entrée libre 🔬",
-        "hashtags": [
-          "#Pessac",
-          "#Océan",
-          "#Climat"
-        ]
-      },
-      "facebook": {
-        "texte": "Des rayonnages remplis de fond marin, comme des livres sortis de tous les océans du globe, à Pessac 🧪"
-      },
-      "bluesky": {
-        "texte": "🔬 Pourquoi garder la vraie matière quand les données sont déjà enregistrées ? À Pessac, la carothèque conserve 10 km de sédiments océaniques à 4 °C, en attendant les méthodes d’analyse de demain.",
-        "hashtag": "#Pessac"
-      },
-      "threads": {
-        "texte": "10 kilomètres de fond des océans, rangés sur des étagères 🌍 C’est à Pessac, dans la carothèque du laboratoire EPOC de l’Université de Bordeaux. Plus de 600 prélèvements, dont certains irremplaçables : une journée de mission en mer coûte environ 30 000 euros. Le lieu ouvre ses portes le 12 décembre, avec en prime une expo sur des roches de 2,1 milliards d’années. Vous saviez qu’on archivait les océans ?",
-        "sujet": "Pessac"
-      },
-      "x": {
-        "texte": "Pessac abrite une bibliothèque sans livres : 🧭 10 km de sédiments venus de tous les océans, archives du climat passé, visibles lors d’une journée portes ouvertes le 12 décembre."
-      },
-      "source": "ia",
-      "promptVersion": 17,
-      "model": "claude-opus-5-5",
-      "usage": {
-        "input": 17525,
-        "output": 1382
-      },
-      "angles": {
-        "instagram": "détail méconnu",
-        "facebook": "image évocatrice",
-        "bluesky": "question intrigante",
-        "threads": "chiffre ou fait marquant en tête",
-        "x": "lieu en tête"
-      },
-      "lieuSource": {
-        "precis": "Carothèque océanique, campus Bordes",
-        "ville": "Pessac",
-        "departement": "Gironde"
-      },
-      "lieuNom": "Carothèque océanique, campus Bordes",
-      "commune": "Pessac",
-      "comptes": {
-        "instagram": [
-          {
-            "nom": "Université de Bordeaux",
-            "handle": "universitedebordeaux",
-            "abonnes": 37409,
-            "preuve": 3,
-            "role": "sujet",
-            "echelon": "sujet",
-            "type": "organisation",
-            "inviter": 1
-          },
-          {
-            "nom": "Université de Poitiers",
-            "handle": "univ_poitiers",
-            "abonnes": 13331,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "organisation",
-            "inviter": 2
-          },
-          {
-            "nom": "Ville De Pessac",
-            "handle": "ville_de_pessac",
-            "abonnes": 14773,
-            "preuve": 2,
-            "role": "commune",
-            "echelon": "commune",
-            "thematique": true,
-            "nature": "mairie",
-            "inviter": 4
-          },
-          {
-            "nom": "Gironde Tourisme",
-            "handle": "girondetourisme",
-            "abonnes": 25794,
-            "preuve": 3,
-            "role": "territoire",
-            "echelon": "territoire",
-            "thematique": true,
-            "tourisme": true,
-            "inviter": 3
-          },
-          {
-            "handle": "capsciences",
-            "nom": "Cap Sciences",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "theme",
-            "echelon": "theme",
-            "thematique": true,
-            "theme": "science-espace-et-recherche",
-            "inviter": 5
-          },
-          {
-            "handle": "ifremer_officiel",
-            "nom": "Ifremer",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "theme",
-            "echelon": "theme",
-            "thematique": true,
-            "theme": "ocean-littoral-et-peche",
-            "nonInvite": true
-          }
-        ],
-        "x": [
-          {
-            "nom": "Université de Bordeaux",
-            "handle": "univbordeaux",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "sujet",
-            "echelon": "sujet",
-            "type": "organisation"
-          },
-          {
-            "nom": "Université de Poitiers",
-            "handle": "UnivPoitiers",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "organisation"
-          }
-        ],
-        "bluesky": [
-          {
-            "nom": "Université de Bordeaux",
-            "handle": "univbordeaux.bsky.social",
-            "abonnes": 3330,
-            "preuve": 3,
-            "role": "sujet",
-            "echelon": "sujet",
-            "type": "organisation"
-          },
-          {
-            "nom": "Université de Poitiers",
-            "handle": "univpoitiers.bsky.social",
-            "abonnes": 998,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "organisation"
-          }
-        ],
-        "threads": [
-          {
-            "nom": "Université de Bordeaux",
-            "handle": "universitedebordeaux",
-            "abonnes": 37409,
-            "preuve": 3,
-            "role": "sujet",
-            "echelon": "sujet",
-            "type": "organisation"
-          }
-        ],
-        "facebook": []
-      },
-      "comptesV": 3
-    },
-    "previewSent": false
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36531",

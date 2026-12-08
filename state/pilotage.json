@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-08T21:21:03.429Z",
+  "genereLe": "2026-12-08T22:01:22.187Z",
   "jour": "2026-12-08",
   "reseaux": {
     "instagram": {
@@ -445,58 +445,49 @@
   ],
   "file": [
     {
-      "channel": "threads",
-      "dueAt": "2026-12-09T06:11:40.069Z",
+      "channel": "instagram",
+      "dueAt": "2026-12-09T06:05:48.257Z",
       "prochainPassage": "2026-12-09T06:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-08T12:31:26.454Z",
-      "raison": "le nombre de posts du jour était atteint",
-      "titre": "Près de 1000 logements menacés pour finir la Sagrada Família, les riverains résistent"
+      "nature": "actu_chaude",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Bordeaux Tasting : comment le vin change de goût selon le verre"
+    },
+    {
+      "channel": "threads",
+      "dueAt": "2026-12-09T06:10:12.837Z",
+      "prochainPassage": "2026-12-09T06:20:00.000Z",
+      "nature": "actu_chaude",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Bordeaux Tasting : comment le vin change de goût selon le verre"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-09T07:08:23.408Z",
+      "prochainPassage": "2026-12-09T07:20:00.000Z",
+      "nature": "actu_chaude",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Bordeaux Tasting : comment le vin change de goût selon le verre"
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-09T07:25:58.046Z",
-      "prochainPassage": "2026-12-09T08:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-07T07:31:42.593Z",
-      "raison": "le nombre de posts du jour était atteint",
-      "titre": "Enchaînée dans un cirque près de Paris, une éléphante de 62 ans trouve enfin la paix en Haute-Vienne"
+      "dueAt": "2026-12-09T07:12:38.830Z",
+      "prochainPassage": "2026-12-09T07:20:00.000Z",
+      "nature": "actu_chaude",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Bordeaux Tasting : comment le vin change de goût selon le verre"
     },
     {
-      "channel": "bluesky",
-      "dueAt": "2026-12-09T08:08:55.780Z",
-      "prochainPassage": "2026-12-09T08:20:00.000Z",
+      "channel": "threads",
+      "dueAt": "2026-12-09T10:05:18.775Z",
+      "prochainPassage": "2026-12-09T10:20:00.000Z",
       "nature": "actu",
-      "prevuInitialement": "2026-12-08T17:12:51.728Z",
+      "prevuInitialement": "2026-12-08T12:31:26.454Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Près de 1000 logements menacés pour finir la Sagrada Família, les riverains résistent"
-    },
-    {
-      "channel": "threads",
-      "dueAt": "2026-12-09T09:06:43.232Z",
-      "prochainPassage": "2026-12-09T09:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-09T06:26:43.123Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "À Rochefort, la LPO protège les oiseaux dans une fonderie à canon"
-    },
-    {
-      "channel": "threads",
-      "dueAt": "2026-12-09T12:04:28.106Z",
-      "prochainPassage": "2026-12-09T12:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-09T10:27:48.697Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois"
-    },
-    {
-      "channel": "bluesky",
-      "dueAt": "2026-12-09T12:07:41.084Z",
-      "prochainPassage": "2026-12-09T12:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-09T08:29:32.117Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "À Rochefort, la LPO protège les oiseaux dans une fonderie à canon"
     },
     {
       "channel": "instagram",
@@ -509,26 +500,62 @@
     },
     {
       "channel": "bluesky",
-      "dueAt": "2026-12-09T17:31:06.543Z",
-      "prochainPassage": "2026-12-09T18:00:00.000Z",
+      "dueAt": "2026-12-09T12:27:45.751Z",
+      "prochainPassage": "2026-12-09T13:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-08T17:12:51.728Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Près de 1000 logements menacés pour finir la Sagrada Família, les riverains résistent"
+    },
+    {
+      "channel": "threads",
+      "dueAt": "2026-12-09T13:04:52.036Z",
+      "prochainPassage": "2026-12-09T13:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-09T06:26:43.123Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "À Rochefort, la LPO protège les oiseaux dans une fonderie à canon"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-09T18:24:57.764Z",
+      "prochainPassage": "2026-12-09T19:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-09T08:29:32.117Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "À Rochefort, la LPO protège les oiseaux dans une fonderie à canon"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-09T19:34:47.562Z",
+      "prochainPassage": "2026-12-09T20:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-07T07:31:42.593Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Enchaînée dans un cirque près de Paris, une éléphante de 62 ans trouve enfin la paix en Haute-Vienne"
+    },
+    {
+      "channel": "threads",
+      "dueAt": "2026-12-10T06:09:32.151Z",
+      "prochainPassage": "2026-12-10T06:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-09T10:27:48.697Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-10T07:03:55.118Z",
+      "prochainPassage": "2026-12-10T07:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-09T11:28:15.471Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois"
     },
     {
-      "channel": "instagram",
-      "dueAt": "2026-12-09T18:29:30.490Z",
-      "prochainPassage": "2026-12-09T19:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-06T17:04:21.893Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Haies, mares, fossés : cette appli transforme le smartphone des viticulteurs en outil de biodiversité"
-    },
-    {
       "channel": "facebook",
-      "dueAt": "2026-12-09T19:27:15.624Z",
-      "prochainPassage": "2026-12-09T20:00:00.000Z",
+      "dueAt": "2026-12-10T08:09:45.489Z",
+      "prochainPassage": "2026-12-10T08:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-07T19:28:34.968Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -536,206 +563,215 @@
     },
     {
       "channel": "threads",
-      "dueAt": "2026-12-10T06:34:51.224Z",
-      "prochainPassage": "2026-12-10T07:00:00.000Z",
+      "dueAt": "2026-12-10T09:30:10.557Z",
+      "prochainPassage": "2026-12-10T10:00:00.000Z",
       "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
+      "prevuInitialement": "2026-12-10T06:34:51.224Z",
+      "raison": "un autre post occupait déjà ce créneau",
       "titre": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande"
     },
     {
       "channel": "bluesky",
-      "dueAt": "2026-12-10T07:29:24.521Z",
-      "prochainPassage": "2026-12-10T08:00:00.000Z",
+      "dueAt": "2026-12-10T12:07:24.206Z",
+      "prochainPassage": "2026-12-10T12:20:00.000Z",
       "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
+      "prevuInitialement": "2026-12-10T07:29:24.521Z",
+      "raison": "un autre post occupait déjà ce créneau",
       "titre": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande"
     },
     {
-      "channel": "facebook",
-      "dueAt": "2026-12-10T07:34:28.860Z",
-      "prochainPassage": "2026-12-10T08:00:00.000Z",
-      "nature": "evergreen",
-      "prevuInitialement": "2026-12-08T07:03:51.625Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Saut en parachute, la dune du Pilat a 4 rivales dans le Sud-Ouest"
+      "channel": "instagram",
+      "dueAt": "2026-12-10T12:13:00.508Z",
+      "prochainPassage": "2026-12-10T12:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-06T17:04:21.893Z",
+      "raison": "le nombre de posts du jour était atteint",
+      "titre": "Haies, mares, fossés : cette appli transforme le smartphone des viticulteurs en outil de biodiversité"
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-10T12:14:46.234Z",
-      "prochainPassage": "2026-12-10T12:20:00.000Z",
+      "dueAt": "2026-12-10T17:28:44.129Z",
+      "prochainPassage": "2026-12-10T18:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-07T17:28:26.658Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Enchaînée dans un cirque près de Paris, une éléphante de 62 ans trouve enfin la paix en Haute-Vienne"
     },
     {
-      "channel": "instagram",
-      "dueAt": "2026-12-10T17:13:47.083Z",
-      "prochainPassage": "2026-12-10T17:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-08T11:34:15.330Z",
+      "channel": "facebook",
+      "dueAt": "2026-12-10T20:06:23.963Z",
+      "prochainPassage": "2026-12-10T20:20:00.000Z",
+      "nature": "evergreen",
+      "prevuInitialement": "2026-12-08T07:03:51.625Z",
       "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France"
+      "titre": "Saut en parachute, la dune du Pilat a 4 rivales dans le Sud-Ouest"
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-10T19:09:02.222Z",
-      "prochainPassage": "2026-12-10T19:20:00.000Z",
+      "dueAt": "2026-12-11T08:29:21.588Z",
+      "prochainPassage": "2026-12-11T09:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-09T19:03:26.836Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Près de Bordeaux, un village de Noël gratuit marie vin et sushis"
     },
     {
-      "channel": "facebook",
-      "dueAt": "2026-12-11T07:10:16.723Z",
-      "prochainPassage": "2026-12-11T07:20:00.000Z",
+      "channel": "instagram",
+      "dueAt": "2026-12-11T11:04:48.405Z",
+      "prochainPassage": "2026-12-11T11:20:00.000Z",
       "nature": "actu",
-      "prevuInitialement": "2026-12-10T08:06:10.128Z",
+      "prevuInitialement": "2026-12-08T11:34:15.330Z",
       "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Pourquoi toutes les lettres au Père Noël arrivent à Libourne"
+      "titre": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France"
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-11T11:03:40.621Z",
-      "prochainPassage": "2026-12-11T11:20:00.000Z",
+      "dueAt": "2026-12-11T17:24:59.699Z",
+      "prochainPassage": "2026-12-11T18:00:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": "2026-12-08T17:03:50.728Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Saut en parachute, la dune du Pilat a 4 rivales dans le Sud-Ouest"
     },
     {
-      "channel": "instagram",
-      "dueAt": "2026-12-11T17:28:21.848Z",
-      "prochainPassage": "2026-12-11T18:00:00.000Z",
+      "channel": "facebook",
+      "dueAt": "2026-12-11T20:23:07.108Z",
+      "prochainPassage": "2026-12-11T21:00:00.000Z",
       "nature": "actu",
-      "prevuInitialement": "2026-12-10T17:25:16.146Z",
+      "prevuInitialement": "2026-12-10T08:06:10.128Z",
       "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Près de Bordeaux, un village de Noël gratuit marie vin et sushis"
+      "titre": "Pourquoi toutes les lettres au Père Noël arrivent à Libourne"
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-11T20:24:38.308Z",
-      "prochainPassage": "2026-12-11T21:00:00.000Z",
+      "dueAt": "2026-12-12T07:25:02.481Z",
+      "prochainPassage": "2026-12-12T08:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-10T20:23:24.056Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Privé d’eau fin mai, ce village girondin attend un data center géant de 730 000 foyers"
     },
     {
-      "channel": "facebook",
-      "dueAt": "2026-12-12T08:27:03.497Z",
-      "prochainPassage": "2026-12-12T09:00:00.000Z",
+      "channel": "instagram",
+      "dueAt": "2026-12-12T12:25:25.586Z",
+      "prochainPassage": "2026-12-12T13:00:00.000Z",
       "nature": "actu",
-      "prevuInitialement": "2026-12-11T07:30:51.124Z",
+      "prevuInitialement": "2026-12-10T17:25:16.146Z",
       "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Singes volés à Lescar et La Palmyre, quatre restent introuvables"
+      "titre": "Près de Bordeaux, un village de Noël gratuit marie vin et sushis"
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-12T11:28:31.369Z",
-      "prochainPassage": "2026-12-12T12:00:00.000Z",
+      "dueAt": "2026-12-12T18:26:23.923Z",
+      "prochainPassage": "2026-12-12T19:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-11T12:23:19.731Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Pourquoi toutes les lettres au Père Noël arrivent à Libourne"
     },
     {
-      "channel": "instagram",
-      "dueAt": "2026-12-12T18:09:20.962Z",
-      "prochainPassage": "2026-12-12T18:20:00.000Z",
+      "channel": "facebook",
+      "dueAt": "2026-12-12T19:14:02.875Z",
+      "prochainPassage": "2026-12-12T19:20:00.000Z",
       "nature": "actu",
-      "prevuInitialement": "2026-12-11T18:27:31.128Z",
+      "prevuInitialement": "2026-12-11T07:30:51.124Z",
       "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Privé d’eau fin mai, ce village girondin attend un data center géant de 730 000 foyers"
+      "titre": "Singes volés à Lescar et La Palmyre, quatre restent introuvables"
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-12T19:34:22.804Z",
-      "prochainPassage": "2026-12-12T20:00:00.000Z",
+      "dueAt": "2026-12-13T08:11:51.593Z",
+      "prochainPassage": "2026-12-13T08:20:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": "2026-12-12T07:34:46.566Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais"
     },
     {
-      "channel": "facebook",
-      "dueAt": "2026-12-13T07:24:34.723Z",
-      "prochainPassage": "2026-12-13T08:00:00.000Z",
+      "channel": "instagram",
+      "dueAt": "2026-12-13T11:26:38.050Z",
+      "prochainPassage": "2026-12-13T12:00:00.000Z",
       "nature": "actu",
-      "prevuInitialement": "2026-12-12T19:11:33.288Z",
+      "prevuInitialement": "2026-12-11T18:27:31.128Z",
       "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Près de 1000 logements menacés pour finir la Sagrada Família, les riverains résistent"
+      "titre": "Privé d’eau fin mai, ce village girondin attend un data center géant de 730 000 foyers"
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-13T12:28:02.873Z",
-      "prochainPassage": "2026-12-13T13:00:00.000Z",
+      "dueAt": "2026-12-13T17:26:12.327Z",
+      "prochainPassage": "2026-12-13T18:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-12T12:25:56.712Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Singes volés à Lescar et La Palmyre, quatre restent introuvables"
     },
     {
-      "channel": "instagram",
-      "dueAt": "2026-12-13T17:28:10.826Z",
-      "prochainPassage": "2026-12-13T18:00:00.000Z",
-      "nature": "evergreen",
-      "prevuInitialement": "2026-12-13T11:31:03.894Z",
+      "channel": "facebook",
+      "dueAt": "2026-12-13T19:07:06.458Z",
+      "prochainPassage": "2026-12-13T19:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-12T19:11:33.288Z",
       "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais"
+      "titre": "Près de 1000 logements menacés pour finir la Sagrada Família, les riverains résistent"
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-13T20:05:27.516Z",
-      "prochainPassage": "2026-12-13T20:20:00.000Z",
+      "dueAt": "2026-12-14T07:05:50.377Z",
+      "prochainPassage": "2026-12-14T07:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-13T08:23:22.970Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "À Rochefort, la LPO protège les oiseaux dans une fonderie à canon"
     },
     {
-      "channel": "facebook",
-      "dueAt": "2026-12-14T07:03:28.766Z",
-      "prochainPassage": "2026-12-14T07:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-13T19:27:13.990Z",
+      "channel": "instagram",
+      "dueAt": "2026-12-14T12:10:09.571Z",
+      "prochainPassage": "2026-12-14T12:20:00.000Z",
+      "nature": "evergreen",
+      "prevuInitialement": "2026-12-13T11:31:03.894Z",
       "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois"
+      "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais"
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-14T11:32:48.920Z",
-      "prochainPassage": "2026-12-14T12:00:00.000Z",
+      "dueAt": "2026-12-14T17:33:15.840Z",
+      "prochainPassage": "2026-12-14T18:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-13T17:33:55.568Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Près de 1000 logements menacés pour finir la Sagrada Família, les riverains résistent"
     },
     {
+      "channel": "facebook",
+      "dueAt": "2026-12-14T20:25:57.942Z",
+      "prochainPassage": "2026-12-14T21:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-13T19:27:13.990Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-15T07:07:58.621Z",
+      "prochainPassage": "2026-12-15T07:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-14T20:09:37.052Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande"
+    },
+    {
       "channel": "instagram",
-      "dueAt": "2026-12-14T17:28:40.513Z",
-      "prochainPassage": "2026-12-14T18:00:00.000Z",
+      "dueAt": "2026-12-15T12:12:04.683Z",
+      "prochainPassage": "2026-12-15T12:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-14T11:06:34.687Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "À Rochefort, la LPO protège les oiseaux dans une fonderie à canon"
     },
     {
-      "channel": "facebook",
-      "dueAt": "2026-12-14T20:09:37.052Z",
-      "prochainPassage": "2026-12-14T20:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande"
-    },
-    {
       "channel": "instagram",
-      "dueAt": "2026-12-15T12:25:48.937Z",
-      "prochainPassage": "2026-12-15T13:00:00.000Z",
+      "dueAt": "2026-12-15T17:34:25.365Z",
+      "prochainPassage": "2026-12-15T18:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-14T17:24:24.762Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -743,11 +779,11 @@
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-15T17:23:36.004Z",
-      "prochainPassage": "2026-12-15T18:00:00.000Z",
+      "dueAt": "2026-12-16T12:27:01.510Z",
+      "prochainPassage": "2026-12-16T13:00:00.000Z",
       "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
+      "prevuInitialement": "2026-12-15T17:23:36.004Z",
+      "raison": "un autre post occupait déjà ce créneau",
       "titre": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande"
     }
   ],
@@ -884,7 +920,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-08T20:21:04.729Z"
+    "derniere": "2026-12-08T22:01:22.187Z"
   },
   "abonnes": {
     "instagram": {
@@ -923,7 +959,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-08T21:21:06.830Z",
+    "genereLe": "2026-12-08T22:02:20.821Z",
     "posts": 63,
     "parReseau": {
       "threads": {
@@ -1148,29 +1184,29 @@
   },
   "couts": {
     "jour": {
-      "appels": 14,
-      "entree": 161542,
-      "sortie": 13995,
-      "cout": 0.909362,
+      "appels": 17,
+      "entree": 211424,
+      "sortie": 19328,
+      "cout": 1.21555,
       "cle": "2026-12-08"
     },
     "semaine": {
-      "appels": 65,
-      "entree": 696382,
-      "sortie": 65763,
-      "cout": 4.0286159999999995
+      "appels": 68,
+      "entree": 746264,
+      "sortie": 71096,
+      "cout": 4.334803999999999
     },
     "mois": {
-      "appels": 70,
-      "entree": 736439,
-      "sortie": 70279,
-      "cout": 4.279164,
+      "appels": 73,
+      "entree": 786321,
+      "sortie": 75612,
+      "cout": 4.585352,
       "cle": "2026-12"
     },
-    "projection": 16.58,
-    "moyenneAppel": 0.0611,
+    "projection": 17.77,
+    "moyenneAppel": 0.0628,
     "parModele": {
-      "claude-opus-5-5": 48,
+      "claude-opus-5-5": 51,
       "claude-sonnet-5-5": 22
     },
     "serie": [
@@ -1228,7 +1264,7 @@
       ],
       [
         "2026-12-08",
-        0.9094
+        1.2155
       ]
     ],
     "depuis": "2026-09-23"

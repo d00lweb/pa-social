@@ -183,7 +183,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36463",
     "channel": "instagram",
-    "dueAt": 1796749466882,
+    "dueAt": 1796818488489,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -288,12 +288,12 @@
     },
     "previewSent": false,
     "prevuInitialement": 1796555482430,
-    "raison": "un autre post occupait déjà ce créneau"
+    "raison": "le nombre de posts du jour était atteint"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36459",
     "channel": "instagram",
-    "dueAt": 1796815950565,
+    "dueAt": 1796840970490,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -426,143 +426,6 @@
     "previewSent": false,
     "prevuInitialement": 1796576661893,
     "raison": "un autre post occupait déjà ce créneau"
-  },
-  {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36459",
-    "channel": "facebook",
-    "dueAt": 1796717523716,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "Haies, mares, fossés : cette appli transforme le smartphone des viticulteurs en outil de biodiversité",
-      "link": "https://passion-aquitaine.ouest-france.fr/application-biodiversite-viticulture-diaeg/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36459",
-      "pubDate": "Thu, 03 Dec 2026 08:25:06 +0000",
-      "date": 1796286306000,
-      "categories": [
-        "Actus",
-        "Agriculture",
-        "Économie",
-        "Environnement",
-        "Gironde",
-        "Nature"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/viticulteurs.jpg",
-      "description": "L’application dIAEg aide les viticulteurs à cartographier et analyser la biodiversité de leurs parcelles. Elle a reçu le prix vitiREV 2026."
-    },
-    "dossier": {
-      "nature": "actu",
-      "sensible": false,
-      "rubrique": "Gironde",
-      "visuel": {
-        "titre": "Haies, mares, fossés : une appli fait du smartphone des viticulteurs un outil biodiversité",
-        "surlignage": "biodiversité",
-        "description": "L’application dIAEg aide les viticulteurs à cartographier et analyser la biodiversité de leurs parcelles. Elle vient de recevoir le prix vitiREV 2026.",
-        "texte_alternatif": "L’application dIAEg permet aux viticulteurs de cartographier les haies, les mares et les fossés de leurs parcelles pour mieux connaître leur biodiversité."
-      },
-      "entites": [
-        {
-          "nom": "dIAEg",
-          "role": "sujet",
-          "type": "organisation"
-        },
-        {
-          "nom": "vitiREV",
-          "role": "acteur",
-          "type": "organisation"
-        }
-      ],
-      "domaines": [
-        "viticulture",
-        "biodiversité",
-        "agriculture"
-      ],
-      "lieu": null,
-      "instagram": {
-        "texte": "📱 Un simple smartphone pour recenser les haies, les mares et les fossés d’un vignoble\nL’application dIAEg aide les viticulteurs à cartographier et analyser la biodiversité de leurs parcelles. Un outil récompensé par le prix vitiREV 2026.",
-        "hashtags": [
-          "#Gironde",
-          "#Biodiversité",
-          "#Viticulture"
-        ]
-      },
-      "facebook": {
-        "texte": "Avec l’appli dIAEg, un viticulteur peut cartographier la biodiversité de ses parcelles depuis son téléphone 🌿"
-      },
-      "bluesky": {
-        "texte": "Les haies, mares et fossés d’un vignoble ont désormais leur appli. En Gironde, 🏆 dIAEg, qui aide les viticulteurs à cartographier et analyser la biodiversité de leurs parcelles, a reçu le prix vitiREV 2026.",
-        "hashtag": "#Gironde"
-      },
-      "threads": {
-        "texte": "Imaginez un viticulteur qui longe ses rangs de vigne, téléphone en main, et note chaque haie, chaque mare, chaque fossé. C’est ce que propose dIAEg : une application pour cartographier et analyser la biodiversité de ses parcelles. Elle vient d’être distinguée par le prix vitiREV 2026 🍃",
-        "sujet": "Biodiversité"
-      },
-      "x": {
-        "texte": "🐸 Et si les mares et les haies d’un vignoble se cartographiaient au smartphone ? L’appli dIAEg aide les viticulteurs à analyser la biodiversité de leurs parcelles. Elle a reçu le prix vitiREV 2026."
-      },
-      "source": "ia",
-      "model": "claude-opus-5-5",
-      "usage": {
-        "input": 8014,
-        "output": 906
-      },
-      "angles": {
-        "instagram": "effet de surprise",
-        "facebook": "bénéfice pour le lecteur",
-        "bluesky": "détail méconnu",
-        "threads": "image évocatrice",
-        "x": "question intrigante"
-      },
-      "lieuSource": {
-        "precis": "",
-        "ville": "",
-        "departement": "Gironde"
-      },
-      "lieuNom": "Gironde",
-      "commune": null,
-      "comptes": {
-        "instagram": [
-          {
-            "nom": "LPO",
-            "handle": "lpo_officiel",
-            "abonnes": 171908,
-            "preuve": 3,
-            "role": "theme",
-            "echelon": "domaine",
-            "thematique": true,
-            "specifique": false
-          },
-          {
-            "nom": "WWF France",
-            "handle": "wwffrance",
-            "abonnes": 298136,
-            "preuve": 3,
-            "role": "theme",
-            "echelon": "domaine",
-            "thematique": true,
-            "specifique": false
-          },
-          {
-            "nom": "Fondation pour la Nature et l’Homme - ONG",
-            "handle": "fondationnh",
-            "abonnes": 73071,
-            "preuve": 3,
-            "role": "theme",
-            "echelon": "domaine",
-            "thematique": true,
-            "specifique": false
-          }
-        ],
-        "x": [],
-        "bluesky": [],
-        "threads": [],
-        "facebook": []
-      },
-      "comptesV": 3
-    },
-    "previewSent": false,
-    "prevuInitialement": 1796544812306,
-    "raison": "le nombre de posts du jour était atteint"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36459",
@@ -705,7 +568,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36490",
     "channel": "instagram",
-    "dueAt": 1796839528758,
+    "dueAt": 1796904886234,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -922,7 +785,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36490",
     "channel": "facebook",
-    "dueAt": 1796761710563,
+    "dueAt": 1796801158046,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1134,12 +997,12 @@
     },
     "previewSent": false,
     "prevuInitialement": 1796628702593,
-    "raison": "un autre post occupait déjà ce créneau"
+    "raison": "le nombre de posts du jour était atteint"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
     "channel": "instagram",
-    "dueAt": 1796901030016,
+    "dueAt": 1796922827083,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1414,7 +1277,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
     "channel": "facebook",
-    "dueAt": 1796804787020,
+    "dueAt": 1796844435624,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1689,7 +1552,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36480",
     "channel": "instagram",
-    "dueAt": 1796922305572,
+    "dueAt": 1796987020621,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1934,7 +1797,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36480",
     "channel": "facebook",
-    "dueAt": 1796844452931,
+    "dueAt": 1796888068860,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2179,7 +2042,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36414",
     "channel": "instagram",
-    "dueAt": 1796992178711,
+    "dueAt": 1797010101848,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2373,7 +2236,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36414",
     "channel": "facebook",
-    "dueAt": 1796891263296,
+    "dueAt": 1796929742222,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2567,7 +2430,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36439",
     "channel": "instagram",
-    "dueAt": 1797009001080,
+    "dueAt": 1797074911369,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2794,7 +2657,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36439",
     "channel": "facebook",
-    "dueAt": 1796934320889,
+    "dueAt": 1796973016723,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -3021,7 +2884,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36505",
     "channel": "instagram",
-    "dueAt": 1797074805716,
+    "dueAt": 1797098960962,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -3230,7 +3093,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36505",
     "channel": "facebook",
-    "dueAt": 1796972985223,
+    "dueAt": 1797020678308,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -3439,7 +3302,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36517",
     "channel": "instagram",
-    "dueAt": 1797098786588,
+    "dueAt": 1797164882873,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -3600,170 +3463,8 @@
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36517",
-    "channel": "bluesky",
-    "dueAt": 1796717189282,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "Singes volés à Lescar et La Palmyre, quatre restent introuvables",
-      "link": "https://passion-aquitaine.ouest-france.fr/singes-voles-lescar-palmyre-tamarins-ouistitis/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36517",
-      "pubDate": "Sun, 06 Dec 2026 09:33:13 +0000",
-      "date": 1796549593000,
-      "categories": [
-        "Actus",
-        "Animaux",
-        "Nature",
-        "Pyrénées-Atlantiques"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/tamarin-empereur-singe.jpg",
-      "description": "Treize singes volés à Lescar, deux bébés tamarins à La Palmyre et quatre petits primates toujours introuvables. Ce que l’on sait de ces vols."
-    },
-    "dossier": {
-      "nature": "actu",
-      "sensible": true,
-      "rubrique": "Béarn",
-      "visuel": {
-        "titre": "Singes volés à Lescar et La Palmyre, quatre restent introuvables",
-        "surlignage": "Singes volés",
-        "description": "Treize singes dérobés en pleine nuit à l’Exotic Park de Lescar, deux bébés tamarins enlevés cet été au zoo de La Palmyre. Trois suspects mis en examen, mais quatre petits primates manquent encore.",
-        "texte_alternatif": "Des ouistitis et des tamarins de l’Exotic Park de Lescar, près de Pau, où treize singes ont été volés en pleine nuit avant que onze soient retrouvés.",
-        "essentiel": [
-          {
-            "gros": "Onze",
-            "texte": "singes de l’Exotic Park de Lescar retrouvés lors d’une opération près de Tarbes"
-          },
-          {
-            "gros": "150 000 euros",
-            "texte": "d’amende pour détention ou vente illégale d’un primate, rappelle l’OFB"
-          },
-          {
-            "gros": "500 grammes",
-            "texte": "poids maximal d’un tamarin empereur adulte, l’espèce volée à La Palmyre"
-          }
-        ],
-        "sujet": "Vols de petits singes dans deux parcs",
-        "accroche": "Avant ce vol, ces ouistitis et tamarins avaient déjà été saisis dans une cave où ils vivaient en captivité clandestine."
-      },
-      "entites": [
-        {
-          "nom": "Exotic Park",
-          "role": "sujet",
-          "type": "lieu"
-        },
-        {
-          "nom": "zoo de La Palmyre",
-          "role": "sujet",
-          "type": "lieu"
-        },
-        {
-          "nom": "parquet régional de l'environnement de Bayonne",
-          "role": "acteur",
-          "type": "organisation"
-        },
-        {
-          "nom": "gendarmerie nationale",
-          "role": "source",
-          "type": "organisation"
-        },
-        {
-          "nom": "Office français de la biodiversité",
-          "role": "source",
-          "type": "organisation"
-        }
-      ],
-      "domaines": [
-        "primate",
-        "zoo",
-        "biodiversité"
-      ],
-      "tags": {
-        "ton": "penal",
-        "commune": false,
-        "tourisme": false
-      },
-      "comptes_theme": [
-        "zoolapalmyre_officiel"
-      ],
-      "lieu": null,
-      "instagram": {
-        "texte": "Serrés les uns contre les autres, onze petits singes volés reprennent leurs repères à Lescar 📍\nÀ l’Exotic Park, près de Pau, ces ouistitis et tamarins avaient déjà été sauvés d’une cave. Deux manquent encore, comme deux bébés tamarins dérobés au zoo de La Palmyre. Une offre suspecte de petit singe peut être signalée à la gendarmerie ou à l’OFB.",
-        "hashtags": [
-          "#Bearn",
-          "#Tamarin",
-          "#ProtectionAnimale"
-        ]
-      },
-      "facebook": {
-        "texte": "Deux bébés tamarins du zoo de La Palmyre, pas encore sevrés, n’ont jamais été retrouvés 🗞️"
-      },
-      "bluesky": {
-        "texte": "Treize singes volés en une nuit à Lescar, en Béarn, et onze retrouvés près de Tarbes. Deux ouistitis manquent encore, tout comme deux bébés tamarins enlevés au zoo de La Palmyre 📰",
-        "hashtag": "#Béarn"
-      },
-      "threads": {
-        "texte": "ℹ️ Lescar, près de Pau : à l’Exotic Park, onze petits singes réapprennent la confiance. Fin octobre, des voleurs avaient emporté treize ouistitis et tamarins, déjà sauvés autrefois d’une cave. Trois personnes ont été mises en examen et restent présumées innocentes. Deux ouistitis manquent toujours, et à La Palmyre, deux bébés tamarins volés cet été n’ont jamais reparu. Le directeur soupçonne une commande passée à l’avance.",
-        "sujet": "Béarn"
-      },
-      "x": {
-        "texte": "Sauvés d’une cave, puis volés en pleine nuit 🗞️ À Lescar, treize singes ont disparu de l’Exotic Park. Onze ont été retrouvés près de Tarbes, deux manquent encore, comme deux bébés tamarins de La Palmyre."
-      },
-      "source": "ia",
-      "model": "claude-opus-5-5",
-      "usage": {
-        "input": 17376,
-        "output": 2352
-      },
-      "angles": {
-        "instagram": "image évocatrice",
-        "facebook": "question intrigante",
-        "bluesky": "chiffre ou fait marquant en tête",
-        "threads": "lieu en tête",
-        "x": "effet de surprise"
-      },
-      "lieuSource": {
-        "precis": "Exotic Park",
-        "ville": "Lescar",
-        "departement": "Pyrénées-Atlantiques"
-      },
-      "lieuNom": "Exotic Park",
-      "commune": "Lescar",
-      "comptes": {
-        "instagram": [
-          {
-            "nom": "zoo de La Palmyre",
-            "handle": "zoolapalmyre_officiel",
-            "abonnes": 41841,
-            "preuve": 3,
-            "role": "sujet",
-            "echelon": "sujet",
-            "type": "lieu"
-          },
-          {
-            "nom": "Office français de la biodiversité",
-            "handle": "ofbiodiversite",
-            "abonnes": 52504,
-            "preuve": 3,
-            "role": "source",
-            "echelon": "sujet",
-            "type": "organisation"
-          }
-        ],
-        "x": [],
-        "bluesky": [],
-        "threads": [],
-        "facebook": []
-      },
-      "comptesV": 3
-    },
-    "previewSent": false,
-    "prevuInitialement": 1796663316119,
-    "raison": "un autre post occupait déjà ce créneau"
-  },
-  {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36517",
     "channel": "facebook",
-    "dueAt": 1797017420785,
+    "dueAt": 1797064023497,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -3925,7 +3626,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
     "channel": "instagram",
-    "dueAt": 1797161463894,
+    "dueAt": 1797182890826,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -4004,12 +3705,14 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1797161463894,
+    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
     "channel": "bluesky",
-    "dueAt": 1796732734557,
+    "dueAt": 1796753237302,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -4088,12 +3791,14 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1796732734557,
+    "raison": "trop proche du post précédent"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
     "channel": "facebook",
-    "dueAt": 1797060886566,
+    "dueAt": 1797104062804,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -4172,7 +3877,9 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1797060886566,
+    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
@@ -4261,7 +3968,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36536",
     "channel": "instagram",
-    "dueAt": 1797183235568,
+    "dueAt": 1797247968920,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -4423,12 +4130,14 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1797183235568,
+    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36536",
     "channel": "bluesky",
-    "dueAt": 1796749971728,
+    "dueAt": 1796803735780,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -4590,12 +4299,14 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1796749971728,
+    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36536",
     "channel": "facebook",
-    "dueAt": 1797102693288,
+    "dueAt": 1797146674723,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -4757,12 +4468,14 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1797102693288,
+    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36536",
     "channel": "threads",
-    "dueAt": 1796733086454,
+    "dueAt": 1796796700069,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -4924,12 +4637,14 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1796733086454,
+    "raison": "le nombre de posts du jour était atteint"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36511",
     "channel": "instagram",
-    "dueAt": 1797246394687,
+    "dueAt": 1797269320513,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -5146,12 +4861,14 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1797246394687,
+    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36511",
     "channel": "bluesky",
-    "dueAt": 1796804972117,
+    "dueAt": 1796818061084,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -5368,12 +5085,14 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1796804972117,
+    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36511",
     "channel": "facebook",
-    "dueAt": 1797150202970,
+    "dueAt": 1797192327516,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -5590,12 +5309,14 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1797150202970,
+    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36511",
     "channel": "threads",
-    "dueAt": 1796797603123,
+    "dueAt": 1796807203232,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -5812,12 +5533,14 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1796797603123,
+    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36550",
     "channel": "instagram",
-    "dueAt": 1797269064762,
+    "dueAt": 1797337548937,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -5985,12 +5708,14 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1797269064762,
+    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36550",
     "channel": "bluesky",
-    "dueAt": 1796815695471,
+    "dueAt": 1796837466543,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -6158,12 +5883,14 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1796815695471,
+    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36550",
     "channel": "facebook",
-    "dueAt": 1797190033990,
+    "dueAt": 1797231808766,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -6331,12 +6058,14 @@
       },
       "comptesV": 3
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1797190033990,
+    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36550",
     "channel": "threads",
-    "dueAt": 1796812068697,
+    "dueAt": 1796817868106,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -6500,6 +6229,1040 @@
         "x": [],
         "bluesky": [],
         "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false,
+    "prevuInitialement": 1796812068697,
+    "raison": "un autre post occupait déjà ce créneau"
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36531",
+    "channel": "instagram",
+    "dueAt": 1796718644564,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "À Pessac, cette étrange bibliothèque conserve 10 km de morceaux des océans",
+      "link": "https://passion-aquitaine.ouest-france.fr/carotheque-oceanique-pessac-10-km-sediments/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36531",
+      "pubDate": "Tue, 08 Dec 2026 07:26:24 +0000",
+      "date": 1796714784000,
+      "categories": [
+        "Actus",
+        "Environnement",
+        "Gironde",
+        "Nature",
+        "Océan & plages"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/carotte_sediments.jpg",
+      "description": "À Pessac existe une carothèque qui conserve 10 km de sédiments océaniques pour étudier le climat passé. Découvrez-la le 12 décembre 2026."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "rubrique": "Bordeaux",
+      "visuel": {
+        "titre": "À Pessac, cette étrange bibliothèque conserve 10 km de morceaux des océans",
+        "surlignage": "10 km",
+        "description": "Au laboratoire EPOC de l’Université de Bordeaux, une carothèque garde des sédiments venus de tous les océans du globe. Ces archives racontent l’histoire du climat et s’ouvrent au public le 12 décembre.",
+        "texte_alternatif": "La carothèque océanique de l’Université de Bordeaux, à Pessac, conserve environ 10 kilomètres de sédiments prélevés au fond de tous les océans pour étudier le climat passé.",
+        "essentiel": [
+          {
+            "gros": "600",
+            "texte": "plus de 600 prélèvements dans tous les océans du globe conservés à la carothèque"
+          },
+          {
+            "gros": "30 000 euros",
+            "texte": "le coût d’une journée de mission en mer pour prélever ces sédiments"
+          },
+          {
+            "gros": "4 °C",
+            "texte": "la température de conservation des carottes contre bactéries et champignons"
+          }
+        ],
+        "sujet": "Une carothèque qui garde la mémoire des océans",
+        "accroche": "Chaque année, les missions océanographiques ajoutent plus de 500 mètres de fond marin à ces rayonnages"
+      },
+      "entites": [
+        {
+          "nom": "Université de Bordeaux",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "EPOC",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Abderrazak El Albani",
+          "role": "acteur",
+          "type": "personne"
+        },
+        {
+          "nom": "Université de Poitiers",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Pessac",
+          "role": "theme",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "océanographie",
+        "climat",
+        "science"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "universitedebordeaux",
+        "capsciences",
+        "ifremer_officiel"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Six heures de « temps-bateau » pour une seule carotte de fond marin : à Pessac, 10 km de sédiments dorment en rayonnage 🌊\nAu laboratoire EPOC de l’Université de Bordeaux, ces archives des océans révèlent les températures d’il y a des millions d’années. Journée portes ouvertes le samedi 12 décembre, de 10 h à 16 h, bâtiment B18N du campus Bordes, entrée libre 🔬",
+        "hashtags": [
+          "#Pessac",
+          "#Océan",
+          "#Climat"
+        ]
+      },
+      "facebook": {
+        "texte": "Des rayonnages remplis de fond marin, comme des livres sortis de tous les océans du globe, à Pessac 🧪"
+      },
+      "bluesky": {
+        "texte": "🔬 Pourquoi garder la vraie matière quand les données sont déjà enregistrées ? À Pessac, la carothèque conserve 10 km de sédiments océaniques à 4 °C, en attendant les méthodes d’analyse de demain.",
+        "hashtag": "#Pessac"
+      },
+      "threads": {
+        "texte": "10 kilomètres de fond des océans, rangés sur des étagères 🌍 C’est à Pessac, dans la carothèque du laboratoire EPOC de l’Université de Bordeaux. Plus de 600 prélèvements, dont certains irremplaçables : une journée de mission en mer coûte environ 30 000 euros. Le lieu ouvre ses portes le 12 décembre, avec en prime une expo sur des roches de 2,1 milliards d’années. Vous saviez qu’on archivait les océans ?",
+        "sujet": "Pessac"
+      },
+      "x": {
+        "texte": "Pessac abrite une bibliothèque sans livres : 🧭 10 km de sédiments venus de tous les océans, archives du climat passé, visibles lors d’une journée portes ouvertes le 12 décembre."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17525,
+        "output": 1382
+      },
+      "angles": {
+        "instagram": "détail méconnu",
+        "facebook": "image évocatrice",
+        "bluesky": "question intrigante",
+        "threads": "chiffre ou fait marquant en tête",
+        "x": "lieu en tête"
+      },
+      "lieuSource": {
+        "precis": "Carothèque océanique, campus Bordes",
+        "ville": "Pessac",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Carothèque océanique, campus Bordes",
+      "commune": "Pessac",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Université de Bordeaux",
+            "handle": "universitedebordeaux",
+            "abonnes": 37409,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Université de Poitiers",
+            "handle": "univ_poitiers",
+            "abonnes": 13331,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Ville De Pessac",
+            "handle": "ville_de_pessac",
+            "abonnes": 14773,
+            "preuve": 2,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie",
+            "inviter": 4
+          },
+          {
+            "nom": "Gironde Tourisme",
+            "handle": "girondetourisme",
+            "abonnes": 25794,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true,
+            "tourisme": true,
+            "inviter": 3
+          },
+          {
+            "handle": "capsciences",
+            "nom": "Cap Sciences",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "science-espace-et-recherche",
+            "inviter": 5
+          },
+          {
+            "handle": "ifremer_officiel",
+            "nom": "Ifremer",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "ocean-littoral-et-peche",
+            "nonInvite": true
+          }
+        ],
+        "x": [
+          {
+            "nom": "Université de Bordeaux",
+            "handle": "univbordeaux",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Université de Poitiers",
+            "handle": "UnivPoitiers",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Université de Bordeaux",
+            "handle": "univbordeaux.bsky.social",
+            "abonnes": 3330,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Université de Poitiers",
+            "handle": "univpoitiers.bsky.social",
+            "abonnes": 998,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Université de Bordeaux",
+            "handle": "universitedebordeaux",
+            "abonnes": 37409,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36531",
+    "channel": "bluesky",
+    "dueAt": 1796725888741,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "À Pessac, cette étrange bibliothèque conserve 10 km de morceaux des océans",
+      "link": "https://passion-aquitaine.ouest-france.fr/carotheque-oceanique-pessac-10-km-sediments/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36531",
+      "pubDate": "Tue, 08 Dec 2026 07:26:24 +0000",
+      "date": 1796714784000,
+      "categories": [
+        "Actus",
+        "Environnement",
+        "Gironde",
+        "Nature",
+        "Océan & plages"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/carotte_sediments.jpg",
+      "description": "À Pessac existe une carothèque qui conserve 10 km de sédiments océaniques pour étudier le climat passé. Découvrez-la le 12 décembre 2026."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "rubrique": "Bordeaux",
+      "visuel": {
+        "titre": "À Pessac, cette étrange bibliothèque conserve 10 km de morceaux des océans",
+        "surlignage": "10 km",
+        "description": "Au laboratoire EPOC de l’Université de Bordeaux, une carothèque garde des sédiments venus de tous les océans du globe. Ces archives racontent l’histoire du climat et s’ouvrent au public le 12 décembre.",
+        "texte_alternatif": "La carothèque océanique de l’Université de Bordeaux, à Pessac, conserve environ 10 kilomètres de sédiments prélevés au fond de tous les océans pour étudier le climat passé.",
+        "essentiel": [
+          {
+            "gros": "600",
+            "texte": "plus de 600 prélèvements dans tous les océans du globe conservés à la carothèque"
+          },
+          {
+            "gros": "30 000 euros",
+            "texte": "le coût d’une journée de mission en mer pour prélever ces sédiments"
+          },
+          {
+            "gros": "4 °C",
+            "texte": "la température de conservation des carottes contre bactéries et champignons"
+          }
+        ],
+        "sujet": "Une carothèque qui garde la mémoire des océans",
+        "accroche": "Chaque année, les missions océanographiques ajoutent plus de 500 mètres de fond marin à ces rayonnages"
+      },
+      "entites": [
+        {
+          "nom": "Université de Bordeaux",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "EPOC",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Abderrazak El Albani",
+          "role": "acteur",
+          "type": "personne"
+        },
+        {
+          "nom": "Université de Poitiers",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Pessac",
+          "role": "theme",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "océanographie",
+        "climat",
+        "science"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "universitedebordeaux",
+        "capsciences",
+        "ifremer_officiel"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Six heures de « temps-bateau » pour une seule carotte de fond marin : à Pessac, 10 km de sédiments dorment en rayonnage 🌊\nAu laboratoire EPOC de l’Université de Bordeaux, ces archives des océans révèlent les températures d’il y a des millions d’années. Journée portes ouvertes le samedi 12 décembre, de 10 h à 16 h, bâtiment B18N du campus Bordes, entrée libre 🔬",
+        "hashtags": [
+          "#Pessac",
+          "#Océan",
+          "#Climat"
+        ]
+      },
+      "facebook": {
+        "texte": "Des rayonnages remplis de fond marin, comme des livres sortis de tous les océans du globe, à Pessac 🧪"
+      },
+      "bluesky": {
+        "texte": "🔬 Pourquoi garder la vraie matière quand les données sont déjà enregistrées ? À Pessac, la carothèque conserve 10 km de sédiments océaniques à 4 °C, en attendant les méthodes d’analyse de demain.",
+        "hashtag": "#Pessac"
+      },
+      "threads": {
+        "texte": "10 kilomètres de fond des océans, rangés sur des étagères 🌍 C’est à Pessac, dans la carothèque du laboratoire EPOC de l’Université de Bordeaux. Plus de 600 prélèvements, dont certains irremplaçables : une journée de mission en mer coûte environ 30 000 euros. Le lieu ouvre ses portes le 12 décembre, avec en prime une expo sur des roches de 2,1 milliards d’années. Vous saviez qu’on archivait les océans ?",
+        "sujet": "Pessac"
+      },
+      "x": {
+        "texte": "Pessac abrite une bibliothèque sans livres : 🧭 10 km de sédiments venus de tous les océans, archives du climat passé, visibles lors d’une journée portes ouvertes le 12 décembre."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17525,
+        "output": 1382
+      },
+      "angles": {
+        "instagram": "détail méconnu",
+        "facebook": "image évocatrice",
+        "bluesky": "question intrigante",
+        "threads": "chiffre ou fait marquant en tête",
+        "x": "lieu en tête"
+      },
+      "lieuSource": {
+        "precis": "Carothèque océanique, campus Bordes",
+        "ville": "Pessac",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Carothèque océanique, campus Bordes",
+      "commune": "Pessac",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Université de Bordeaux",
+            "handle": "universitedebordeaux",
+            "abonnes": 37409,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Université de Poitiers",
+            "handle": "univ_poitiers",
+            "abonnes": 13331,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Ville De Pessac",
+            "handle": "ville_de_pessac",
+            "abonnes": 14773,
+            "preuve": 2,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie",
+            "inviter": 4
+          },
+          {
+            "nom": "Gironde Tourisme",
+            "handle": "girondetourisme",
+            "abonnes": 25794,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true,
+            "tourisme": true,
+            "inviter": 3
+          },
+          {
+            "handle": "capsciences",
+            "nom": "Cap Sciences",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "science-espace-et-recherche",
+            "inviter": 5
+          },
+          {
+            "handle": "ifremer_officiel",
+            "nom": "Ifremer",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "ocean-littoral-et-peche",
+            "nonInvite": true
+          }
+        ],
+        "x": [
+          {
+            "nom": "Université de Bordeaux",
+            "handle": "univbordeaux",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Université de Poitiers",
+            "handle": "UnivPoitiers",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Université de Bordeaux",
+            "handle": "univbordeaux.bsky.social",
+            "abonnes": 3330,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Université de Poitiers",
+            "handle": "univpoitiers.bsky.social",
+            "abonnes": 998,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Université de Bordeaux",
+            "handle": "universitedebordeaux",
+            "abonnes": 37409,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36531",
+    "channel": "facebook",
+    "dueAt": 1796729088784,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "À Pessac, cette étrange bibliothèque conserve 10 km de morceaux des océans",
+      "link": "https://passion-aquitaine.ouest-france.fr/carotheque-oceanique-pessac-10-km-sediments/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36531",
+      "pubDate": "Tue, 08 Dec 2026 07:26:24 +0000",
+      "date": 1796714784000,
+      "categories": [
+        "Actus",
+        "Environnement",
+        "Gironde",
+        "Nature",
+        "Océan & plages"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/carotte_sediments.jpg",
+      "description": "À Pessac existe une carothèque qui conserve 10 km de sédiments océaniques pour étudier le climat passé. Découvrez-la le 12 décembre 2026."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "rubrique": "Bordeaux",
+      "visuel": {
+        "titre": "À Pessac, cette étrange bibliothèque conserve 10 km de morceaux des océans",
+        "surlignage": "10 km",
+        "description": "Au laboratoire EPOC de l’Université de Bordeaux, une carothèque garde des sédiments venus de tous les océans du globe. Ces archives racontent l’histoire du climat et s’ouvrent au public le 12 décembre.",
+        "texte_alternatif": "La carothèque océanique de l’Université de Bordeaux, à Pessac, conserve environ 10 kilomètres de sédiments prélevés au fond de tous les océans pour étudier le climat passé.",
+        "essentiel": [
+          {
+            "gros": "600",
+            "texte": "plus de 600 prélèvements dans tous les océans du globe conservés à la carothèque"
+          },
+          {
+            "gros": "30 000 euros",
+            "texte": "le coût d’une journée de mission en mer pour prélever ces sédiments"
+          },
+          {
+            "gros": "4 °C",
+            "texte": "la température de conservation des carottes contre bactéries et champignons"
+          }
+        ],
+        "sujet": "Une carothèque qui garde la mémoire des océans",
+        "accroche": "Chaque année, les missions océanographiques ajoutent plus de 500 mètres de fond marin à ces rayonnages"
+      },
+      "entites": [
+        {
+          "nom": "Université de Bordeaux",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "EPOC",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Abderrazak El Albani",
+          "role": "acteur",
+          "type": "personne"
+        },
+        {
+          "nom": "Université de Poitiers",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Pessac",
+          "role": "theme",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "océanographie",
+        "climat",
+        "science"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "universitedebordeaux",
+        "capsciences",
+        "ifremer_officiel"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Six heures de « temps-bateau » pour une seule carotte de fond marin : à Pessac, 10 km de sédiments dorment en rayonnage 🌊\nAu laboratoire EPOC de l’Université de Bordeaux, ces archives des océans révèlent les températures d’il y a des millions d’années. Journée portes ouvertes le samedi 12 décembre, de 10 h à 16 h, bâtiment B18N du campus Bordes, entrée libre 🔬",
+        "hashtags": [
+          "#Pessac",
+          "#Océan",
+          "#Climat"
+        ]
+      },
+      "facebook": {
+        "texte": "Des rayonnages remplis de fond marin, comme des livres sortis de tous les océans du globe, à Pessac 🧪"
+      },
+      "bluesky": {
+        "texte": "🔬 Pourquoi garder la vraie matière quand les données sont déjà enregistrées ? À Pessac, la carothèque conserve 10 km de sédiments océaniques à 4 °C, en attendant les méthodes d’analyse de demain.",
+        "hashtag": "#Pessac"
+      },
+      "threads": {
+        "texte": "10 kilomètres de fond des océans, rangés sur des étagères 🌍 C’est à Pessac, dans la carothèque du laboratoire EPOC de l’Université de Bordeaux. Plus de 600 prélèvements, dont certains irremplaçables : une journée de mission en mer coûte environ 30 000 euros. Le lieu ouvre ses portes le 12 décembre, avec en prime une expo sur des roches de 2,1 milliards d’années. Vous saviez qu’on archivait les océans ?",
+        "sujet": "Pessac"
+      },
+      "x": {
+        "texte": "Pessac abrite une bibliothèque sans livres : 🧭 10 km de sédiments venus de tous les océans, archives du climat passé, visibles lors d’une journée portes ouvertes le 12 décembre."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17525,
+        "output": 1382
+      },
+      "angles": {
+        "instagram": "détail méconnu",
+        "facebook": "image évocatrice",
+        "bluesky": "question intrigante",
+        "threads": "chiffre ou fait marquant en tête",
+        "x": "lieu en tête"
+      },
+      "lieuSource": {
+        "precis": "Carothèque océanique, campus Bordes",
+        "ville": "Pessac",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Carothèque océanique, campus Bordes",
+      "commune": "Pessac",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Université de Bordeaux",
+            "handle": "universitedebordeaux",
+            "abonnes": 37409,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Université de Poitiers",
+            "handle": "univ_poitiers",
+            "abonnes": 13331,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Ville De Pessac",
+            "handle": "ville_de_pessac",
+            "abonnes": 14773,
+            "preuve": 2,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie",
+            "inviter": 4
+          },
+          {
+            "nom": "Gironde Tourisme",
+            "handle": "girondetourisme",
+            "abonnes": 25794,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true,
+            "tourisme": true,
+            "inviter": 3
+          },
+          {
+            "handle": "capsciences",
+            "nom": "Cap Sciences",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "science-espace-et-recherche",
+            "inviter": 5
+          },
+          {
+            "handle": "ifremer_officiel",
+            "nom": "Ifremer",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "ocean-littoral-et-peche",
+            "nonInvite": true
+          }
+        ],
+        "x": [
+          {
+            "nom": "Université de Bordeaux",
+            "handle": "univbordeaux",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Université de Poitiers",
+            "handle": "UnivPoitiers",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Université de Bordeaux",
+            "handle": "univbordeaux.bsky.social",
+            "abonnes": 3330,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Université de Poitiers",
+            "handle": "univpoitiers.bsky.social",
+            "abonnes": 998,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Université de Bordeaux",
+            "handle": "universitedebordeaux",
+            "abonnes": 37409,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36531",
+    "channel": "threads",
+    "dueAt": 1796718217685,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "À Pessac, cette étrange bibliothèque conserve 10 km de morceaux des océans",
+      "link": "https://passion-aquitaine.ouest-france.fr/carotheque-oceanique-pessac-10-km-sediments/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36531",
+      "pubDate": "Tue, 08 Dec 2026 07:26:24 +0000",
+      "date": 1796714784000,
+      "categories": [
+        "Actus",
+        "Environnement",
+        "Gironde",
+        "Nature",
+        "Océan & plages"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/carotte_sediments.jpg",
+      "description": "À Pessac existe une carothèque qui conserve 10 km de sédiments océaniques pour étudier le climat passé. Découvrez-la le 12 décembre 2026."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "rubrique": "Bordeaux",
+      "visuel": {
+        "titre": "À Pessac, cette étrange bibliothèque conserve 10 km de morceaux des océans",
+        "surlignage": "10 km",
+        "description": "Au laboratoire EPOC de l’Université de Bordeaux, une carothèque garde des sédiments venus de tous les océans du globe. Ces archives racontent l’histoire du climat et s’ouvrent au public le 12 décembre.",
+        "texte_alternatif": "La carothèque océanique de l’Université de Bordeaux, à Pessac, conserve environ 10 kilomètres de sédiments prélevés au fond de tous les océans pour étudier le climat passé.",
+        "essentiel": [
+          {
+            "gros": "600",
+            "texte": "plus de 600 prélèvements dans tous les océans du globe conservés à la carothèque"
+          },
+          {
+            "gros": "30 000 euros",
+            "texte": "le coût d’une journée de mission en mer pour prélever ces sédiments"
+          },
+          {
+            "gros": "4 °C",
+            "texte": "la température de conservation des carottes contre bactéries et champignons"
+          }
+        ],
+        "sujet": "Une carothèque qui garde la mémoire des océans",
+        "accroche": "Chaque année, les missions océanographiques ajoutent plus de 500 mètres de fond marin à ces rayonnages"
+      },
+      "entites": [
+        {
+          "nom": "Université de Bordeaux",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "EPOC",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Abderrazak El Albani",
+          "role": "acteur",
+          "type": "personne"
+        },
+        {
+          "nom": "Université de Poitiers",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Pessac",
+          "role": "theme",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "océanographie",
+        "climat",
+        "science"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "universitedebordeaux",
+        "capsciences",
+        "ifremer_officiel"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Six heures de « temps-bateau » pour une seule carotte de fond marin : à Pessac, 10 km de sédiments dorment en rayonnage 🌊\nAu laboratoire EPOC de l’Université de Bordeaux, ces archives des océans révèlent les températures d’il y a des millions d’années. Journée portes ouvertes le samedi 12 décembre, de 10 h à 16 h, bâtiment B18N du campus Bordes, entrée libre 🔬",
+        "hashtags": [
+          "#Pessac",
+          "#Océan",
+          "#Climat"
+        ]
+      },
+      "facebook": {
+        "texte": "Des rayonnages remplis de fond marin, comme des livres sortis de tous les océans du globe, à Pessac 🧪"
+      },
+      "bluesky": {
+        "texte": "🔬 Pourquoi garder la vraie matière quand les données sont déjà enregistrées ? À Pessac, la carothèque conserve 10 km de sédiments océaniques à 4 °C, en attendant les méthodes d’analyse de demain.",
+        "hashtag": "#Pessac"
+      },
+      "threads": {
+        "texte": "10 kilomètres de fond des océans, rangés sur des étagères 🌍 C’est à Pessac, dans la carothèque du laboratoire EPOC de l’Université de Bordeaux. Plus de 600 prélèvements, dont certains irremplaçables : une journée de mission en mer coûte environ 30 000 euros. Le lieu ouvre ses portes le 12 décembre, avec en prime une expo sur des roches de 2,1 milliards d’années. Vous saviez qu’on archivait les océans ?",
+        "sujet": "Pessac"
+      },
+      "x": {
+        "texte": "Pessac abrite une bibliothèque sans livres : 🧭 10 km de sédiments venus de tous les océans, archives du climat passé, visibles lors d’une journée portes ouvertes le 12 décembre."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17525,
+        "output": 1382
+      },
+      "angles": {
+        "instagram": "détail méconnu",
+        "facebook": "image évocatrice",
+        "bluesky": "question intrigante",
+        "threads": "chiffre ou fait marquant en tête",
+        "x": "lieu en tête"
+      },
+      "lieuSource": {
+        "precis": "Carothèque océanique, campus Bordes",
+        "ville": "Pessac",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Carothèque océanique, campus Bordes",
+      "commune": "Pessac",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Université de Bordeaux",
+            "handle": "universitedebordeaux",
+            "abonnes": 37409,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Université de Poitiers",
+            "handle": "univ_poitiers",
+            "abonnes": 13331,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Ville De Pessac",
+            "handle": "ville_de_pessac",
+            "abonnes": 14773,
+            "preuve": 2,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie",
+            "inviter": 4
+          },
+          {
+            "nom": "Gironde Tourisme",
+            "handle": "girondetourisme",
+            "abonnes": 25794,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true,
+            "tourisme": true,
+            "inviter": 3
+          },
+          {
+            "handle": "capsciences",
+            "nom": "Cap Sciences",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "science-espace-et-recherche",
+            "inviter": 5
+          },
+          {
+            "handle": "ifremer_officiel",
+            "nom": "Ifremer",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "ocean-littoral-et-peche",
+            "nonInvite": true
+          }
+        ],
+        "x": [
+          {
+            "nom": "Université de Bordeaux",
+            "handle": "univbordeaux",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Université de Poitiers",
+            "handle": "UnivPoitiers",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Université de Bordeaux",
+            "handle": "univbordeaux.bsky.social",
+            "abonnes": 3330,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Université de Poitiers",
+            "handle": "univpoitiers.bsky.social",
+            "abonnes": 998,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Université de Bordeaux",
+            "handle": "universitedebordeaux",
+            "abonnes": 37409,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
         "facebook": []
       },
       "comptesV": 3

@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-09T08:20:35.797Z",
+  "genereLe": "2026-12-09T09:00:57.538Z",
   "jour": "2026-12-09",
   "reseaux": {
     "instagram": {
@@ -849,7 +849,7 @@
     }
   ],
   "mesures": {
-    "releves": 935,
+    "releves": 937,
     "parReseau": {
       "instagram": {
         "posts": 111,
@@ -1011,20 +1011,20 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-09T08:20:40.827Z",
-    "posts": 66,
+    "genereLe": "2026-12-09T09:01:02.396Z",
+    "posts": 68,
     "parReseau": {
       "threads": {
-        "posts": 20,
-        "moyenne": 34.5
+        "posts": 21,
+        "moyenne": 33.3
       },
       "facebook": {
         "posts": 14,
         "moyenne": 14.3
       },
       "instagram": {
-        "posts": 11,
-        "moyenne": 4.7
+        "posts": 12,
+        "moyenne": 4.6
       },
       "bluesky": {
         "posts": 21,
@@ -1033,8 +1033,8 @@
     },
     "parFormat": {
       "reponse": {
-        "posts": 20,
-        "moyenne": 34.5
+        "posts": 21,
+        "moyenne": 33.3
       },
       "reply": {
         "posts": 9,
@@ -1055,8 +1055,8 @@
         "moyenne": 22.4
       },
       "matin": {
-        "posts": 36,
-        "moyenne": 12.9
+        "posts": 38,
+        "moyenne": 12.5
       },
       "soir": {
         "posts": 10,
@@ -1078,8 +1078,8 @@
           "moyenne": 8.4
         },
         "hors créneau": {
-          "posts": 2,
-          "moyenne": 2
+          "posts": 3,
+          "moyenne": 4.7
         }
       },
       "instagram": {
@@ -1088,8 +1088,8 @@
           "moyenne": 6
         },
         "hors créneau": {
-          "posts": 4,
-          "moyenne": 3.8
+          "posts": 5,
+          "moyenne": 3.6
         },
         "18 h – 19 h 30": {
           "posts": 2,
@@ -1129,7 +1129,7 @@
         }
       }
     },
-    "interactionsTotal": 945,
+    "interactionsTotal": 958,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36490",
       "channel": "threads",
@@ -1172,8 +1172,8 @@
     },
     "mentions": {
       "avec": {
-        "posts": 20,
-        "moyenne": 6.7
+        "posts": 22,
+        "moyenne": 6.6
       },
       "sans": {
         "posts": 46,
@@ -1223,7 +1223,7 @@
       "x": null
     },
     "engagement": {
-      "threads": 2.92,
+      "threads": 2.81,
       "facebook": 0.03,
       "instagram": 0.05
     },
@@ -1231,7 +1231,7 @@
       "Threads : le créneau 13 h – 14 h 30 fait 12,3 fois mieux que 10 h – 11 h 30 (103 contre 8.4 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Facebook : le créneau 8 h – 9 h 30 fait 2,5 fois mieux que 20 h – 21 h 30 (21.4 contre 8.7 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Bluesky : le créneau 18 h – 19 h 30 fait 4 fois mieux que 12 h – 13 h 30 (0.4 contre 0.1 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Le format « reponse » fait 345 fois mieux que « image » (34.5 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
+      "Le format « reponse » fait 333 fois mieux que « image » (33.3 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
     ]
   },
   "couts": {

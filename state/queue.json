@@ -7165,388 +7165,6 @@
     "raison": "un autre post occupait déjà ce créneau"
   },
   {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36577",
-    "channel": "bluesky",
-    "dueAt": 1796800103408,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "Bordeaux Tasting : comment le vin change de goût selon le verre",
-      "link": "https://passion-aquitaine.ouest-france.fr/verre-gout-vin-bordeaux-tasting/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36577",
-      "pubDate": "Tue, 08 Dec 2026 21:32:19 +0000",
-      "date": 1796765539000,
-      "categories": [
-        "Actus",
-        "Agenda",
-        "Bordeaux",
-        "Gironde"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/vin-test-gout.jpg",
-      "description": "Le même vin ne sent pas pareil selon le verre ? Dimanche 13 décembre, Bordeaux Tasting le teste au Palais de la Bourse."
-    },
-    "dossier": {
-      "nature": "actu_chaude",
-      "sensible": false,
-      "rubrique": "Bordeaux",
-      "visuel": {
-        "titre": "Bordeaux Tasting : comment le vin change de goût selon le verre",
-        "surlignage": "change de goût",
-        "description": "Au Palais de la Bourse, le verrier Riedel fait goûter un même vin dans quatre verres différents. Une expérience appuyée par des études scientifiques, à refaire chez soi au réveillon.",
-        "texte_alternatif": "Un même vin servi dans des verres de formes différentes, au cœur de l’atelier du verrier Riedel au salon Bordeaux Tasting, au Palais de la Bourse à Bordeaux.",
-        "essentiel": [
-          {
-            "gros": "181",
-            "texte": "volontaires ont trouvé le vin plus intense et agréable dans un verre ventru"
-          },
-          {
-            "gros": "13 °C",
-            "texte": "température où l’alcool forme un anneau au bord du verre, absent à 24 °C"
-          },
-          {
-            "gros": "6 000",
-            "texte": "visiteurs environ attendus au Palais de la Bourse pour Bordeaux Tasting"
-          }
-        ],
-        "sujet": "La forme du verre change la perception du vin",
-        "accroche": "Ce n’est pas la beauté du verre qui trompe le nez, mais sa forme seule : des chercheurs l’ont montré dès 2003."
-      },
-      "entites": [
-        {
-          "nom": "Bordeaux Tasting",
-          "role": "sujet",
-          "type": "evenement"
-        },
-        {
-          "nom": "Riedel",
-          "role": "acteur",
-          "type": "organisation"
-        },
-        {
-          "nom": "Palais de la Bourse",
-          "role": "sujet",
-          "type": "lieu"
-        },
-        {
-          "nom": "Cos d'Estournel",
-          "role": "acteur",
-          "type": "lieu"
-        },
-        {
-          "nom": "Championnat de France des écaillers",
-          "role": "acteur",
-          "type": "evenement"
-        },
-        {
-          "nom": "Hugues Laborde",
-          "role": "acteur",
-          "type": "personne"
-        },
-        {
-          "nom": "Côtes du Rhône",
-          "role": "acteur",
-          "type": "organisation"
-        }
-      ],
-      "domaines": [
-        "œnologie",
-        "vin",
-        "gastronomie"
-      ],
-      "tags": {
-        "ton": "normal",
-        "commune": true,
-        "tourisme": true
-      },
-      "comptes_theme": [
-        "vinsdebordeaux",
-        "visitbordeaux"
-      ],
-      "lieu": {
-        "id": "115838035093755",
-        "nom": "Bordeaux",
-        "niveau": "ville"
-      },
-      "instagram": {
-        "texte": "Bordeaux, Palais de la Bourse : un même vin, quatre verres, et des sensations qui changent 🍷\nÀ Bordeaux Tasting, la masterclass Riedel fait sentir puis goûter un vin dans quatre modèles. L’astuce à garder pour Noël : servez le même vin dans un verre ventru et un verre droit, sans prévenir vos invités, autour de 13 °C.",
-        "hashtags": [
-          "#Bordeaux",
-          "#BordeauxTasting",
-          "#Vin"
-        ]
-      },
-      "facebook": {
-        "texte": "Dans un verre ventru, le même vin paraît plus intense et plus agréable au nez 🥂"
-      },
-      "bluesky": {
-        "texte": "Un vin servi autour de 13 °C dans un verre ventru garde un anneau d’alcool au bord, et laisse mieux passer ses arômes. À Bordeaux, un salon propose d’en faire l’expérience dans quatre verres 🍇",
-        "hashtag": "#Bordeaux"
-      },
-      "threads": {
-        "texte": "🌡️ Une université de Tokyo a conçu une caméra qui rend visibles les vapeurs d’alcool. Résultat : dans un verre à vin à 13 °C, l’alcool dessine un anneau près du bord, et le centre en contient moins. À 24 °C ou dans une coupe à cocktail, l’anneau disparaît. Dimanche à Bordeaux Tasting, le verrier Riedel fait comparer un même vin dans quatre verres. Vous avez déjà tenté l’expérience à table ?",
-        "sujet": "Vin"
-      },
-      "x": {
-        "texte": "Un anneau d’alcool invisible flotte au bord de votre verre de vin 👃 Une caméra japonaise l’a filmé à 13 °C. À Bordeaux Tasting, Riedel fait goûter un même vin dans quatre verres pour mesurer l’effet de la forme."
-      },
-      "source": "ia",
-      "promptVersion": 17,
-      "model": "claude-opus-5-5",
-      "usage": {
-        "input": 16620,
-        "output": 2383
-      },
-      "angles": {
-        "instagram": "lieu en tête",
-        "facebook": "effet de surprise",
-        "bluesky": "bénéfice pour le lecteur",
-        "threads": "détail méconnu",
-        "x": "image évocatrice"
-      },
-      "lieuSource": {
-        "precis": "Palais de la Bourse",
-        "ville": "Bordeaux",
-        "departement": "Gironde"
-      },
-      "lieuNom": "Palais de la Bourse",
-      "commune": "Bordeaux",
-      "comptes": {
-        "instagram": [
-          {
-            "nom": "Bordeaux",
-            "handle": "villedebordeaux",
-            "abonnes": 205360,
-            "preuve": 3,
-            "role": "commune",
-            "echelon": "commune",
-            "thematique": true,
-            "nature": "mairie",
-            "inviter": 1
-          },
-          {
-            "nom": "visitbordeaux",
-            "handle": "visitbordeaux",
-            "abonnes": 118993,
-            "preuve": 2,
-            "role": "commune",
-            "echelon": "commune",
-            "thematique": true,
-            "nature": "tourisme",
-            "inviter": 2
-          },
-          {
-            "handle": "vinsdebordeaux",
-            "nom": "Vins de Bordeaux (CIVB)",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "theme",
-            "echelon": "theme",
-            "thematique": true,
-            "theme": "vin-de-bordeaux-et-vignoble",
-            "inviter": 3
-          }
-        ],
-        "x": [],
-        "bluesky": [],
-        "threads": [],
-        "facebook": []
-      },
-      "comptesV": 3
-    },
-    "previewSent": false
-  },
-  {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36577",
-    "channel": "facebook",
-    "dueAt": 1796800358830,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "Bordeaux Tasting : comment le vin change de goût selon le verre",
-      "link": "https://passion-aquitaine.ouest-france.fr/verre-gout-vin-bordeaux-tasting/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36577",
-      "pubDate": "Tue, 08 Dec 2026 21:32:19 +0000",
-      "date": 1796765539000,
-      "categories": [
-        "Actus",
-        "Agenda",
-        "Bordeaux",
-        "Gironde"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/vin-test-gout.jpg",
-      "description": "Le même vin ne sent pas pareil selon le verre ? Dimanche 13 décembre, Bordeaux Tasting le teste au Palais de la Bourse."
-    },
-    "dossier": {
-      "nature": "actu_chaude",
-      "sensible": false,
-      "rubrique": "Bordeaux",
-      "visuel": {
-        "titre": "Bordeaux Tasting : comment le vin change de goût selon le verre",
-        "surlignage": "change de goût",
-        "description": "Au Palais de la Bourse, le verrier Riedel fait goûter un même vin dans quatre verres différents. Une expérience appuyée par des études scientifiques, à refaire chez soi au réveillon.",
-        "texte_alternatif": "Un même vin servi dans des verres de formes différentes, au cœur de l’atelier du verrier Riedel au salon Bordeaux Tasting, au Palais de la Bourse à Bordeaux.",
-        "essentiel": [
-          {
-            "gros": "181",
-            "texte": "volontaires ont trouvé le vin plus intense et agréable dans un verre ventru"
-          },
-          {
-            "gros": "13 °C",
-            "texte": "température où l’alcool forme un anneau au bord du verre, absent à 24 °C"
-          },
-          {
-            "gros": "6 000",
-            "texte": "visiteurs environ attendus au Palais de la Bourse pour Bordeaux Tasting"
-          }
-        ],
-        "sujet": "La forme du verre change la perception du vin",
-        "accroche": "Ce n’est pas la beauté du verre qui trompe le nez, mais sa forme seule : des chercheurs l’ont montré dès 2003."
-      },
-      "entites": [
-        {
-          "nom": "Bordeaux Tasting",
-          "role": "sujet",
-          "type": "evenement"
-        },
-        {
-          "nom": "Riedel",
-          "role": "acteur",
-          "type": "organisation"
-        },
-        {
-          "nom": "Palais de la Bourse",
-          "role": "sujet",
-          "type": "lieu"
-        },
-        {
-          "nom": "Cos d'Estournel",
-          "role": "acteur",
-          "type": "lieu"
-        },
-        {
-          "nom": "Championnat de France des écaillers",
-          "role": "acteur",
-          "type": "evenement"
-        },
-        {
-          "nom": "Hugues Laborde",
-          "role": "acteur",
-          "type": "personne"
-        },
-        {
-          "nom": "Côtes du Rhône",
-          "role": "acteur",
-          "type": "organisation"
-        }
-      ],
-      "domaines": [
-        "œnologie",
-        "vin",
-        "gastronomie"
-      ],
-      "tags": {
-        "ton": "normal",
-        "commune": true,
-        "tourisme": true
-      },
-      "comptes_theme": [
-        "vinsdebordeaux",
-        "visitbordeaux"
-      ],
-      "lieu": {
-        "id": "115838035093755",
-        "nom": "Bordeaux",
-        "niveau": "ville"
-      },
-      "instagram": {
-        "texte": "Bordeaux, Palais de la Bourse : un même vin, quatre verres, et des sensations qui changent 🍷\nÀ Bordeaux Tasting, la masterclass Riedel fait sentir puis goûter un vin dans quatre modèles. L’astuce à garder pour Noël : servez le même vin dans un verre ventru et un verre droit, sans prévenir vos invités, autour de 13 °C.",
-        "hashtags": [
-          "#Bordeaux",
-          "#BordeauxTasting",
-          "#Vin"
-        ]
-      },
-      "facebook": {
-        "texte": "Dans un verre ventru, le même vin paraît plus intense et plus agréable au nez 🥂"
-      },
-      "bluesky": {
-        "texte": "Un vin servi autour de 13 °C dans un verre ventru garde un anneau d’alcool au bord, et laisse mieux passer ses arômes. À Bordeaux, un salon propose d’en faire l’expérience dans quatre verres 🍇",
-        "hashtag": "#Bordeaux"
-      },
-      "threads": {
-        "texte": "🌡️ Une université de Tokyo a conçu une caméra qui rend visibles les vapeurs d’alcool. Résultat : dans un verre à vin à 13 °C, l’alcool dessine un anneau près du bord, et le centre en contient moins. À 24 °C ou dans une coupe à cocktail, l’anneau disparaît. Dimanche à Bordeaux Tasting, le verrier Riedel fait comparer un même vin dans quatre verres. Vous avez déjà tenté l’expérience à table ?",
-        "sujet": "Vin"
-      },
-      "x": {
-        "texte": "Un anneau d’alcool invisible flotte au bord de votre verre de vin 👃 Une caméra japonaise l’a filmé à 13 °C. À Bordeaux Tasting, Riedel fait goûter un même vin dans quatre verres pour mesurer l’effet de la forme."
-      },
-      "source": "ia",
-      "promptVersion": 17,
-      "model": "claude-opus-5-5",
-      "usage": {
-        "input": 16620,
-        "output": 2383
-      },
-      "angles": {
-        "instagram": "lieu en tête",
-        "facebook": "effet de surprise",
-        "bluesky": "bénéfice pour le lecteur",
-        "threads": "détail méconnu",
-        "x": "image évocatrice"
-      },
-      "lieuSource": {
-        "precis": "Palais de la Bourse",
-        "ville": "Bordeaux",
-        "departement": "Gironde"
-      },
-      "lieuNom": "Palais de la Bourse",
-      "commune": "Bordeaux",
-      "comptes": {
-        "instagram": [
-          {
-            "nom": "Bordeaux",
-            "handle": "villedebordeaux",
-            "abonnes": 205360,
-            "preuve": 3,
-            "role": "commune",
-            "echelon": "commune",
-            "thematique": true,
-            "nature": "mairie",
-            "inviter": 1
-          },
-          {
-            "nom": "visitbordeaux",
-            "handle": "visitbordeaux",
-            "abonnes": 118993,
-            "preuve": 2,
-            "role": "commune",
-            "echelon": "commune",
-            "thematique": true,
-            "nature": "tourisme",
-            "inviter": 2
-          },
-          {
-            "handle": "vinsdebordeaux",
-            "nom": "Vins de Bordeaux (CIVB)",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "theme",
-            "echelon": "theme",
-            "thematique": true,
-            "theme": "vin-de-bordeaux-et-vignoble",
-            "inviter": 3
-          }
-        ],
-        "x": [],
-        "bluesky": [],
-        "threads": [],
-        "facebook": []
-      },
-      "comptesV": 3
-    },
-    "previewSent": false
-  },
-  {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36571",
     "channel": "instagram",
     "dueAt": 1797441045123,
@@ -8452,6 +8070,338 @@
             "type": "organisation"
           }
         ],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36558",
+    "channel": "instagram",
+    "dueAt": 1797507186112,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Fermes sans repreneur en Corrèze : deux candidats pour un cédant",
+      "link": "https://passion-aquitaine.ouest-france.fr/correze-agriculteurs-successeur-reprise-fermes/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36558",
+      "pubDate": "Wed, 09 Dec 2026 06:30:43 +0000",
+      "date": 1796797843000,
+      "categories": [
+        "Actus",
+        "Agriculture",
+        "Corrèze",
+        "Économie"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/ferme-correze.jpg",
+      "description": "En Corrèze, la moitié des agriculteurs de plus de 50 ans n’a pas de successeur. Il y a pourtant deux fois plus de candidats que de cédants."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Corrèze",
+      "entites": [],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "visuel": {
+        "titre": "Fermes sans repreneur en Corrèze : deux candidats pour un cédant",
+        "surlignage": "un cédant",
+        "description": "En Corrèze, la moitié des agriculteurs de plus de 50 ans n’a pas de successeur. Il y a pourtant deux fois plus de candidats que de cédants.",
+        "texte_alternatif": "Corrèze : Fermes sans repreneur en Corrèze : deux candidats pour un cédant",
+        "sujet": "",
+        "essentiel": [],
+        "accroche": ""
+      },
+      "instagram": {
+        "texte": "En Corrèze, la moitié des agriculteurs de plus de 50 ans n’a pas de successeur. Il y a pourtant deux fois plus de candidats que de cédants.",
+        "hashtags": [
+          "#Correze",
+          "#NouvelleAquitaine",
+          "#Decouverte"
+        ]
+      },
+      "facebook": {
+        "texte": "Il y a pourtant deux fois plus de candidats que de cédants."
+      },
+      "bluesky": {
+        "texte": "En Corrèze, la moitié des agriculteurs de plus de 50 ans n’a pas de successeur. Il y a pourtant deux fois plus de candidats que de cédants.",
+        "hashtag": "#Correze"
+      },
+      "threads": {
+        "texte": "En Corrèze, la moitié des agriculteurs de plus de 50 ans n’a pas de successeur. Il y a pourtant deux fois plus de candidats que de cédants.",
+        "sujet": "Corrèze"
+      },
+      "x": {
+        "texte": "Il y a pourtant deux fois plus de candidats que de cédants."
+      },
+      "source": "regles",
+      "lieuSource": {
+        "precis": "",
+        "ville": "",
+        "departement": ""
+      },
+      "lieuNom": "Corrèze",
+      "commune": null,
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36558",
+    "channel": "bluesky",
+    "dueAt": 1796976892346,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Fermes sans repreneur en Corrèze : deux candidats pour un cédant",
+      "link": "https://passion-aquitaine.ouest-france.fr/correze-agriculteurs-successeur-reprise-fermes/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36558",
+      "pubDate": "Wed, 09 Dec 2026 06:30:43 +0000",
+      "date": 1796797843000,
+      "categories": [
+        "Actus",
+        "Agriculture",
+        "Corrèze",
+        "Économie"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/ferme-correze.jpg",
+      "description": "En Corrèze, la moitié des agriculteurs de plus de 50 ans n’a pas de successeur. Il y a pourtant deux fois plus de candidats que de cédants."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Corrèze",
+      "entites": [],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "visuel": {
+        "titre": "Fermes sans repreneur en Corrèze : deux candidats pour un cédant",
+        "surlignage": "un cédant",
+        "description": "En Corrèze, la moitié des agriculteurs de plus de 50 ans n’a pas de successeur. Il y a pourtant deux fois plus de candidats que de cédants.",
+        "texte_alternatif": "Corrèze : Fermes sans repreneur en Corrèze : deux candidats pour un cédant",
+        "sujet": "",
+        "essentiel": [],
+        "accroche": ""
+      },
+      "instagram": {
+        "texte": "En Corrèze, la moitié des agriculteurs de plus de 50 ans n’a pas de successeur. Il y a pourtant deux fois plus de candidats que de cédants.",
+        "hashtags": [
+          "#Correze",
+          "#NouvelleAquitaine",
+          "#Decouverte"
+        ]
+      },
+      "facebook": {
+        "texte": "Il y a pourtant deux fois plus de candidats que de cédants."
+      },
+      "bluesky": {
+        "texte": "En Corrèze, la moitié des agriculteurs de plus de 50 ans n’a pas de successeur. Il y a pourtant deux fois plus de candidats que de cédants.",
+        "hashtag": "#Correze"
+      },
+      "threads": {
+        "texte": "En Corrèze, la moitié des agriculteurs de plus de 50 ans n’a pas de successeur. Il y a pourtant deux fois plus de candidats que de cédants.",
+        "sujet": "Corrèze"
+      },
+      "x": {
+        "texte": "Il y a pourtant deux fois plus de candidats que de cédants."
+      },
+      "source": "regles",
+      "lieuSource": {
+        "precis": "",
+        "ville": "",
+        "departement": ""
+      },
+      "lieuNom": "Corrèze",
+      "commune": null,
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36558",
+    "channel": "facebook",
+    "dueAt": 1797404582619,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Fermes sans repreneur en Corrèze : deux candidats pour un cédant",
+      "link": "https://passion-aquitaine.ouest-france.fr/correze-agriculteurs-successeur-reprise-fermes/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36558",
+      "pubDate": "Wed, 09 Dec 2026 06:30:43 +0000",
+      "date": 1796797843000,
+      "categories": [
+        "Actus",
+        "Agriculture",
+        "Corrèze",
+        "Économie"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/ferme-correze.jpg",
+      "description": "En Corrèze, la moitié des agriculteurs de plus de 50 ans n’a pas de successeur. Il y a pourtant deux fois plus de candidats que de cédants."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Corrèze",
+      "entites": [],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "visuel": {
+        "titre": "Fermes sans repreneur en Corrèze : deux candidats pour un cédant",
+        "surlignage": "un cédant",
+        "description": "En Corrèze, la moitié des agriculteurs de plus de 50 ans n’a pas de successeur. Il y a pourtant deux fois plus de candidats que de cédants.",
+        "texte_alternatif": "Corrèze : Fermes sans repreneur en Corrèze : deux candidats pour un cédant",
+        "sujet": "",
+        "essentiel": [],
+        "accroche": ""
+      },
+      "instagram": {
+        "texte": "En Corrèze, la moitié des agriculteurs de plus de 50 ans n’a pas de successeur. Il y a pourtant deux fois plus de candidats que de cédants.",
+        "hashtags": [
+          "#Correze",
+          "#NouvelleAquitaine",
+          "#Decouverte"
+        ]
+      },
+      "facebook": {
+        "texte": "Il y a pourtant deux fois plus de candidats que de cédants."
+      },
+      "bluesky": {
+        "texte": "En Corrèze, la moitié des agriculteurs de plus de 50 ans n’a pas de successeur. Il y a pourtant deux fois plus de candidats que de cédants.",
+        "hashtag": "#Correze"
+      },
+      "threads": {
+        "texte": "En Corrèze, la moitié des agriculteurs de plus de 50 ans n’a pas de successeur. Il y a pourtant deux fois plus de candidats que de cédants.",
+        "sujet": "Corrèze"
+      },
+      "x": {
+        "texte": "Il y a pourtant deux fois plus de candidats que de cédants."
+      },
+      "source": "regles",
+      "lieuSource": {
+        "precis": "",
+        "ville": "",
+        "departement": ""
+      },
+      "lieuNom": "Corrèze",
+      "commune": null,
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36558",
+    "channel": "threads",
+    "dueAt": 1796974114490,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Fermes sans repreneur en Corrèze : deux candidats pour un cédant",
+      "link": "https://passion-aquitaine.ouest-france.fr/correze-agriculteurs-successeur-reprise-fermes/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36558",
+      "pubDate": "Wed, 09 Dec 2026 06:30:43 +0000",
+      "date": 1796797843000,
+      "categories": [
+        "Actus",
+        "Agriculture",
+        "Corrèze",
+        "Économie"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/ferme-correze.jpg",
+      "description": "En Corrèze, la moitié des agriculteurs de plus de 50 ans n’a pas de successeur. Il y a pourtant deux fois plus de candidats que de cédants."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Corrèze",
+      "entites": [],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "visuel": {
+        "titre": "Fermes sans repreneur en Corrèze : deux candidats pour un cédant",
+        "surlignage": "un cédant",
+        "description": "En Corrèze, la moitié des agriculteurs de plus de 50 ans n’a pas de successeur. Il y a pourtant deux fois plus de candidats que de cédants.",
+        "texte_alternatif": "Corrèze : Fermes sans repreneur en Corrèze : deux candidats pour un cédant",
+        "sujet": "",
+        "essentiel": [],
+        "accroche": ""
+      },
+      "instagram": {
+        "texte": "En Corrèze, la moitié des agriculteurs de plus de 50 ans n’a pas de successeur. Il y a pourtant deux fois plus de candidats que de cédants.",
+        "hashtags": [
+          "#Correze",
+          "#NouvelleAquitaine",
+          "#Decouverte"
+        ]
+      },
+      "facebook": {
+        "texte": "Il y a pourtant deux fois plus de candidats que de cédants."
+      },
+      "bluesky": {
+        "texte": "En Corrèze, la moitié des agriculteurs de plus de 50 ans n’a pas de successeur. Il y a pourtant deux fois plus de candidats que de cédants.",
+        "hashtag": "#Correze"
+      },
+      "threads": {
+        "texte": "En Corrèze, la moitié des agriculteurs de plus de 50 ans n’a pas de successeur. Il y a pourtant deux fois plus de candidats que de cédants.",
+        "sujet": "Corrèze"
+      },
+      "x": {
+        "texte": "Il y a pourtant deux fois plus de candidats que de cédants."
+      },
+      "source": "regles",
+      "lieuSource": {
+        "precis": "",
+        "ville": "",
+        "departement": ""
+      },
+      "lieuNom": "Corrèze",
+      "commune": null,
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
         "facebook": []
       },
       "comptesV": 3

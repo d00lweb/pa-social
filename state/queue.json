@@ -4462,230 +4462,6 @@
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36511",
-    "channel": "bluesky",
-    "dueAt": 1796840697764,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "À Rochefort, la LPO protège les oiseaux dans une fonderie à canon",
-      "link": "https://passion-aquitaine.ouest-france.fr/rochefort-fonderie-canons-lpo-monument-historique/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36511",
-      "pubDate": "Tue, 08 Dec 2026 06:30:44 +0000",
-      "date": 1796711444000,
-      "categories": [
-        "Actus",
-        "Animaux",
-        "Charente-Maritime",
-        "Nature"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/fonderies-rochefort-lpo.jpg",
-      "description": "À Rochefort, la fonderie où Louis XIV faisait couler ses canons abrite le siège national de la LPO et est aujou’d’hui monument historique."
-    },
-    "dossier": {
-      "nature": "actu",
-      "sensible": false,
-      "rubrique": "Rochefort",
-      "visuel": {
-        "titre": "La LPO protège les oiseaux dans une fonderie à canon",
-        "surlignage": "fonderie à canon",
-        "description": "Construite en 1668 pour couler l’artillerie des vaisseaux de Louis XIV, l’ancienne fonderie de l’arsenal abrite le siège national de la LPO. Elle vient d’être inscrite aux monuments historiques.",
-        "texte_alternatif": "L’ancienne fonderie royale de l’arsenal de Rochefort, rue du Docteur-Pujos, où la Ligue pour la protection des oiseaux a installé son siège national, désormais monument historique.",
-        "essentiel": [
-          {
-            "gros": "1668",
-            "texte": "année où sort de terre la fonderie de l’arsenal de Rochefort"
-          },
-          {
-            "gros": "20 octobre 2026",
-            "texte": "arrêté inscrivant l’ancienne fonderie au titre des monuments historiques"
-          },
-          {
-            "gros": "2009",
-            "texte": "inauguration du siège national de la LPO dans l’ancienne friche"
-          }
-        ],
-        "sujet": "Une fonderie royale devenue siège de la LPO",
-        "accroche": "Née en 1912 pour sauver les macareux des Sept-Îles, la LPO attendait depuis 2009 que son siège soit protégé."
-      },
-      "entites": [
-        {
-          "nom": "LPO",
-          "role": "sujet",
-          "type": "organisation"
-        },
-        {
-          "nom": "Rochefort",
-          "role": "sujet",
-          "type": "lieu"
-        },
-        {
-          "nom": "Rochefort Océan",
-          "role": "source",
-          "type": "organisation"
-        },
-        {
-          "nom": "Corderie royale",
-          "role": "theme",
-          "type": "lieu"
-        },
-        {
-          "nom": "Hermione",
-          "role": "theme",
-          "type": "lieu"
-        },
-        {
-          "nom": "Fort Boyard",
-          "role": "theme",
-          "type": "lieu"
-        }
-      ],
-      "domaines": [
-        "ornithologie",
-        "patrimoine"
-      ],
-      "tags": {
-        "ton": "normal",
-        "commune": true,
-        "tourisme": true
-      },
-      "comptes_theme": [
-        "lpo_officiel",
-        "rochefortocean",
-        "lacorderieroyale_cim",
-        "fondationdupatrimoine"
-      ],
-      "lieu": null,
-      "instagram": {
-        "texte": "🐦 Des canons pour les vaisseaux de Louis XIV, puis des défenseurs des oiseaux : même adresse à Rochefort.\nL’ancienne fonderie de l’arsenal, bâtie en 1668, abrite le siège national de la LPO et devient monument historique. Ses abords forment un refuge LPO ouvert au public lors des Journées du patrimoine.",
-        "hashtags": [
-          "#Rochefort",
-          "#LPO",
-          "#Patrimoine"
-        ]
-      },
-      "facebook": {
-        "texte": "Rue du Docteur-Pujos à Rochefort, les visiteurs des Journées du patrimoine découvrent un refuge LPO 🕊️"
-      },
-      "bluesky": {
-        "texte": "À Rochefort, sous les oiseaux peints de la façade du siège de la LPO, 🪶 des fondeurs coulaient jadis l’artillerie des vaisseaux du roi. Le bâtiment de 1668 vient d’entrer aux monuments historiques.",
-        "hashtag": "#Rochefort"
-      },
-      "threads": {
-        "texte": "Imaginez les fours, les fosses de métal en fusion, les canons qui partent armer la flotte du Roi-Soleil. Aujourd’hui, dans ces mêmes murs de Rochefort, des naturalistes veillent sur les macareux et les hirondelles. La LPO a racheté la friche, l’a restaurée, et l’ancienne fonderie est désormais monument historique 🕊️",
-        "sujet": "Rochefort"
-      },
-      "x": {
-        "texte": "💣 Que fabriquait-on dans le siège national de la LPO ? Des canons pour Louis XIV. La fonderie de l’arsenal de Rochefort, bâtie en 1668, est désormais monument historique."
-      },
-      "source": "ia",
-      "promptVersion": 17,
-      "model": "claude-opus-5-5",
-      "usage": {
-        "input": 17368,
-        "output": 1383
-      },
-      "angles": {
-        "instagram": "effet de surprise",
-        "facebook": "bénéfice pour le lecteur",
-        "bluesky": "détail méconnu",
-        "threads": "image évocatrice",
-        "x": "question intrigante"
-      },
-      "lieuSource": {
-        "precis": "Ancienne fonderie de l'arsenal de Rochefort",
-        "ville": "Rochefort",
-        "departement": "Charente-Maritime"
-      },
-      "lieuNom": "Ancienne fonderie de l'arsenal de Rochefort",
-      "commune": "Rochefort",
-      "comptes": {
-        "instagram": [
-          {
-            "nom": "Rochefort",
-            "handle": "villederochefort",
-            "abonnes": 7743,
-            "preuve": 3,
-            "role": "sujet",
-            "echelon": "sujet",
-            "type": "lieu",
-            "inviter": 1
-          },
-          {
-            "nom": "Rochefort Océan",
-            "handle": "rochefortagglo",
-            "abonnes": 2374,
-            "preuve": 3,
-            "role": "source",
-            "echelon": "sujet",
-            "type": "organisation",
-            "inviter": 2
-          },
-          {
-            "nom": "Corderie royale",
-            "handle": "lacorderieroyale_cim",
-            "abonnes": 3169,
-            "preuve": 3,
-            "role": "theme",
-            "echelon": "sujet",
-            "type": "lieu",
-            "inviter": 4
-          },
-          {
-            "nom": "Rochefort Tourisme",
-            "handle": "rocheforttourisme",
-            "abonnes": 2096,
-            "preuve": 2,
-            "role": "commune",
-            "echelon": "commune",
-            "thematique": true,
-            "nature": "tourisme",
-            "inviter": 3
-          },
-          {
-            "handle": "rochefortocean",
-            "nom": "Rochefort Océan",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "theme",
-            "echelon": "theme",
-            "thematique": true,
-            "theme": "la-rochelle",
-            "inviter": 5
-          },
-          {
-            "handle": "fondationdupatrimoine",
-            "nom": "Fondation du patrimoine",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "theme",
-            "echelon": "theme",
-            "thematique": true,
-            "theme": "patrimoine-et-archeologie"
-          },
-          {
-            "handle": "lpo_officiel",
-            "nom": "LPO (siège à Rochefort)",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "theme",
-            "echelon": "theme",
-            "thematique": true,
-            "theme": "oiseaux-et-biodiversite"
-          }
-        ],
-        "x": [],
-        "bluesky": [],
-        "threads": [],
-        "facebook": []
-      },
-      "comptesV": 3
-    },
-    "previewSent": false,
-    "prevuInitialement": 1796804972117,
-    "raison": "un autre post occupait déjà ce créneau"
-  },
-  {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36511",
     "channel": "facebook",
     "dueAt": 1797231950377,
     "status": "pending",
@@ -8376,6 +8152,454 @@
             "type": "organisation"
           }
         ],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36599",
+    "channel": "instagram",
+    "dueAt": 1797593380349,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Fusillés par les maquisards en Corrèze, 35 soldats allemands n’ont jamais été retrouvés",
+      "link": "https://passion-aquitaine.ouest-france.fr/soldats-allemands-fusilles-meymac-correze/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36599",
+      "pubDate": "Wed, 09 Dec 2026 18:07:46 +0000",
+      "date": 1796839666000,
+      "categories": [
+        "Corrèze",
+        "Culture",
+        "Patrimoine & histoire"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/soldats-mains-levees-correze.jpg",
+      "description": "Les soldats allemands fusillés en Corrèze en 1944 restent introuvables : radar trompé par la roche, exhumation stoppée au bout de cinq jours."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": true,
+      "rubrique": "Corrèze",
+      "visuel": {
+        "titre": "Fusillés par des maquisards, 35 soldats allemands n’ont jamais été retrouvés",
+        "surlignage": "35 soldats allemands",
+        "description": "À Meymac, un géoradar a cru repérer une fosse dans le bois d’Encaux. La fouille n’a livré que des douilles et des pièces de monnaie. La préfecture a mis fin aux recherches.",
+        "texte_alternatif": "Le bois d’Encaux, à Meymac en Corrèze, où les corps de 35 soldats allemands fusillés par des maquisards en 1944 n’ont jamais été retrouvés.",
+        "essentiel": [
+          {
+            "gros": "1,70 m",
+            "texte": "des veines rocheuses à Meymac ont trompé le géoradar qui cherchait la fosse"
+          },
+          {
+            "gros": "Onze corps",
+            "texte": "sortis du bois d’Encaux à la fin des années soixante par le Volksbund"
+          },
+          {
+            "gros": "46 soldats",
+            "texte": "fusillés avec une Française, selon le récit du maquisard Edmond Réveil"
+          }
+        ],
+        "sujet": "Les soldats allemands disparus de Meymac",
+        "accroche": "Venue d’Allemagne, la petite-fille d’un caporal disparu a demandé au dernier témoin s’il se souvenait du visage de son grand-père."
+      },
+      "entites": [],
+      "domaines": [
+        "résistance",
+        "histoire"
+      ],
+      "tags": {
+        "ton": "drame",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "instagram": {
+        "texte": "Des douilles et des pièces d’avant 1943 : c’est tout ce qu’a livré la fouille du bois d’Encaux, à Meymac.\nLes corps de 35 soldats allemands fusillés par des maquisards en juin 1944 reposeraient encore sous les arbres de Haute-Corrèze. La préfecture et le Volksbund ont arrêté les recherches, faute d’élément nouveau 🗞️",
+        "hashtags": [
+          "#Meymac",
+          "#Corrèze",
+          "#Histoire"
+        ]
+      },
+      "facebook": {
+        "texte": "Seuls onze corps sont sortis du bois d’Encaux, à Meymac, où d’autres soldats reposeraient encore 📰"
+      },
+      "bluesky": {
+        "texte": "À Meymac, en Haute-Corrèze, la roche a trompé le géoradar ℹ️ Les échos d’une possible fosse de soldats allemands fusillés en juin 1944 venaient de veines rocheuses à 1,70 mètre. La préfecture et le Volksbund ont arrêté les recherches.",
+        "hashtag": "#Meymac"
+      },
+      "threads": {
+        "texte": "Le secret a été révélé publiquement par un ancien maquisard. Edmond Réveil, alias « Papillon », a raconté l’exécution de soldats allemands faits prisonniers en juin 1944 à Meymac. Mais les fouilles dans le bois d’Encaux n’ont livré que des douilles et des pièces de monnaie d’avant 1943 📍 Les corps de 35 soldats reposeraient encore sous les arbres, et personne ne sait dire où.",
+        "sujet": "Corrèze"
+      },
+      "x": {
+        "texte": "Pourquoi 35 soldats allemands fusillés en 1944 restent introuvables en Corrèze : un sous-sol rocheux qui brouille le radar, des archives fermées et des récits jugés peu précis 🗞️"
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17199,
+        "output": 3321
+      },
+      "angles": {
+        "instagram": "question intrigante",
+        "facebook": "chiffre ou fait marquant en tête",
+        "bluesky": "lieu en tête",
+        "threads": "effet de surprise",
+        "x": "bénéfice pour le lecteur"
+      },
+      "lieuSource": {
+        "precis": "Bois d’Encaux",
+        "ville": "Meymac",
+        "departement": "Corrèze"
+      },
+      "lieuNom": "Bois d’Encaux",
+      "commune": "Meymac",
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36599",
+    "channel": "bluesky",
+    "dueAt": 1797010207110,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Fusillés par les maquisards en Corrèze, 35 soldats allemands n’ont jamais été retrouvés",
+      "link": "https://passion-aquitaine.ouest-france.fr/soldats-allemands-fusilles-meymac-correze/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36599",
+      "pubDate": "Wed, 09 Dec 2026 18:07:46 +0000",
+      "date": 1796839666000,
+      "categories": [
+        "Corrèze",
+        "Culture",
+        "Patrimoine & histoire"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/soldats-mains-levees-correze.jpg",
+      "description": "Les soldats allemands fusillés en Corrèze en 1944 restent introuvables : radar trompé par la roche, exhumation stoppée au bout de cinq jours."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": true,
+      "rubrique": "Corrèze",
+      "visuel": {
+        "titre": "Fusillés par des maquisards, 35 soldats allemands n’ont jamais été retrouvés",
+        "surlignage": "35 soldats allemands",
+        "description": "À Meymac, un géoradar a cru repérer une fosse dans le bois d’Encaux. La fouille n’a livré que des douilles et des pièces de monnaie. La préfecture a mis fin aux recherches.",
+        "texte_alternatif": "Le bois d’Encaux, à Meymac en Corrèze, où les corps de 35 soldats allemands fusillés par des maquisards en 1944 n’ont jamais été retrouvés.",
+        "essentiel": [
+          {
+            "gros": "1,70 m",
+            "texte": "des veines rocheuses à Meymac ont trompé le géoradar qui cherchait la fosse"
+          },
+          {
+            "gros": "Onze corps",
+            "texte": "sortis du bois d’Encaux à la fin des années soixante par le Volksbund"
+          },
+          {
+            "gros": "46 soldats",
+            "texte": "fusillés avec une Française, selon le récit du maquisard Edmond Réveil"
+          }
+        ],
+        "sujet": "Les soldats allemands disparus de Meymac",
+        "accroche": "Venue d’Allemagne, la petite-fille d’un caporal disparu a demandé au dernier témoin s’il se souvenait du visage de son grand-père."
+      },
+      "entites": [],
+      "domaines": [
+        "résistance",
+        "histoire"
+      ],
+      "tags": {
+        "ton": "drame",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "instagram": {
+        "texte": "Des douilles et des pièces d’avant 1943 : c’est tout ce qu’a livré la fouille du bois d’Encaux, à Meymac.\nLes corps de 35 soldats allemands fusillés par des maquisards en juin 1944 reposeraient encore sous les arbres de Haute-Corrèze. La préfecture et le Volksbund ont arrêté les recherches, faute d’élément nouveau 🗞️",
+        "hashtags": [
+          "#Meymac",
+          "#Corrèze",
+          "#Histoire"
+        ]
+      },
+      "facebook": {
+        "texte": "Seuls onze corps sont sortis du bois d’Encaux, à Meymac, où d’autres soldats reposeraient encore 📰"
+      },
+      "bluesky": {
+        "texte": "À Meymac, en Haute-Corrèze, la roche a trompé le géoradar ℹ️ Les échos d’une possible fosse de soldats allemands fusillés en juin 1944 venaient de veines rocheuses à 1,70 mètre. La préfecture et le Volksbund ont arrêté les recherches.",
+        "hashtag": "#Meymac"
+      },
+      "threads": {
+        "texte": "Le secret a été révélé publiquement par un ancien maquisard. Edmond Réveil, alias « Papillon », a raconté l’exécution de soldats allemands faits prisonniers en juin 1944 à Meymac. Mais les fouilles dans le bois d’Encaux n’ont livré que des douilles et des pièces de monnaie d’avant 1943 📍 Les corps de 35 soldats reposeraient encore sous les arbres, et personne ne sait dire où.",
+        "sujet": "Corrèze"
+      },
+      "x": {
+        "texte": "Pourquoi 35 soldats allemands fusillés en 1944 restent introuvables en Corrèze : un sous-sol rocheux qui brouille le radar, des archives fermées et des récits jugés peu précis 🗞️"
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17199,
+        "output": 3321
+      },
+      "angles": {
+        "instagram": "question intrigante",
+        "facebook": "chiffre ou fait marquant en tête",
+        "bluesky": "lieu en tête",
+        "threads": "effet de surprise",
+        "x": "bénéfice pour le lecteur"
+      },
+      "lieuSource": {
+        "precis": "Bois d’Encaux",
+        "ville": "Meymac",
+        "departement": "Corrèze"
+      },
+      "lieuNom": "Bois d’Encaux",
+      "commune": "Meymac",
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36599",
+    "channel": "facebook",
+    "dueAt": 1797491293925,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Fusillés par les maquisards en Corrèze, 35 soldats allemands n’ont jamais été retrouvés",
+      "link": "https://passion-aquitaine.ouest-france.fr/soldats-allemands-fusilles-meymac-correze/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36599",
+      "pubDate": "Wed, 09 Dec 2026 18:07:46 +0000",
+      "date": 1796839666000,
+      "categories": [
+        "Corrèze",
+        "Culture",
+        "Patrimoine & histoire"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/soldats-mains-levees-correze.jpg",
+      "description": "Les soldats allemands fusillés en Corrèze en 1944 restent introuvables : radar trompé par la roche, exhumation stoppée au bout de cinq jours."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": true,
+      "rubrique": "Corrèze",
+      "visuel": {
+        "titre": "Fusillés par des maquisards, 35 soldats allemands n’ont jamais été retrouvés",
+        "surlignage": "35 soldats allemands",
+        "description": "À Meymac, un géoradar a cru repérer une fosse dans le bois d’Encaux. La fouille n’a livré que des douilles et des pièces de monnaie. La préfecture a mis fin aux recherches.",
+        "texte_alternatif": "Le bois d’Encaux, à Meymac en Corrèze, où les corps de 35 soldats allemands fusillés par des maquisards en 1944 n’ont jamais été retrouvés.",
+        "essentiel": [
+          {
+            "gros": "1,70 m",
+            "texte": "des veines rocheuses à Meymac ont trompé le géoradar qui cherchait la fosse"
+          },
+          {
+            "gros": "Onze corps",
+            "texte": "sortis du bois d’Encaux à la fin des années soixante par le Volksbund"
+          },
+          {
+            "gros": "46 soldats",
+            "texte": "fusillés avec une Française, selon le récit du maquisard Edmond Réveil"
+          }
+        ],
+        "sujet": "Les soldats allemands disparus de Meymac",
+        "accroche": "Venue d’Allemagne, la petite-fille d’un caporal disparu a demandé au dernier témoin s’il se souvenait du visage de son grand-père."
+      },
+      "entites": [],
+      "domaines": [
+        "résistance",
+        "histoire"
+      ],
+      "tags": {
+        "ton": "drame",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "instagram": {
+        "texte": "Des douilles et des pièces d’avant 1943 : c’est tout ce qu’a livré la fouille du bois d’Encaux, à Meymac.\nLes corps de 35 soldats allemands fusillés par des maquisards en juin 1944 reposeraient encore sous les arbres de Haute-Corrèze. La préfecture et le Volksbund ont arrêté les recherches, faute d’élément nouveau 🗞️",
+        "hashtags": [
+          "#Meymac",
+          "#Corrèze",
+          "#Histoire"
+        ]
+      },
+      "facebook": {
+        "texte": "Seuls onze corps sont sortis du bois d’Encaux, à Meymac, où d’autres soldats reposeraient encore 📰"
+      },
+      "bluesky": {
+        "texte": "À Meymac, en Haute-Corrèze, la roche a trompé le géoradar ℹ️ Les échos d’une possible fosse de soldats allemands fusillés en juin 1944 venaient de veines rocheuses à 1,70 mètre. La préfecture et le Volksbund ont arrêté les recherches.",
+        "hashtag": "#Meymac"
+      },
+      "threads": {
+        "texte": "Le secret a été révélé publiquement par un ancien maquisard. Edmond Réveil, alias « Papillon », a raconté l’exécution de soldats allemands faits prisonniers en juin 1944 à Meymac. Mais les fouilles dans le bois d’Encaux n’ont livré que des douilles et des pièces de monnaie d’avant 1943 📍 Les corps de 35 soldats reposeraient encore sous les arbres, et personne ne sait dire où.",
+        "sujet": "Corrèze"
+      },
+      "x": {
+        "texte": "Pourquoi 35 soldats allemands fusillés en 1944 restent introuvables en Corrèze : un sous-sol rocheux qui brouille le radar, des archives fermées et des récits jugés peu précis 🗞️"
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17199,
+        "output": 3321
+      },
+      "angles": {
+        "instagram": "question intrigante",
+        "facebook": "chiffre ou fait marquant en tête",
+        "bluesky": "lieu en tête",
+        "threads": "effet de surprise",
+        "x": "bénéfice pour le lecteur"
+      },
+      "lieuSource": {
+        "precis": "Bois d’Encaux",
+        "ville": "Meymac",
+        "departement": "Corrèze"
+      },
+      "lieuNom": "Bois d’Encaux",
+      "commune": "Meymac",
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36599",
+    "channel": "threads",
+    "dueAt": 1796994402845,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Fusillés par les maquisards en Corrèze, 35 soldats allemands n’ont jamais été retrouvés",
+      "link": "https://passion-aquitaine.ouest-france.fr/soldats-allemands-fusilles-meymac-correze/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36599",
+      "pubDate": "Wed, 09 Dec 2026 18:07:46 +0000",
+      "date": 1796839666000,
+      "categories": [
+        "Corrèze",
+        "Culture",
+        "Patrimoine & histoire"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/soldats-mains-levees-correze.jpg",
+      "description": "Les soldats allemands fusillés en Corrèze en 1944 restent introuvables : radar trompé par la roche, exhumation stoppée au bout de cinq jours."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": true,
+      "rubrique": "Corrèze",
+      "visuel": {
+        "titre": "Fusillés par des maquisards, 35 soldats allemands n’ont jamais été retrouvés",
+        "surlignage": "35 soldats allemands",
+        "description": "À Meymac, un géoradar a cru repérer une fosse dans le bois d’Encaux. La fouille n’a livré que des douilles et des pièces de monnaie. La préfecture a mis fin aux recherches.",
+        "texte_alternatif": "Le bois d’Encaux, à Meymac en Corrèze, où les corps de 35 soldats allemands fusillés par des maquisards en 1944 n’ont jamais été retrouvés.",
+        "essentiel": [
+          {
+            "gros": "1,70 m",
+            "texte": "des veines rocheuses à Meymac ont trompé le géoradar qui cherchait la fosse"
+          },
+          {
+            "gros": "Onze corps",
+            "texte": "sortis du bois d’Encaux à la fin des années soixante par le Volksbund"
+          },
+          {
+            "gros": "46 soldats",
+            "texte": "fusillés avec une Française, selon le récit du maquisard Edmond Réveil"
+          }
+        ],
+        "sujet": "Les soldats allemands disparus de Meymac",
+        "accroche": "Venue d’Allemagne, la petite-fille d’un caporal disparu a demandé au dernier témoin s’il se souvenait du visage de son grand-père."
+      },
+      "entites": [],
+      "domaines": [
+        "résistance",
+        "histoire"
+      ],
+      "tags": {
+        "ton": "drame",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "instagram": {
+        "texte": "Des douilles et des pièces d’avant 1943 : c’est tout ce qu’a livré la fouille du bois d’Encaux, à Meymac.\nLes corps de 35 soldats allemands fusillés par des maquisards en juin 1944 reposeraient encore sous les arbres de Haute-Corrèze. La préfecture et le Volksbund ont arrêté les recherches, faute d’élément nouveau 🗞️",
+        "hashtags": [
+          "#Meymac",
+          "#Corrèze",
+          "#Histoire"
+        ]
+      },
+      "facebook": {
+        "texte": "Seuls onze corps sont sortis du bois d’Encaux, à Meymac, où d’autres soldats reposeraient encore 📰"
+      },
+      "bluesky": {
+        "texte": "À Meymac, en Haute-Corrèze, la roche a trompé le géoradar ℹ️ Les échos d’une possible fosse de soldats allemands fusillés en juin 1944 venaient de veines rocheuses à 1,70 mètre. La préfecture et le Volksbund ont arrêté les recherches.",
+        "hashtag": "#Meymac"
+      },
+      "threads": {
+        "texte": "Le secret a été révélé publiquement par un ancien maquisard. Edmond Réveil, alias « Papillon », a raconté l’exécution de soldats allemands faits prisonniers en juin 1944 à Meymac. Mais les fouilles dans le bois d’Encaux n’ont livré que des douilles et des pièces de monnaie d’avant 1943 📍 Les corps de 35 soldats reposeraient encore sous les arbres, et personne ne sait dire où.",
+        "sujet": "Corrèze"
+      },
+      "x": {
+        "texte": "Pourquoi 35 soldats allemands fusillés en 1944 restent introuvables en Corrèze : un sous-sol rocheux qui brouille le radar, des archives fermées et des récits jugés peu précis 🗞️"
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17199,
+        "output": 3321
+      },
+      "angles": {
+        "instagram": "question intrigante",
+        "facebook": "chiffre ou fait marquant en tête",
+        "bluesky": "lieu en tête",
+        "threads": "effet de surprise",
+        "x": "bénéfice pour le lecteur"
+      },
+      "lieuSource": {
+        "precis": "Bois d’Encaux",
+        "ville": "Meymac",
+        "departement": "Corrèze"
+      },
+      "lieuNom": "Bois d’Encaux",
+      "commune": "Meymac",
+      "comptes": {
+        "instagram": [],
+        "x": [],
         "bluesky": [],
         "threads": [],
         "facebook": []

@@ -7927,5 +7927,917 @@
       "comptesV": 3
     },
     "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36571",
+    "channel": "instagram",
+    "dueAt": 1797441045123,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Le plus grand hibou d’Europe élève ses petits au milieu des engins de chantier",
+      "link": "https://passion-aquitaine.ouest-france.fr/hibou-grand-duc-carrieres-engins-chantier/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36571",
+      "pubDate": "Wed, 09 Dec 2026 05:15:35 +0000",
+      "date": 1796793335000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Nature",
+        "Vienne"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/grand-duc-carriere.jpg",
+      "description": "En Nouvelle-Aquitaine, le grand-duc, plus grand hibou d’Europe, élève ses petits dans les carrières, parmi les engins de chantier."
+    },
+    "dossier": {
+      "nature": "evergreen",
+      "sensible": false,
+      "rubrique": "Vienne",
+      "visuel": {
+        "titre": "Le plus grand hibou d’Europe élève ses petits au milieu des engins de chantier",
+        "surlignage": "engins de chantier",
+        "description": "Le grand-duc niche sur les fronts de taille des carrières de Nouvelle-Aquitaine, malgré les tirs de mines. Faucon pèlerin et guêpier d’Europe s’y reproduisent aussi.",
+        "texte_alternatif": "Le grand-duc d’Europe, plus grand hibou du continent, niche sur les parois des carrières en activité de Nouvelle-Aquitaine, parmi les engins de chantier."
+      },
+      "entites": [
+        {
+          "nom": "Réserve naturelle nationale du Pinail",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "LPO",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "UNICEM Nouvelle-Aquitaine",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "GEREPI",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Nature Environnement 17",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Office français de la biodiversité",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Vouneuil-sur-Vienne",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Lacs bleus de Guizengeard",
+          "role": "sujet",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "ornithologie",
+        "biodiversité"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "lpo_officiel",
+        "reserves_naturelles_de_france",
+        "laviennetourisme",
+        "cen_nouvelleaquitaine"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "🦉 Pelleteuses, tombereaux, tirs de mines… et un grand-duc qui couve tranquillement sur la paroi.\nLe plus grand hibou d’Europe a adopté les carrières de Nouvelle-Aquitaine, avec le faucon pèlerin et le guêpier. Dans la Vienne, le Pinail, ancienne carrière aux 6 000 mares, se visite librement toute l’année, de préférence de mars à septembre.",
+        "hashtags": [
+          "#Vienne",
+          "#GrandDuc",
+          "#Biodiversite"
+        ]
+      },
+      "facebook": {
+        "texte": "Près de 6 000 mares nées d’une carrière se visitent librement au Pinail, dans la Vienne 🐸"
+      },
+      "bluesky": {
+        "texte": "Dans la Vienne, des carriers ont extrait la pierre meulière pendant mille ans. Résultat : 🪨 près de 6 000 mares, et le seul endroit au monde où l’écrevisse à pieds blancs vit en mare.",
+        "hashtag": "#Vienne"
+      },
+      "threads": {
+        "texte": "Imaginez une corniche de roche fraîchement taillée, le grondement des tombereaux en contrebas, et là-haut, un hibou d’1,70 mètre d’envergure qui veille sur ses petits. Le grand-duc a fait des carrières de Nouvelle-Aquitaine son terrain de nidification, au point qu’un programme régional en accompagne désormais 58 🪶",
+        "sujet": "Nature"
+      },
+      "x": {
+        "texte": "🦅 Que fait le plus grand hibou d’Europe au milieu des pelleteuses ? Il y élève ses petits, malgré les tirs de mines, dans les carrières de Nouvelle-Aquitaine."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17414,
+        "output": 1502
+      },
+      "angles": {
+        "instagram": "effet de surprise",
+        "facebook": "bénéfice pour le lecteur",
+        "bluesky": "détail méconnu",
+        "threads": "image évocatrice",
+        "x": "question intrigante"
+      },
+      "lieuSource": {
+        "precis": "Réserve naturelle nationale du Pinail",
+        "ville": "Vouneuil-sur-Vienne",
+        "departement": "Vienne"
+      },
+      "lieuNom": "Réserve naturelle nationale du Pinail",
+      "commune": "Vouneuil-sur-Vienne",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Office français de la biodiversité",
+            "handle": "ofbiodiversite",
+            "abonnes": 52671,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "La Vienne, à vous de jouer",
+            "handle": "laviennetourisme",
+            "abonnes": 8333,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true,
+            "tourisme": true,
+            "inviter": 2
+          },
+          {
+            "handle": "reserves_naturelles_de_france",
+            "nom": "Réserves naturelles de France",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "oiseaux-et-biodiversite",
+            "inviter": 3
+          },
+          {
+            "handle": "cen_nouvelleaquitaine",
+            "nom": "CEN Nouvelle-Aquitaine",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "oiseaux-et-biodiversite",
+            "inviter": 4
+          },
+          {
+            "handle": "lpo_officiel",
+            "nom": "LPO (siège à Rochefort)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "oiseaux-et-biodiversite",
+            "inviter": 5
+          }
+        ],
+        "x": [
+          {
+            "nom": "Office français de la biodiversité",
+            "handle": "OFBiodiversite",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Office français de la biodiversité",
+            "handle": "ofbiodiversite.bsky.social",
+            "abonnes": 2584,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Office français de la biodiversité",
+            "handle": "ofbiodiversite",
+            "abonnes": 52671,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36571",
+    "channel": "bluesky",
+    "dueAt": 1796922790215,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Le plus grand hibou d’Europe élève ses petits au milieu des engins de chantier",
+      "link": "https://passion-aquitaine.ouest-france.fr/hibou-grand-duc-carrieres-engins-chantier/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36571",
+      "pubDate": "Wed, 09 Dec 2026 05:15:35 +0000",
+      "date": 1796793335000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Nature",
+        "Vienne"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/grand-duc-carriere.jpg",
+      "description": "En Nouvelle-Aquitaine, le grand-duc, plus grand hibou d’Europe, élève ses petits dans les carrières, parmi les engins de chantier."
+    },
+    "dossier": {
+      "nature": "evergreen",
+      "sensible": false,
+      "rubrique": "Vienne",
+      "visuel": {
+        "titre": "Le plus grand hibou d’Europe élève ses petits au milieu des engins de chantier",
+        "surlignage": "engins de chantier",
+        "description": "Le grand-duc niche sur les fronts de taille des carrières de Nouvelle-Aquitaine, malgré les tirs de mines. Faucon pèlerin et guêpier d’Europe s’y reproduisent aussi.",
+        "texte_alternatif": "Le grand-duc d’Europe, plus grand hibou du continent, niche sur les parois des carrières en activité de Nouvelle-Aquitaine, parmi les engins de chantier."
+      },
+      "entites": [
+        {
+          "nom": "Réserve naturelle nationale du Pinail",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "LPO",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "UNICEM Nouvelle-Aquitaine",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "GEREPI",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Nature Environnement 17",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Office français de la biodiversité",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Vouneuil-sur-Vienne",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Lacs bleus de Guizengeard",
+          "role": "sujet",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "ornithologie",
+        "biodiversité"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "lpo_officiel",
+        "reserves_naturelles_de_france",
+        "laviennetourisme",
+        "cen_nouvelleaquitaine"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "🦉 Pelleteuses, tombereaux, tirs de mines… et un grand-duc qui couve tranquillement sur la paroi.\nLe plus grand hibou d’Europe a adopté les carrières de Nouvelle-Aquitaine, avec le faucon pèlerin et le guêpier. Dans la Vienne, le Pinail, ancienne carrière aux 6 000 mares, se visite librement toute l’année, de préférence de mars à septembre.",
+        "hashtags": [
+          "#Vienne",
+          "#GrandDuc",
+          "#Biodiversite"
+        ]
+      },
+      "facebook": {
+        "texte": "Près de 6 000 mares nées d’une carrière se visitent librement au Pinail, dans la Vienne 🐸"
+      },
+      "bluesky": {
+        "texte": "Dans la Vienne, des carriers ont extrait la pierre meulière pendant mille ans. Résultat : 🪨 près de 6 000 mares, et le seul endroit au monde où l’écrevisse à pieds blancs vit en mare.",
+        "hashtag": "#Vienne"
+      },
+      "threads": {
+        "texte": "Imaginez une corniche de roche fraîchement taillée, le grondement des tombereaux en contrebas, et là-haut, un hibou d’1,70 mètre d’envergure qui veille sur ses petits. Le grand-duc a fait des carrières de Nouvelle-Aquitaine son terrain de nidification, au point qu’un programme régional en accompagne désormais 58 🪶",
+        "sujet": "Nature"
+      },
+      "x": {
+        "texte": "🦅 Que fait le plus grand hibou d’Europe au milieu des pelleteuses ? Il y élève ses petits, malgré les tirs de mines, dans les carrières de Nouvelle-Aquitaine."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17414,
+        "output": 1502
+      },
+      "angles": {
+        "instagram": "effet de surprise",
+        "facebook": "bénéfice pour le lecteur",
+        "bluesky": "détail méconnu",
+        "threads": "image évocatrice",
+        "x": "question intrigante"
+      },
+      "lieuSource": {
+        "precis": "Réserve naturelle nationale du Pinail",
+        "ville": "Vouneuil-sur-Vienne",
+        "departement": "Vienne"
+      },
+      "lieuNom": "Réserve naturelle nationale du Pinail",
+      "commune": "Vouneuil-sur-Vienne",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Office français de la biodiversité",
+            "handle": "ofbiodiversite",
+            "abonnes": 52671,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "La Vienne, à vous de jouer",
+            "handle": "laviennetourisme",
+            "abonnes": 8333,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true,
+            "tourisme": true,
+            "inviter": 2
+          },
+          {
+            "handle": "reserves_naturelles_de_france",
+            "nom": "Réserves naturelles de France",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "oiseaux-et-biodiversite",
+            "inviter": 3
+          },
+          {
+            "handle": "cen_nouvelleaquitaine",
+            "nom": "CEN Nouvelle-Aquitaine",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "oiseaux-et-biodiversite",
+            "inviter": 4
+          },
+          {
+            "handle": "lpo_officiel",
+            "nom": "LPO (siège à Rochefort)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "oiseaux-et-biodiversite",
+            "inviter": 5
+          }
+        ],
+        "x": [
+          {
+            "nom": "Office français de la biodiversité",
+            "handle": "OFBiodiversite",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Office français de la biodiversité",
+            "handle": "ofbiodiversite.bsky.social",
+            "abonnes": 2584,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Office français de la biodiversité",
+            "handle": "ofbiodiversite",
+            "abonnes": 52671,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36571",
+    "channel": "facebook",
+    "dueAt": 1797362636977,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Le plus grand hibou d’Europe élève ses petits au milieu des engins de chantier",
+      "link": "https://passion-aquitaine.ouest-france.fr/hibou-grand-duc-carrieres-engins-chantier/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36571",
+      "pubDate": "Wed, 09 Dec 2026 05:15:35 +0000",
+      "date": 1796793335000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Nature",
+        "Vienne"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/grand-duc-carriere.jpg",
+      "description": "En Nouvelle-Aquitaine, le grand-duc, plus grand hibou d’Europe, élève ses petits dans les carrières, parmi les engins de chantier."
+    },
+    "dossier": {
+      "nature": "evergreen",
+      "sensible": false,
+      "rubrique": "Vienne",
+      "visuel": {
+        "titre": "Le plus grand hibou d’Europe élève ses petits au milieu des engins de chantier",
+        "surlignage": "engins de chantier",
+        "description": "Le grand-duc niche sur les fronts de taille des carrières de Nouvelle-Aquitaine, malgré les tirs de mines. Faucon pèlerin et guêpier d’Europe s’y reproduisent aussi.",
+        "texte_alternatif": "Le grand-duc d’Europe, plus grand hibou du continent, niche sur les parois des carrières en activité de Nouvelle-Aquitaine, parmi les engins de chantier."
+      },
+      "entites": [
+        {
+          "nom": "Réserve naturelle nationale du Pinail",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "LPO",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "UNICEM Nouvelle-Aquitaine",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "GEREPI",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Nature Environnement 17",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Office français de la biodiversité",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Vouneuil-sur-Vienne",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Lacs bleus de Guizengeard",
+          "role": "sujet",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "ornithologie",
+        "biodiversité"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "lpo_officiel",
+        "reserves_naturelles_de_france",
+        "laviennetourisme",
+        "cen_nouvelleaquitaine"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "🦉 Pelleteuses, tombereaux, tirs de mines… et un grand-duc qui couve tranquillement sur la paroi.\nLe plus grand hibou d’Europe a adopté les carrières de Nouvelle-Aquitaine, avec le faucon pèlerin et le guêpier. Dans la Vienne, le Pinail, ancienne carrière aux 6 000 mares, se visite librement toute l’année, de préférence de mars à septembre.",
+        "hashtags": [
+          "#Vienne",
+          "#GrandDuc",
+          "#Biodiversite"
+        ]
+      },
+      "facebook": {
+        "texte": "Près de 6 000 mares nées d’une carrière se visitent librement au Pinail, dans la Vienne 🐸"
+      },
+      "bluesky": {
+        "texte": "Dans la Vienne, des carriers ont extrait la pierre meulière pendant mille ans. Résultat : 🪨 près de 6 000 mares, et le seul endroit au monde où l’écrevisse à pieds blancs vit en mare.",
+        "hashtag": "#Vienne"
+      },
+      "threads": {
+        "texte": "Imaginez une corniche de roche fraîchement taillée, le grondement des tombereaux en contrebas, et là-haut, un hibou d’1,70 mètre d’envergure qui veille sur ses petits. Le grand-duc a fait des carrières de Nouvelle-Aquitaine son terrain de nidification, au point qu’un programme régional en accompagne désormais 58 🪶",
+        "sujet": "Nature"
+      },
+      "x": {
+        "texte": "🦅 Que fait le plus grand hibou d’Europe au milieu des pelleteuses ? Il y élève ses petits, malgré les tirs de mines, dans les carrières de Nouvelle-Aquitaine."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17414,
+        "output": 1502
+      },
+      "angles": {
+        "instagram": "effet de surprise",
+        "facebook": "bénéfice pour le lecteur",
+        "bluesky": "détail méconnu",
+        "threads": "image évocatrice",
+        "x": "question intrigante"
+      },
+      "lieuSource": {
+        "precis": "Réserve naturelle nationale du Pinail",
+        "ville": "Vouneuil-sur-Vienne",
+        "departement": "Vienne"
+      },
+      "lieuNom": "Réserve naturelle nationale du Pinail",
+      "commune": "Vouneuil-sur-Vienne",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Office français de la biodiversité",
+            "handle": "ofbiodiversite",
+            "abonnes": 52671,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "La Vienne, à vous de jouer",
+            "handle": "laviennetourisme",
+            "abonnes": 8333,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true,
+            "tourisme": true,
+            "inviter": 2
+          },
+          {
+            "handle": "reserves_naturelles_de_france",
+            "nom": "Réserves naturelles de France",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "oiseaux-et-biodiversite",
+            "inviter": 3
+          },
+          {
+            "handle": "cen_nouvelleaquitaine",
+            "nom": "CEN Nouvelle-Aquitaine",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "oiseaux-et-biodiversite",
+            "inviter": 4
+          },
+          {
+            "handle": "lpo_officiel",
+            "nom": "LPO (siège à Rochefort)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "oiseaux-et-biodiversite",
+            "inviter": 5
+          }
+        ],
+        "x": [
+          {
+            "nom": "Office français de la biodiversité",
+            "handle": "OFBiodiversite",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Office français de la biodiversité",
+            "handle": "ofbiodiversite.bsky.social",
+            "abonnes": 2584,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Office français de la biodiversité",
+            "handle": "ofbiodiversite",
+            "abonnes": 52671,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36571",
+    "channel": "threads",
+    "dueAt": 1796904201048,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Le plus grand hibou d’Europe élève ses petits au milieu des engins de chantier",
+      "link": "https://passion-aquitaine.ouest-france.fr/hibou-grand-duc-carrieres-engins-chantier/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36571",
+      "pubDate": "Wed, 09 Dec 2026 05:15:35 +0000",
+      "date": 1796793335000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Nature",
+        "Vienne"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/grand-duc-carriere.jpg",
+      "description": "En Nouvelle-Aquitaine, le grand-duc, plus grand hibou d’Europe, élève ses petits dans les carrières, parmi les engins de chantier."
+    },
+    "dossier": {
+      "nature": "evergreen",
+      "sensible": false,
+      "rubrique": "Vienne",
+      "visuel": {
+        "titre": "Le plus grand hibou d’Europe élève ses petits au milieu des engins de chantier",
+        "surlignage": "engins de chantier",
+        "description": "Le grand-duc niche sur les fronts de taille des carrières de Nouvelle-Aquitaine, malgré les tirs de mines. Faucon pèlerin et guêpier d’Europe s’y reproduisent aussi.",
+        "texte_alternatif": "Le grand-duc d’Europe, plus grand hibou du continent, niche sur les parois des carrières en activité de Nouvelle-Aquitaine, parmi les engins de chantier."
+      },
+      "entites": [
+        {
+          "nom": "Réserve naturelle nationale du Pinail",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "LPO",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "UNICEM Nouvelle-Aquitaine",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "GEREPI",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Nature Environnement 17",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Office français de la biodiversité",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Vouneuil-sur-Vienne",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Lacs bleus de Guizengeard",
+          "role": "sujet",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "ornithologie",
+        "biodiversité"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "lpo_officiel",
+        "reserves_naturelles_de_france",
+        "laviennetourisme",
+        "cen_nouvelleaquitaine"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "🦉 Pelleteuses, tombereaux, tirs de mines… et un grand-duc qui couve tranquillement sur la paroi.\nLe plus grand hibou d’Europe a adopté les carrières de Nouvelle-Aquitaine, avec le faucon pèlerin et le guêpier. Dans la Vienne, le Pinail, ancienne carrière aux 6 000 mares, se visite librement toute l’année, de préférence de mars à septembre.",
+        "hashtags": [
+          "#Vienne",
+          "#GrandDuc",
+          "#Biodiversite"
+        ]
+      },
+      "facebook": {
+        "texte": "Près de 6 000 mares nées d’une carrière se visitent librement au Pinail, dans la Vienne 🐸"
+      },
+      "bluesky": {
+        "texte": "Dans la Vienne, des carriers ont extrait la pierre meulière pendant mille ans. Résultat : 🪨 près de 6 000 mares, et le seul endroit au monde où l’écrevisse à pieds blancs vit en mare.",
+        "hashtag": "#Vienne"
+      },
+      "threads": {
+        "texte": "Imaginez une corniche de roche fraîchement taillée, le grondement des tombereaux en contrebas, et là-haut, un hibou d’1,70 mètre d’envergure qui veille sur ses petits. Le grand-duc a fait des carrières de Nouvelle-Aquitaine son terrain de nidification, au point qu’un programme régional en accompagne désormais 58 🪶",
+        "sujet": "Nature"
+      },
+      "x": {
+        "texte": "🦅 Que fait le plus grand hibou d’Europe au milieu des pelleteuses ? Il y élève ses petits, malgré les tirs de mines, dans les carrières de Nouvelle-Aquitaine."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17414,
+        "output": 1502
+      },
+      "angles": {
+        "instagram": "effet de surprise",
+        "facebook": "bénéfice pour le lecteur",
+        "bluesky": "détail méconnu",
+        "threads": "image évocatrice",
+        "x": "question intrigante"
+      },
+      "lieuSource": {
+        "precis": "Réserve naturelle nationale du Pinail",
+        "ville": "Vouneuil-sur-Vienne",
+        "departement": "Vienne"
+      },
+      "lieuNom": "Réserve naturelle nationale du Pinail",
+      "commune": "Vouneuil-sur-Vienne",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Office français de la biodiversité",
+            "handle": "ofbiodiversite",
+            "abonnes": 52671,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "La Vienne, à vous de jouer",
+            "handle": "laviennetourisme",
+            "abonnes": 8333,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true,
+            "tourisme": true,
+            "inviter": 2
+          },
+          {
+            "handle": "reserves_naturelles_de_france",
+            "nom": "Réserves naturelles de France",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "oiseaux-et-biodiversite",
+            "inviter": 3
+          },
+          {
+            "handle": "cen_nouvelleaquitaine",
+            "nom": "CEN Nouvelle-Aquitaine",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "oiseaux-et-biodiversite",
+            "inviter": 4
+          },
+          {
+            "handle": "lpo_officiel",
+            "nom": "LPO (siège à Rochefort)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "oiseaux-et-biodiversite",
+            "inviter": 5
+          }
+        ],
+        "x": [
+          {
+            "nom": "Office français de la biodiversité",
+            "handle": "OFBiodiversite",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Office français de la biodiversité",
+            "handle": "ofbiodiversite.bsky.social",
+            "abonnes": 2584,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Office français de la biodiversité",
+            "handle": "ofbiodiversite",
+            "abonnes": 52671,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
   }
 ]

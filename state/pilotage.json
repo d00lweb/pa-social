@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-09T05:00:57.941Z",
+  "genereLe": "2026-12-09T05:20:49.925Z",
   "jour": "2026-12-09",
   "reseaux": {
     "instagram": {
@@ -571,6 +571,15 @@
       "titre": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande"
     },
     {
+      "channel": "threads",
+      "dueAt": "2026-12-10T12:03:21.048Z",
+      "prochainPassage": "2026-12-10T12:20:00.000Z",
+      "nature": "evergreen",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Le plus grand hibou d’Europe élève ses petits au milieu des engins de chantier"
+    },
+    {
       "channel": "bluesky",
       "dueAt": "2026-12-10T12:07:24.206Z",
       "prochainPassage": "2026-12-10T12:20:00.000Z",
@@ -587,6 +596,15 @@
       "prevuInitialement": "2026-12-06T17:04:21.893Z",
       "raison": "le nombre de posts du jour était atteint",
       "titre": "Haies, mares, fossés : cette appli transforme le smartphone des viticulteurs en outil de biodiversité"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-10T17:13:10.215Z",
+      "prochainPassage": "2026-12-10T17:20:00.000Z",
+      "nature": "evergreen",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Le plus grand hibou d’Europe élève ses petits au milieu des engins de chantier"
     },
     {
       "channel": "instagram",
@@ -778,6 +796,15 @@
       "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois"
     },
     {
+      "channel": "facebook",
+      "dueAt": "2026-12-15T19:23:56.977Z",
+      "prochainPassage": "2026-12-15T20:00:00.000Z",
+      "nature": "evergreen",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Le plus grand hibou d’Europe élève ses petits au milieu des engins de chantier"
+    },
+    {
       "channel": "instagram",
       "dueAt": "2026-12-16T12:27:01.510Z",
       "prochainPassage": "2026-12-16T13:00:00.000Z",
@@ -785,6 +812,15 @@
       "prevuInitialement": "2026-12-15T17:23:36.004Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-16T17:10:45.123Z",
+      "prochainPassage": "2026-12-16T17:20:00.000Z",
+      "nature": "evergreen",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Le plus grand hibou d’Europe élève ses petits au milieu des engins de chantier"
     }
   ],
   "alertes": [
@@ -959,7 +995,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-09T05:01:02.587Z",
+    "genereLe": "2026-12-09T05:21:46.862Z",
     "posts": 63,
     "parReseau": {
       "threads": {
@@ -1184,29 +1220,29 @@
   },
   "couts": {
     "jour": {
-      "appels": 0,
-      "entree": 0,
-      "sortie": 0,
-      "cout": 0,
+      "appels": 3,
+      "entree": 52171,
+      "sortie": 4586,
+      "cout": 0.300404,
       "cle": "2026-12-09"
     },
     "semaine": {
-      "appels": 65,
-      "entree": 722313,
-      "sortie": 68391,
-      "cout": 4.184899999999999
+      "appels": 68,
+      "entree": 774484,
+      "sortie": 72977,
+      "cout": 4.485303999999999
     },
     "mois": {
-      "appels": 73,
-      "entree": 786321,
-      "sortie": 75612,
-      "cout": 4.585352,
+      "appels": 76,
+      "entree": 838492,
+      "sortie": 80198,
+      "cout": 4.885756000000001,
       "cle": "2026-12"
     },
-    "projection": 15.79,
-    "moyenneAppel": 0.0628,
+    "projection": 16.83,
+    "moyenneAppel": 0.0643,
     "parModele": {
-      "claude-opus-5-5": 51,
+      "claude-opus-5-5": 54,
       "claude-sonnet-5-5": 22
     },
     "serie": [
@@ -1264,7 +1300,7 @@
       ],
       [
         "2026-12-09",
-        0
+        0.3004
       ]
     ],
     "depuis": "2026-09-23"

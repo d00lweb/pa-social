@@ -27,7 +27,7 @@
     "diagnostic": "node --env-file=.env scripts/diagnostic.mjs"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.16.0",
+    "@anthropic-ai/sdk": "^1.18.0",
     "basic-ftp": "^6.2.6",
     "fast-xml-parser": "^5.12.1",
     "playwright": "^1.65.2",

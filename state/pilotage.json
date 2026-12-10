@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-10T05:54:27.602Z",
+  "genereLe": "2026-12-10T06:01:04.754Z",
   "jour": "2026-12-10",
   "reseaux": {
     "instagram": {
@@ -122,11 +122,11 @@
       "formats": [
         "reponse"
       ],
-      "aujourdhui": 0,
-      "semaine": 19,
-      "total": 130,
-      "dernier": "2026-12-09T13:09:14.818Z",
-      "lienDernier": "https://www.threads.com/@lovaquitaine/post/DgupRZKkbHT"
+      "aujourdhui": 1,
+      "semaine": 20,
+      "total": 131,
+      "dernier": "2026-12-10T06:13:27.558Z",
+      "lienDernier": "https://www.threads.com/@lovaquitaine/post/DgweiMzmxuF"
     },
     "x": {
       "actif": false,
@@ -164,6 +164,22 @@
     }
   },
   "articles": [
+    {
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36550",
+      "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois",
+      "lien": "https://passion-aquitaine.ouest-france.fr/chien-chasse-chute-carriere-haute-vienne/",
+      "at": "2026-12-10T06:13:27.558Z",
+      "reseaux": {
+        "threads": {
+          "texte": "Deux chiens tombés dans des carrières de la même commune en moins d’un mois. À Compreignac, les pompiers du Sdis 87 ont remonté dimanche un bruno du Jura, après une labrador en novembre 🧗 Les deux ont retrouvé leur maître en bonne santé. Et la chasse dure jusqu’au 28 février. Faut-il mieux signaler ces carrières noyées ?",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261208-7a8a5876-th.jpg",
+          "mode": "reponse",
+          "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/chien-chasse-chute-carriere-haute-vienne/",
+          "sujet": "Compreignac",
+          "publieLe": "2026-12-10T06:13:27.558Z"
+        }
+      }
+    },
     {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36490",
       "titre": "Enchaînée dans un cirque près de Paris, une éléphante de 62 ans trouve enfin la paix en Haute-Vienne",
@@ -323,33 +339,19 @@
           "publieLe": "2026-12-09T07:15:15.361Z"
         }
       }
-    },
-    {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
-      "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais",
-      "lien": "https://passion-aquitaine.ouest-france.fr/le-chocolat-de-bayonne-est-ne-dans-un-quartier-longtemps-landais/",
-      "at": "2026-12-08T18:07:19.410Z",
-      "reseaux": {
-        "threads": {
-          "texte": "🌉 Saint-Esprit, rive droite de l’Adour : c’est là, et pas dans le vieux @bayonnemaville, que le chocolat a pris racine. Au XVIIe siècle, des Juifs séfarades fuyant l’Inquisition y travaillent la fève. Interdits de vivre dans la cité fortifiée, ils voient leur chocolat traverser le pont jusqu’aux tables bourgeoises.",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261207-ede3c896-th.jpg",
-          "mode": "reponse",
-          "reponse": "🔎 Pour tout savoir : https://passion-aquitaine.ouest-france.fr/le-chocolat-de-bayonne-est-ne-dans-un-quartier-longtemps-landais/",
-          "sujet": "Bayonne",
-          "publieLe": "2026-12-08T10:28:47.170Z"
-        },
-        "bluesky": {
-          "texte": "16 livres de #chocolat offertes au maréchal Vauban : à #Bayonne, la douceur venait pourtant de Saint-Esprit, faubourg landais où des familles séfarades travaillaient la fève de cacao 🫘\n➡️ Lire l’article",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261207-ede3c896-bsky.jpg",
-          "mode": "image",
-          "reponse": null,
-          "sujet": null,
-          "publieLe": "2026-12-08T18:07:19.410Z"
-        }
-      }
     }
   ],
   "publications": [
+    {
+      "channel": "threads",
+      "at": "2026-12-10T06:13:27.558Z",
+      "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois",
+      "lien": "https://passion-aquitaine.ouest-france.fr/chien-chasse-chute-carriere-haute-vienne/",
+      "lienPost": "https://www.threads.com/@lovaquitaine/post/DgweiMzmxuF",
+      "format": "reponse",
+      "texte": "Deux chiens tombés dans des carrières de la même commune en moins d’un mois. À Compreignac, les pompiers du Sdis 87 ont remonté dimanche un bruno du Jura, après une labrador en novembre 🧗 Les deux ont retrouvé leur maître en bonne santé. Et la chasse dure jusqu’au 28 février. Faut-il mieux signaler ces carrières noyées ?",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261208-7a8a5876-th.jpg"
+    },
     {
       "channel": "facebook",
       "at": "2026-12-09T19:37:00.540Z",
@@ -439,28 +441,9 @@
       "format": "reponse",
       "texte": "🌡️ Une université de Tokyo a conçu une caméra qui rend visibles les vapeurs d’alcool. Résultat : dans un verre à vin à 13 °C, l’alcool dessine un anneau près du bord, et le centre en contient moins. À 24 °C ou dans une coupe à cocktail, l’anneau disparaît. Dimanche à Bordeaux Tasting, le verrier Riedel fait comparer un même vin dans quatre verres. Vous avez déjà tenté l’expérience à table ?",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261208-ab1d92eb-th.jpg"
-    },
-    {
-      "channel": "instagram",
-      "at": "2026-12-09T06:06:34.149Z",
-      "titre": "Bordeaux Tasting : comment le vin change de goût selon le verre",
-      "lien": "https://passion-aquitaine.ouest-france.fr/verre-gout-vin-bordeaux-tasting/",
-      "lienPost": "https://www.instagram.com/p/Dgt5WzcISe_/",
-      "format": null,
-      "texte": "Bordeaux, Palais de la Bourse : un même vin, quatre verres, et des sensations qui changent 🍷\n⠀\nÀ Bordeaux Tasting, la masterclass Riedel fait sentir puis goûter un vin dans quatre modèles. L’astuce à garder pour Noël : servez le même vin dans un verre ventru et un verre droit, sans prévenir vos invités, autour de 13 °C.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Bordeaux #BordeauxTasting #Vin",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261208-ab1d92eb-1.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "threads",
-      "dueAt": "2026-12-10T06:09:32.151Z",
-      "prochainPassage": "2026-12-10T06:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-09T10:27:48.697Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois"
-    },
     {
       "channel": "bluesky",
       "dueAt": "2026-12-10T07:03:55.118Z",
@@ -1021,7 +1004,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-10T05:54:30.855Z",
+    "genereLe": "2026-12-10T06:13:29.805Z",
     "posts": 73,
     "parReseau": {
       "threads": {
@@ -1191,7 +1174,7 @@
       }
     },
     "publies": {
-      "threads": 25,
+      "threads": 26,
       "x": 7,
       "instagram": 15,
       "facebook": 17,
@@ -1246,30 +1229,30 @@
   },
   "couts": {
     "jour": {
-      "appels": 0,
-      "entree": 0,
-      "sortie": 0,
-      "cout": 0,
+      "appels": 1,
+      "entree": 1287,
+      "sortie": 50,
+      "cout": 0.003074,
       "cle": "2026-12-10"
     },
     "semaine": {
-      "appels": 80,
-      "entree": 918515,
-      "sortie": 87369,
-      "cout": 5.330057999999999
+      "appels": 81,
+      "entree": 919802,
+      "sortie": 87419,
+      "cout": 5.333132
     },
     "mois": {
-      "appels": 93,
-      "entree": 1031748,
-      "sortie": 99852,
-      "cout": 6.03265,
+      "appels": 94,
+      "entree": 1033035,
+      "sortie": 99902,
+      "cout": 6.035724,
       "cle": "2026-12"
     },
-    "projection": 18.7,
-    "moyenneAppel": 0.0649,
+    "projection": 18.71,
+    "moyenneAppel": 0.0642,
     "parModele": {
       "claude-opus-5-5": 65,
-      "claude-sonnet-5-5": 28
+      "claude-sonnet-5-5": 29
     },
     "serie": [
       [
@@ -1326,7 +1309,7 @@
       ],
       [
         "2026-12-10",
-        0
+        0.0031
       ]
     ],
     "depuis": "2026-09-23"

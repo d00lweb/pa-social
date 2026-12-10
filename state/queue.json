@@ -10801,5 +10801,869 @@
       "comptesV": 3
     },
     "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36582",
+    "channel": "instagram",
+    "dueAt": 1797766170337,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers",
+      "link": "https://passion-aquitaine.ouest-france.fr/recyclage-coquilles-huitres-charente-maritime/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36582",
+      "pubDate": "Thu, 10 Dec 2026 08:17:31 +0000",
+      "date": 1796890651000,
+      "categories": [
+        "Charente-Maritime",
+        "Environnement",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/coquilles_huitres.jpg",
+      "description": "En Charente-Maritime, la CARA organise une collecte de coquilles afin de les valoriser dans les sols et l’alimentation animale."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Charente-Maritime",
+      "visuel": {
+        "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers",
+        "surlignage": "coquilles d’huîtres",
+        "description": "La CARA collecte les coquilles de fêtes dans cinq déchetteries. Elles partent ensuite près de La Rochelle pour devenir amendements pour les sols ou calcium pour les poules.",
+        "texte_alternatif": "Des coquilles d’huîtres de Noël, collectées en Charente-Maritime par la CARA pour être transformées en calcium pour les sols agricoles et les poules pondeuses.",
+        "essentiel": [
+          {
+            "gros": "90 %",
+            "texte": "des coquilles traitées par Ovive nourrissent poules pondeuses et pigeons"
+          },
+          {
+            "gros": "5 déchetteries",
+            "texte": "Arvert, Chaillevette, Grézac, Saujon et Saint-Sulpice-de-Royan collectent"
+          },
+          {
+            "gros": "5 à 8 %",
+            "texte": "des ordures ménagères des fêtes sur la CARA sont des déchets coquilliers"
+          }
+        ],
+        "sujet": "Une collecte de coquilles après les fêtes",
+        "accroche": "Moules, Saint-Jacques, bulots, bigorneaux : bien plus que les huîtres, mais ni citron, ni cure-dents, ni rince-doigts"
+      },
+      "entites": [
+        {
+          "nom": "Communauté d’Agglomération Royan Atlantique",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Ovive",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Comité régional de la conchyliculture de Charente-Maritime",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Arvert",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Chaillevette",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Grézac",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Saujon",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Saint-Sulpice-de-Royan",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Périgny",
+          "role": "theme",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "recyclage",
+        "ostréiculture",
+        "environnement"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "royanatlantique",
+        "leshuitresmarennesoleron"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Les coquilles d’huîtres du réveillon peuvent nourrir des poules pondeuses 🐔\nEn Charente-Maritime, la CARA les collecte jusqu’au 30 janvier 2027 à Arvert, Chaillevette, Grézac, Saujon et Saint-Sulpice-de-Royan. Moules, Saint-Jacques et bigorneaux aussi, mais sans citron ni serviettes 🦪",
+        "hashtags": [
+          "#CharenteMaritime",
+          "#Huitres",
+          "#Recyclage"
+        ]
+      },
+      "facebook": {
+        "texte": "Environ 90 % des coquilles traitées par Ovive finissent en calcium pour poules pondeuses et pigeons 🐔"
+      },
+      "bluesky": {
+        "texte": "Une coquille d’huître du réveillon qui finit dans le bec d’une poule 🐓 Collectées autour de Royan, les coquilles sont triées, séchées, broyées puis transformées en calcium près de La Rochelle, en Charente-Maritime.",
+        "hashtag": "#CharenteMaritime"
+      },
+      "threads": {
+        "texte": "Que deviennent vos coquilles d’huîtres après Noël ? Autour de Royan, la CARA les collecte dans cinq déchetteries jusqu’au 30 janvier 2027. Direction ensuite Ovive, à Périgny, où elles sont nettoyées, séchées, broyées 🦪 La majorité finit en complément calcium pour poules et pigeons. Vous gardiez déjà vos coquilles à part ?",
+        "sujet": "Charente-Maritime"
+      },
+      "x": {
+        "texte": "5 à 8 % des ordures ménagères des fêtes autour de Royan sont des coquillages. La CARA les collecte pour en faire du calcium pour les sols et les poules 🐔"
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 16793,
+        "output": 1510
+      },
+      "angles": {
+        "instagram": "bénéfice pour le lecteur",
+        "facebook": "détail méconnu",
+        "bluesky": "image évocatrice",
+        "threads": "question intrigante",
+        "x": "chiffre ou fait marquant en tête"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Royan",
+        "departement": "Charente-Maritime"
+      },
+      "lieuNom": "Royan",
+      "commune": "Royan",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Comité régional de la conchyliculture de Charente-Maritime",
+            "handle": "comiteregional17",
+            "abonnes": 781,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Ville de Royan",
+            "handle": "villederoyan",
+            "abonnes": 16335,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie",
+            "inviter": 2
+          },
+          {
+            "handle": "royanatlantique",
+            "nom": "Royan Atlantique",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "la-rochelle",
+            "inviter": 3
+          },
+          {
+            "handle": "leshuitresmarennesoleron",
+            "nom": "Huîtres Marennes Oléron",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "gastronomie-et-produits-du-terroir",
+            "inviter": 4
+          }
+        ],
+        "x": [
+          {
+            "nom": "Communauté d’Agglomération Royan Atlantique",
+            "handle": "aggloroyan",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36582",
+    "channel": "bluesky",
+    "dueAt": 1797149171900,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers",
+      "link": "https://passion-aquitaine.ouest-france.fr/recyclage-coquilles-huitres-charente-maritime/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36582",
+      "pubDate": "Thu, 10 Dec 2026 08:17:31 +0000",
+      "date": 1796890651000,
+      "categories": [
+        "Charente-Maritime",
+        "Environnement",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/coquilles_huitres.jpg",
+      "description": "En Charente-Maritime, la CARA organise une collecte de coquilles afin de les valoriser dans les sols et l’alimentation animale."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Charente-Maritime",
+      "visuel": {
+        "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers",
+        "surlignage": "coquilles d’huîtres",
+        "description": "La CARA collecte les coquilles de fêtes dans cinq déchetteries. Elles partent ensuite près de La Rochelle pour devenir amendements pour les sols ou calcium pour les poules.",
+        "texte_alternatif": "Des coquilles d’huîtres de Noël, collectées en Charente-Maritime par la CARA pour être transformées en calcium pour les sols agricoles et les poules pondeuses.",
+        "essentiel": [
+          {
+            "gros": "90 %",
+            "texte": "des coquilles traitées par Ovive nourrissent poules pondeuses et pigeons"
+          },
+          {
+            "gros": "5 déchetteries",
+            "texte": "Arvert, Chaillevette, Grézac, Saujon et Saint-Sulpice-de-Royan collectent"
+          },
+          {
+            "gros": "5 à 8 %",
+            "texte": "des ordures ménagères des fêtes sur la CARA sont des déchets coquilliers"
+          }
+        ],
+        "sujet": "Une collecte de coquilles après les fêtes",
+        "accroche": "Moules, Saint-Jacques, bulots, bigorneaux : bien plus que les huîtres, mais ni citron, ni cure-dents, ni rince-doigts"
+      },
+      "entites": [
+        {
+          "nom": "Communauté d’Agglomération Royan Atlantique",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Ovive",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Comité régional de la conchyliculture de Charente-Maritime",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Arvert",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Chaillevette",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Grézac",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Saujon",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Saint-Sulpice-de-Royan",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Périgny",
+          "role": "theme",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "recyclage",
+        "ostréiculture",
+        "environnement"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "royanatlantique",
+        "leshuitresmarennesoleron"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Les coquilles d’huîtres du réveillon peuvent nourrir des poules pondeuses 🐔\nEn Charente-Maritime, la CARA les collecte jusqu’au 30 janvier 2027 à Arvert, Chaillevette, Grézac, Saujon et Saint-Sulpice-de-Royan. Moules, Saint-Jacques et bigorneaux aussi, mais sans citron ni serviettes 🦪",
+        "hashtags": [
+          "#CharenteMaritime",
+          "#Huitres",
+          "#Recyclage"
+        ]
+      },
+      "facebook": {
+        "texte": "Environ 90 % des coquilles traitées par Ovive finissent en calcium pour poules pondeuses et pigeons 🐔"
+      },
+      "bluesky": {
+        "texte": "Une coquille d’huître du réveillon qui finit dans le bec d’une poule 🐓 Collectées autour de Royan, les coquilles sont triées, séchées, broyées puis transformées en calcium près de La Rochelle, en Charente-Maritime.",
+        "hashtag": "#CharenteMaritime"
+      },
+      "threads": {
+        "texte": "Que deviennent vos coquilles d’huîtres après Noël ? Autour de Royan, la CARA les collecte dans cinq déchetteries jusqu’au 30 janvier 2027. Direction ensuite Ovive, à Périgny, où elles sont nettoyées, séchées, broyées 🦪 La majorité finit en complément calcium pour poules et pigeons. Vous gardiez déjà vos coquilles à part ?",
+        "sujet": "Charente-Maritime"
+      },
+      "x": {
+        "texte": "5 à 8 % des ordures ménagères des fêtes autour de Royan sont des coquillages. La CARA les collecte pour en faire du calcium pour les sols et les poules 🐔"
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 16793,
+        "output": 1510
+      },
+      "angles": {
+        "instagram": "bénéfice pour le lecteur",
+        "facebook": "détail méconnu",
+        "bluesky": "image évocatrice",
+        "threads": "question intrigante",
+        "x": "chiffre ou fait marquant en tête"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Royan",
+        "departement": "Charente-Maritime"
+      },
+      "lieuNom": "Royan",
+      "commune": "Royan",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Comité régional de la conchyliculture de Charente-Maritime",
+            "handle": "comiteregional17",
+            "abonnes": 781,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Ville de Royan",
+            "handle": "villederoyan",
+            "abonnes": 16335,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie",
+            "inviter": 2
+          },
+          {
+            "handle": "royanatlantique",
+            "nom": "Royan Atlantique",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "la-rochelle",
+            "inviter": 3
+          },
+          {
+            "handle": "leshuitresmarennesoleron",
+            "nom": "Huîtres Marennes Oléron",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "gastronomie-et-produits-du-terroir",
+            "inviter": 4
+          }
+        ],
+        "x": [
+          {
+            "nom": "Communauté d’Agglomération Royan Atlantique",
+            "handle": "aggloroyan",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36582",
+    "channel": "facebook",
+    "dueAt": 1797667579360,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers",
+      "link": "https://passion-aquitaine.ouest-france.fr/recyclage-coquilles-huitres-charente-maritime/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36582",
+      "pubDate": "Thu, 10 Dec 2026 08:17:31 +0000",
+      "date": 1796890651000,
+      "categories": [
+        "Charente-Maritime",
+        "Environnement",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/coquilles_huitres.jpg",
+      "description": "En Charente-Maritime, la CARA organise une collecte de coquilles afin de les valoriser dans les sols et l’alimentation animale."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Charente-Maritime",
+      "visuel": {
+        "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers",
+        "surlignage": "coquilles d’huîtres",
+        "description": "La CARA collecte les coquilles de fêtes dans cinq déchetteries. Elles partent ensuite près de La Rochelle pour devenir amendements pour les sols ou calcium pour les poules.",
+        "texte_alternatif": "Des coquilles d’huîtres de Noël, collectées en Charente-Maritime par la CARA pour être transformées en calcium pour les sols agricoles et les poules pondeuses.",
+        "essentiel": [
+          {
+            "gros": "90 %",
+            "texte": "des coquilles traitées par Ovive nourrissent poules pondeuses et pigeons"
+          },
+          {
+            "gros": "5 déchetteries",
+            "texte": "Arvert, Chaillevette, Grézac, Saujon et Saint-Sulpice-de-Royan collectent"
+          },
+          {
+            "gros": "5 à 8 %",
+            "texte": "des ordures ménagères des fêtes sur la CARA sont des déchets coquilliers"
+          }
+        ],
+        "sujet": "Une collecte de coquilles après les fêtes",
+        "accroche": "Moules, Saint-Jacques, bulots, bigorneaux : bien plus que les huîtres, mais ni citron, ni cure-dents, ni rince-doigts"
+      },
+      "entites": [
+        {
+          "nom": "Communauté d’Agglomération Royan Atlantique",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Ovive",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Comité régional de la conchyliculture de Charente-Maritime",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Arvert",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Chaillevette",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Grézac",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Saujon",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Saint-Sulpice-de-Royan",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Périgny",
+          "role": "theme",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "recyclage",
+        "ostréiculture",
+        "environnement"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "royanatlantique",
+        "leshuitresmarennesoleron"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Les coquilles d’huîtres du réveillon peuvent nourrir des poules pondeuses 🐔\nEn Charente-Maritime, la CARA les collecte jusqu’au 30 janvier 2027 à Arvert, Chaillevette, Grézac, Saujon et Saint-Sulpice-de-Royan. Moules, Saint-Jacques et bigorneaux aussi, mais sans citron ni serviettes 🦪",
+        "hashtags": [
+          "#CharenteMaritime",
+          "#Huitres",
+          "#Recyclage"
+        ]
+      },
+      "facebook": {
+        "texte": "Environ 90 % des coquilles traitées par Ovive finissent en calcium pour poules pondeuses et pigeons 🐔"
+      },
+      "bluesky": {
+        "texte": "Une coquille d’huître du réveillon qui finit dans le bec d’une poule 🐓 Collectées autour de Royan, les coquilles sont triées, séchées, broyées puis transformées en calcium près de La Rochelle, en Charente-Maritime.",
+        "hashtag": "#CharenteMaritime"
+      },
+      "threads": {
+        "texte": "Que deviennent vos coquilles d’huîtres après Noël ? Autour de Royan, la CARA les collecte dans cinq déchetteries jusqu’au 30 janvier 2027. Direction ensuite Ovive, à Périgny, où elles sont nettoyées, séchées, broyées 🦪 La majorité finit en complément calcium pour poules et pigeons. Vous gardiez déjà vos coquilles à part ?",
+        "sujet": "Charente-Maritime"
+      },
+      "x": {
+        "texte": "5 à 8 % des ordures ménagères des fêtes autour de Royan sont des coquillages. La CARA les collecte pour en faire du calcium pour les sols et les poules 🐔"
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 16793,
+        "output": 1510
+      },
+      "angles": {
+        "instagram": "bénéfice pour le lecteur",
+        "facebook": "détail méconnu",
+        "bluesky": "image évocatrice",
+        "threads": "question intrigante",
+        "x": "chiffre ou fait marquant en tête"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Royan",
+        "departement": "Charente-Maritime"
+      },
+      "lieuNom": "Royan",
+      "commune": "Royan",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Comité régional de la conchyliculture de Charente-Maritime",
+            "handle": "comiteregional17",
+            "abonnes": 781,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Ville de Royan",
+            "handle": "villederoyan",
+            "abonnes": 16335,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie",
+            "inviter": 2
+          },
+          {
+            "handle": "royanatlantique",
+            "nom": "Royan Atlantique",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "la-rochelle",
+            "inviter": 3
+          },
+          {
+            "handle": "leshuitresmarennesoleron",
+            "nom": "Huîtres Marennes Oléron",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "gastronomie-et-produits-du-terroir",
+            "inviter": 4
+          }
+        ],
+        "x": [
+          {
+            "nom": "Communauté d’Agglomération Royan Atlantique",
+            "handle": "aggloroyan",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36582",
+    "channel": "threads",
+    "dueAt": 1797143581043,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers",
+      "link": "https://passion-aquitaine.ouest-france.fr/recyclage-coquilles-huitres-charente-maritime/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36582",
+      "pubDate": "Thu, 10 Dec 2026 08:17:31 +0000",
+      "date": 1796890651000,
+      "categories": [
+        "Charente-Maritime",
+        "Environnement",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/coquilles_huitres.jpg",
+      "description": "En Charente-Maritime, la CARA organise une collecte de coquilles afin de les valoriser dans les sols et l’alimentation animale."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Charente-Maritime",
+      "visuel": {
+        "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers",
+        "surlignage": "coquilles d’huîtres",
+        "description": "La CARA collecte les coquilles de fêtes dans cinq déchetteries. Elles partent ensuite près de La Rochelle pour devenir amendements pour les sols ou calcium pour les poules.",
+        "texte_alternatif": "Des coquilles d’huîtres de Noël, collectées en Charente-Maritime par la CARA pour être transformées en calcium pour les sols agricoles et les poules pondeuses.",
+        "essentiel": [
+          {
+            "gros": "90 %",
+            "texte": "des coquilles traitées par Ovive nourrissent poules pondeuses et pigeons"
+          },
+          {
+            "gros": "5 déchetteries",
+            "texte": "Arvert, Chaillevette, Grézac, Saujon et Saint-Sulpice-de-Royan collectent"
+          },
+          {
+            "gros": "5 à 8 %",
+            "texte": "des ordures ménagères des fêtes sur la CARA sont des déchets coquilliers"
+          }
+        ],
+        "sujet": "Une collecte de coquilles après les fêtes",
+        "accroche": "Moules, Saint-Jacques, bulots, bigorneaux : bien plus que les huîtres, mais ni citron, ni cure-dents, ni rince-doigts"
+      },
+      "entites": [
+        {
+          "nom": "Communauté d’Agglomération Royan Atlantique",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Ovive",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Comité régional de la conchyliculture de Charente-Maritime",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Arvert",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Chaillevette",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Grézac",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Saujon",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Saint-Sulpice-de-Royan",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "Périgny",
+          "role": "theme",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "recyclage",
+        "ostréiculture",
+        "environnement"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "royanatlantique",
+        "leshuitresmarennesoleron"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Les coquilles d’huîtres du réveillon peuvent nourrir des poules pondeuses 🐔\nEn Charente-Maritime, la CARA les collecte jusqu’au 30 janvier 2027 à Arvert, Chaillevette, Grézac, Saujon et Saint-Sulpice-de-Royan. Moules, Saint-Jacques et bigorneaux aussi, mais sans citron ni serviettes 🦪",
+        "hashtags": [
+          "#CharenteMaritime",
+          "#Huitres",
+          "#Recyclage"
+        ]
+      },
+      "facebook": {
+        "texte": "Environ 90 % des coquilles traitées par Ovive finissent en calcium pour poules pondeuses et pigeons 🐔"
+      },
+      "bluesky": {
+        "texte": "Une coquille d’huître du réveillon qui finit dans le bec d’une poule 🐓 Collectées autour de Royan, les coquilles sont triées, séchées, broyées puis transformées en calcium près de La Rochelle, en Charente-Maritime.",
+        "hashtag": "#CharenteMaritime"
+      },
+      "threads": {
+        "texte": "Que deviennent vos coquilles d’huîtres après Noël ? Autour de Royan, la CARA les collecte dans cinq déchetteries jusqu’au 30 janvier 2027. Direction ensuite Ovive, à Périgny, où elles sont nettoyées, séchées, broyées 🦪 La majorité finit en complément calcium pour poules et pigeons. Vous gardiez déjà vos coquilles à part ?",
+        "sujet": "Charente-Maritime"
+      },
+      "x": {
+        "texte": "5 à 8 % des ordures ménagères des fêtes autour de Royan sont des coquillages. La CARA les collecte pour en faire du calcium pour les sols et les poules 🐔"
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 16793,
+        "output": 1510
+      },
+      "angles": {
+        "instagram": "bénéfice pour le lecteur",
+        "facebook": "détail méconnu",
+        "bluesky": "image évocatrice",
+        "threads": "question intrigante",
+        "x": "chiffre ou fait marquant en tête"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Royan",
+        "departement": "Charente-Maritime"
+      },
+      "lieuNom": "Royan",
+      "commune": "Royan",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Comité régional de la conchyliculture de Charente-Maritime",
+            "handle": "comiteregional17",
+            "abonnes": 781,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Ville de Royan",
+            "handle": "villederoyan",
+            "abonnes": 16335,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie",
+            "inviter": 2
+          },
+          {
+            "handle": "royanatlantique",
+            "nom": "Royan Atlantique",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "la-rochelle",
+            "inviter": 3
+          },
+          {
+            "handle": "leshuitresmarennesoleron",
+            "nom": "Huîtres Marennes Oléron",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "gastronomie-et-produits-du-terroir",
+            "inviter": 4
+          }
+        ],
+        "x": [
+          {
+            "nom": "Communauté d’Agglomération Royan Atlantique",
+            "handle": "aggloroyan",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
   }
 ]

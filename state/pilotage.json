@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-10T08:01:20.061Z",
+  "genereLe": "2026-12-10T08:21:02.018Z",
   "jour": "2026-12-10",
   "reseaux": {
     "instagram": {
@@ -61,7 +61,7 @@
         "reply"
       ],
       "aujourdhui": 1,
-      "semaine": 21,
+      "semaine": 20,
       "total": 135,
       "dernier": "2026-12-10T07:03:56.657Z",
       "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4ccqwuww52s"
@@ -89,7 +89,7 @@
       },
       "formats": null,
       "aujourdhui": 1,
-      "semaine": 14,
+      "semaine": 13,
       "total": 124,
       "dernier": "2026-12-10T08:12:30.781Z",
       "lienDernier": "https://www.facebook.com/1720946116697936/posts/1821687136623833"
@@ -688,6 +688,24 @@
       "titre": "Singes volés à Lescar et La Palmyre, quatre restent introuvables"
     },
     {
+      "channel": "threads",
+      "dueAt": "2026-12-13T06:33:01.043Z",
+      "prochainPassage": "2026-12-13T07:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-13T08:06:11.900Z",
+      "prochainPassage": "2026-12-13T08:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers"
+    },
+    {
       "channel": "facebook",
       "dueAt": "2026-12-13T08:11:51.593Z",
       "prochainPassage": "2026-12-13T08:20:00.000Z",
@@ -904,6 +922,15 @@
       "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine"
     },
     {
+      "channel": "facebook",
+      "dueAt": "2026-12-19T08:06:19.360Z",
+      "prochainPassage": "2026-12-19T08:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers"
+    },
+    {
       "channel": "instagram",
       "dueAt": "2026-12-19T12:05:14.436Z",
       "prochainPassage": "2026-12-19T12:20:00.000Z",
@@ -920,6 +947,15 @@
       "prevuInitialement": null,
       "raison": null,
       "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-20T11:29:30.337Z",
+      "prochainPassage": "2026-12-20T12:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers"
     }
   ],
   "alertes": [
@@ -932,18 +968,18 @@
     }
   ],
   "mesures": {
-    "releves": 954,
+    "releves": 956,
     "parReseau": {
       "instagram": {
         "posts": 113,
         "interactionsMoyennes": 11.2
       },
       "bluesky": {
-        "posts": 114,
+        "posts": 115,
         "interactionsMoyennes": 0.1
       },
       "facebook": {
-        "posts": 110,
+        "posts": 111,
         "interactionsMoyennes": 3.2
       },
       "threads": {
@@ -1094,7 +1130,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-10T08:12:33.155Z",
+    "genereLe": "2026-12-10T08:21:33.267Z",
     "posts": 77,
     "parReseau": {
       "threads": {
@@ -1103,7 +1139,7 @@
       },
       "facebook": {
         "posts": 16,
-        "moyenne": 12.7
+        "moyenne": 12.8
       },
       "instagram": {
         "posts": 14,
@@ -1182,7 +1218,7 @@
       "facebook": {
         "8 h – 9 h 30": {
           "posts": 9,
-          "moyenne": 19.1
+          "moyenne": 19.3
         },
         "20 h – 21 h 30": {
           "posts": 3,
@@ -1212,7 +1248,7 @@
         }
       }
     },
-    "interactionsTotal": 990,
+    "interactionsTotal": 992,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36490",
       "channel": "threads",
@@ -1260,7 +1296,7 @@
       },
       "sans": {
         "posts": 51,
-        "moyenne": 16
+        "moyenne": 16.1
       }
     },
     "publies": {
@@ -1312,36 +1348,36 @@
     },
     "conseils": [
       "Threads : le créneau 13 h – 14 h 30 fait 13,6 fois mieux que 10 h – 11 h 30 (103 contre 7.6 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Facebook : le créneau 8 h – 9 h 30 fait 2,1 fois mieux que 20 h – 21 h 30 (19.1 contre 9 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Facebook : le créneau 8 h – 9 h 30 fait 2,1 fois mieux que 20 h – 21 h 30 (19.3 contre 9 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Bluesky : le créneau 18 h – 19 h 30 fait 3 fois mieux que 12 h – 13 h 30 (0.3 contre 0.1 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Le format « reponse » fait 306 fois mieux que « image » (30.6 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
     ]
   },
   "couts": {
     "jour": {
-      "appels": 6,
-      "entree": 87852,
-      "sortie": 8481,
-      "cout": 0.517954,
+      "appels": 7,
+      "entree": 104645,
+      "sortie": 9991,
+      "cout": 0.615326,
       "cle": "2026-12-10"
     },
     "semaine": {
-      "appels": 86,
-      "entree": 1006367,
-      "sortie": 95850,
-      "cout": 5.848012
+      "appels": 87,
+      "entree": 1023160,
+      "sortie": 97360,
+      "cout": 5.945384
     },
     "mois": {
-      "appels": 99,
-      "entree": 1119600,
-      "sortie": 108333,
-      "cout": 6.550604,
+      "appels": 100,
+      "entree": 1136393,
+      "sortie": 109843,
+      "cout": 6.647976,
       "cle": "2026-12"
     },
-    "projection": 20.31,
-    "moyenneAppel": 0.0662,
+    "projection": 20.61,
+    "moyenneAppel": 0.0665,
     "parModele": {
-      "claude-opus-5-5": 70,
+      "claude-opus-5-5": 71,
       "claude-sonnet-5-5": 29
     },
     "serie": [
@@ -1399,7 +1435,7 @@
       ],
       [
         "2026-12-10",
-        0.518
+        0.6153
       ]
     ],
     "depuis": "2026-09-23"

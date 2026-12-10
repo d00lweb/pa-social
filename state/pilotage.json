@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-10T06:20:56.708Z",
+  "genereLe": "2026-12-10T07:01:06.592Z",
   "jour": "2026-12-10",
   "reseaux": {
     "instagram": {
@@ -60,11 +60,11 @@
         "image",
         "reply"
       ],
-      "aujourdhui": 0,
-      "semaine": 20,
-      "total": 134,
-      "dernier": "2026-12-09T18:24:59.832Z",
-      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4aydtccwx2s"
+      "aujourdhui": 1,
+      "semaine": 21,
+      "total": 135,
+      "dernier": "2026-12-10T07:03:56.657Z",
+      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4ccqwuww52s"
     },
     "facebook": {
       "actif": true,
@@ -168,7 +168,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36550",
       "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois",
       "lien": "https://passion-aquitaine.ouest-france.fr/chien-chasse-chute-carriere-haute-vienne/",
-      "at": "2026-12-10T06:13:27.558Z",
+      "at": "2026-12-10T07:03:56.657Z",
       "reseaux": {
         "threads": {
           "texte": "Deux chiens tombés dans des carrières de la même commune en moins d’un mois. À Compreignac, les pompiers du Sdis 87 ont remonté dimanche un bruno du Jura, après une labrador en novembre 🧗 Les deux ont retrouvé leur maître en bonne santé. Et la chasse dure jusqu’au 28 février. Faut-il mieux signaler ces carrières noyées ?",
@@ -177,6 +177,14 @@
           "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/chien-chasse-chute-carriere-haute-vienne/",
           "sujet": "Compreignac",
           "publieLe": "2026-12-10T06:13:27.558Z"
+        },
+        "bluesky": {
+          "texte": "Un chien de #chasse immobile sur une corniche de paroi, l’eau en contrebas 🪢 En #HauteVienne, à #Compreignac, cordes et plongeurs ont été déployés pour le remonter, indemne, une heure après sa chute.\n➡️ Lire l’article",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261208-7a8a5876-bsky.jpg",
+          "mode": "image",
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-12-10T07:03:56.657Z"
         }
       }
     },
@@ -343,6 +351,16 @@
   ],
   "publications": [
     {
+      "channel": "bluesky",
+      "at": "2026-12-10T07:03:56.657Z",
+      "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois",
+      "lien": "https://passion-aquitaine.ouest-france.fr/chien-chasse-chute-carriere-haute-vienne/",
+      "lienPost": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4ccqwuww52s",
+      "format": "image",
+      "texte": "Un chien de #chasse immobile sur une corniche de paroi, l’eau en contrebas 🪢 En #HauteVienne, à #Compreignac, cordes et plongeurs ont été déployés pour le remonter, indemne, une heure après sa chute.\n➡️ Lire l’article",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261208-7a8a5876-bsky.jpg"
+    },
+    {
       "channel": "threads",
       "at": "2026-12-10T06:13:27.558Z",
       "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois",
@@ -431,28 +449,9 @@
       "format": "reply",
       "texte": "Un #vin servi autour de 13 °C dans un verre ventru garde un anneau d’alcool au bord, et laisse mieux passer ses arômes. À #Bordeaux, un salon propose d’en faire l’expérience dans quatre verres 🍇",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261208-ab1d92eb-bsky.jpg"
-    },
-    {
-      "channel": "threads",
-      "at": "2026-12-09T06:14:07.017Z",
-      "titre": "Bordeaux Tasting : comment le vin change de goût selon le verre",
-      "lien": "https://passion-aquitaine.ouest-france.fr/verre-gout-vin-bordeaux-tasting/",
-      "lienPost": "https://www.threads.com/@lovaquitaine/post/Dgt50GtEYV9",
-      "format": "reponse",
-      "texte": "🌡️ Une université de Tokyo a conçu une caméra qui rend visibles les vapeurs d’alcool. Résultat : dans un verre à vin à 13 °C, l’alcool dessine un anneau près du bord, et le centre en contient moins. À 24 °C ou dans une coupe à cocktail, l’anneau disparaît. Dimanche à Bordeaux Tasting, le verrier Riedel fait comparer un même vin dans quatre verres. Vous avez déjà tenté l’expérience à table ?",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261208-ab1d92eb-th.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "bluesky",
-      "dueAt": "2026-12-10T07:03:55.118Z",
-      "prochainPassage": "2026-12-10T07:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-09T11:28:15.471Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois"
-    },
     {
       "channel": "facebook",
       "dueAt": "2026-12-10T08:09:45.489Z",
@@ -616,6 +615,24 @@
       "titre": "Pourquoi toutes les lettres au Père Noël arrivent à Libourne"
     },
     {
+      "channel": "threads",
+      "dueAt": "2026-12-12T06:14:12.742Z",
+      "prochainPassage": "2026-12-12T06:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Après les incendies en Gironde, cet oiseau rare renaît des cendres"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-12T07:10:22.290Z",
+      "prochainPassage": "2026-12-12T07:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Après les incendies en Gironde, cet oiseau rare renaît des cendres"
+    },
+    {
       "channel": "facebook",
       "dueAt": "2026-12-12T07:25:02.481Z",
       "prochainPassage": "2026-12-12T08:00:00.000Z",
@@ -625,6 +642,15 @@
       "titre": "Privé d’eau fin mai, ce village girondin attend un data center géant de 730 000 foyers"
     },
     {
+      "channel": "threads",
+      "dueAt": "2026-12-12T10:28:58.898Z",
+      "prochainPassage": "2026-12-12T11:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Choisie pour deux réacteurs EPR2, la centrale du Blayais ne produira rien avant 2050"
+    },
+    {
       "channel": "instagram",
       "dueAt": "2026-12-12T12:25:25.586Z",
       "prochainPassage": "2026-12-12T13:00:00.000Z",
@@ -632,6 +658,15 @@
       "prevuInitialement": "2026-12-10T17:25:16.146Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Près de Bordeaux, un village de Noël gratuit marie vin et sushis"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-12T12:28:42.899Z",
+      "prochainPassage": "2026-12-12T13:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Choisie pour deux réacteurs EPR2, la centrale du Blayais ne produira rien avant 2050"
     },
     {
       "channel": "instagram",
@@ -823,6 +858,24 @@
       "titre": "Poitiers va climatiser ses écoles dès l’été, sans hausse d’impôts"
     },
     {
+      "channel": "facebook",
+      "dueAt": "2026-12-17T20:05:47.069Z",
+      "prochainPassage": "2026-12-17T20:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Après les incendies en Gironde, cet oiseau rare renaît des cendres"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-18T07:26:34.675Z",
+      "prochainPassage": "2026-12-18T08:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Choisie pour deux réacteurs EPR2, la centrale du Blayais ne produira rien avant 2050"
+    },
+    {
       "channel": "instagram",
       "dueAt": "2026-12-18T11:29:40.349Z",
       "prochainPassage": "2026-12-18T12:00:00.000Z",
@@ -830,6 +883,24 @@
       "prevuInitialement": null,
       "raison": null,
       "titre": "Fusillés par les maquisards en Corrèze, 35 soldats allemands n’ont jamais été retrouvés"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-18T18:04:37.211Z",
+      "prochainPassage": "2026-12-18T18:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Après les incendies en Gironde, cet oiseau rare renaît des cendres"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-19T12:05:14.436Z",
+      "prochainPassage": "2026-12-19T12:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Choisie pour deux réacteurs EPR2, la centrale du Blayais ne produira rien avant 2050"
     }
   ],
   "alertes": [
@@ -1004,7 +1075,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-10T06:21:01.094Z",
+    "genereLe": "2026-12-10T07:04:02.143Z",
     "posts": 75,
     "parReseau": {
       "threads": {
@@ -1178,7 +1249,7 @@
       "x": 7,
       "instagram": 15,
       "facebook": 17,
-      "bluesky": 26
+      "bluesky": 27
     },
     "abonnes": {
       "instagram": {
@@ -1229,29 +1300,29 @@
   },
   "couts": {
     "jour": {
-      "appels": 1,
-      "entree": 1287,
-      "sortie": 50,
-      "cout": 0.003074,
+      "appels": 5,
+      "entree": 71045,
+      "sortie": 6965,
+      "cout": 0.420406,
       "cle": "2026-12-10"
     },
     "semaine": {
-      "appels": 81,
-      "entree": 919802,
-      "sortie": 87419,
-      "cout": 5.333132
+      "appels": 85,
+      "entree": 989560,
+      "sortie": 94334,
+      "cout": 5.750464
     },
     "mois": {
-      "appels": 94,
-      "entree": 1033035,
-      "sortie": 99902,
-      "cout": 6.035724,
+      "appels": 98,
+      "entree": 1102793,
+      "sortie": 106817,
+      "cout": 6.453056,
       "cle": "2026-12"
     },
-    "projection": 18.71,
-    "moyenneAppel": 0.0642,
+    "projection": 20,
+    "moyenneAppel": 0.0658,
     "parModele": {
-      "claude-opus-5-5": 65,
+      "claude-opus-5-5": 69,
       "claude-sonnet-5-5": 29
     },
     "serie": [
@@ -1309,7 +1380,7 @@
       ],
       [
         "2026-12-10",
-        0.0031
+        0.4204
       ]
     ],
     "depuis": "2026-09-23"

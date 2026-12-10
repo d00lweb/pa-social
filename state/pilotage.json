@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-10T07:01:06.592Z",
+  "genereLe": "2026-12-10T07:21:12.849Z",
   "jour": "2026-12-10",
   "reseaux": {
     "instagram": {
@@ -669,6 +669,24 @@
       "titre": "Choisie pour deux réacteurs EPR2, la centrale du Blayais ne produira rien avant 2050"
     },
     {
+      "channel": "threads",
+      "dueAt": "2026-12-12T13:06:06.959Z",
+      "prochainPassage": "2026-12-12T13:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-12T18:07:54.058Z",
+      "prochainPassage": "2026-12-12T18:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine"
+    },
+    {
       "channel": "instagram",
       "dueAt": "2026-12-12T18:26:23.923Z",
       "prochainPassage": "2026-12-12T19:00:00.000Z",
@@ -894,6 +912,15 @@
       "titre": "Après les incendies en Gironde, cet oiseau rare renaît des cendres"
     },
     {
+      "channel": "facebook",
+      "dueAt": "2026-12-18T20:05:12.280Z",
+      "prochainPassage": "2026-12-18T20:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine"
+    },
+    {
       "channel": "instagram",
       "dueAt": "2026-12-19T12:05:14.436Z",
       "prochainPassage": "2026-12-19T12:20:00.000Z",
@@ -901,6 +928,15 @@
       "prevuInitialement": null,
       "raison": null,
       "titre": "Choisie pour deux réacteurs EPR2, la centrale du Blayais ne produira rien avant 2050"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-19T17:13:02.968Z",
+      "prochainPassage": "2026-12-19T17:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine"
     }
   ],
   "alertes": [
@@ -913,7 +949,7 @@
     }
   ],
   "mesures": {
-    "releves": 951,
+    "releves": 953,
     "parReseau": {
       "instagram": {
         "posts": 113,
@@ -985,9 +1021,9 @@
     },
     "facebook": {
       "publications": 5,
-      "vues": 12716,
+      "vues": 12051,
       "invisible": false,
-      "depuis": "2026-12-06T20:27:24.074Z"
+      "depuis": "2026-12-07T07:11:55.493Z"
     },
     "alertes": {
       "threads": "2026-11-S3",
@@ -1036,7 +1072,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-10T06:20:56.708Z"
+    "derniere": "2026-12-10T07:21:12.849Z"
   },
   "abonnes": {
     "instagram": {
@@ -1075,23 +1111,23 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-10T07:04:02.143Z",
-    "posts": 75,
+    "genereLe": "2026-12-10T07:21:43.067Z",
+    "posts": 77,
     "parReseau": {
       "threads": {
         "posts": 23,
         "moyenne": 30.5
       },
       "facebook": {
-        "posts": 15,
-        "moyenne": 13.5
+        "posts": 16,
+        "moyenne": 12.7
       },
       "instagram": {
         "posts": 14,
         "moyenne": 5.6
       },
       "bluesky": {
-        "posts": 23,
+        "posts": 24,
         "moyenne": 0.3
       }
     },
@@ -1105,7 +1141,7 @@
         "moyenne": 0.3
       },
       "reply": {
-        "posts": 9,
+        "posts": 10,
         "moyenne": 0.3
       },
       "image": {
@@ -1119,8 +1155,8 @@
         "moyenne": 21.2
       },
       "matin": {
-        "posts": 42,
-        "moyenne": 11.6
+        "posts": 44,
+        "moyenne": 11.1
       },
       "soir": {
         "posts": 11,
@@ -1162,8 +1198,8 @@
       },
       "facebook": {
         "8 h – 9 h 30": {
-          "posts": 8,
-          "moyenne": 21.4
+          "posts": 9,
+          "moyenne": 19.1
         },
         "20 h – 21 h 30": {
           "posts": 3,
@@ -1184,7 +1220,7 @@
           "moyenne": 0.3
         },
         "8 h – 9 h 30": {
-          "posts": 8,
+          "posts": 9,
           "moyenne": 0.1
         },
         "12 h – 13 h 30": {
@@ -1193,7 +1229,7 @@
         }
       }
     },
-    "interactionsTotal": 988,
+    "interactionsTotal": 989,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36490",
       "channel": "threads",
@@ -1215,24 +1251,24 @@
       "creneauReseau": "13 h – 14 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36577",
       "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n46gvcrnhi2f",
-      "publieLe": "2026-12-08T18:07:19.410Z",
-      "format": "image",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n47sjzl2ij2a",
+      "publieLe": "2026-12-09T07:08:25.427Z",
+      "format": "reply",
       "jalon": 1,
-      "releveLe": "2026-12-09T18:21:22.225Z",
+      "releveLe": "2026-12-10T07:21:12.849Z",
       "likes": 0,
-      "commentairesBruts": 0,
+      "commentairesBruts": 1,
       "partages": 0,
       "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n46gvcrnhi2f",
+      "titre": "Bordeaux Tasting : comment le vin change de goût selon le verre",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n47sjzl2ij2a",
       "mention": false,
-      "creneau": "soir",
-      "creneauReseau": "18 h – 19 h 30"
+      "creneau": "matin",
+      "creneauReseau": "8 h – 9 h 30"
     },
     "mentions": {
       "avec": {
@@ -1240,8 +1276,8 @@
         "moyenne": 6.7
       },
       "sans": {
-        "posts": 49,
-        "moyenne": 16.6
+        "posts": 51,
+        "moyenne": 16
       }
     },
     "publies": {
@@ -1293,36 +1329,36 @@
     },
     "conseils": [
       "Threads : le créneau 13 h – 14 h 30 fait 13,6 fois mieux que 10 h – 11 h 30 (103 contre 7.6 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Facebook : le créneau 8 h – 9 h 30 fait 2,4 fois mieux que 20 h – 21 h 30 (21.4 contre 9 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Facebook : le créneau 8 h – 9 h 30 fait 2,1 fois mieux que 20 h – 21 h 30 (19.1 contre 9 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Bluesky : le créneau 18 h – 19 h 30 fait 3 fois mieux que 12 h – 13 h 30 (0.3 contre 0.1 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Le format « reponse » fait 305 fois mieux que « image » (30.5 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
     ]
   },
   "couts": {
     "jour": {
-      "appels": 5,
-      "entree": 71045,
-      "sortie": 6965,
-      "cout": 0.420406,
+      "appels": 6,
+      "entree": 87852,
+      "sortie": 8481,
+      "cout": 0.517954,
       "cle": "2026-12-10"
     },
     "semaine": {
-      "appels": 85,
-      "entree": 989560,
-      "sortie": 94334,
-      "cout": 5.750464
+      "appels": 86,
+      "entree": 1006367,
+      "sortie": 95850,
+      "cout": 5.848012
     },
     "mois": {
-      "appels": 98,
-      "entree": 1102793,
-      "sortie": 106817,
-      "cout": 6.453056,
+      "appels": 99,
+      "entree": 1119600,
+      "sortie": 108333,
+      "cout": 6.550604,
       "cle": "2026-12"
     },
-    "projection": 20,
-    "moyenneAppel": 0.0658,
+    "projection": 20.31,
+    "moyenneAppel": 0.0662,
     "parModele": {
-      "claude-opus-5-5": 69,
+      "claude-opus-5-5": 70,
       "claude-sonnet-5-5": 29
     },
     "serie": [
@@ -1380,7 +1416,7 @@
       ],
       [
         "2026-12-10",
-        0.4204
+        0.518
       ]
     ],
     "depuis": "2026-09-23"

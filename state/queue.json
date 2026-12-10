@@ -10068,5 +10068,1013 @@
       "comptesV": 3
     },
     "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36562",
+    "channel": "instagram",
+    "dueAt": 1797700382968,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine",
+      "link": "https://passion-aquitaine.ouest-france.fr/bordeaux-halle-soferti-mob-hotel-brazza/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36562",
+      "pubDate": "Thu, 10 Dec 2026 07:12:56 +0000",
+      "date": 1796886776000,
+      "categories": [
+        "Actus",
+        "Bordeaux",
+        "Gironde",
+        "Hébergements",
+        "Tourisme"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/mob-hotel-bordeaux.jpg",
+      "description": "À Bordeaux, l’ancienne halle à engrais Soferti, bâtie en 1904 à Brazza, devient au printemps 2027 un MOB HOTEL de 122 chambres avec piscine."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Bordeaux",
+      "visuel": {
+        "titre": "Une ancienne usine Seveso devient un hôtel avec piscine",
+        "surlignage": "usine Seveso",
+        "description": "Sur les quais de Brazza, la halle à engrais Soferti, bâtie en 1904, deviendra au printemps 2027 un MOB HOTEL de 122 chambres, face à la Cité du Vin.",
+        "texte_alternatif": "L’ancienne halle à engrais Soferti, à Brazza sur la rive droite de Bordeaux, va devenir un hôtel MOB HOTEL avec piscine chauffée.",
+        "essentiel": [
+          {
+            "gros": "122 chambres",
+            "texte": "le futur MOB HOTEL de Brazza, plus deux appartements familiaux"
+          },
+          {
+            "gros": "20 mètres",
+            "texte": "la piscine extérieure chauffée au cœur du patio de l’hôtel de Brazza"
+          },
+          {
+            "gros": "100 poteaux",
+            "texte": "la charpente de 1904 de la halle Soferti, en partie réemployée"
+          }
+        ],
+        "sujet": "La halle Soferti de Brazza devient un hôtel",
+        "accroche": "Annoncé dès 2017 pour 2020, le projet évoquait d’abord une vaste serre et une piscine d’eau salée."
+      },
+      "entites": [
+        {
+          "nom": "MOB HOTEL",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Halle Soferti",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Groupe Cardinal",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "King Kong",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Bordeaux Métropole",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Youssef Tohmé",
+          "role": "acteur",
+          "type": "personne"
+        },
+        {
+          "nom": "Cyril Aouizerate",
+          "role": "acteur",
+          "type": "personne"
+        },
+        {
+          "nom": "Bordeaux",
+          "role": "tutelle",
+          "type": "organisation"
+        },
+        {
+          "nom": "Darwin",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "La Cité du Vin",
+          "role": "theme",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "hôtellerie",
+        "architecture",
+        "patrimoine"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "visitbordeaux"
+      ],
+      "lieu": {
+        "id": "115838035093755",
+        "nom": "Bordeaux",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "🏊 Une piscine chauffée de 20 mètres là où l’on fabriquait engrais et acides, dans une usine classée Seveso.\nÀ Brazza, sur la rive droite de Bordeaux, la halle Soferti de 1904 et ses 100 poteaux de bois deviennent un MOB HOTEL de 122 chambres. Ouverture prévue au printemps 2027, avec restaurant bio ouvert aux Bordelais.",
+        "hashtags": [
+          "#Bordeaux",
+          "#Brazza",
+          "#Architecture"
+        ]
+      },
+      "facebook": {
+        "texte": "Restaurant bio, patio et piscine chauffée seront aussi ouverts aux habitants du quartier Brazza 🍕"
+      },
+      "bluesky": {
+        "texte": "Sous le futur hôtel de Brazza, il a fallu dépolluer les sols en 2014 et 2015 🏭 De l’usine d’engrais, seule reste une halle de 1904 que l’architecte compare à une « cathédrale de bois » à Bordeaux.",
+        "hashtag": "#Bordeaux"
+      },
+      "threads": {
+        "texte": "Imaginez des transats alignés autour d’un bassin, au pied d’une charpente de bois centenaire. C’est le décor promis par le MOB HOTEL de Brazza, installé dans l’ancienne halle à engrais Soferti, face à la Cité du Vin. Jardin sauvage, terrasse, piscine chauffée de 20 mètres : il faudra patienter jusqu’au printemps 2027 pour y piquer une tête 🌿",
+        "sujet": "Bordeaux"
+      },
+      "x": {
+        "texte": "🏨 Dix ans d’attente pour un hôtel ? À Bordeaux, le MOB HOTEL annoncé en 2017 s’installera enfin dans l’ancienne usine Seveso de Brazza au printemps 2027."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 16807,
+        "output": 1516
+      },
+      "angles": {
+        "instagram": "effet de surprise",
+        "facebook": "bénéfice pour le lecteur",
+        "bluesky": "détail méconnu",
+        "threads": "image évocatrice",
+        "x": "question intrigante"
+      },
+      "lieuSource": {
+        "precis": "Halle Soferti, quais de Brazza",
+        "ville": "Bordeaux",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Halle Soferti, quais de Brazza",
+      "commune": "Bordeaux",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "MOB HOTEL",
+            "handle": "mobhotel",
+            "abonnes": 33165,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "King Kong",
+            "handle": "kingkongliveonstage",
+            "abonnes": 487,
+            "preuve": 2,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole",
+            "abonnes": 72648,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "tutelle",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 4
+          }
+        ],
+        "x": [
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "BxMetro",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "King Kong",
+            "handle": "skullislandking.bsky.social",
+            "abonnes": 475,
+            "preuve": 1,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole.bsky.social",
+            "abonnes": 394,
+            "preuve": 2,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole",
+            "abonnes": 72648,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36562",
+    "channel": "bluesky",
+    "dueAt": 1797098874058,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine",
+      "link": "https://passion-aquitaine.ouest-france.fr/bordeaux-halle-soferti-mob-hotel-brazza/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36562",
+      "pubDate": "Thu, 10 Dec 2026 07:12:56 +0000",
+      "date": 1796886776000,
+      "categories": [
+        "Actus",
+        "Bordeaux",
+        "Gironde",
+        "Hébergements",
+        "Tourisme"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/mob-hotel-bordeaux.jpg",
+      "description": "À Bordeaux, l’ancienne halle à engrais Soferti, bâtie en 1904 à Brazza, devient au printemps 2027 un MOB HOTEL de 122 chambres avec piscine."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Bordeaux",
+      "visuel": {
+        "titre": "Une ancienne usine Seveso devient un hôtel avec piscine",
+        "surlignage": "usine Seveso",
+        "description": "Sur les quais de Brazza, la halle à engrais Soferti, bâtie en 1904, deviendra au printemps 2027 un MOB HOTEL de 122 chambres, face à la Cité du Vin.",
+        "texte_alternatif": "L’ancienne halle à engrais Soferti, à Brazza sur la rive droite de Bordeaux, va devenir un hôtel MOB HOTEL avec piscine chauffée.",
+        "essentiel": [
+          {
+            "gros": "122 chambres",
+            "texte": "le futur MOB HOTEL de Brazza, plus deux appartements familiaux"
+          },
+          {
+            "gros": "20 mètres",
+            "texte": "la piscine extérieure chauffée au cœur du patio de l’hôtel de Brazza"
+          },
+          {
+            "gros": "100 poteaux",
+            "texte": "la charpente de 1904 de la halle Soferti, en partie réemployée"
+          }
+        ],
+        "sujet": "La halle Soferti de Brazza devient un hôtel",
+        "accroche": "Annoncé dès 2017 pour 2020, le projet évoquait d’abord une vaste serre et une piscine d’eau salée."
+      },
+      "entites": [
+        {
+          "nom": "MOB HOTEL",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Halle Soferti",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Groupe Cardinal",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "King Kong",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Bordeaux Métropole",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Youssef Tohmé",
+          "role": "acteur",
+          "type": "personne"
+        },
+        {
+          "nom": "Cyril Aouizerate",
+          "role": "acteur",
+          "type": "personne"
+        },
+        {
+          "nom": "Bordeaux",
+          "role": "tutelle",
+          "type": "organisation"
+        },
+        {
+          "nom": "Darwin",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "La Cité du Vin",
+          "role": "theme",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "hôtellerie",
+        "architecture",
+        "patrimoine"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "visitbordeaux"
+      ],
+      "lieu": {
+        "id": "115838035093755",
+        "nom": "Bordeaux",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "🏊 Une piscine chauffée de 20 mètres là où l’on fabriquait engrais et acides, dans une usine classée Seveso.\nÀ Brazza, sur la rive droite de Bordeaux, la halle Soferti de 1904 et ses 100 poteaux de bois deviennent un MOB HOTEL de 122 chambres. Ouverture prévue au printemps 2027, avec restaurant bio ouvert aux Bordelais.",
+        "hashtags": [
+          "#Bordeaux",
+          "#Brazza",
+          "#Architecture"
+        ]
+      },
+      "facebook": {
+        "texte": "Restaurant bio, patio et piscine chauffée seront aussi ouverts aux habitants du quartier Brazza 🍕"
+      },
+      "bluesky": {
+        "texte": "Sous le futur hôtel de Brazza, il a fallu dépolluer les sols en 2014 et 2015 🏭 De l’usine d’engrais, seule reste une halle de 1904 que l’architecte compare à une « cathédrale de bois » à Bordeaux.",
+        "hashtag": "#Bordeaux"
+      },
+      "threads": {
+        "texte": "Imaginez des transats alignés autour d’un bassin, au pied d’une charpente de bois centenaire. C’est le décor promis par le MOB HOTEL de Brazza, installé dans l’ancienne halle à engrais Soferti, face à la Cité du Vin. Jardin sauvage, terrasse, piscine chauffée de 20 mètres : il faudra patienter jusqu’au printemps 2027 pour y piquer une tête 🌿",
+        "sujet": "Bordeaux"
+      },
+      "x": {
+        "texte": "🏨 Dix ans d’attente pour un hôtel ? À Bordeaux, le MOB HOTEL annoncé en 2017 s’installera enfin dans l’ancienne usine Seveso de Brazza au printemps 2027."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 16807,
+        "output": 1516
+      },
+      "angles": {
+        "instagram": "effet de surprise",
+        "facebook": "bénéfice pour le lecteur",
+        "bluesky": "détail méconnu",
+        "threads": "image évocatrice",
+        "x": "question intrigante"
+      },
+      "lieuSource": {
+        "precis": "Halle Soferti, quais de Brazza",
+        "ville": "Bordeaux",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Halle Soferti, quais de Brazza",
+      "commune": "Bordeaux",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "MOB HOTEL",
+            "handle": "mobhotel",
+            "abonnes": 33165,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "King Kong",
+            "handle": "kingkongliveonstage",
+            "abonnes": 487,
+            "preuve": 2,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole",
+            "abonnes": 72648,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "tutelle",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 4
+          }
+        ],
+        "x": [
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "BxMetro",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "King Kong",
+            "handle": "skullislandking.bsky.social",
+            "abonnes": 475,
+            "preuve": 1,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole.bsky.social",
+            "abonnes": 394,
+            "preuve": 2,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole",
+            "abonnes": 72648,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36562",
+    "channel": "facebook",
+    "dueAt": 1797624312280,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine",
+      "link": "https://passion-aquitaine.ouest-france.fr/bordeaux-halle-soferti-mob-hotel-brazza/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36562",
+      "pubDate": "Thu, 10 Dec 2026 07:12:56 +0000",
+      "date": 1796886776000,
+      "categories": [
+        "Actus",
+        "Bordeaux",
+        "Gironde",
+        "Hébergements",
+        "Tourisme"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/mob-hotel-bordeaux.jpg",
+      "description": "À Bordeaux, l’ancienne halle à engrais Soferti, bâtie en 1904 à Brazza, devient au printemps 2027 un MOB HOTEL de 122 chambres avec piscine."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Bordeaux",
+      "visuel": {
+        "titre": "Une ancienne usine Seveso devient un hôtel avec piscine",
+        "surlignage": "usine Seveso",
+        "description": "Sur les quais de Brazza, la halle à engrais Soferti, bâtie en 1904, deviendra au printemps 2027 un MOB HOTEL de 122 chambres, face à la Cité du Vin.",
+        "texte_alternatif": "L’ancienne halle à engrais Soferti, à Brazza sur la rive droite de Bordeaux, va devenir un hôtel MOB HOTEL avec piscine chauffée.",
+        "essentiel": [
+          {
+            "gros": "122 chambres",
+            "texte": "le futur MOB HOTEL de Brazza, plus deux appartements familiaux"
+          },
+          {
+            "gros": "20 mètres",
+            "texte": "la piscine extérieure chauffée au cœur du patio de l’hôtel de Brazza"
+          },
+          {
+            "gros": "100 poteaux",
+            "texte": "la charpente de 1904 de la halle Soferti, en partie réemployée"
+          }
+        ],
+        "sujet": "La halle Soferti de Brazza devient un hôtel",
+        "accroche": "Annoncé dès 2017 pour 2020, le projet évoquait d’abord une vaste serre et une piscine d’eau salée."
+      },
+      "entites": [
+        {
+          "nom": "MOB HOTEL",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Halle Soferti",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Groupe Cardinal",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "King Kong",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Bordeaux Métropole",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Youssef Tohmé",
+          "role": "acteur",
+          "type": "personne"
+        },
+        {
+          "nom": "Cyril Aouizerate",
+          "role": "acteur",
+          "type": "personne"
+        },
+        {
+          "nom": "Bordeaux",
+          "role": "tutelle",
+          "type": "organisation"
+        },
+        {
+          "nom": "Darwin",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "La Cité du Vin",
+          "role": "theme",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "hôtellerie",
+        "architecture",
+        "patrimoine"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "visitbordeaux"
+      ],
+      "lieu": {
+        "id": "115838035093755",
+        "nom": "Bordeaux",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "🏊 Une piscine chauffée de 20 mètres là où l’on fabriquait engrais et acides, dans une usine classée Seveso.\nÀ Brazza, sur la rive droite de Bordeaux, la halle Soferti de 1904 et ses 100 poteaux de bois deviennent un MOB HOTEL de 122 chambres. Ouverture prévue au printemps 2027, avec restaurant bio ouvert aux Bordelais.",
+        "hashtags": [
+          "#Bordeaux",
+          "#Brazza",
+          "#Architecture"
+        ]
+      },
+      "facebook": {
+        "texte": "Restaurant bio, patio et piscine chauffée seront aussi ouverts aux habitants du quartier Brazza 🍕"
+      },
+      "bluesky": {
+        "texte": "Sous le futur hôtel de Brazza, il a fallu dépolluer les sols en 2014 et 2015 🏭 De l’usine d’engrais, seule reste une halle de 1904 que l’architecte compare à une « cathédrale de bois » à Bordeaux.",
+        "hashtag": "#Bordeaux"
+      },
+      "threads": {
+        "texte": "Imaginez des transats alignés autour d’un bassin, au pied d’une charpente de bois centenaire. C’est le décor promis par le MOB HOTEL de Brazza, installé dans l’ancienne halle à engrais Soferti, face à la Cité du Vin. Jardin sauvage, terrasse, piscine chauffée de 20 mètres : il faudra patienter jusqu’au printemps 2027 pour y piquer une tête 🌿",
+        "sujet": "Bordeaux"
+      },
+      "x": {
+        "texte": "🏨 Dix ans d’attente pour un hôtel ? À Bordeaux, le MOB HOTEL annoncé en 2017 s’installera enfin dans l’ancienne usine Seveso de Brazza au printemps 2027."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 16807,
+        "output": 1516
+      },
+      "angles": {
+        "instagram": "effet de surprise",
+        "facebook": "bénéfice pour le lecteur",
+        "bluesky": "détail méconnu",
+        "threads": "image évocatrice",
+        "x": "question intrigante"
+      },
+      "lieuSource": {
+        "precis": "Halle Soferti, quais de Brazza",
+        "ville": "Bordeaux",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Halle Soferti, quais de Brazza",
+      "commune": "Bordeaux",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "MOB HOTEL",
+            "handle": "mobhotel",
+            "abonnes": 33165,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "King Kong",
+            "handle": "kingkongliveonstage",
+            "abonnes": 487,
+            "preuve": 2,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole",
+            "abonnes": 72648,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "tutelle",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 4
+          }
+        ],
+        "x": [
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "BxMetro",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "King Kong",
+            "handle": "skullislandking.bsky.social",
+            "abonnes": 475,
+            "preuve": 1,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole.bsky.social",
+            "abonnes": 394,
+            "preuve": 2,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole",
+            "abonnes": 72648,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36562",
+    "channel": "threads",
+    "dueAt": 1797080766959,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine",
+      "link": "https://passion-aquitaine.ouest-france.fr/bordeaux-halle-soferti-mob-hotel-brazza/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36562",
+      "pubDate": "Thu, 10 Dec 2026 07:12:56 +0000",
+      "date": 1796886776000,
+      "categories": [
+        "Actus",
+        "Bordeaux",
+        "Gironde",
+        "Hébergements",
+        "Tourisme"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/mob-hotel-bordeaux.jpg",
+      "description": "À Bordeaux, l’ancienne halle à engrais Soferti, bâtie en 1904 à Brazza, devient au printemps 2027 un MOB HOTEL de 122 chambres avec piscine."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Bordeaux",
+      "visuel": {
+        "titre": "Une ancienne usine Seveso devient un hôtel avec piscine",
+        "surlignage": "usine Seveso",
+        "description": "Sur les quais de Brazza, la halle à engrais Soferti, bâtie en 1904, deviendra au printemps 2027 un MOB HOTEL de 122 chambres, face à la Cité du Vin.",
+        "texte_alternatif": "L’ancienne halle à engrais Soferti, à Brazza sur la rive droite de Bordeaux, va devenir un hôtel MOB HOTEL avec piscine chauffée.",
+        "essentiel": [
+          {
+            "gros": "122 chambres",
+            "texte": "le futur MOB HOTEL de Brazza, plus deux appartements familiaux"
+          },
+          {
+            "gros": "20 mètres",
+            "texte": "la piscine extérieure chauffée au cœur du patio de l’hôtel de Brazza"
+          },
+          {
+            "gros": "100 poteaux",
+            "texte": "la charpente de 1904 de la halle Soferti, en partie réemployée"
+          }
+        ],
+        "sujet": "La halle Soferti de Brazza devient un hôtel",
+        "accroche": "Annoncé dès 2017 pour 2020, le projet évoquait d’abord une vaste serre et une piscine d’eau salée."
+      },
+      "entites": [
+        {
+          "nom": "MOB HOTEL",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Halle Soferti",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Groupe Cardinal",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "King Kong",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Bordeaux Métropole",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Youssef Tohmé",
+          "role": "acteur",
+          "type": "personne"
+        },
+        {
+          "nom": "Cyril Aouizerate",
+          "role": "acteur",
+          "type": "personne"
+        },
+        {
+          "nom": "Bordeaux",
+          "role": "tutelle",
+          "type": "organisation"
+        },
+        {
+          "nom": "Darwin",
+          "role": "theme",
+          "type": "lieu"
+        },
+        {
+          "nom": "La Cité du Vin",
+          "role": "theme",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "hôtellerie",
+        "architecture",
+        "patrimoine"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "visitbordeaux"
+      ],
+      "lieu": {
+        "id": "115838035093755",
+        "nom": "Bordeaux",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "🏊 Une piscine chauffée de 20 mètres là où l’on fabriquait engrais et acides, dans une usine classée Seveso.\nÀ Brazza, sur la rive droite de Bordeaux, la halle Soferti de 1904 et ses 100 poteaux de bois deviennent un MOB HOTEL de 122 chambres. Ouverture prévue au printemps 2027, avec restaurant bio ouvert aux Bordelais.",
+        "hashtags": [
+          "#Bordeaux",
+          "#Brazza",
+          "#Architecture"
+        ]
+      },
+      "facebook": {
+        "texte": "Restaurant bio, patio et piscine chauffée seront aussi ouverts aux habitants du quartier Brazza 🍕"
+      },
+      "bluesky": {
+        "texte": "Sous le futur hôtel de Brazza, il a fallu dépolluer les sols en 2014 et 2015 🏭 De l’usine d’engrais, seule reste une halle de 1904 que l’architecte compare à une « cathédrale de bois » à Bordeaux.",
+        "hashtag": "#Bordeaux"
+      },
+      "threads": {
+        "texte": "Imaginez des transats alignés autour d’un bassin, au pied d’une charpente de bois centenaire. C’est le décor promis par le MOB HOTEL de Brazza, installé dans l’ancienne halle à engrais Soferti, face à la Cité du Vin. Jardin sauvage, terrasse, piscine chauffée de 20 mètres : il faudra patienter jusqu’au printemps 2027 pour y piquer une tête 🌿",
+        "sujet": "Bordeaux"
+      },
+      "x": {
+        "texte": "🏨 Dix ans d’attente pour un hôtel ? À Bordeaux, le MOB HOTEL annoncé en 2017 s’installera enfin dans l’ancienne usine Seveso de Brazza au printemps 2027."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 16807,
+        "output": 1516
+      },
+      "angles": {
+        "instagram": "effet de surprise",
+        "facebook": "bénéfice pour le lecteur",
+        "bluesky": "détail méconnu",
+        "threads": "image évocatrice",
+        "x": "question intrigante"
+      },
+      "lieuSource": {
+        "precis": "Halle Soferti, quais de Brazza",
+        "ville": "Bordeaux",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Halle Soferti, quais de Brazza",
+      "commune": "Bordeaux",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "MOB HOTEL",
+            "handle": "mobhotel",
+            "abonnes": 33165,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "King Kong",
+            "handle": "kingkongliveonstage",
+            "abonnes": 487,
+            "preuve": 2,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole",
+            "abonnes": 72648,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "tutelle",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 4
+          }
+        ],
+        "x": [
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "BxMetro",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "King Kong",
+            "handle": "skullislandking.bsky.social",
+            "abonnes": 475,
+            "preuve": 1,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole.bsky.social",
+            "abonnes": 394,
+            "preuve": 2,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole",
+            "abonnes": 72648,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
   }
 ]

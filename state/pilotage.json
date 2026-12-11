@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-11T08:20:35.543Z",
+  "genereLe": "2026-12-11T09:00:48.260Z",
   "jour": "2026-12-11",
   "reseaux": {
     "instagram": {
@@ -660,6 +660,15 @@
       "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers"
     },
     {
+      "channel": "threads",
+      "dueAt": "2026-12-13T12:29:45.070Z",
+      "prochainPassage": "2026-12-13T13:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux"
+    },
+    {
       "channel": "instagram",
       "dueAt": "2026-12-13T17:31:11.984Z",
       "prochainPassage": "2026-12-13T18:00:00.000Z",
@@ -667,6 +676,15 @@
       "prevuInitialement": "2026-12-11T18:27:31.128Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Privé d’eau fin mai, ce village girondin attend un data center géant de 730 000 foyers"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-13T18:25:33.928Z",
+      "prochainPassage": "2026-12-13T19:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux"
     },
     {
       "channel": "facebook",
@@ -894,6 +912,15 @@
       "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers"
     },
     {
+      "channel": "facebook",
+      "dueAt": "2026-12-20T07:24:37.538Z",
+      "prochainPassage": "2026-12-20T08:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux"
+    },
+    {
       "channel": "instagram",
       "dueAt": "2026-12-20T11:06:17.907Z",
       "prochainPassage": "2026-12-20T11:20:00.000Z",
@@ -910,6 +937,15 @@
       "prevuInitialement": "2026-12-20T11:29:30.337Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-21T12:13:45.470Z",
+      "prochainPassage": "2026-12-21T12:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux"
     }
   ],
   "alertes": [
@@ -1045,7 +1081,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-11T07:21:16.699Z"
+    "derniere": "2026-12-11T09:00:48.260Z"
   },
   "abonnes": {
     "instagram": {
@@ -1084,7 +1120,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-11T08:29:25.926Z",
+    "genereLe": "2026-12-11T09:01:40.869Z",
     "posts": 86,
     "parReseau": {
       "facebook": {
@@ -1312,29 +1348,29 @@
   },
   "couts": {
     "jour": {
-      "appels": 0,
-      "entree": 0,
-      "sortie": 0,
-      "cout": 0,
+      "appels": 3,
+      "entree": 51621,
+      "sortie": 4771,
+      "cout": 0.301904,
       "cle": "2026-12-11"
     },
     "semaine": {
-      "appels": 84,
-      "entree": 972151,
-      "sortie": 92485,
-      "cout": 5.6434299999999995
+      "appels": 87,
+      "entree": 1023772,
+      "sortie": 97256,
+      "cout": 5.945334
     },
     "mois": {
-      "appels": 109,
-      "entree": 1225309,
-      "sortie": 117583,
-      "cout": 7.145316,
+      "appels": 112,
+      "entree": 1276930,
+      "sortie": 122354,
+      "cout": 7.447220000000001,
       "cle": "2026-12"
     },
-    "projection": 20.14,
-    "moyenneAppel": 0.0656,
+    "projection": 20.99,
+    "moyenneAppel": 0.0665,
     "parModele": {
-      "claude-opus-5-5": 76,
+      "claude-opus-5-5": 79,
       "claude-sonnet-5-5": 33
     },
     "serie": [
@@ -1392,7 +1428,7 @@
       ],
       [
         "2026-12-11",
-        0
+        0.3019
       ]
     ],
     "depuis": "2026-09-23"

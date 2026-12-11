@@ -10445,5 +10445,1081 @@
     "previewSent": false,
     "prevuInitialement": 1797143581043,
     "raison": "un autre post occupait déjà ce créneau"
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
+    "channel": "instagram",
+    "dueAt": 1797855225470,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux",
+      "link": "https://passion-aquitaine.ouest-france.fr/voiles-vignobles-2027-bordeaux-grands-voiliers/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
+      "pubDate": "Fri, 11 Dec 2026 08:22:10 +0000",
+      "date": 1796977330000,
+      "categories": [
+        "Actus",
+        "Agenda",
+        "Bordeaux",
+        "Gironde",
+        "Tourisme",
+        "Vacances & week-end"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/bordeaux-voiliers-vin.jpg",
+      "description": "Du 7 au 11 juillet 2027, plus de 40 grands voiliers du monde entier seront à quais à Bordeaux pour Voiles & Vignobles."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Bordeaux",
+      "visuel": {
+        "titre": "Plus de 40 grands voiliers du monde entier font cap sur Bordeaux",
+        "surlignage": "grands voiliers",
+        "description": "Pour Voiles & Vignobles, Bordeaux devient pour la première fois le port de départ de la Tall Ships Races, associée à Bordeaux Fête le Vin, du 7 au 11 juillet 2027.",
+        "texte_alternatif": "Des grands voiliers venus de 14 pays s’amarreront sur les quais de Bordeaux, au bord de la Garonne, pour Voiles & Vignobles en juillet 2027."
+      },
+      "entites": [
+        {
+          "nom": "Voiles & Vignobles",
+          "role": "sujet",
+          "type": "evenement"
+        },
+        {
+          "nom": "Tall Ships Races",
+          "role": "sujet",
+          "type": "evenement"
+        },
+        {
+          "nom": "Bordeaux Fête le Vin",
+          "role": "sujet",
+          "type": "evenement"
+        },
+        {
+          "nom": "Belem",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Cuauhtémoc",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Statsraad Lehmkuhl",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Nao Victoria",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Bordeaux Métropole",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "École du Vin de Bordeaux",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Bordeaux",
+          "role": "acteur",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "voile",
+        "nautisme",
+        "vin"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "bordeauxfetelevin",
+        "visitbordeaux",
+        "museemermarine_bordeaux",
+        "vinsdebordeaux"
+      ],
+      "lieu": {
+        "id": "115838035093755",
+        "nom": "Bordeaux",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "Une réplique du navire de Magellan sur la Garonne, vous l’imaginiez ?\nDu 7 au 11 juillet 2027, plus de 40 grands voiliers de 14 pays s’amarrent à Bordeaux pour Voiles & Vignobles. À noter : les 15-25 ans peuvent postuler pour embarquer du 11 au 31 janvier 2027 ⛵",
+        "hashtags": [
+          "#Bordeaux",
+          "#GrandsVoiliers",
+          "#TallShipsRaces"
+        ]
+      },
+      "facebook": {
+        "texte": "Plus de 1 000 marins vivront au bord de la Garonne pendant Voiles & Vignobles à Bordeaux ⚓"
+      },
+      "bluesky": {
+        "texte": "Bordeaux sera pour la première fois le port de départ de la Tall Ships Races 🧭 Le Belem, le Cuauhtémoc et le Statsraad Lehmkuhl larguent les amarres le 11 juillet 2027 pour La Corogne, en Galice.",
+        "hashtag": "#Bordeaux"
+      },
+      "threads": {
+        "texte": "Le dernier passage de la course à Bordeaux remonte à 1990. En juillet 2027, la ville ne sera plus une simple escale : ⛵ toute la flotte de la Tall Ships Races partira des quais pour La Corogne. Au programme, plus de 40 voiliers, dont une réplique de la Santa Maria de Christophe Colomb, et un village festif sur plus de trois kilomètres.",
+        "sujet": "Bordeaux"
+      },
+      "x": {
+        "texte": "Monter à bord de grands voiliers : c’est possible les 8, 9 et 10 juillet 2027 sur les quais de Bordeaux, gratuits pendant Voiles & Vignobles 🚢"
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17181,
+        "output": 1552
+      },
+      "angles": {
+        "instagram": "question intrigante",
+        "facebook": "chiffre ou fait marquant en tête",
+        "bluesky": "lieu en tête",
+        "threads": "effet de surprise",
+        "x": "bénéfice pour le lecteur"
+      },
+      "lieuSource": {
+        "precis": "Quais de Bordeaux",
+        "ville": "Bordeaux",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Quais de Bordeaux",
+      "commune": "Bordeaux",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Bordeaux Fête le Vin",
+            "handle": "bordeauxfetelevin",
+            "abonnes": 13322,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "evenement",
+            "inviter": 1
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole",
+            "abonnes": 72656,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 206916,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Gironde Tourisme",
+            "handle": "girondetourisme",
+            "abonnes": 25794,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true,
+            "tourisme": true
+          },
+          {
+            "handle": "museemermarine_bordeaux",
+            "nom": "Musée Mer Marine",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "sorties-et-bons-plans-a-bordeaux",
+            "inviter": 4
+          }
+        ],
+        "x": [
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "BxMetro",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Bordeaux",
+            "handle": "Bordeaux",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole.bsky.social",
+            "abonnes": 395,
+            "preuve": 2,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux.bsky.social",
+            "abonnes": 1016,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole",
+            "abonnes": 72656,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 206916,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
+    "channel": "bluesky",
+    "dueAt": 1797186333928,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux",
+      "link": "https://passion-aquitaine.ouest-france.fr/voiles-vignobles-2027-bordeaux-grands-voiliers/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
+      "pubDate": "Fri, 11 Dec 2026 08:22:10 +0000",
+      "date": 1796977330000,
+      "categories": [
+        "Actus",
+        "Agenda",
+        "Bordeaux",
+        "Gironde",
+        "Tourisme",
+        "Vacances & week-end"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/bordeaux-voiliers-vin.jpg",
+      "description": "Du 7 au 11 juillet 2027, plus de 40 grands voiliers du monde entier seront à quais à Bordeaux pour Voiles & Vignobles."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Bordeaux",
+      "visuel": {
+        "titre": "Plus de 40 grands voiliers du monde entier font cap sur Bordeaux",
+        "surlignage": "grands voiliers",
+        "description": "Pour Voiles & Vignobles, Bordeaux devient pour la première fois le port de départ de la Tall Ships Races, associée à Bordeaux Fête le Vin, du 7 au 11 juillet 2027.",
+        "texte_alternatif": "Des grands voiliers venus de 14 pays s’amarreront sur les quais de Bordeaux, au bord de la Garonne, pour Voiles & Vignobles en juillet 2027."
+      },
+      "entites": [
+        {
+          "nom": "Voiles & Vignobles",
+          "role": "sujet",
+          "type": "evenement"
+        },
+        {
+          "nom": "Tall Ships Races",
+          "role": "sujet",
+          "type": "evenement"
+        },
+        {
+          "nom": "Bordeaux Fête le Vin",
+          "role": "sujet",
+          "type": "evenement"
+        },
+        {
+          "nom": "Belem",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Cuauhtémoc",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Statsraad Lehmkuhl",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Nao Victoria",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Bordeaux Métropole",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "École du Vin de Bordeaux",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Bordeaux",
+          "role": "acteur",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "voile",
+        "nautisme",
+        "vin"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "bordeauxfetelevin",
+        "visitbordeaux",
+        "museemermarine_bordeaux",
+        "vinsdebordeaux"
+      ],
+      "lieu": {
+        "id": "115838035093755",
+        "nom": "Bordeaux",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "Une réplique du navire de Magellan sur la Garonne, vous l’imaginiez ?\nDu 7 au 11 juillet 2027, plus de 40 grands voiliers de 14 pays s’amarrent à Bordeaux pour Voiles & Vignobles. À noter : les 15-25 ans peuvent postuler pour embarquer du 11 au 31 janvier 2027 ⛵",
+        "hashtags": [
+          "#Bordeaux",
+          "#GrandsVoiliers",
+          "#TallShipsRaces"
+        ]
+      },
+      "facebook": {
+        "texte": "Plus de 1 000 marins vivront au bord de la Garonne pendant Voiles & Vignobles à Bordeaux ⚓"
+      },
+      "bluesky": {
+        "texte": "Bordeaux sera pour la première fois le port de départ de la Tall Ships Races 🧭 Le Belem, le Cuauhtémoc et le Statsraad Lehmkuhl larguent les amarres le 11 juillet 2027 pour La Corogne, en Galice.",
+        "hashtag": "#Bordeaux"
+      },
+      "threads": {
+        "texte": "Le dernier passage de la course à Bordeaux remonte à 1990. En juillet 2027, la ville ne sera plus une simple escale : ⛵ toute la flotte de la Tall Ships Races partira des quais pour La Corogne. Au programme, plus de 40 voiliers, dont une réplique de la Santa Maria de Christophe Colomb, et un village festif sur plus de trois kilomètres.",
+        "sujet": "Bordeaux"
+      },
+      "x": {
+        "texte": "Monter à bord de grands voiliers : c’est possible les 8, 9 et 10 juillet 2027 sur les quais de Bordeaux, gratuits pendant Voiles & Vignobles 🚢"
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17181,
+        "output": 1552
+      },
+      "angles": {
+        "instagram": "question intrigante",
+        "facebook": "chiffre ou fait marquant en tête",
+        "bluesky": "lieu en tête",
+        "threads": "effet de surprise",
+        "x": "bénéfice pour le lecteur"
+      },
+      "lieuSource": {
+        "precis": "Quais de Bordeaux",
+        "ville": "Bordeaux",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Quais de Bordeaux",
+      "commune": "Bordeaux",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Bordeaux Fête le Vin",
+            "handle": "bordeauxfetelevin",
+            "abonnes": 13322,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "evenement",
+            "inviter": 1
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole",
+            "abonnes": 72656,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 206916,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Gironde Tourisme",
+            "handle": "girondetourisme",
+            "abonnes": 25794,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true,
+            "tourisme": true
+          },
+          {
+            "handle": "museemermarine_bordeaux",
+            "nom": "Musée Mer Marine",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "sorties-et-bons-plans-a-bordeaux",
+            "inviter": 4
+          }
+        ],
+        "x": [
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "BxMetro",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Bordeaux",
+            "handle": "Bordeaux",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole.bsky.social",
+            "abonnes": 395,
+            "preuve": 2,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux.bsky.social",
+            "abonnes": 1016,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole",
+            "abonnes": 72656,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 206916,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
+    "channel": "facebook",
+    "dueAt": 1797751477538,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux",
+      "link": "https://passion-aquitaine.ouest-france.fr/voiles-vignobles-2027-bordeaux-grands-voiliers/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
+      "pubDate": "Fri, 11 Dec 2026 08:22:10 +0000",
+      "date": 1796977330000,
+      "categories": [
+        "Actus",
+        "Agenda",
+        "Bordeaux",
+        "Gironde",
+        "Tourisme",
+        "Vacances & week-end"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/bordeaux-voiliers-vin.jpg",
+      "description": "Du 7 au 11 juillet 2027, plus de 40 grands voiliers du monde entier seront à quais à Bordeaux pour Voiles & Vignobles."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Bordeaux",
+      "visuel": {
+        "titre": "Plus de 40 grands voiliers du monde entier font cap sur Bordeaux",
+        "surlignage": "grands voiliers",
+        "description": "Pour Voiles & Vignobles, Bordeaux devient pour la première fois le port de départ de la Tall Ships Races, associée à Bordeaux Fête le Vin, du 7 au 11 juillet 2027.",
+        "texte_alternatif": "Des grands voiliers venus de 14 pays s’amarreront sur les quais de Bordeaux, au bord de la Garonne, pour Voiles & Vignobles en juillet 2027."
+      },
+      "entites": [
+        {
+          "nom": "Voiles & Vignobles",
+          "role": "sujet",
+          "type": "evenement"
+        },
+        {
+          "nom": "Tall Ships Races",
+          "role": "sujet",
+          "type": "evenement"
+        },
+        {
+          "nom": "Bordeaux Fête le Vin",
+          "role": "sujet",
+          "type": "evenement"
+        },
+        {
+          "nom": "Belem",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Cuauhtémoc",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Statsraad Lehmkuhl",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Nao Victoria",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Bordeaux Métropole",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "École du Vin de Bordeaux",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Bordeaux",
+          "role": "acteur",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "voile",
+        "nautisme",
+        "vin"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "bordeauxfetelevin",
+        "visitbordeaux",
+        "museemermarine_bordeaux",
+        "vinsdebordeaux"
+      ],
+      "lieu": {
+        "id": "115838035093755",
+        "nom": "Bordeaux",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "Une réplique du navire de Magellan sur la Garonne, vous l’imaginiez ?\nDu 7 au 11 juillet 2027, plus de 40 grands voiliers de 14 pays s’amarrent à Bordeaux pour Voiles & Vignobles. À noter : les 15-25 ans peuvent postuler pour embarquer du 11 au 31 janvier 2027 ⛵",
+        "hashtags": [
+          "#Bordeaux",
+          "#GrandsVoiliers",
+          "#TallShipsRaces"
+        ]
+      },
+      "facebook": {
+        "texte": "Plus de 1 000 marins vivront au bord de la Garonne pendant Voiles & Vignobles à Bordeaux ⚓"
+      },
+      "bluesky": {
+        "texte": "Bordeaux sera pour la première fois le port de départ de la Tall Ships Races 🧭 Le Belem, le Cuauhtémoc et le Statsraad Lehmkuhl larguent les amarres le 11 juillet 2027 pour La Corogne, en Galice.",
+        "hashtag": "#Bordeaux"
+      },
+      "threads": {
+        "texte": "Le dernier passage de la course à Bordeaux remonte à 1990. En juillet 2027, la ville ne sera plus une simple escale : ⛵ toute la flotte de la Tall Ships Races partira des quais pour La Corogne. Au programme, plus de 40 voiliers, dont une réplique de la Santa Maria de Christophe Colomb, et un village festif sur plus de trois kilomètres.",
+        "sujet": "Bordeaux"
+      },
+      "x": {
+        "texte": "Monter à bord de grands voiliers : c’est possible les 8, 9 et 10 juillet 2027 sur les quais de Bordeaux, gratuits pendant Voiles & Vignobles 🚢"
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17181,
+        "output": 1552
+      },
+      "angles": {
+        "instagram": "question intrigante",
+        "facebook": "chiffre ou fait marquant en tête",
+        "bluesky": "lieu en tête",
+        "threads": "effet de surprise",
+        "x": "bénéfice pour le lecteur"
+      },
+      "lieuSource": {
+        "precis": "Quais de Bordeaux",
+        "ville": "Bordeaux",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Quais de Bordeaux",
+      "commune": "Bordeaux",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Bordeaux Fête le Vin",
+            "handle": "bordeauxfetelevin",
+            "abonnes": 13322,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "evenement",
+            "inviter": 1
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole",
+            "abonnes": 72656,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 206916,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Gironde Tourisme",
+            "handle": "girondetourisme",
+            "abonnes": 25794,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true,
+            "tourisme": true
+          },
+          {
+            "handle": "museemermarine_bordeaux",
+            "nom": "Musée Mer Marine",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "sorties-et-bons-plans-a-bordeaux",
+            "inviter": 4
+          }
+        ],
+        "x": [
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "BxMetro",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Bordeaux",
+            "handle": "Bordeaux",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole.bsky.social",
+            "abonnes": 395,
+            "preuve": 2,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux.bsky.social",
+            "abonnes": 1016,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole",
+            "abonnes": 72656,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 206916,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
+    "channel": "threads",
+    "dueAt": 1797164985070,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux",
+      "link": "https://passion-aquitaine.ouest-france.fr/voiles-vignobles-2027-bordeaux-grands-voiliers/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
+      "pubDate": "Fri, 11 Dec 2026 08:22:10 +0000",
+      "date": 1796977330000,
+      "categories": [
+        "Actus",
+        "Agenda",
+        "Bordeaux",
+        "Gironde",
+        "Tourisme",
+        "Vacances & week-end"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/bordeaux-voiliers-vin.jpg",
+      "description": "Du 7 au 11 juillet 2027, plus de 40 grands voiliers du monde entier seront à quais à Bordeaux pour Voiles & Vignobles."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Bordeaux",
+      "visuel": {
+        "titre": "Plus de 40 grands voiliers du monde entier font cap sur Bordeaux",
+        "surlignage": "grands voiliers",
+        "description": "Pour Voiles & Vignobles, Bordeaux devient pour la première fois le port de départ de la Tall Ships Races, associée à Bordeaux Fête le Vin, du 7 au 11 juillet 2027.",
+        "texte_alternatif": "Des grands voiliers venus de 14 pays s’amarreront sur les quais de Bordeaux, au bord de la Garonne, pour Voiles & Vignobles en juillet 2027."
+      },
+      "entites": [
+        {
+          "nom": "Voiles & Vignobles",
+          "role": "sujet",
+          "type": "evenement"
+        },
+        {
+          "nom": "Tall Ships Races",
+          "role": "sujet",
+          "type": "evenement"
+        },
+        {
+          "nom": "Bordeaux Fête le Vin",
+          "role": "sujet",
+          "type": "evenement"
+        },
+        {
+          "nom": "Belem",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Cuauhtémoc",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Statsraad Lehmkuhl",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Nao Victoria",
+          "role": "acteur",
+          "type": "lieu"
+        },
+        {
+          "nom": "Bordeaux Métropole",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "École du Vin de Bordeaux",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Bordeaux",
+          "role": "acteur",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "voile",
+        "nautisme",
+        "vin"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "bordeauxfetelevin",
+        "visitbordeaux",
+        "museemermarine_bordeaux",
+        "vinsdebordeaux"
+      ],
+      "lieu": {
+        "id": "115838035093755",
+        "nom": "Bordeaux",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "Une réplique du navire de Magellan sur la Garonne, vous l’imaginiez ?\nDu 7 au 11 juillet 2027, plus de 40 grands voiliers de 14 pays s’amarrent à Bordeaux pour Voiles & Vignobles. À noter : les 15-25 ans peuvent postuler pour embarquer du 11 au 31 janvier 2027 ⛵",
+        "hashtags": [
+          "#Bordeaux",
+          "#GrandsVoiliers",
+          "#TallShipsRaces"
+        ]
+      },
+      "facebook": {
+        "texte": "Plus de 1 000 marins vivront au bord de la Garonne pendant Voiles & Vignobles à Bordeaux ⚓"
+      },
+      "bluesky": {
+        "texte": "Bordeaux sera pour la première fois le port de départ de la Tall Ships Races 🧭 Le Belem, le Cuauhtémoc et le Statsraad Lehmkuhl larguent les amarres le 11 juillet 2027 pour La Corogne, en Galice.",
+        "hashtag": "#Bordeaux"
+      },
+      "threads": {
+        "texte": "Le dernier passage de la course à Bordeaux remonte à 1990. En juillet 2027, la ville ne sera plus une simple escale : ⛵ toute la flotte de la Tall Ships Races partira des quais pour La Corogne. Au programme, plus de 40 voiliers, dont une réplique de la Santa Maria de Christophe Colomb, et un village festif sur plus de trois kilomètres.",
+        "sujet": "Bordeaux"
+      },
+      "x": {
+        "texte": "Monter à bord de grands voiliers : c’est possible les 8, 9 et 10 juillet 2027 sur les quais de Bordeaux, gratuits pendant Voiles & Vignobles 🚢"
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17181,
+        "output": 1552
+      },
+      "angles": {
+        "instagram": "question intrigante",
+        "facebook": "chiffre ou fait marquant en tête",
+        "bluesky": "lieu en tête",
+        "threads": "effet de surprise",
+        "x": "bénéfice pour le lecteur"
+      },
+      "lieuSource": {
+        "precis": "Quais de Bordeaux",
+        "ville": "Bordeaux",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Quais de Bordeaux",
+      "commune": "Bordeaux",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Bordeaux Fête le Vin",
+            "handle": "bordeauxfetelevin",
+            "abonnes": 13322,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "evenement",
+            "inviter": 1
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole",
+            "abonnes": 72656,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 206916,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Gironde Tourisme",
+            "handle": "girondetourisme",
+            "abonnes": 25794,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true,
+            "tourisme": true
+          },
+          {
+            "handle": "museemermarine_bordeaux",
+            "nom": "Musée Mer Marine",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "sorties-et-bons-plans-a-bordeaux",
+            "inviter": 4
+          }
+        ],
+        "x": [
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "BxMetro",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Bordeaux",
+            "handle": "Bordeaux",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole.bsky.social",
+            "abonnes": 395,
+            "preuve": 2,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux.bsky.social",
+            "abonnes": 1016,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole",
+            "abonnes": 72656,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 206916,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
   }
 ]

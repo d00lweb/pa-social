@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-11T15:00:50.093Z",
+  "genereLe": "2026-12-11T15:20:45.127Z",
   "jour": "2026-12-11",
   "reseaux": {
     "instagram": {
@@ -914,7 +914,7 @@
     }
   ],
   "mesures": {
-    "releves": 981,
+    "releves": 984,
     "parReseau": {
       "instagram": {
         "posts": 115,
@@ -986,9 +986,9 @@
     },
     "facebook": {
       "publications": 5,
-      "vues": 111946,
+      "vues": 146905,
       "invisible": false,
-      "depuis": "2026-12-08T08:15:02.503Z"
+      "depuis": "2026-12-08T11:27:40.797Z"
     },
     "alertes": {
       "threads": "2026-11-S3",
@@ -1037,7 +1037,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-11T14:01:30.773Z"
+    "derniere": "2026-12-11T15:20:45.127Z"
   },
   "abonnes": {
     "instagram": {
@@ -1076,23 +1076,23 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-11T15:00:54.844Z",
-    "posts": 90,
+    "genereLe": "2026-12-11T15:20:53.139Z",
+    "posts": 93,
     "parReseau": {
       "facebook": {
-        "posts": 18,
-        "moyenne": 89.5
+        "posts": 19,
+        "moyenne": 90.7
       },
       "threads": {
         "posts": 28,
         "moyenne": 29.4
       },
       "instagram": {
-        "posts": 16,
-        "moyenne": 5.8
+        "posts": 17,
+        "moyenne": 5.6
       },
       "bluesky": {
-        "posts": 28,
+        "posts": 29,
         "moyenne": 0.2
       }
     },
@@ -1106,7 +1106,7 @@
         "moyenne": 0.3
       },
       "reply": {
-        "posts": 10,
+        "posts": 11,
         "moyenne": 0.3
       },
       "image": {
@@ -1120,8 +1120,8 @@
         "moyenne": 40.1
       },
       "après-midi": {
-        "posts": 28,
-        "moyenne": 18.6
+        "posts": 31,
+        "moyenne": 20.5
       },
       "soir": {
         "posts": 13,
@@ -1153,8 +1153,8 @@
           "moyenne": 7.9
         },
         "hors créneau": {
-          "posts": 6,
-          "moyenne": 3.8
+          "posts": 7,
+          "moyenne": 3.6
         },
         "18 h – 19 h 30": {
           "posts": 2,
@@ -1166,19 +1166,19 @@
           "posts": 10,
           "moyenne": 156.7
         },
+        "hors créneau": {
+          "posts": 5,
+          "moyenne": 23.6
+        },
         "20 h – 21 h 30": {
           "posts": 4,
           "moyenne": 9.8
-        },
-        "hors créneau": {
-          "posts": 4,
-          "moyenne": 1.3
         }
       },
       "bluesky": {
         "hors créneau": {
-          "posts": 2,
-          "moyenne": 1
+          "posts": 3,
+          "moyenne": 0.7
         },
         "18 h – 19 h 30": {
           "posts": 7,
@@ -1194,7 +1194,7 @@
         }
       }
     },
-    "interactionsTotal": 2532,
+    "interactionsTotal": 2647,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -1219,33 +1219,33 @@
       "creneauReseau": "8 h – 9 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36567",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36624",
       "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4ctpnecie2e",
-      "publieLe": "2026-12-10T12:07:27.401Z",
-      "format": "image",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4d5kxdsdu2v",
+      "publieLe": "2026-12-10T15:03:47.103Z",
+      "format": "reply",
       "jalon": 1,
-      "releveLe": "2026-12-11T12:20:37.878Z",
+      "releveLe": "2026-12-11T15:20:45.127Z",
       "likes": 0,
-      "commentairesBruts": 0,
+      "commentairesBruts": 1,
       "partages": 0,
       "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4ctpnecie2e",
+      "titre": "Jusqu’à 80 000 palombes au filet dans le Sud-Ouest, bras de fer avec l’Europe",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4d5kxdsdu2v",
       "mention": true,
       "creneau": "après-midi",
-      "creneauReseau": "12 h – 13 h 30"
+      "creneauReseau": "hors créneau"
     },
     "mentions": {
       "avec": {
-        "posts": 30,
-        "moyenne": 7
+        "posts": 32,
+        "moyenne": 6.6
       },
       "sans": {
-        "posts": 60,
-        "moyenne": 38.7
+        "posts": 61,
+        "moyenne": 39.9
       }
     },
     "publies": {

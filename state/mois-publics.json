@@ -1,15 +1,15 @@
 {
   "2026-12": {
     "cle": "2026-12",
-    "publications": 102,
+    "publications": 103,
     "articles": 31,
-    "interactions": 1053,
+    "interactions": 2446,
     "parReseau": {
       "facebook": 20,
       "instagram": 17,
       "x": 7,
       "threads": 29,
-      "bluesky": 29
+      "bluesky": 30
     },
     "gains": {
       "facebook": 22,
@@ -19,6 +19,13 @@
       "bluesky": 3
     },
     "top": [
+      {
+        "reseau": "facebook",
+        "titre": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France",
+        "lien": "https://www.facebook.com/1720946116697936/posts/1821687136623833",
+        "image": "https://passion-aquitaine.ouest-france.fr/social/20261204-cf8b2527-fb-vignette.jpg",
+        "interactions": 1393
+      },
       {
         "reseau": "threads",
         "titre": "Enchaînée dans un cirque près de Paris, une éléphante de 62 ans trouve enfin la paix en Haute-Vienne",
@@ -46,13 +53,6 @@
         "lien": "https://www.threads.com/@lovaquitaine/post/Dgb-xPzlv4E",
         "image": "https://passion-aquitaine.ouest-france.fr/social/20261201-70cddad4-1-vignette.jpg",
         "interactions": 73
-      },
-      {
-        "reseau": "threads",
-        "titre": "Pop-corn aux girafes : 13 500 personnes réclament l’interdiction au zoo de La Palmyre",
-        "lien": "https://www.threads.com/@lovaquitaine/post/Dgel4TZljpT",
-        "image": "https://passion-aquitaine.ouest-france.fr/social/20261202-1014f098-1-vignette.jpg",
-        "interactions": 27
       }
     ]
   },

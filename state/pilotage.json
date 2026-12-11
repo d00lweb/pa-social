@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-11T12:00:51.023Z",
+  "genereLe": "2026-12-11T12:20:37.878Z",
   "jour": "2026-12-11",
   "reseaux": {
     "instagram": {
@@ -939,7 +939,7 @@
     }
   ],
   "mesures": {
-    "releves": 978,
+    "releves": 981,
     "parReseau": {
       "instagram": {
         "posts": 115,
@@ -1101,29 +1101,29 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-11T12:13:28.889Z",
-    "posts": 87,
+    "genereLe": "2026-12-11T12:20:47.012Z",
+    "posts": 90,
     "parReseau": {
       "facebook": {
         "posts": 18,
         "moyenne": 89.5
       },
       "threads": {
-        "posts": 27,
+        "posts": 28,
         "moyenne": 29.4
       },
       "instagram": {
-        "posts": 15,
-        "moyenne": 6
+        "posts": 16,
+        "moyenne": 5.8
       },
       "bluesky": {
-        "posts": 27,
+        "posts": 28,
         "moyenne": 0.2
       }
     },
     "parFormat": {
       "reponse": {
-        "posts": 27,
+        "posts": 28,
         "moyenne": 29.4
       },
       "card": {
@@ -1135,7 +1135,7 @@
         "moyenne": 0.3
       },
       "image": {
-        "posts": 6,
+        "posts": 7,
         "moyenne": 0
       }
     },
@@ -1145,8 +1145,8 @@
         "moyenne": 40.1
       },
       "après-midi": {
-        "posts": 25,
-        "moyenne": 19.6
+        "posts": 28,
+        "moyenne": 18.6
       },
       "soir": {
         "posts": 13,
@@ -1156,8 +1156,8 @@
     "parCreneauReseau": {
       "threads": {
         "13 h – 14 h 30": {
-          "posts": 5,
-          "moyenne": 84.6
+          "posts": 6,
+          "moyenne": 75.2
         },
         "7 h – 8 h 30": {
           "posts": 9,
@@ -1174,8 +1174,8 @@
       },
       "instagram": {
         "12 h – 13 h 30": {
-          "posts": 7,
-          "moyenne": 8.6
+          "posts": 8,
+          "moyenne": 7.9
         },
         "hors créneau": {
           "posts": 6,
@@ -1214,12 +1214,12 @@
           "moyenne": 0.1
         },
         "12 h – 13 h 30": {
-          "posts": 8,
+          "posts": 9,
           "moyenne": 0.1
         }
       }
     },
-    "interactionsTotal": 2501,
+    "interactionsTotal": 2532,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -1244,29 +1244,29 @@
       "creneauReseau": "8 h – 9 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36550",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36567",
       "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4ccqwuww52s",
-      "publieLe": "2026-12-10T07:03:56.657Z",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4ctpnecie2e",
+      "publieLe": "2026-12-10T12:07:27.401Z",
       "format": "image",
       "jalon": 1,
-      "releveLe": "2026-12-11T07:21:16.699Z",
+      "releveLe": "2026-12-11T12:20:37.878Z",
       "likes": 0,
       "commentairesBruts": 0,
       "partages": 0,
       "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4ccqwuww52s",
-      "mention": false,
-      "creneau": "matin",
-      "creneauReseau": "8 h – 9 h 30"
+      "titre": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4ctpnecie2e",
+      "mention": true,
+      "creneau": "après-midi",
+      "creneauReseau": "12 h – 13 h 30"
     },
     "mentions": {
       "avec": {
-        "posts": 27,
-        "moyenne": 6.6
+        "posts": 30,
+        "moyenne": 7
       },
       "sans": {
         "posts": 60,
@@ -1321,7 +1321,7 @@
       "instagram": 0.06
     },
     "conseils": [
-      "Threads : le créneau 13 h – 14 h 30 fait 6,9 fois mieux que 10 h – 11 h 30 (84.6 contre 12.2 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Threads : le créneau 13 h – 14 h 30 fait 6,2 fois mieux que 10 h – 11 h 30 (75.2 contre 12.2 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Facebook : le créneau 8 h – 9 h 30 fait 16 fois mieux que 20 h – 21 h 30 (156.7 contre 9.8 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Bluesky : le créneau 18 h – 19 h 30 fait 3 fois mieux que 12 h – 13 h 30 (0.3 contre 0.1 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Le format « reponse » fait 294 fois mieux que « image » (29.4 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."

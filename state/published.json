@@ -12024,5 +12024,85 @@
       "reponse": null,
       "sujet": null
     }
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36653",
+    "channel": "instagram",
+    "at": "2026-12-12T08:25:10.156Z",
+    "mediaId": "17917943595569688",
+    "titre": "Le CHU de Limoges impose le masque à tous, même sans symptômes",
+    "lien": "https://passion-aquitaine.ouest-france.fr/masque-obligatoire-chu-limoges-grippe/",
+    "lienPost": "https://www.instagram.com/p/Dg13m6UDPuH/",
+    "format": null,
+    "mention": true,
+    "tags": {
+      "poses": [
+        {
+          "handle": "santepubliquefrance",
+          "nom": "Santé publique France",
+          "echelon": "sujet",
+          "role": "source",
+          "preuve": 3,
+          "abonnes": 52496
+        },
+        {
+          "handle": "ville_de_limoges",
+          "nom": "Ville de Limoges",
+          "echelon": "commune",
+          "role": "commune",
+          "preuve": 3,
+          "abonnes": 46661
+        },
+        {
+          "handle": "chudelimoges",
+          "nom": "CHU de Limoges",
+          "echelon": "theme",
+          "role": "theme",
+          "preuve": 3,
+          "abonnes": null
+        },
+        {
+          "handle": "chu_de_poitiers",
+          "nom": "CHU de Poitiers",
+          "echelon": "theme",
+          "role": "theme",
+          "preuve": 3,
+          "abonnes": null
+        }
+      ],
+      "refuses": [],
+      "incertains": []
+    },
+    "collaborateurs": [
+      "santepubliquefrance",
+      "ville_de_limoges",
+      "chudelimoges",
+      "chu_de_poitiers"
+    ],
+    "apercu": {
+      "texte": "Un masque dès le hall, pour le chirurgien comme pour le petit-fils venu voir sa grand-mère au CHU de Limoges.\n⠀\nAvant une visite à l’hôpital pendant les fêtes, prévoyez-en un : la règle vaut dans tous les bâtiments, et l’accueil en fournit à ceux qui l’ont oublié. Elle durera tant que la grippe reste au-dessus du seuil épidémique en Nouvelle-Aquitaine ℹ️\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Limoges #Grippe #HauteVienne",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261212-b2454b1f-1.jpg",
+      "mode": null,
+      "reponse": null,
+      "sujet": null
+    }
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36653",
+    "channel": "threads",
+    "at": "2026-12-12T08:31:15.494Z",
+    "mediaId": "18138468757760890",
+    "titre": "Le CHU de Limoges impose le masque à tous, même sans symptômes",
+    "lien": "https://passion-aquitaine.ouest-france.fr/masque-obligatoire-chu-limoges-grippe/",
+    "lienPost": "https://www.threads.com/@lovaquitaine/post/Dg13-MYlk0J",
+    "format": "reponse",
+    "mention": false,
+    "apercu": {
+      "texte": "Visite prévue à un proche hospitalisé à Limoges pendant les fêtes ? Au CHU, ℹ️ le masque est obligatoire pour tous dès l’entrée, avec ou sans symptômes. Combien de temps ? Tant que la grippe ne redescend pas : Santé publique France publie chaque jeudi son bulletin régional, qui donnera la tendance.",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261212-b2454b1f-th.jpg",
+      "mode": "reponse",
+      "reponse": "👉 Tous les détails : https://passion-aquitaine.ouest-france.fr/masque-obligatoire-chu-limoges-grippe/",
+      "sujet": "Limoges"
+    }
   }
 ]

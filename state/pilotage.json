@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-12T17:21:10.372Z",
+  "genereLe": "2026-12-12T18:00:45.264Z",
   "jour": "2026-12-12",
   "reseaux": {
     "instagram": {
@@ -913,7 +913,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 999,
+    "releves": 1000,
     "parReseau": {
       "instagram": {
         "posts": 116,
@@ -1075,8 +1075,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-12T17:21:16.342Z",
-    "posts": 100,
+    "genereLe": "2026-12-12T18:00:49.172Z",
+    "posts": 101,
     "parReseau": {
       "facebook": {
         "posts": 20,
@@ -1091,7 +1091,7 @@
         "moyenne": 5.9
       },
       "bluesky": {
-        "posts": 31,
+        "posts": 32,
         "moyenne": 0.2
       }
     },
@@ -1109,7 +1109,7 @@
         "moyenne": 0.3
       },
       "image": {
-        "posts": 9,
+        "posts": 10,
         "moyenne": 0
       }
     },
@@ -1123,8 +1123,8 @@
         "moyenne": 19.5
       },
       "soir": {
-        "posts": 13,
-        "moyenne": 3.7
+        "posts": 14,
+        "moyenne": 3.4
       }
     },
     "parCreneauReseau": {
@@ -1180,7 +1180,7 @@
           "moyenne": 0.7
         },
         "18 h – 19 h 30": {
-          "posts": 7,
+          "posts": 8,
           "moyenne": 0.3
         },
         "8 h – 9 h 30": {
@@ -1218,24 +1218,24 @@
       "creneauReseau": "8 h – 9 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36558",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36591",
       "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4fej344de2e",
-      "publieLe": "2026-12-11T12:13:19.369Z",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4fw5jeymy2n",
+      "publieLe": "2026-12-11T17:28:59.084Z",
       "format": "image",
       "jalon": 1,
-      "releveLe": "2026-12-12T12:20:40.158Z",
+      "releveLe": "2026-12-12T18:00:45.264Z",
       "likes": 0,
       "commentairesBruts": 0,
       "partages": 0,
       "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Fermes sans repreneur en Corrèze : deux candidats pour un cédant",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4fej344de2e",
+      "titre": "Poitiers va climatiser ses écoles dès l’été, sans hausse d’impôts",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4fw5jeymy2n",
       "mention": false,
-      "creneau": "après-midi",
-      "creneauReseau": "12 h – 13 h 30"
+      "creneau": "soir",
+      "creneauReseau": "18 h – 19 h 30"
     },
     "mentions": {
       "avec": {
@@ -1243,8 +1243,8 @@
         "moyenne": 6.4
       },
       "sans": {
-        "posts": 65,
-        "moyenne": 37.8
+        "posts": 66,
+        "moyenne": 37.3
       }
     },
     "publies": {

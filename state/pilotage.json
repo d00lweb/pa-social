@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-12T18:00:45.264Z",
+  "genereLe": "2026-12-12T18:21:07.297Z",
   "jour": "2026-12-12",
   "reseaux": {
     "instagram": {
@@ -913,7 +913,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 1000,
+    "releves": 1001,
     "parReseau": {
       "instagram": {
         "posts": 116,
@@ -1036,7 +1036,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-12T17:01:03.415Z"
+    "derniere": "2026-12-12T18:21:07.297Z"
   },
   "abonnes": {
     "instagram": {
@@ -1075,8 +1075,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-12T18:00:49.172Z",
-    "posts": 101,
+    "genereLe": "2026-12-12T18:21:15.248Z",
+    "posts": 102,
     "parReseau": {
       "facebook": {
         "posts": 20,
@@ -1087,8 +1087,8 @@
         "moyenne": 27.1
       },
       "instagram": {
-        "posts": 18,
-        "moyenne": 5.9
+        "posts": 19,
+        "moyenne": 6.4
       },
       "bluesky": {
         "posts": 32,
@@ -1123,8 +1123,8 @@
         "moyenne": 19.5
       },
       "soir": {
-        "posts": 14,
-        "moyenne": 3.4
+        "posts": 15,
+        "moyenne": 4.2
       }
     },
     "parCreneauReseau": {
@@ -1151,13 +1151,13 @@
           "posts": 9,
           "moyenne": 8.3
         },
+        "18 h – 19 h 30": {
+          "posts": 3,
+          "moyenne": 7.3
+        },
         "hors créneau": {
           "posts": 7,
           "moyenne": 3.6
-        },
-        "18 h – 19 h 30": {
-          "posts": 2,
-          "moyenne": 3.5
         }
       },
       "facebook": {
@@ -1193,7 +1193,7 @@
         }
       }
     },
-    "interactionsTotal": 2684,
+    "interactionsTotal": 2699,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -1239,8 +1239,8 @@
     },
     "mentions": {
       "avec": {
-        "posts": 35,
-        "moyenne": 6.4
+        "posts": 36,
+        "moyenne": 6.6
       },
       "sans": {
         "posts": 66,

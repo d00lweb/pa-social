@@ -894,233 +894,6 @@
     "raison": "un autre post occupait déjà ce créneau"
   },
   {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36439",
-    "channel": "facebook",
-    "dueAt": 1797059378871,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "Pourquoi toutes les lettres au Père Noël arrivent à Libourne",
-      "link": "https://passion-aquitaine.ouest-france.fr/lettres-pere-noel-libourne-gironde-la-poste/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36439",
-      "pubDate": "Sun, 06 Dec 2026 06:30:22 +0000",
-      "date": 1796538622000,
-      "categories": [
-        "Actus",
-        "Culture",
-        "Gironde",
-        "Traditions"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/libourne-secretariat-noel.jpg",
-      "description": "Plus d’un million de lettres au Père Noël arrivent chaque année à Libourne, en Gironde. L’histoire d’un service né en 1962."
-    },
-    "dossier": {
-      "nature": "actu",
-      "sensible": false,
-      "rubrique": "Libourne",
-      "visuel": {
-        "titre": "Pourquoi toutes les lettres au Père Noël arrivent à Libourne",
-        "surlignage": "Père Noël",
-        "description": "Plus d’un million de lettres au Père Noël arrivent chaque année à Libourne. Là, La Poste a le droit de les ouvrir, une à une, grâce à un service hérité du Dépôt central des rebuts.",
-        "texte_alternatif": "À Libourne, en Gironde, le service de La Poste reçoit chaque année plus d’un million de lettres d’enfants adressées au Père Noël.",
-        "essentiel": [
-          {
-            "gros": "+ de 120 pays",
-            "texte": "les lettres au Père Noël arrivent de France et du monde entier, d’Asie surtout"
-          },
-          {
-            "gros": "30 000 à 40 000",
-            "texte": "lettres traitées chaque jour par 60 lutins de La Poste pendant la saison"
-          },
-          {
-            "gros": "5 000",
-            "texte": "réponses envoyées en 1962, première année officielle du secrétariat"
-          }
-        ],
-        "sujet": "Le secrétariat du Père Noël de La Poste",
-        "accroche": "C’est Françoise Dolto, pédiatre et sœur du ministre des PTT, qui a rédigé la toute première réponse du Père Noël."
-      },
-      "entites": [
-        {
-          "nom": "La Poste",
-          "role": "acteur",
-          "type": "organisation"
-        },
-        {
-          "nom": "Libourne",
-          "role": "sujet",
-          "type": "lieu"
-        },
-        {
-          "nom": "Comité pour l’histoire de La Poste",
-          "role": "source",
-          "type": "organisation"
-        },
-        {
-          "nom": "Michel Bussi",
-          "role": "acteur",
-          "type": "artiste"
-        },
-        {
-          "nom": "Nicolas Vanier",
-          "role": "acteur",
-          "type": "artiste"
-        },
-        {
-          "nom": "Olivia Ruiz",
-          "role": "acteur",
-          "type": "artiste"
-        }
-      ],
-      "domaines": [
-        "poste",
-        "tradition",
-        "patrimoine"
-      ],
-      "tags": {
-        "ton": "normal",
-        "commune": true,
-        "tourisme": false
-      },
-      "comptes_theme": [],
-      "lieu": null,
-      "instagram": {
-        "texte": "Pas besoin de timbre : une enveloppe marquée « Père Noël » suffit pour qu’elle file jusqu’à Libourne, en Gironde.\nLa Poste y ouvre plus d’un million de lettres d’enfants par an. Pour recevoir une réponse, notez l’adresse complète au dos et postez avant le 18 décembre 🎅",
-        "hashtags": [
-          "#Libourne",
-          "#PereNoel",
-          "#Gironde"
-        ]
-      },
-      "facebook": {
-        "texte": "Avant l’officialisation, deux postières ouvraient en cachette les lettres des enfants pour leur répondre ✉️"
-      },
-      "bluesky": {
-        "texte": "Pôle Nord, Laponie, rue des Rennes : toutes ces adresses inventées mènent au même endroit, au milieu des vignes de Libourne 🦌 Là, des lutins de La Poste ont le droit rare d’ouvrir le courrier, une lettre après l’autre.",
-        "hashtag": "#Libourne"
-      },
-      "threads": {
-        "texte": "Vous vous êtes déjà demandé où finit une lettre adressée au « Pôle Nord » ? 📬 Toutes arrivent à Libourne, en Gironde, où siège le seul service de La Poste autorisé à briser le secret de la correspondance. Un héritage d’une ordonnance royale de 1771. Et vous, vous souvenez-vous de votre lettre au Père Noël ?",
-        "sujet": "Gironde"
-      },
-      "x": {
-        "texte": "Plus d’un million de lettres au Père Noël, venues de plus de 120 pays, atterrissent chaque année à Libourne. Chaque enfant reçoit une réponse et une carte à colorier 🎄"
-      },
-      "source": "ia",
-      "model": "claude-opus-5-5",
-      "usage": {
-        "input": 16734,
-        "output": 2198
-      },
-      "angles": {
-        "instagram": "bénéfice pour le lecteur",
-        "facebook": "détail méconnu",
-        "bluesky": "image évocatrice",
-        "threads": "question intrigante",
-        "x": "chiffre ou fait marquant en tête"
-      },
-      "lieuSource": {
-        "precis": "Service courrier client de La Poste",
-        "ville": "Libourne",
-        "departement": "Gironde"
-      },
-      "lieuNom": "Service courrier client de La Poste",
-      "commune": "Libourne",
-      "comptes": {
-        "instagram": [
-          {
-            "nom": "Libourne",
-            "handle": "libournefr",
-            "abonnes": 17516,
-            "preuve": 3,
-            "role": "sujet",
-            "echelon": "sujet",
-            "type": "lieu",
-            "inviter": 1
-          },
-          {
-            "nom": "Michel Bussi",
-            "handle": "michel_bussi",
-            "abonnes": 43204,
-            "preuve": 2,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "artiste",
-            "inviter": 3
-          },
-          {
-            "nom": "Nicolas Vanier",
-            "handle": "nicolasvanierofficiel",
-            "abonnes": 12564,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "artiste",
-            "inviter": 4
-          },
-          {
-            "nom": "Olivia Ruiz",
-            "handle": "oliviaruizofficiel",
-            "abonnes": 70143,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "artiste",
-            "inviter": 2
-          },
-          {
-            "nom": "Comité pour l’histoire de La Poste",
-            "handle": "laposte",
-            "abonnes": 83468,
-            "preuve": 3,
-            "role": "source",
-            "echelon": "sujet",
-            "type": "organisation",
-            "inviter": 5
-          }
-        ],
-        "x": [
-          {
-            "nom": "Libourne",
-            "handle": "ville_libourne",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "sujet",
-            "echelon": "sujet",
-            "type": "lieu"
-          }
-        ],
-        "bluesky": [
-          {
-            "nom": "Libourne",
-            "handle": "villelibourne.bsky.social",
-            "abonnes": 92,
-            "preuve": 3,
-            "role": "sujet",
-            "echelon": "sujet",
-            "type": "lieu"
-          }
-        ],
-        "threads": [
-          {
-            "nom": "Olivia Ruiz",
-            "handle": "oliviaruizofficiel",
-            "abonnes": 70143,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "artiste"
-          }
-        ],
-        "facebook": []
-      },
-      "comptesV": 3
-    },
-    "previewSent": false,
-    "prevuInitialement": 1796889970128,
-    "raison": "un autre post occupait déjà ce créneau"
-  },
-  {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36505",
     "channel": "instagram",
     "dueAt": 1797183071984,
@@ -10218,6 +9991,338 @@
             "type": "organisation"
           }
         ],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36635",
+    "channel": "instagram",
+    "dueAt": 1797876227528,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Ce champignon tueur décime les crapauds des lacs du Béarn",
+      "link": "https://passion-aquitaine.ouest-france.fr/ce-champignon-tueur-decime-les-crapauds-des-lacs-du-bearn/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36635",
+      "pubDate": "Sat, 12 Dec 2026 06:30:31 +0000",
+      "date": 1797057031000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Nature",
+        "Pyrénées-Atlantiques"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/alyte-crapaud.jpg",
+      "description": "Un champignon tueur décime depuis 2006 les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Béarn",
+      "entites": [],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "visuel": {
+        "titre": "Ce champignon tueur décime les crapauds des lacs du Béarn",
+        "surlignage": "du Béarn",
+        "description": "Un champignon tueur décime depuis 2006 les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner.",
+        "texte_alternatif": "Béarn : Ce champignon tueur décime les crapauds des lacs du Béarn",
+        "sujet": "",
+        "essentiel": [],
+        "accroche": ""
+      },
+      "instagram": {
+        "texte": "Un champignon tueur décime depuis 2006 les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner 🏞️",
+        "hashtags": [
+          "#Bearn",
+          "#Nature",
+          "#NouvelleAquitaine"
+        ]
+      },
+      "facebook": {
+        "texte": "Un champignon tueur décime les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner 🏞️"
+      },
+      "bluesky": {
+        "texte": "Un champignon tueur décime depuis 2006 les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner 🏞️",
+        "hashtag": "#Bearn"
+      },
+      "threads": {
+        "texte": "Un champignon tueur décime depuis 2006 les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner 🏞️",
+        "sujet": "Béarn"
+      },
+      "x": {
+        "texte": "Un champignon tueur décime les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner 🏞️"
+      },
+      "source": "regles",
+      "lieuSource": {
+        "precis": "",
+        "ville": "",
+        "departement": "Béarn"
+      },
+      "lieuNom": "Béarn",
+      "commune": null,
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36635",
+    "channel": "bluesky",
+    "dueAt": 1797235435560,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Ce champignon tueur décime les crapauds des lacs du Béarn",
+      "link": "https://passion-aquitaine.ouest-france.fr/ce-champignon-tueur-decime-les-crapauds-des-lacs-du-bearn/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36635",
+      "pubDate": "Sat, 12 Dec 2026 06:30:31 +0000",
+      "date": 1797057031000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Nature",
+        "Pyrénées-Atlantiques"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/alyte-crapaud.jpg",
+      "description": "Un champignon tueur décime depuis 2006 les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Béarn",
+      "entites": [],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "visuel": {
+        "titre": "Ce champignon tueur décime les crapauds des lacs du Béarn",
+        "surlignage": "du Béarn",
+        "description": "Un champignon tueur décime depuis 2006 les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner.",
+        "texte_alternatif": "Béarn : Ce champignon tueur décime les crapauds des lacs du Béarn",
+        "sujet": "",
+        "essentiel": [],
+        "accroche": ""
+      },
+      "instagram": {
+        "texte": "Un champignon tueur décime depuis 2006 les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner 🏞️",
+        "hashtags": [
+          "#Bearn",
+          "#Nature",
+          "#NouvelleAquitaine"
+        ]
+      },
+      "facebook": {
+        "texte": "Un champignon tueur décime les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner 🏞️"
+      },
+      "bluesky": {
+        "texte": "Un champignon tueur décime depuis 2006 les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner 🏞️",
+        "hashtag": "#Bearn"
+      },
+      "threads": {
+        "texte": "Un champignon tueur décime depuis 2006 les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner 🏞️",
+        "sujet": "Béarn"
+      },
+      "x": {
+        "texte": "Un champignon tueur décime les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner 🏞️"
+      },
+      "source": "regles",
+      "lieuSource": {
+        "precis": "",
+        "ville": "",
+        "departement": "Béarn"
+      },
+      "lieuNom": "Béarn",
+      "commune": null,
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36635",
+    "channel": "facebook",
+    "dueAt": 1797797412094,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Ce champignon tueur décime les crapauds des lacs du Béarn",
+      "link": "https://passion-aquitaine.ouest-france.fr/ce-champignon-tueur-decime-les-crapauds-des-lacs-du-bearn/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36635",
+      "pubDate": "Sat, 12 Dec 2026 06:30:31 +0000",
+      "date": 1797057031000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Nature",
+        "Pyrénées-Atlantiques"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/alyte-crapaud.jpg",
+      "description": "Un champignon tueur décime depuis 2006 les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Béarn",
+      "entites": [],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "visuel": {
+        "titre": "Ce champignon tueur décime les crapauds des lacs du Béarn",
+        "surlignage": "du Béarn",
+        "description": "Un champignon tueur décime depuis 2006 les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner.",
+        "texte_alternatif": "Béarn : Ce champignon tueur décime les crapauds des lacs du Béarn",
+        "sujet": "",
+        "essentiel": [],
+        "accroche": ""
+      },
+      "instagram": {
+        "texte": "Un champignon tueur décime depuis 2006 les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner 🏞️",
+        "hashtags": [
+          "#Bearn",
+          "#Nature",
+          "#NouvelleAquitaine"
+        ]
+      },
+      "facebook": {
+        "texte": "Un champignon tueur décime les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner 🏞️"
+      },
+      "bluesky": {
+        "texte": "Un champignon tueur décime depuis 2006 les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner 🏞️",
+        "hashtag": "#Bearn"
+      },
+      "threads": {
+        "texte": "Un champignon tueur décime depuis 2006 les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner 🏞️",
+        "sujet": "Béarn"
+      },
+      "x": {
+        "texte": "Un champignon tueur décime les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner 🏞️"
+      },
+      "source": "regles",
+      "lieuSource": {
+        "precis": "",
+        "ville": "",
+        "departement": "Béarn"
+      },
+      "lieuNom": "Béarn",
+      "commune": null,
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36635",
+    "channel": "threads",
+    "dueAt": 1797232021898,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Ce champignon tueur décime les crapauds des lacs du Béarn",
+      "link": "https://passion-aquitaine.ouest-france.fr/ce-champignon-tueur-decime-les-crapauds-des-lacs-du-bearn/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36635",
+      "pubDate": "Sat, 12 Dec 2026 06:30:31 +0000",
+      "date": 1797057031000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Nature",
+        "Pyrénées-Atlantiques"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/alyte-crapaud.jpg",
+      "description": "Un champignon tueur décime depuis 2006 les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Béarn",
+      "entites": [],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "visuel": {
+        "titre": "Ce champignon tueur décime les crapauds des lacs du Béarn",
+        "surlignage": "du Béarn",
+        "description": "Un champignon tueur décime depuis 2006 les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner.",
+        "texte_alternatif": "Béarn : Ce champignon tueur décime les crapauds des lacs du Béarn",
+        "sujet": "",
+        "essentiel": [],
+        "accroche": ""
+      },
+      "instagram": {
+        "texte": "Un champignon tueur décime depuis 2006 les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner 🏞️",
+        "hashtags": [
+          "#Bearn",
+          "#Nature",
+          "#NouvelleAquitaine"
+        ]
+      },
+      "facebook": {
+        "texte": "Un champignon tueur décime les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner 🏞️"
+      },
+      "bluesky": {
+        "texte": "Un champignon tueur décime depuis 2006 les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner 🏞️",
+        "hashtag": "#Bearn"
+      },
+      "threads": {
+        "texte": "Un champignon tueur décime depuis 2006 les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner 🏞️",
+        "sujet": "Béarn"
+      },
+      "x": {
+        "texte": "Un champignon tueur décime les jeunes alytes, les crapauds des lacs du Béarn, tandis que des chercheurs souhaitent les vacciner 🏞️"
+      },
+      "source": "regles",
+      "lieuSource": {
+        "precis": "",
+        "ville": "",
+        "departement": "Béarn"
+      },
+      "lieuNom": "Béarn",
+      "commune": null,
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
         "facebook": []
       },
       "comptesV": 3

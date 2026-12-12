@@ -9351,5 +9351,825 @@
     "previewSent": false,
     "prevuInitialement": 1797232021898,
     "raison": "un autre post occupait déjà ce créneau"
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36661",
+    "channel": "instagram",
+    "dueAt": 1797959299843,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Sur le bassin d’Arcachon, le banc d’Arguin s’efface mais un autre îlot a déjà quadruplé en 6 mois",
+      "link": "https://passion-aquitaine.ouest-france.fr/banc-arguin-toulinguet-sable-bassin-arcachon/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36661",
+      "pubDate": "Sat, 12 Dec 2026 14:11:06 +0000",
+      "date": 1797084666000,
+      "categories": [
+        "Actus",
+        "Bassin d’Arcachon",
+        "Environnement",
+        "Gironde",
+        "Nature",
+        "Paysages"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2025/01/banc-arguin-1.jpg",
+      "description": "Relevés à l’appui, le banc d’Arguin perd du sable pendant que le Toulinguet voisin quadruple. Oiseaux nicheurs et ostréiculteurs en paient déjà le prix."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Bassin d’Arcachon",
+      "visuel": {
+        "titre": "Le banc d’Arguin s’efface mais un autre îlot a déjà quadruplé en 6 mois",
+        "surlignage": "banc d’Arguin",
+        "description": "Les relevés de la réserve naturelle le confirment : Arguin perd du sable pendant que le Toulinguet, face au Cap Ferret, grossit. Oiseaux nicheurs et ostréiculteurs en paient déjà le prix.",
+        "texte_alternatif": "Le banc d’Arguin, à l’entrée du bassin d’Arcachon, perd du sable pendant que le Toulinguet voisin, face au Cap Ferret, a quadruplé en six mois.",
+        "essentiel": [
+          {
+            "gros": "11 %",
+            "texte": "de surface perdue par le banc d’Arguin entre mars et septembre 2026"
+          },
+          {
+            "gros": "4,54 hectares",
+            "texte": "la surface du Toulinguet en septembre, contre 1,11 hectare en mars"
+          },
+          {
+            "gros": "85 parcelles",
+            "texte": "d’huîtres ensablées ou disparues, réinstallées à l’intérieur du Bassin"
+          }
+        ],
+        "sujet": "Le banc d’Arguin recule, le Toulinguet grandit",
+        "accroche": "Sur 800 nids de goélands recensés en avril sur Arguin, la majorité aurait été détruite"
+      },
+      "entites": [
+        {
+          "nom": "Banc d’Arguin",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Sepanso",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Préfecture de la Gironde",
+          "role": "tutelle",
+          "type": "organisation"
+        },
+        {
+          "nom": "CNRS",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Université de Bordeaux",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Île aux Oiseaux",
+          "role": "theme",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "littoral",
+        "ornithologie",
+        "ostréiculture"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "sepansoaquitaine",
+        "observatoire_cote_aquitaine",
+        "bassindarcachon",
+        "lpo.aquitaine"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Un nid d’huîtrier pie sur un îlot interdit au débarquement : le Toulinguet est peut-être le futur refuge du Bassin.\nPendant que le banc d’Arguin perd 11 % de sa surface, son voisin face au Cap Ferret passe de 1,11 à 4,54 hectares 🐦 La réserve est le seul site de reproduction de l’huîtrier pie en Aquitaine, d’après la Sepanso.",
+        "hashtags": [
+          "#BassinDArcachon",
+          "#BancDArguin",
+          "#Littoral"
+        ]
+      },
+      "facebook": {
+        "texte": "Face au Cap Ferret, un petit îlot de sable a quadruplé pendant que le banc d’Arguin fondait 🏝️"
+      },
+      "bluesky": {
+        "texte": "🌊 Et si le banc d’Arguin laissait sa place ? Selon la Sepanso, un tel banc dérive vers le sud en 80 à 120 ans. L’actuel arrive au bout de son cycle, et le Toulinguet voisin grossit à l’entrée du Bassin d’Arcachon.",
+        "hashtag": "#BassinDArcachon"
+      },
+      "threads": {
+        "texte": "De 1,11 à 4,54 hectares en six mois : le Toulinguet a quadruplé face au Cap Ferret 🏝️ Pendant ce temps, le banc d’Arguin a encore perdu 11 % de sa surface. Les goélands ont vu leur dune réduite à un talus, et les ostréiculteurs ont dû déplacer leurs parcs. Le chercheur Jean-Marie Froidefond voyait trois issues pour Arguin, dont une fusion avec son voisin. Vous l’aviez vu bouger, vous, ce banc ?",
+        "sujet": "Bassin d'Arcachon"
+      },
+      "x": {
+        "texte": "Bassin d’Arcachon : 🦪 environ 85 parcelles d’huîtres ensablées ou disparues ont dû être réinstallées, pendant que le banc d’Arguin recule et que le Toulinguet quadruple."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17253,
+        "output": 1534
+      },
+      "angles": {
+        "instagram": "détail méconnu",
+        "facebook": "image évocatrice",
+        "bluesky": "question intrigante",
+        "threads": "chiffre ou fait marquant en tête",
+        "x": "lieu en tête"
+      },
+      "lieuSource": {
+        "precis": "Banc d’Arguin",
+        "ville": "La Teste-de-Buch",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Banc d’Arguin",
+      "commune": "La Teste-de-Buch",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Sepanso",
+            "handle": "sepansoaquitaine",
+            "abonnes": 1121,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Université de Bordeaux",
+            "handle": "universitedebordeaux",
+            "abonnes": 37478,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Préfecture de la Gironde",
+            "handle": "prefet33",
+            "abonnes": 17439,
+            "preuve": 3,
+            "role": "tutelle",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "handle": "observatoire_cote_aquitaine",
+            "nom": "Observatoire de la côte de Nouvelle-Aquitaine",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "ocean-littoral-et-peche",
+            "inviter": 4
+          },
+          {
+            "handle": "bassindarcachon",
+            "nom": "Bassin d'Arcachon (marque du SIBA)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "bassin-d-arcachon",
+            "inviter": 5
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36661",
+    "channel": "bluesky",
+    "dueAt": 1797272648270,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Sur le bassin d’Arcachon, le banc d’Arguin s’efface mais un autre îlot a déjà quadruplé en 6 mois",
+      "link": "https://passion-aquitaine.ouest-france.fr/banc-arguin-toulinguet-sable-bassin-arcachon/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36661",
+      "pubDate": "Sat, 12 Dec 2026 14:11:06 +0000",
+      "date": 1797084666000,
+      "categories": [
+        "Actus",
+        "Bassin d’Arcachon",
+        "Environnement",
+        "Gironde",
+        "Nature",
+        "Paysages"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2025/01/banc-arguin-1.jpg",
+      "description": "Relevés à l’appui, le banc d’Arguin perd du sable pendant que le Toulinguet voisin quadruple. Oiseaux nicheurs et ostréiculteurs en paient déjà le prix."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Bassin d’Arcachon",
+      "visuel": {
+        "titre": "Le banc d’Arguin s’efface mais un autre îlot a déjà quadruplé en 6 mois",
+        "surlignage": "banc d’Arguin",
+        "description": "Les relevés de la réserve naturelle le confirment : Arguin perd du sable pendant que le Toulinguet, face au Cap Ferret, grossit. Oiseaux nicheurs et ostréiculteurs en paient déjà le prix.",
+        "texte_alternatif": "Le banc d’Arguin, à l’entrée du bassin d’Arcachon, perd du sable pendant que le Toulinguet voisin, face au Cap Ferret, a quadruplé en six mois.",
+        "essentiel": [
+          {
+            "gros": "11 %",
+            "texte": "de surface perdue par le banc d’Arguin entre mars et septembre 2026"
+          },
+          {
+            "gros": "4,54 hectares",
+            "texte": "la surface du Toulinguet en septembre, contre 1,11 hectare en mars"
+          },
+          {
+            "gros": "85 parcelles",
+            "texte": "d’huîtres ensablées ou disparues, réinstallées à l’intérieur du Bassin"
+          }
+        ],
+        "sujet": "Le banc d’Arguin recule, le Toulinguet grandit",
+        "accroche": "Sur 800 nids de goélands recensés en avril sur Arguin, la majorité aurait été détruite"
+      },
+      "entites": [
+        {
+          "nom": "Banc d’Arguin",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Sepanso",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Préfecture de la Gironde",
+          "role": "tutelle",
+          "type": "organisation"
+        },
+        {
+          "nom": "CNRS",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Université de Bordeaux",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Île aux Oiseaux",
+          "role": "theme",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "littoral",
+        "ornithologie",
+        "ostréiculture"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "sepansoaquitaine",
+        "observatoire_cote_aquitaine",
+        "bassindarcachon",
+        "lpo.aquitaine"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Un nid d’huîtrier pie sur un îlot interdit au débarquement : le Toulinguet est peut-être le futur refuge du Bassin.\nPendant que le banc d’Arguin perd 11 % de sa surface, son voisin face au Cap Ferret passe de 1,11 à 4,54 hectares 🐦 La réserve est le seul site de reproduction de l’huîtrier pie en Aquitaine, d’après la Sepanso.",
+        "hashtags": [
+          "#BassinDArcachon",
+          "#BancDArguin",
+          "#Littoral"
+        ]
+      },
+      "facebook": {
+        "texte": "Face au Cap Ferret, un petit îlot de sable a quadruplé pendant que le banc d’Arguin fondait 🏝️"
+      },
+      "bluesky": {
+        "texte": "🌊 Et si le banc d’Arguin laissait sa place ? Selon la Sepanso, un tel banc dérive vers le sud en 80 à 120 ans. L’actuel arrive au bout de son cycle, et le Toulinguet voisin grossit à l’entrée du Bassin d’Arcachon.",
+        "hashtag": "#BassinDArcachon"
+      },
+      "threads": {
+        "texte": "De 1,11 à 4,54 hectares en six mois : le Toulinguet a quadruplé face au Cap Ferret 🏝️ Pendant ce temps, le banc d’Arguin a encore perdu 11 % de sa surface. Les goélands ont vu leur dune réduite à un talus, et les ostréiculteurs ont dû déplacer leurs parcs. Le chercheur Jean-Marie Froidefond voyait trois issues pour Arguin, dont une fusion avec son voisin. Vous l’aviez vu bouger, vous, ce banc ?",
+        "sujet": "Bassin d'Arcachon"
+      },
+      "x": {
+        "texte": "Bassin d’Arcachon : 🦪 environ 85 parcelles d’huîtres ensablées ou disparues ont dû être réinstallées, pendant que le banc d’Arguin recule et que le Toulinguet quadruple."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17253,
+        "output": 1534
+      },
+      "angles": {
+        "instagram": "détail méconnu",
+        "facebook": "image évocatrice",
+        "bluesky": "question intrigante",
+        "threads": "chiffre ou fait marquant en tête",
+        "x": "lieu en tête"
+      },
+      "lieuSource": {
+        "precis": "Banc d’Arguin",
+        "ville": "La Teste-de-Buch",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Banc d’Arguin",
+      "commune": "La Teste-de-Buch",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Sepanso",
+            "handle": "sepansoaquitaine",
+            "abonnes": 1121,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Université de Bordeaux",
+            "handle": "universitedebordeaux",
+            "abonnes": 37478,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Préfecture de la Gironde",
+            "handle": "prefet33",
+            "abonnes": 17439,
+            "preuve": 3,
+            "role": "tutelle",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "handle": "observatoire_cote_aquitaine",
+            "nom": "Observatoire de la côte de Nouvelle-Aquitaine",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "ocean-littoral-et-peche",
+            "inviter": 4
+          },
+          {
+            "handle": "bassindarcachon",
+            "nom": "Bassin d'Arcachon (marque du SIBA)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "bassin-d-arcachon",
+            "inviter": 5
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36661",
+    "channel": "facebook",
+    "dueAt": 1797881558876,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Sur le bassin d’Arcachon, le banc d’Arguin s’efface mais un autre îlot a déjà quadruplé en 6 mois",
+      "link": "https://passion-aquitaine.ouest-france.fr/banc-arguin-toulinguet-sable-bassin-arcachon/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36661",
+      "pubDate": "Sat, 12 Dec 2026 14:11:06 +0000",
+      "date": 1797084666000,
+      "categories": [
+        "Actus",
+        "Bassin d’Arcachon",
+        "Environnement",
+        "Gironde",
+        "Nature",
+        "Paysages"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2025/01/banc-arguin-1.jpg",
+      "description": "Relevés à l’appui, le banc d’Arguin perd du sable pendant que le Toulinguet voisin quadruple. Oiseaux nicheurs et ostréiculteurs en paient déjà le prix."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Bassin d’Arcachon",
+      "visuel": {
+        "titre": "Le banc d’Arguin s’efface mais un autre îlot a déjà quadruplé en 6 mois",
+        "surlignage": "banc d’Arguin",
+        "description": "Les relevés de la réserve naturelle le confirment : Arguin perd du sable pendant que le Toulinguet, face au Cap Ferret, grossit. Oiseaux nicheurs et ostréiculteurs en paient déjà le prix.",
+        "texte_alternatif": "Le banc d’Arguin, à l’entrée du bassin d’Arcachon, perd du sable pendant que le Toulinguet voisin, face au Cap Ferret, a quadruplé en six mois.",
+        "essentiel": [
+          {
+            "gros": "11 %",
+            "texte": "de surface perdue par le banc d’Arguin entre mars et septembre 2026"
+          },
+          {
+            "gros": "4,54 hectares",
+            "texte": "la surface du Toulinguet en septembre, contre 1,11 hectare en mars"
+          },
+          {
+            "gros": "85 parcelles",
+            "texte": "d’huîtres ensablées ou disparues, réinstallées à l’intérieur du Bassin"
+          }
+        ],
+        "sujet": "Le banc d’Arguin recule, le Toulinguet grandit",
+        "accroche": "Sur 800 nids de goélands recensés en avril sur Arguin, la majorité aurait été détruite"
+      },
+      "entites": [
+        {
+          "nom": "Banc d’Arguin",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Sepanso",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Préfecture de la Gironde",
+          "role": "tutelle",
+          "type": "organisation"
+        },
+        {
+          "nom": "CNRS",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Université de Bordeaux",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Île aux Oiseaux",
+          "role": "theme",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "littoral",
+        "ornithologie",
+        "ostréiculture"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "sepansoaquitaine",
+        "observatoire_cote_aquitaine",
+        "bassindarcachon",
+        "lpo.aquitaine"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Un nid d’huîtrier pie sur un îlot interdit au débarquement : le Toulinguet est peut-être le futur refuge du Bassin.\nPendant que le banc d’Arguin perd 11 % de sa surface, son voisin face au Cap Ferret passe de 1,11 à 4,54 hectares 🐦 La réserve est le seul site de reproduction de l’huîtrier pie en Aquitaine, d’après la Sepanso.",
+        "hashtags": [
+          "#BassinDArcachon",
+          "#BancDArguin",
+          "#Littoral"
+        ]
+      },
+      "facebook": {
+        "texte": "Face au Cap Ferret, un petit îlot de sable a quadruplé pendant que le banc d’Arguin fondait 🏝️"
+      },
+      "bluesky": {
+        "texte": "🌊 Et si le banc d’Arguin laissait sa place ? Selon la Sepanso, un tel banc dérive vers le sud en 80 à 120 ans. L’actuel arrive au bout de son cycle, et le Toulinguet voisin grossit à l’entrée du Bassin d’Arcachon.",
+        "hashtag": "#BassinDArcachon"
+      },
+      "threads": {
+        "texte": "De 1,11 à 4,54 hectares en six mois : le Toulinguet a quadruplé face au Cap Ferret 🏝️ Pendant ce temps, le banc d’Arguin a encore perdu 11 % de sa surface. Les goélands ont vu leur dune réduite à un talus, et les ostréiculteurs ont dû déplacer leurs parcs. Le chercheur Jean-Marie Froidefond voyait trois issues pour Arguin, dont une fusion avec son voisin. Vous l’aviez vu bouger, vous, ce banc ?",
+        "sujet": "Bassin d'Arcachon"
+      },
+      "x": {
+        "texte": "Bassin d’Arcachon : 🦪 environ 85 parcelles d’huîtres ensablées ou disparues ont dû être réinstallées, pendant que le banc d’Arguin recule et que le Toulinguet quadruple."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17253,
+        "output": 1534
+      },
+      "angles": {
+        "instagram": "détail méconnu",
+        "facebook": "image évocatrice",
+        "bluesky": "question intrigante",
+        "threads": "chiffre ou fait marquant en tête",
+        "x": "lieu en tête"
+      },
+      "lieuSource": {
+        "precis": "Banc d’Arguin",
+        "ville": "La Teste-de-Buch",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Banc d’Arguin",
+      "commune": "La Teste-de-Buch",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Sepanso",
+            "handle": "sepansoaquitaine",
+            "abonnes": 1121,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Université de Bordeaux",
+            "handle": "universitedebordeaux",
+            "abonnes": 37478,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Préfecture de la Gironde",
+            "handle": "prefet33",
+            "abonnes": 17439,
+            "preuve": 3,
+            "role": "tutelle",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "handle": "observatoire_cote_aquitaine",
+            "nom": "Observatoire de la côte de Nouvelle-Aquitaine",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "ocean-littoral-et-peche",
+            "inviter": 4
+          },
+          {
+            "handle": "bassindarcachon",
+            "nom": "Bassin d'Arcachon (marque du SIBA)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "bassin-d-arcachon",
+            "inviter": 5
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36661",
+    "channel": "threads",
+    "dueAt": 1797250415064,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Sur le bassin d’Arcachon, le banc d’Arguin s’efface mais un autre îlot a déjà quadruplé en 6 mois",
+      "link": "https://passion-aquitaine.ouest-france.fr/banc-arguin-toulinguet-sable-bassin-arcachon/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36661",
+      "pubDate": "Sat, 12 Dec 2026 14:11:06 +0000",
+      "date": 1797084666000,
+      "categories": [
+        "Actus",
+        "Bassin d’Arcachon",
+        "Environnement",
+        "Gironde",
+        "Nature",
+        "Paysages"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2025/01/banc-arguin-1.jpg",
+      "description": "Relevés à l’appui, le banc d’Arguin perd du sable pendant que le Toulinguet voisin quadruple. Oiseaux nicheurs et ostréiculteurs en paient déjà le prix."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Bassin d’Arcachon",
+      "visuel": {
+        "titre": "Le banc d’Arguin s’efface mais un autre îlot a déjà quadruplé en 6 mois",
+        "surlignage": "banc d’Arguin",
+        "description": "Les relevés de la réserve naturelle le confirment : Arguin perd du sable pendant que le Toulinguet, face au Cap Ferret, grossit. Oiseaux nicheurs et ostréiculteurs en paient déjà le prix.",
+        "texte_alternatif": "Le banc d’Arguin, à l’entrée du bassin d’Arcachon, perd du sable pendant que le Toulinguet voisin, face au Cap Ferret, a quadruplé en six mois.",
+        "essentiel": [
+          {
+            "gros": "11 %",
+            "texte": "de surface perdue par le banc d’Arguin entre mars et septembre 2026"
+          },
+          {
+            "gros": "4,54 hectares",
+            "texte": "la surface du Toulinguet en septembre, contre 1,11 hectare en mars"
+          },
+          {
+            "gros": "85 parcelles",
+            "texte": "d’huîtres ensablées ou disparues, réinstallées à l’intérieur du Bassin"
+          }
+        ],
+        "sujet": "Le banc d’Arguin recule, le Toulinguet grandit",
+        "accroche": "Sur 800 nids de goélands recensés en avril sur Arguin, la majorité aurait été détruite"
+      },
+      "entites": [
+        {
+          "nom": "Banc d’Arguin",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Sepanso",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Préfecture de la Gironde",
+          "role": "tutelle",
+          "type": "organisation"
+        },
+        {
+          "nom": "CNRS",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Université de Bordeaux",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Île aux Oiseaux",
+          "role": "theme",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "littoral",
+        "ornithologie",
+        "ostréiculture"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "sepansoaquitaine",
+        "observatoire_cote_aquitaine",
+        "bassindarcachon",
+        "lpo.aquitaine"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Un nid d’huîtrier pie sur un îlot interdit au débarquement : le Toulinguet est peut-être le futur refuge du Bassin.\nPendant que le banc d’Arguin perd 11 % de sa surface, son voisin face au Cap Ferret passe de 1,11 à 4,54 hectares 🐦 La réserve est le seul site de reproduction de l’huîtrier pie en Aquitaine, d’après la Sepanso.",
+        "hashtags": [
+          "#BassinDArcachon",
+          "#BancDArguin",
+          "#Littoral"
+        ]
+      },
+      "facebook": {
+        "texte": "Face au Cap Ferret, un petit îlot de sable a quadruplé pendant que le banc d’Arguin fondait 🏝️"
+      },
+      "bluesky": {
+        "texte": "🌊 Et si le banc d’Arguin laissait sa place ? Selon la Sepanso, un tel banc dérive vers le sud en 80 à 120 ans. L’actuel arrive au bout de son cycle, et le Toulinguet voisin grossit à l’entrée du Bassin d’Arcachon.",
+        "hashtag": "#BassinDArcachon"
+      },
+      "threads": {
+        "texte": "De 1,11 à 4,54 hectares en six mois : le Toulinguet a quadruplé face au Cap Ferret 🏝️ Pendant ce temps, le banc d’Arguin a encore perdu 11 % de sa surface. Les goélands ont vu leur dune réduite à un talus, et les ostréiculteurs ont dû déplacer leurs parcs. Le chercheur Jean-Marie Froidefond voyait trois issues pour Arguin, dont une fusion avec son voisin. Vous l’aviez vu bouger, vous, ce banc ?",
+        "sujet": "Bassin d'Arcachon"
+      },
+      "x": {
+        "texte": "Bassin d’Arcachon : 🦪 environ 85 parcelles d’huîtres ensablées ou disparues ont dû être réinstallées, pendant que le banc d’Arguin recule et que le Toulinguet quadruple."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17253,
+        "output": 1534
+      },
+      "angles": {
+        "instagram": "détail méconnu",
+        "facebook": "image évocatrice",
+        "bluesky": "question intrigante",
+        "threads": "chiffre ou fait marquant en tête",
+        "x": "lieu en tête"
+      },
+      "lieuSource": {
+        "precis": "Banc d’Arguin",
+        "ville": "La Teste-de-Buch",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Banc d’Arguin",
+      "commune": "La Teste-de-Buch",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Sepanso",
+            "handle": "sepansoaquitaine",
+            "abonnes": 1121,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Université de Bordeaux",
+            "handle": "universitedebordeaux",
+            "abonnes": 37478,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Préfecture de la Gironde",
+            "handle": "prefet33",
+            "abonnes": 17439,
+            "preuve": 3,
+            "role": "tutelle",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "handle": "observatoire_cote_aquitaine",
+            "nom": "Observatoire de la côte de Nouvelle-Aquitaine",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "ocean-littoral-et-peche",
+            "inviter": 4
+          },
+          {
+            "handle": "bassindarcachon",
+            "nom": "Bassin d'Arcachon (marque du SIBA)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "bassin-d-arcachon",
+            "inviter": 5
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
   }
 ]

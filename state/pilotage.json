@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-12T14:00:39.362Z",
+  "genereLe": "2026-12-12T14:20:46.431Z",
   "jour": "2026-12-12",
   "reseaux": {
     "instagram": {
@@ -605,6 +605,24 @@
       "titre": "Ce champignon tueur décime les crapauds des lacs du Béarn"
     },
     {
+      "channel": "threads",
+      "dueAt": "2026-12-14T12:13:35.064Z",
+      "prochainPassage": "2026-12-14T12:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Sur le bassin d’Arcachon, le banc d’Arguin s’efface mais un autre îlot a déjà quadruplé en 6 mois"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-14T18:24:08.270Z",
+      "prochainPassage": "2026-12-14T19:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Sur le bassin d’Arcachon, le banc d’Arguin s’efface mais un autre îlot a déjà quadruplé en 6 mois"
+    },
+    {
       "channel": "instagram",
       "dueAt": "2026-12-14T18:29:39.264Z",
       "prochainPassage": "2026-12-14T19:00:00.000Z",
@@ -866,6 +884,15 @@
       "titre": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux"
     },
     {
+      "channel": "facebook",
+      "dueAt": "2026-12-21T19:32:38.876Z",
+      "prochainPassage": "2026-12-21T20:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Sur le bassin d’Arcachon, le banc d’Arguin s’efface mais un autre îlot a déjà quadruplé en 6 mois"
+    },
+    {
       "channel": "instagram",
       "dueAt": "2026-12-22T11:29:39.251Z",
       "prochainPassage": "2026-12-22T12:00:00.000Z",
@@ -873,6 +900,15 @@
       "prevuInitialement": "2026-12-21T18:03:47.528Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Ce champignon tueur décime les crapauds des lacs du Béarn"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-22T17:08:19.843Z",
+      "prochainPassage": "2026-12-22T17:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Sur le bassin d’Arcachon, le banc d’Arguin s’efface mais un autre îlot a déjà quadruplé en 6 mois"
     }
   ],
   "alertes": [],
@@ -1000,7 +1036,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-12T13:00:41.406Z"
+    "derniere": "2026-12-12T14:20:46.431Z"
   },
   "abonnes": {
     "instagram": {
@@ -1039,7 +1075,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-12T14:00:44.989Z",
+    "genereLe": "2026-12-12T14:21:13.524Z",
     "posts": 100,
     "parReseau": {
       "facebook": {
@@ -1267,29 +1303,29 @@
   },
   "couts": {
     "jour": {
-      "appels": 9,
-      "entree": 90327,
-      "sortie": 8157,
-      "cout": 0.511722,
+      "appels": 10,
+      "entree": 107580,
+      "sortie": 9691,
+      "cout": 0.611414,
       "cle": "2026-12-12"
     },
     "semaine": {
-      "appels": 99,
-      "entree": 1167666,
-      "sortie": 108354,
-      "cout": 6.730392
+      "appels": 100,
+      "entree": 1184919,
+      "sortie": 109888,
+      "cout": 6.830084
     },
     "mois": {
-      "appels": 131,
-      "entree": 1472641,
-      "sortie": 138951,
-      "cout": 8.535894,
+      "appels": 132,
+      "entree": 1489894,
+      "sortie": 140485,
+      "cout": 8.635586,
       "cle": "2026-12"
     },
-    "projection": 22.05,
-    "moyenneAppel": 0.0652,
+    "projection": 22.31,
+    "moyenneAppel": 0.0654,
     "parModele": {
-      "claude-opus-5-5": 90,
+      "claude-opus-5-5": 91,
       "claude-sonnet-5-5": 41
     },
     "serie": [
@@ -1347,7 +1383,7 @@
       ],
       [
         "2026-12-12",
-        0.5117
+        0.6114
       ]
     ],
     "depuis": "2026-09-23"

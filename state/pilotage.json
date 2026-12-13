@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-13T12:00:40.870Z",
+  "genereLe": "2026-12-13T12:20:52.532Z",
   "jour": "2026-12-13",
   "reseaux": {
     "instagram": {
@@ -24,11 +24,11 @@
         "end": 7
       },
       "formats": null,
-      "aujourdhui": 0,
-      "semaine": 14,
-      "total": 130,
-      "dernier": "2026-12-12T11:14:51.939Z",
-      "lienDernier": "https://www.instagram.com/p/Dg2LBzYDJpK/"
+      "aujourdhui": 1,
+      "semaine": 15,
+      "total": 131,
+      "dernier": "2026-12-13T12:30:03.209Z",
+      "lienDernier": "https://www.instagram.com/p/Dg44bfFDCGF/"
     },
     "bluesky": {
       "actif": true,
@@ -60,11 +60,11 @@
         "image",
         "reply"
       ],
-      "aujourdhui": 1,
-      "semaine": 20,
-      "total": 144,
-      "dernier": "2026-12-13T07:14:13.439Z",
-      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4juq3jlur2w"
+      "aujourdhui": 2,
+      "semaine": 21,
+      "total": 145,
+      "dernier": "2026-12-13T12:25:43.359Z",
+      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4kg537eah2r"
     },
     "facebook": {
       "actif": true,
@@ -165,10 +165,50 @@
   },
   "articles": [
     {
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36414",
+      "titre": "Près de Bordeaux, un village de Noël gratuit marie vin et sushis",
+      "lien": "https://passion-aquitaine.ouest-france.fr/marche-noel-bordeaux-planete-bordeaux-beychac/",
+      "at": "2026-12-13T12:30:03.209Z",
+      "reseaux": {
+        "threads": {
+          "texte": "Vos courses de fêtes peuvent se faire chez les vignerons 🥂 Les 12 et 13 décembre, Planète Bordeaux, à Beychac-et-Caillau, devient un village gourmand : 30 producteurs et artisans, cave à prix propriété, ateliers culinaires chaque matin et accords mets et vins jusqu’aux sushis. Les enfants ont leur village avec mangas, bulles géantes et Père Noël. Entrée libre.",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261205-7326998c-th.jpg",
+          "mode": "reponse",
+          "reponse": "📖 L'article complet : https://passion-aquitaine.ouest-france.fr/marche-noel-bordeaux-planete-bordeaux-beychac/",
+          "sujet": "Beychac-et-Caillau",
+          "publieLe": "2026-12-06T12:37:20.950Z"
+        },
+        "bluesky": {
+          "texte": "🍷 Du bordeaux sur des sushis, un autre sur du chocolat : en #Gironde, le Marché de Noël des Bordeaux bouscule les accords de fête les 12 et 13 décembre, au siège même des vignerons, entrée gratuite.",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261205-7326998c-bsky.jpg",
+          "mode": "reply",
+          "reponse": "📖 L'article complet : https://passion-aquitaine.ouest-france.fr/marche-noel-bordeaux-planete-bordeaux-beychac/",
+          "sujet": null,
+          "publieLe": "2026-12-06T17:04:12.376Z"
+        },
+        "facebook": {
+          "texte": "À Beychac-et-Caillau, un atelier marie vins de Bordeaux et sushis, et la cave vend les bouteilles à prix propriété 🍷\nL’article en commentaire 👇🏻",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261205-7326998c-fb.jpg",
+          "mode": "photo",
+          "reponse": "👉 Tous les détails : https://passion-aquitaine.ouest-france.fr/marche-noel-bordeaux-planete-bordeaux-beychac/?at_medium=social&at_campaign=fb-photo",
+          "sujet": null,
+          "publieLe": "2026-12-11T19:05:52.970Z"
+        },
+        "instagram": {
+          "texte": "Un vin de Bordeaux sur des 🍣 sushis : l’accord le plus osé du Marché de Noël des Bordeaux\n⠀\nLes 12 et 13 décembre, Planète Bordeaux, à Beychac-et-Caillau, accueille 30 producteurs et artisans. Ateliers mets et vins, cave à prix propriété, village des enfants et entrée gratuite.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Gironde #VinsDeBordeaux #MarchéDeNoël",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261205-7326998c-1.jpg",
+          "mode": null,
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-12-13T12:30:03.209Z"
+        }
+      }
+    },
+    {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36562",
       "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine",
       "lien": "https://passion-aquitaine.ouest-france.fr/bordeaux-halle-soferti-mob-hotel-brazza/",
-      "at": "2026-12-13T10:14:33.787Z",
+      "at": "2026-12-13T12:25:43.359Z",
       "reseaux": {
         "threads": {
           "texte": "Imaginez des transats alignés autour d’un bassin, au pied d’une charpente de bois centenaire. C’est le décor promis par le MOB HOTEL de Brazza, installé dans l’ancienne halle à engrais Soferti, face à la Cité du Vin. Jardin sauvage, terrasse, piscine chauffée de 20 mètres : il faudra patienter jusqu’au printemps 2027 pour y piquer une tête 🌿\n@bordeauxmetropole",
@@ -177,6 +217,14 @@
           "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/bordeaux-halle-soferti-mob-hotel-brazza/",
           "sujet": "Bordeaux",
           "publieLe": "2026-12-13T10:14:33.787Z"
+        },
+        "bluesky": {
+          "texte": "Sous le futur hôtel de Brazza, il a fallu dépolluer les sols en 2014 et 2015 🏭 De l’usine d’engrais, seule reste une halle de 1904 que l’architecte compare à une « cathédrale de bois » à #Bordeaux.\n@skullislandking.bsky.social @bordeauxmetropole.bsky.social",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261210-c7dda208-bsky.jpg",
+          "mode": "reply",
+          "reponse": "📖 L'article complet : https://passion-aquitaine.ouest-france.fr/bordeaux-halle-soferti-mob-hotel-brazza/",
+          "sujet": null,
+          "publieLe": "2026-12-13T12:25:43.359Z"
         }
       }
     },
@@ -299,49 +347,29 @@
           "publieLe": "2026-12-12T11:14:51.939Z"
         }
       }
-    },
-    {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36653",
-      "titre": "Le CHU de Limoges impose le masque à tous, même sans symptômes",
-      "lien": "https://passion-aquitaine.ouest-france.fr/masque-obligatoire-chu-limoges-grippe/",
-      "at": "2026-12-12T10:35:23.606Z",
-      "reseaux": {
-        "instagram": {
-          "texte": "Un masque dès le hall, pour le chirurgien comme pour le petit-fils venu voir sa grand-mère au CHU de Limoges.\n⠀\nAvant une visite à l’hôpital pendant les fêtes, prévoyez-en un : la règle vaut dans tous les bâtiments, et l’accueil en fournit à ceux qui l’ont oublié. Elle durera tant que la grippe reste au-dessus du seuil épidémique en Nouvelle-Aquitaine ℹ️\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Limoges #Grippe #HauteVienne",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261212-b2454b1f-1.jpg",
-          "mode": null,
-          "reponse": null,
-          "sujet": null,
-          "publieLe": "2026-12-12T08:25:10.156Z"
-        },
-        "threads": {
-          "texte": "Visite prévue à un proche hospitalisé à Limoges pendant les fêtes ? Au CHU, ℹ️ le masque est obligatoire pour tous dès l’entrée, avec ou sans symptômes. Combien de temps ? Tant que la grippe ne redescend pas : Santé publique France publie chaque jeudi son bulletin régional, qui donnera la tendance.",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261212-b2454b1f-th.jpg",
-          "mode": "reponse",
-          "reponse": "👉 Tous les détails : https://passion-aquitaine.ouest-france.fr/masque-obligatoire-chu-limoges-grippe/",
-          "sujet": "Limoges",
-          "publieLe": "2026-12-12T08:31:15.494Z"
-        },
-        "bluesky": {
-          "texte": "Du hall d’entrée aux salles d’attente, plus personne ne circule à visage découvert au CHU de #Limoges 📍 La mesure tombera seulement quand l’incidence de la #grippe repassera sous le seuil épidémique.\n@chu-poitiers.fr @hopitaldeniort.bsky.social",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261212-b2454b1f-bsky.jpg",
-          "mode": "reply",
-          "reponse": "🔎 Pour tout savoir : https://passion-aquitaine.ouest-france.fr/masque-obligatoire-chu-limoges-grippe/",
-          "sujet": null,
-          "publieLe": "2026-12-12T10:03:40.055Z"
-        },
-        "facebook": {
-          "texte": "Au CHU de Limoges, l’accueil remet un masque aux visiteurs qui ont oublié le leur ℹ️\nL’article en commentaire 👇🏻",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261212-b2454b1f-fb.jpg",
-          "mode": "photo",
-          "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/masque-obligatoire-chu-limoges-grippe/?at_medium=social&at_campaign=fb-photo",
-          "sujet": null,
-          "publieLe": "2026-12-12T10:35:23.606Z"
-        }
-      }
     }
   ],
   "publications": [
+    {
+      "channel": "instagram",
+      "at": "2026-12-13T12:30:03.209Z",
+      "titre": "Près de Bordeaux, un village de Noël gratuit marie vin et sushis",
+      "lien": "https://passion-aquitaine.ouest-france.fr/marche-noel-bordeaux-planete-bordeaux-beychac/",
+      "lienPost": "https://www.instagram.com/p/Dg44bfFDCGF/",
+      "format": null,
+      "texte": "Un vin de Bordeaux sur des 🍣 sushis : l’accord le plus osé du Marché de Noël des Bordeaux\n⠀\nLes 12 et 13 décembre, Planète Bordeaux, à Beychac-et-Caillau, accueille 30 producteurs et artisans. Ateliers mets et vins, cave à prix propriété, village des enfants et entrée gratuite.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Gironde #VinsDeBordeaux #MarchéDeNoël",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261205-7326998c-1.jpg"
+    },
+    {
+      "channel": "bluesky",
+      "at": "2026-12-13T12:25:43.359Z",
+      "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine",
+      "lien": "https://passion-aquitaine.ouest-france.fr/bordeaux-halle-soferti-mob-hotel-brazza/",
+      "lienPost": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4kg537eah2r",
+      "format": "reply",
+      "texte": "Sous le futur hôtel de Brazza, il a fallu dépolluer les sols en 2014 et 2015 🏭 De l’usine d’engrais, seule reste une halle de 1904 que l’architecte compare à une « cathédrale de bois » à #Bordeaux.\n@skullislandking.bsky.social @bordeauxmetropole.bsky.social",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261210-c7dda208-bsky.jpg"
+    },
     {
       "channel": "threads",
       "at": "2026-12-13T10:14:33.787Z",
@@ -421,47 +449,9 @@
       "format": "reponse",
       "texte": "Une bonne nouvelle venue des forêts brûlées 🌲 Sur les cendres de Landiras, la LPO a repéré des courlis cendrés, un grand oiseau au bec recourbé disparu du coin depuis des décennies. Pour les protéger sans bloquer les replantations, le Parc propose aux forestiers de baliser les nids au sol : les engins contournent quelques mètres carrés.\n@departementgironde",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261210-3e659872-th.jpg"
-    },
-    {
-      "channel": "bluesky",
-      "at": "2026-12-12T10:03:40.055Z",
-      "titre": "Le CHU de Limoges impose le masque à tous, même sans symptômes",
-      "lien": "https://passion-aquitaine.ouest-france.fr/masque-obligatoire-chu-limoges-grippe/",
-      "lienPost": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4hnq5b2ou2b",
-      "format": "reply",
-      "texte": "Du hall d’entrée aux salles d’attente, plus personne ne circule à visage découvert au CHU de #Limoges 📍 La mesure tombera seulement quand l’incidence de la #grippe repassera sous le seuil épidémique.\n@chu-poitiers.fr @hopitaldeniort.bsky.social",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261212-b2454b1f-bsky.jpg"
-    },
-    {
-      "channel": "threads",
-      "at": "2026-12-12T08:31:15.494Z",
-      "titre": "Le CHU de Limoges impose le masque à tous, même sans symptômes",
-      "lien": "https://passion-aquitaine.ouest-france.fr/masque-obligatoire-chu-limoges-grippe/",
-      "lienPost": "https://www.threads.com/@lovaquitaine/post/Dg13-MYlk0J",
-      "format": "reponse",
-      "texte": "Visite prévue à un proche hospitalisé à Limoges pendant les fêtes ? Au CHU, ℹ️ le masque est obligatoire pour tous dès l’entrée, avec ou sans symptômes. Combien de temps ? Tant que la grippe ne redescend pas : Santé publique France publie chaque jeudi son bulletin régional, qui donnera la tendance.",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261212-b2454b1f-th.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "bluesky",
-      "dueAt": "2026-12-13T12:25:40.527Z",
-      "prochainPassage": "2026-12-13T13:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-12T18:07:54.058Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine"
-    },
-    {
-      "channel": "instagram",
-      "dueAt": "2026-12-13T12:29:29.602Z",
-      "prochainPassage": "2026-12-13T13:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-10T17:25:16.146Z",
-      "raison": "le nombre de posts du jour était atteint",
-      "titre": "Près de Bordeaux, un village de Noël gratuit marie vin et sushis"
-    },
     {
       "channel": "threads",
       "dueAt": "2026-12-13T13:04:03.230Z",
@@ -1020,7 +1010,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-13T11:01:04.925Z"
+    "derniere": "2026-12-13T12:20:52.532Z"
   },
   "abonnes": {
     "instagram": {
@@ -1059,7 +1049,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-13T12:00:46.214Z",
+    "genereLe": "2026-12-13T12:30:06.249Z",
     "posts": 112,
     "parReseau": {
       "facebook": {
@@ -1234,9 +1224,9 @@
     "publies": {
       "threads": 36,
       "x": 7,
-      "instagram": 21,
+      "instagram": 22,
       "facebook": 24,
-      "bluesky": 36
+      "bluesky": 37
     },
     "abonnes": {
       "instagram": {
@@ -1287,30 +1277,30 @@
   },
   "couts": {
     "jour": {
-      "appels": 5,
-      "entree": 55413,
-      "sortie": 4301,
-      "cout": 0.301424,
+      "appels": 6,
+      "entree": 56700,
+      "sortie": 4364,
+      "cout": 0.304628,
       "cle": "2026-12-13"
     },
     "semaine": {
-      "appels": 93,
-      "entree": 1115081,
-      "sortie": 101306,
-      "cout": 6.388604000000001
+      "appels": 94,
+      "entree": 1116368,
+      "sortie": 101369,
+      "cout": 6.391807999999999
     },
     "mois": {
-      "appels": 137,
-      "entree": 1545307,
-      "sortie": 144786,
-      "cout": 8.93701,
+      "appels": 138,
+      "entree": 1546594,
+      "sortie": 144849,
+      "cout": 8.940214,
       "cle": "2026-12"
     },
-    "projection": 21.31,
-    "moyenneAppel": 0.0652,
+    "projection": 21.32,
+    "moyenneAppel": 0.0648,
     "parModele": {
       "claude-opus-5-5": 94,
-      "claude-sonnet-5-5": 43
+      "claude-sonnet-5-5": 44
     },
     "serie": [
       [
@@ -1367,7 +1357,7 @@
       ],
       [
         "2026-12-13",
-        0.3014
+        0.3046
       ]
     ],
     "depuis": "2026-09-23"

@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-13T07:21:01.387Z",
+  "genereLe": "2026-12-13T08:00:56.299Z",
   "jour": "2026-12-13",
   "reseaux": {
     "instagram": {
@@ -89,7 +89,7 @@
       },
       "formats": null,
       "aujourdhui": 0,
-      "semaine": 14,
+      "semaine": 13,
       "total": 129,
       "dernier": "2026-12-12T10:35:23.606Z",
       "lienDernier": "https://www.facebook.com/1720946116697936/posts/1824403933018820"
@@ -923,7 +923,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 1005,
+    "releves": 1007,
     "parReseau": {
       "instagram": {
         "posts": 116,
@@ -934,8 +934,8 @@
         "interactionsMoyennes": 0.1
       },
       "facebook": {
-        "posts": 115,
-        "interactionsMoyennes": 3.1
+        "posts": 116,
+        "interactionsMoyennes": 5.3
       },
       "threads": {
         "posts": 119,
@@ -1085,12 +1085,12 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-13T07:21:05.726Z",
-    "posts": 105,
+    "genereLe": "2026-12-13T08:01:01.274Z",
+    "posts": 106,
     "parReseau": {
       "facebook": {
         "posts": 22,
-        "moyenne": 79.8
+        "moyenne": 84.5
       },
       "threads": {
         "posts": 32,
@@ -1101,7 +1101,7 @@
         "moyenne": 6.4
       },
       "bluesky": {
-        "posts": 32,
+        "posts": 33,
         "moyenne": 0.2
       }
     },
@@ -1119,14 +1119,14 @@
         "moyenne": 0.3
       },
       "image": {
-        "posts": 10,
+        "posts": 11,
         "moyenne": 0
       }
     },
     "parCreneau": {
       "matin": {
-        "posts": 55,
-        "moyenne": 37.6
+        "posts": 56,
+        "moyenne": 38.8
       },
       "après-midi": {
         "posts": 34,
@@ -1173,7 +1173,7 @@
       "facebook": {
         "8 h – 9 h 30": {
           "posts": 12,
-          "moyenne": 132.8
+          "moyenne": 141.6
         },
         "hors créneau": {
           "posts": 5,
@@ -1194,7 +1194,7 @@
           "moyenne": 0.3
         },
         "8 h – 9 h 30": {
-          "posts": 11,
+          "posts": 12,
           "moyenne": 0.1
         },
         "12 h – 13 h 30": {
@@ -1203,7 +1203,7 @@
         }
       }
     },
-    "interactionsTotal": 2798,
+    "interactionsTotal": 2903,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -1228,24 +1228,24 @@
       "creneauReseau": "8 h – 9 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36591",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36599",
       "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4fw5jeymy2n",
-      "publieLe": "2026-12-11T17:28:59.084Z",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4heupgdvt2b",
+      "publieLe": "2026-12-12T07:25:09.295Z",
       "format": "image",
       "jalon": 1,
-      "releveLe": "2026-12-12T18:00:45.264Z",
+      "releveLe": "2026-12-13T08:00:56.299Z",
       "likes": 0,
       "commentairesBruts": 0,
       "partages": 0,
       "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Poitiers va climatiser ses écoles dès l’été, sans hausse d’impôts",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4fw5jeymy2n",
+      "titre": "Fusillés par les maquisards en Corrèze, 35 soldats allemands n’ont jamais été retrouvés",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4heupgdvt2b",
       "mention": false,
-      "creneau": "soir",
-      "creneauReseau": "18 h – 19 h 30"
+      "creneau": "matin",
+      "creneauReseau": "8 h – 9 h 30"
     },
     "mentions": {
       "avec": {
@@ -1253,8 +1253,8 @@
         "moyenne": 6.7
       },
       "sans": {
-        "posts": 69,
-        "moyenne": 37.1
+        "posts": 70,
+        "moyenne": 38
       }
     },
     "publies": {
@@ -1300,13 +1300,13 @@
       "x": null
     },
     "engagement": {
-      "facebook": 0.19,
+      "facebook": 0.2,
       "threads": 2.41,
       "instagram": 0.06
     },
     "conseils": [
       "Threads : le créneau 13 h – 14 h 30 fait 5,8 fois mieux que 10 h – 11 h 30 (66.6 contre 11.4 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Facebook : le créneau 8 h – 9 h 30 fait 15,8 fois mieux que 20 h – 21 h 30 (132.8 contre 8.4 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Facebook : le créneau 8 h – 9 h 30 fait 16,9 fois mieux que 20 h – 21 h 30 (141.6 contre 8.4 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Bluesky : le créneau 18 h – 19 h 30 fait 3 fois mieux que 12 h – 13 h 30 (0.3 contre 0.1 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Le format « reponse » fait 286 fois mieux que « image » (28.6 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
     ]

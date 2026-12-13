@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-13T10:00:43.922Z",
+  "genereLe": "2026-12-13T10:20:38.214Z",
   "jour": "2026-12-13",
   "reseaux": {
     "instagram": {
@@ -897,7 +897,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 1010,
+    "releves": 1011,
     "parReseau": {
       "instagram": {
         "posts": 116,
@@ -1059,8 +1059,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-13T10:14:36.501Z",
-    "posts": 108,
+    "genereLe": "2026-12-13T10:20:42.611Z",
+    "posts": 109,
     "parReseau": {
       "facebook": {
         "posts": 22,
@@ -1075,7 +1075,7 @@
         "moyenne": 6.3
       },
       "bluesky": {
-        "posts": 33,
+        "posts": 34,
         "moyenne": 0.2
       }
     },
@@ -1089,7 +1089,7 @@
         "moyenne": 0.3
       },
       "reply": {
-        "posts": 11,
+        "posts": 12,
         "moyenne": 0.3
       },
       "image": {
@@ -1099,8 +1099,8 @@
     },
     "parCreneau": {
       "matin": {
-        "posts": 58,
-        "moyenne": 37.6
+        "posts": 59,
+        "moyenne": 36.9
       },
       "après-midi": {
         "posts": 34,
@@ -1160,8 +1160,8 @@
       },
       "bluesky": {
         "hors créneau": {
-          "posts": 3,
-          "moyenne": 0.7
+          "posts": 4,
+          "moyenne": 0.5
         },
         "18 h – 19 h 30": {
           "posts": 8,
@@ -1202,29 +1202,29 @@
       "creneauReseau": "8 h – 9 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36599",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36653",
       "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4heupgdvt2b",
-      "publieLe": "2026-12-12T07:25:09.295Z",
-      "format": "image",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4hnq5b2ou2b",
+      "publieLe": "2026-12-12T10:03:40.055Z",
+      "format": "reply",
       "jalon": 1,
-      "releveLe": "2026-12-13T08:00:56.299Z",
+      "releveLe": "2026-12-13T10:20:38.214Z",
       "likes": 0,
-      "commentairesBruts": 0,
+      "commentairesBruts": 1,
       "partages": 0,
       "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Fusillés par les maquisards en Corrèze, 35 soldats allemands n’ont jamais été retrouvés",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4heupgdvt2b",
-      "mention": false,
+      "titre": "Le CHU de Limoges impose le masque à tous, même sans symptômes",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4hnq5b2ou2b",
+      "mention": true,
       "creneau": "matin",
-      "creneauReseau": "8 h – 9 h 30"
+      "creneauReseau": "hors créneau"
     },
     "mentions": {
       "avec": {
-        "posts": 37,
-        "moyenne": 6.6
+        "posts": 38,
+        "moyenne": 6.4
       },
       "sans": {
         "posts": 71,

@@ -5163,269 +5163,6 @@
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36607",
-    "channel": "bluesky",
-    "dueAt": 1797146051003,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "Choisie pour deux réacteurs EPR2, la centrale du Blayais ne produira rien avant 2050",
-      "link": "https://passion-aquitaine.ouest-france.fr/blayais-epr2-reacteurs-nucleaires-gironde/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36607",
-      "pubDate": "Thu, 10 Dec 2026 06:50:32 +0000",
-      "date": 1796885432000,
-      "categories": [
-        "Actus",
-        "Économie",
-        "Gironde"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/homme-costume-centrale-blayais.jpg",
-      "description": "Retenue par Emmanuel Macron en Gironde, la centrale du Blayais attend encore ses autorisations pour une mise en service entre 2050 et 2060."
-    },
-    "dossier": {
-      "nature": "actu",
-      "sensible": false,
-      "rubrique": "Gironde",
-      "visuel": {
-        "titre": "Choisie pour deux réacteurs EPR2, la centrale du Blayais ne produira rien avant 2050",
-        "surlignage": "deux réacteurs EPR2",
-        "description": "Emmanuel Macron a retenu le site de Braud-et-Saint-Louis, mais aucune autorisation n’est délivrée. La mise en service est attendue entre 2050 et 2060, et la décision d’investir renvoyée à 2030.",
-        "texte_alternatif": "La centrale nucléaire du Blayais, à Braud-et-Saint-Louis en Gironde, retenue pour accueillir deux réacteurs EPR2 qui ne seront pas en service avant 2050.",
-        "essentiel": [
-          {
-            "gros": "12 000",
-            "texte": "personnes au pic du chantier des deux EPR2 du Blayais, selon EDF"
-          },
-          {
-            "gros": "2030",
-            "texte": "année de la décision finale d’investissement sur les EPR2 du Blayais"
-          },
-          {
-            "gros": "7 000",
-            "texte": "emplois supplémentaires possibles selon la préfecture de la Gironde"
-          }
-        ],
-        "sujet": "Deux EPR2 au Blayais, mais pas avant 2050",
-        "accroche": "Les quatre réacteurs actuels du Blayais fournissent près de la moitié de l’électricité consommée en Nouvelle-Aquitaine."
-      },
-      "entites": [
-        {
-          "nom": "Centrale du Blayais",
-          "role": "sujet",
-          "type": "lieu"
-        },
-        {
-          "nom": "EDF",
-          "role": "acteur",
-          "type": "organisation"
-        },
-        {
-          "nom": "Emmanuel Macron",
-          "role": "acteur",
-          "type": "personne"
-        },
-        {
-          "nom": "Braud-et-Saint-Louis",
-          "role": "sujet",
-          "type": "lieu"
-        },
-        {
-          "nom": "Préfecture de la Gironde",
-          "role": "acteur",
-          "type": "organisation"
-        },
-        {
-          "nom": "Communauté de communes de l'Estuaire",
-          "role": "acteur",
-          "type": "organisation"
-        },
-        {
-          "nom": "Région Nouvelle-Aquitaine",
-          "role": "acteur",
-          "type": "organisation"
-        },
-        {
-          "nom": "Alain Rousset",
-          "role": "acteur",
-          "type": "personne"
-        },
-        {
-          "nom": "Autorité de sûreté nucléaire et de radioprotection",
-          "role": "tutelle",
-          "type": "organisation"
-        },
-        {
-          "nom": "Sepanso",
-          "role": "acteur",
-          "type": "organisation"
-        }
-      ],
-      "domaines": [
-        "nucléaire",
-        "énergie"
-      ],
-      "tags": {
-        "ton": "normal",
-        "commune": true,
-        "tourisme": false
-      },
-      "comptes_theme": [],
-      "lieu": null,
-      "instagram": {
-        "texte": "Au Blayais, en Gironde, deux EPR2 choisis mais pas un kilowatt avant 2050 ⚛️\nÀ Braud-et-Saint-Louis, les nouveaux réacteurs n’ont encore aucune autorisation et la décision d’investir est renvoyée à 2030. EDF évoque jusqu’à 12 000 personnes au pic du chantier, la préfecture plus de 7 000 emplois : des ordres de grandeur, pas des embauches garanties.",
-        "hashtags": [
-          "#Gironde",
-          "#Nucléaire",
-          "#EPR2"
-        ]
-      },
-      "facebook": {
-        "texte": "Penly a déjà son décret pour ses EPR2, le Blayais attend toujours le sien : pas de courant avant 2050 ⏳"
-      },
-      "bluesky": {
-        "texte": "Habitants de Haute-Gironde, vous aurez votre mot à dire sur les deux EPR2 du Blayais : un débat public est prévu avant tout chantier. Au Bugey, il a fait modifier le projet d’EDF 🗳️",
-        "hashtag": "#Gironde"
-      },
-      "threads": {
-        "texte": "🌊 Un détail qu’on oublie : la tempête de 1999 avait en partie inondé la centrale du Blayais. Un mur pare-houle face au fleuve n’a été achevé qu’en septembre 2025. Alors que deux EPR2 y sont retenus pour 2050 au plus tôt, l’association Tchernoblaye insiste sur le risque d’inondation avec le changement climatique. Et trois des réacteurs actuels attendent le verdict du gendarme du nucléaire pour tourner dix ans de plus. Vous suivez ce dossier ?",
-        "sujet": "Gironde"
-      },
-      "x": {
-        "texte": "Au bord de l’estuaire, quatre réacteurs des années 1980 tournent encore ⚡ Deux EPR2 doivent les rejoindre au Blayais, en Gironde, mais sans aucune autorisation et pas avant 2050."
-      },
-      "source": "ia",
-      "promptVersion": 17,
-      "model": "claude-opus-5-5",
-      "usage": {
-        "input": 17171,
-        "output": 1620
-      },
-      "angles": {
-        "instagram": "lieu en tête",
-        "facebook": "effet de surprise",
-        "bluesky": "bénéfice pour le lecteur",
-        "threads": "détail méconnu",
-        "x": "image évocatrice"
-      },
-      "lieuSource": {
-        "precis": "Centrale du Blayais",
-        "ville": "Braud-et-Saint-Louis",
-        "departement": "Gironde"
-      },
-      "lieuNom": "Centrale du Blayais",
-      "commune": "Braud-et-Saint-Louis",
-      "comptes": {
-        "instagram": [
-          {
-            "nom": "Emmanuel Macron",
-            "handle": "emmanuelmacron",
-            "abonnes": 6995632,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "personne",
-            "inviter": 1
-          },
-          {
-            "nom": "Préfecture de la Gironde",
-            "handle": "prefet33",
-            "abonnes": 17444,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "organisation",
-            "inviter": 3
-          },
-          {
-            "nom": "Région Nouvelle-Aquitaine",
-            "handle": "region_nouvelle_aquitaine",
-            "abonnes": 34168,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "organisation",
-            "inviter": 2
-          },
-          {
-            "nom": "Autorité de sûreté nucléaire et de radioprotection",
-            "handle": "asnr_fr",
-            "abonnes": 8034,
-            "preuve": 3,
-            "role": "tutelle",
-            "echelon": "sujet",
-            "type": "organisation",
-            "inviter": 4
-          }
-        ],
-        "x": [
-          {
-            "nom": "Emmanuel Macron",
-            "handle": "EmmanuelMacron",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "personne"
-          },
-          {
-            "nom": "Préfecture de la Gironde",
-            "handle": "PrefAquitaine33",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "organisation"
-          },
-          {
-            "nom": "Région Nouvelle-Aquitaine",
-            "handle": "NvelleAquitaine",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "organisation"
-          }
-        ],
-        "bluesky": [
-          {
-            "nom": "Emmanuel Macron",
-            "handle": "presidentfrance.bsky.social",
-            "abonnes": 86,
-            "preuve": 1,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "personne"
-          },
-          {
-            "nom": "Région Nouvelle-Aquitaine",
-            "handle": "nouvelleaquitaine.bsky.social",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "organisation"
-          }
-        ],
-        "threads": [
-          {
-            "nom": "Région Nouvelle-Aquitaine",
-            "handle": "region_nouvelle_aquitaine",
-            "abonnes": 34168,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "organisation"
-          }
-        ],
-        "facebook": []
-      },
-      "comptesV": 3
-    },
-    "previewSent": false,
-    "prevuInitialement": 1797078522899,
-    "raison": "le nombre de posts du jour était atteint"
-  },
-  {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36607",
     "channel": "facebook",
     "dueAt": 1797665337811,
     "status": "pending",
@@ -9808,6 +9545,570 @@
             "thematique": true,
             "theme": "bassin-d-arcachon",
             "inviter": 5
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36647",
+    "channel": "instagram",
+    "dueAt": 1798024234499,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Ces séismes de midi dans les Deux-Sèvres sont des tirs de mine",
+      "link": "https://passion-aquitaine.ouest-france.fr/seismes-deux-sevres-tirs-de-mine-carrieres/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36647",
+      "pubDate": "Sun, 13 Dec 2026 06:30:16 +0000",
+      "date": 1797143416000,
+      "categories": [
+        "Actus",
+        "Deux-Sèvres"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/tir-mine-explosion.jpg",
+      "description": "Dans les Deux-Sèvres, les petits séismes détectés vers midi près de Parthenay et Thouars sont des tirs de mine de carrières."
+    },
+    "dossier": {
+      "nature": "evergreen",
+      "sensible": false,
+      "rubrique": "Deux-Sèvres",
+      "visuel": {
+        "titre": "Ces séismes de midi sont en réalité des tirs de mine",
+        "surlignage": "tirs de mine",
+        "description": "Près de Parthenay et Thouars, les sismographes captent de petites secousses en semaine, entre 11 h et 13 h. Aucune faille n’a bougé : ce sont les explosions des carrières de roche dure.",
+        "texte_alternatif": "Une carrière de roche dure du nord des Deux-Sèvres, près de Thouars et Parthenay, où les tirs de mine provoquent de petites secousses captées par les sismographes."
+      },
+      "entites": [
+        {
+          "nom": "Réseau national de surveillance sismique",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Université de Strasbourg",
+          "role": "tutelle",
+          "type": "organisation"
+        },
+        {
+          "nom": "France Séisme",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Centre sismologique euro-méditerranéen",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "BCSF-RéNaSS",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Carrière de la Noubleau",
+          "role": "acteur",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "sismologie",
+        "géologie"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": {
+        "id": "104023509634749",
+        "nom": "Deux-Sèvres",
+        "niveau": "departement"
+      },
+      "instagram": {
+        "texte": "La terre tremble à midi près de Parthenay, et aucune faille n’a bougé 💥\nCe sont les tirs de mine des carrières de roche dure du Thouarsais, captés par les sismographes des Deux-Sèvres. Le bon réflexe : sur France Séisme, chaque fiche indique « tremblement de terre » ou « tir de carrière ».",
+        "hashtags": [
+          "#DeuxSèvres",
+          "#Séisme",
+          "#Carrière"
+        ]
+      },
+      "facebook": {
+        "texte": "Une secousse près de Thouars un jour de semaine vers midi, vous pensiez vraiment à un séisme ⛏️"
+      },
+      "bluesky": {
+        "texte": "Magnitude 1,9 à 12 h 05, près de Bressuire. Dans les Deux-Sèvres, les petits séismes de midi n’ont rien de naturel : ce sont des tirs de mine de carrières, que les sismographes repèrent jusqu’à des dizaines de kilomètres 🪨",
+        "hashtag": "#DeuxSèvres"
+      },
+      "threads": {
+        "texte": "🧨 Parthenay, Thouars, Bressuire : dans le nord des Deux-Sèvres, la terre frémit souvent à l’heure du déjeuner. Le Réseau national de surveillance sismique a tranché : ces secousses viennent des carrières qui abattent la roche à l’explosif. L’indice qui les trahit se lit dans les ondes enregistrées.",
+        "sujet": "Deux-Sèvres"
+      },
+      "x": {
+        "texte": "Un séisme de magnitude 2,0 annoncé vers midi dans le nord des Deux-Sèvres 🌍 En réalité, ces secousses de semaine sont des tirs de mine de carrières."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17586,
+        "output": 1360
+      },
+      "angles": {
+        "instagram": "image évocatrice",
+        "facebook": "question intrigante",
+        "bluesky": "chiffre ou fait marquant en tête",
+        "threads": "lieu en tête",
+        "x": "effet de surprise"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Parthenay",
+        "departement": "Deux-Sèvres"
+      },
+      "lieuNom": "Parthenay",
+      "commune": "Parthenay",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Université de Strasbourg",
+            "handle": "unistra",
+            "abonnes": 44674,
+            "preuve": 3,
+            "role": "tutelle",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36647",
+    "channel": "bluesky",
+    "dueAt": 1797321899148,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Ces séismes de midi dans les Deux-Sèvres sont des tirs de mine",
+      "link": "https://passion-aquitaine.ouest-france.fr/seismes-deux-sevres-tirs-de-mine-carrieres/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36647",
+      "pubDate": "Sun, 13 Dec 2026 06:30:16 +0000",
+      "date": 1797143416000,
+      "categories": [
+        "Actus",
+        "Deux-Sèvres"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/tir-mine-explosion.jpg",
+      "description": "Dans les Deux-Sèvres, les petits séismes détectés vers midi près de Parthenay et Thouars sont des tirs de mine de carrières."
+    },
+    "dossier": {
+      "nature": "evergreen",
+      "sensible": false,
+      "rubrique": "Deux-Sèvres",
+      "visuel": {
+        "titre": "Ces séismes de midi sont en réalité des tirs de mine",
+        "surlignage": "tirs de mine",
+        "description": "Près de Parthenay et Thouars, les sismographes captent de petites secousses en semaine, entre 11 h et 13 h. Aucune faille n’a bougé : ce sont les explosions des carrières de roche dure.",
+        "texte_alternatif": "Une carrière de roche dure du nord des Deux-Sèvres, près de Thouars et Parthenay, où les tirs de mine provoquent de petites secousses captées par les sismographes."
+      },
+      "entites": [
+        {
+          "nom": "Réseau national de surveillance sismique",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Université de Strasbourg",
+          "role": "tutelle",
+          "type": "organisation"
+        },
+        {
+          "nom": "France Séisme",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Centre sismologique euro-méditerranéen",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "BCSF-RéNaSS",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Carrière de la Noubleau",
+          "role": "acteur",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "sismologie",
+        "géologie"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": {
+        "id": "104023509634749",
+        "nom": "Deux-Sèvres",
+        "niveau": "departement"
+      },
+      "instagram": {
+        "texte": "La terre tremble à midi près de Parthenay, et aucune faille n’a bougé 💥\nCe sont les tirs de mine des carrières de roche dure du Thouarsais, captés par les sismographes des Deux-Sèvres. Le bon réflexe : sur France Séisme, chaque fiche indique « tremblement de terre » ou « tir de carrière ».",
+        "hashtags": [
+          "#DeuxSèvres",
+          "#Séisme",
+          "#Carrière"
+        ]
+      },
+      "facebook": {
+        "texte": "Une secousse près de Thouars un jour de semaine vers midi, vous pensiez vraiment à un séisme ⛏️"
+      },
+      "bluesky": {
+        "texte": "Magnitude 1,9 à 12 h 05, près de Bressuire. Dans les Deux-Sèvres, les petits séismes de midi n’ont rien de naturel : ce sont des tirs de mine de carrières, que les sismographes repèrent jusqu’à des dizaines de kilomètres 🪨",
+        "hashtag": "#DeuxSèvres"
+      },
+      "threads": {
+        "texte": "🧨 Parthenay, Thouars, Bressuire : dans le nord des Deux-Sèvres, la terre frémit souvent à l’heure du déjeuner. Le Réseau national de surveillance sismique a tranché : ces secousses viennent des carrières qui abattent la roche à l’explosif. L’indice qui les trahit se lit dans les ondes enregistrées.",
+        "sujet": "Deux-Sèvres"
+      },
+      "x": {
+        "texte": "Un séisme de magnitude 2,0 annoncé vers midi dans le nord des Deux-Sèvres 🌍 En réalité, ces secousses de semaine sont des tirs de mine de carrières."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17586,
+        "output": 1360
+      },
+      "angles": {
+        "instagram": "image évocatrice",
+        "facebook": "question intrigante",
+        "bluesky": "chiffre ou fait marquant en tête",
+        "threads": "lieu en tête",
+        "x": "effet de surprise"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Parthenay",
+        "departement": "Deux-Sèvres"
+      },
+      "lieuNom": "Parthenay",
+      "commune": "Parthenay",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Université de Strasbourg",
+            "handle": "unistra",
+            "abonnes": 44674,
+            "preuve": 3,
+            "role": "tutelle",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36647",
+    "channel": "facebook",
+    "dueAt": 1797926996607,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Ces séismes de midi dans les Deux-Sèvres sont des tirs de mine",
+      "link": "https://passion-aquitaine.ouest-france.fr/seismes-deux-sevres-tirs-de-mine-carrieres/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36647",
+      "pubDate": "Sun, 13 Dec 2026 06:30:16 +0000",
+      "date": 1797143416000,
+      "categories": [
+        "Actus",
+        "Deux-Sèvres"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/tir-mine-explosion.jpg",
+      "description": "Dans les Deux-Sèvres, les petits séismes détectés vers midi près de Parthenay et Thouars sont des tirs de mine de carrières."
+    },
+    "dossier": {
+      "nature": "evergreen",
+      "sensible": false,
+      "rubrique": "Deux-Sèvres",
+      "visuel": {
+        "titre": "Ces séismes de midi sont en réalité des tirs de mine",
+        "surlignage": "tirs de mine",
+        "description": "Près de Parthenay et Thouars, les sismographes captent de petites secousses en semaine, entre 11 h et 13 h. Aucune faille n’a bougé : ce sont les explosions des carrières de roche dure.",
+        "texte_alternatif": "Une carrière de roche dure du nord des Deux-Sèvres, près de Thouars et Parthenay, où les tirs de mine provoquent de petites secousses captées par les sismographes."
+      },
+      "entites": [
+        {
+          "nom": "Réseau national de surveillance sismique",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Université de Strasbourg",
+          "role": "tutelle",
+          "type": "organisation"
+        },
+        {
+          "nom": "France Séisme",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Centre sismologique euro-méditerranéen",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "BCSF-RéNaSS",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Carrière de la Noubleau",
+          "role": "acteur",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "sismologie",
+        "géologie"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": {
+        "id": "104023509634749",
+        "nom": "Deux-Sèvres",
+        "niveau": "departement"
+      },
+      "instagram": {
+        "texte": "La terre tremble à midi près de Parthenay, et aucune faille n’a bougé 💥\nCe sont les tirs de mine des carrières de roche dure du Thouarsais, captés par les sismographes des Deux-Sèvres. Le bon réflexe : sur France Séisme, chaque fiche indique « tremblement de terre » ou « tir de carrière ».",
+        "hashtags": [
+          "#DeuxSèvres",
+          "#Séisme",
+          "#Carrière"
+        ]
+      },
+      "facebook": {
+        "texte": "Une secousse près de Thouars un jour de semaine vers midi, vous pensiez vraiment à un séisme ⛏️"
+      },
+      "bluesky": {
+        "texte": "Magnitude 1,9 à 12 h 05, près de Bressuire. Dans les Deux-Sèvres, les petits séismes de midi n’ont rien de naturel : ce sont des tirs de mine de carrières, que les sismographes repèrent jusqu’à des dizaines de kilomètres 🪨",
+        "hashtag": "#DeuxSèvres"
+      },
+      "threads": {
+        "texte": "🧨 Parthenay, Thouars, Bressuire : dans le nord des Deux-Sèvres, la terre frémit souvent à l’heure du déjeuner. Le Réseau national de surveillance sismique a tranché : ces secousses viennent des carrières qui abattent la roche à l’explosif. L’indice qui les trahit se lit dans les ondes enregistrées.",
+        "sujet": "Deux-Sèvres"
+      },
+      "x": {
+        "texte": "Un séisme de magnitude 2,0 annoncé vers midi dans le nord des Deux-Sèvres 🌍 En réalité, ces secousses de semaine sont des tirs de mine de carrières."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17586,
+        "output": 1360
+      },
+      "angles": {
+        "instagram": "image évocatrice",
+        "facebook": "question intrigante",
+        "bluesky": "chiffre ou fait marquant en tête",
+        "threads": "lieu en tête",
+        "x": "effet de surprise"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Parthenay",
+        "departement": "Deux-Sèvres"
+      },
+      "lieuNom": "Parthenay",
+      "commune": "Parthenay",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Université de Strasbourg",
+            "handle": "unistra",
+            "abonnes": 44674,
+            "preuve": 3,
+            "role": "tutelle",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36647",
+    "channel": "threads",
+    "dueAt": 1797318198807,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Ces séismes de midi dans les Deux-Sèvres sont des tirs de mine",
+      "link": "https://passion-aquitaine.ouest-france.fr/seismes-deux-sevres-tirs-de-mine-carrieres/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36647",
+      "pubDate": "Sun, 13 Dec 2026 06:30:16 +0000",
+      "date": 1797143416000,
+      "categories": [
+        "Actus",
+        "Deux-Sèvres"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/tir-mine-explosion.jpg",
+      "description": "Dans les Deux-Sèvres, les petits séismes détectés vers midi près de Parthenay et Thouars sont des tirs de mine de carrières."
+    },
+    "dossier": {
+      "nature": "evergreen",
+      "sensible": false,
+      "rubrique": "Deux-Sèvres",
+      "visuel": {
+        "titre": "Ces séismes de midi sont en réalité des tirs de mine",
+        "surlignage": "tirs de mine",
+        "description": "Près de Parthenay et Thouars, les sismographes captent de petites secousses en semaine, entre 11 h et 13 h. Aucune faille n’a bougé : ce sont les explosions des carrières de roche dure.",
+        "texte_alternatif": "Une carrière de roche dure du nord des Deux-Sèvres, près de Thouars et Parthenay, où les tirs de mine provoquent de petites secousses captées par les sismographes."
+      },
+      "entites": [
+        {
+          "nom": "Réseau national de surveillance sismique",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Université de Strasbourg",
+          "role": "tutelle",
+          "type": "organisation"
+        },
+        {
+          "nom": "France Séisme",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Centre sismologique euro-méditerranéen",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "BCSF-RéNaSS",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Carrière de la Noubleau",
+          "role": "acteur",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "sismologie",
+        "géologie"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": {
+        "id": "104023509634749",
+        "nom": "Deux-Sèvres",
+        "niveau": "departement"
+      },
+      "instagram": {
+        "texte": "La terre tremble à midi près de Parthenay, et aucune faille n’a bougé 💥\nCe sont les tirs de mine des carrières de roche dure du Thouarsais, captés par les sismographes des Deux-Sèvres. Le bon réflexe : sur France Séisme, chaque fiche indique « tremblement de terre » ou « tir de carrière ».",
+        "hashtags": [
+          "#DeuxSèvres",
+          "#Séisme",
+          "#Carrière"
+        ]
+      },
+      "facebook": {
+        "texte": "Une secousse près de Thouars un jour de semaine vers midi, vous pensiez vraiment à un séisme ⛏️"
+      },
+      "bluesky": {
+        "texte": "Magnitude 1,9 à 12 h 05, près de Bressuire. Dans les Deux-Sèvres, les petits séismes de midi n’ont rien de naturel : ce sont des tirs de mine de carrières, que les sismographes repèrent jusqu’à des dizaines de kilomètres 🪨",
+        "hashtag": "#DeuxSèvres"
+      },
+      "threads": {
+        "texte": "🧨 Parthenay, Thouars, Bressuire : dans le nord des Deux-Sèvres, la terre frémit souvent à l’heure du déjeuner. Le Réseau national de surveillance sismique a tranché : ces secousses viennent des carrières qui abattent la roche à l’explosif. L’indice qui les trahit se lit dans les ondes enregistrées.",
+        "sujet": "Deux-Sèvres"
+      },
+      "x": {
+        "texte": "Un séisme de magnitude 2,0 annoncé vers midi dans le nord des Deux-Sèvres 🌍 En réalité, ces secousses de semaine sont des tirs de mine de carrières."
+      },
+      "source": "ia",
+      "promptVersion": 17,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17586,
+        "output": 1360
+      },
+      "angles": {
+        "instagram": "image évocatrice",
+        "facebook": "question intrigante",
+        "bluesky": "chiffre ou fait marquant en tête",
+        "threads": "lieu en tête",
+        "x": "effet de surprise"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Parthenay",
+        "departement": "Deux-Sèvres"
+      },
+      "lieuNom": "Parthenay",
+      "commune": "Parthenay",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Université de Strasbourg",
+            "handle": "unistra",
+            "abonnes": 44674,
+            "preuve": 3,
+            "role": "tutelle",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
           }
         ],
         "x": [],

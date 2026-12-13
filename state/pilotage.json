@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-13T09:21:12.941Z",
+  "genereLe": "2026-12-13T10:00:43.922Z",
   "jour": "2026-12-13",
   "reseaux": {
     "instagram": {
@@ -122,11 +122,11 @@
       "formats": [
         "reponse"
       ],
-      "aujourdhui": 1,
-      "semaine": 21,
-      "total": 140,
-      "dernier": "2026-12-13T06:09:43.224Z",
-      "lienDernier": "https://www.threads.com/@lovaquitaine/post/Dg4MecNkWDV"
+      "aujourdhui": 2,
+      "semaine": 22,
+      "total": 141,
+      "dernier": "2026-12-13T10:14:33.787Z",
+      "lienDernier": "https://www.threads.com/@lovaquitaine/post/Dg4oliAEZ8j"
     },
     "x": {
       "actif": false,
@@ -164,6 +164,22 @@
     }
   },
   "articles": [
+    {
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36562",
+      "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine",
+      "lien": "https://passion-aquitaine.ouest-france.fr/bordeaux-halle-soferti-mob-hotel-brazza/",
+      "at": "2026-12-13T10:14:33.787Z",
+      "reseaux": {
+        "threads": {
+          "texte": "Imaginez des transats alignés autour d’un bassin, au pied d’une charpente de bois centenaire. C’est le décor promis par le MOB HOTEL de Brazza, installé dans l’ancienne halle à engrais Soferti, face à la Cité du Vin. Jardin sauvage, terrasse, piscine chauffée de 20 mètres : il faudra patienter jusqu’au printemps 2027 pour y piquer une tête 🌿\n@bordeauxmetropole",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261210-c7dda208-th.jpg",
+          "mode": "reponse",
+          "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/bordeaux-halle-soferti-mob-hotel-brazza/",
+          "sujet": "Bordeaux",
+          "publieLe": "2026-12-13T10:14:33.787Z"
+        }
+      }
+    },
     {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36505",
       "titre": "Privé d’eau fin mai, ce village girondin attend un data center géant de 730 000 foyers",
@@ -323,33 +339,19 @@
           "publieLe": "2026-12-12T10:35:23.606Z"
         }
       }
-    },
-    {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36599",
-      "titre": "Fusillés par les maquisards en Corrèze, 35 soldats allemands n’ont jamais été retrouvés",
-      "lien": "https://passion-aquitaine.ouest-france.fr/soldats-allemands-fusilles-meymac-correze/",
-      "at": "2026-12-12T07:25:09.295Z",
-      "reseaux": {
-        "threads": {
-          "texte": "Le secret a été révélé publiquement par un ancien maquisard. Edmond Réveil, alias « Papillon », a raconté l’exécution de soldats allemands faits prisonniers en juin 1944 à Meymac. Mais les fouilles dans le bois d’Encaux n’ont livré que des douilles et des pièces de monnaie d’avant 1943 📍 Les corps de 35 soldats reposeraient encore sous les arbres, et personne ne sait dire où.",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261209-763b289f-th.jpg",
-          "mode": "reponse",
-          "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/soldats-allemands-fusilles-meymac-correze/",
-          "sujet": "Meymac",
-          "publieLe": "2026-12-12T06:28:19.430Z"
-        },
-        "bluesky": {
-          "texte": "À #Meymac, en Haute-Corrèze, la roche a trompé le géoradar ℹ️ Les échos d’une possible fosse de soldats allemands fusillés en juin 1944 venaient de veines rocheuses à 1,70 mètre. La préfecture et le Volksbund ont arrêté les recherches.\n➡️ Lire l’article",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261209-763b289f-bsky.jpg",
-          "mode": "image",
-          "reponse": null,
-          "sujet": null,
-          "publieLe": "2026-12-12T07:25:09.295Z"
-        }
-      }
     }
   ],
   "publications": [
+    {
+      "channel": "threads",
+      "at": "2026-12-13T10:14:33.787Z",
+      "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine",
+      "lien": "https://passion-aquitaine.ouest-france.fr/bordeaux-halle-soferti-mob-hotel-brazza/",
+      "lienPost": "https://www.threads.com/@lovaquitaine/post/Dg4oliAEZ8j",
+      "format": "reponse",
+      "texte": "Imaginez des transats alignés autour d’un bassin, au pied d’une charpente de bois centenaire. C’est le décor promis par le MOB HOTEL de Brazza, installé dans l’ancienne halle à engrais Soferti, face à la Cité du Vin. Jardin sauvage, terrasse, piscine chauffée de 20 mètres : il faudra patienter jusqu’au printemps 2027 pour y piquer une tête 🌿\n@bordeauxmetropole",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261210-c7dda208-th.jpg"
+    },
     {
       "channel": "facebook",
       "at": "2026-12-13T08:26:13.409Z",
@@ -439,28 +441,9 @@
       "format": "reponse",
       "texte": "Visite prévue à un proche hospitalisé à Limoges pendant les fêtes ? Au CHU, ℹ️ le masque est obligatoire pour tous dès l’entrée, avec ou sans symptômes. Combien de temps ? Tant que la grippe ne redescend pas : Santé publique France publie chaque jeudi son bulletin régional, qui donnera la tendance.",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261212-b2454b1f-th.jpg"
-    },
-    {
-      "channel": "instagram",
-      "at": "2026-12-12T08:25:10.156Z",
-      "titre": "Le CHU de Limoges impose le masque à tous, même sans symptômes",
-      "lien": "https://passion-aquitaine.ouest-france.fr/masque-obligatoire-chu-limoges-grippe/",
-      "lienPost": "https://www.instagram.com/p/Dg13m6UDPuH/",
-      "format": null,
-      "texte": "Un masque dès le hall, pour le chirurgien comme pour le petit-fils venu voir sa grand-mère au CHU de Limoges.\n⠀\nAvant une visite à l’hôpital pendant les fêtes, prévoyez-en un : la règle vaut dans tous les bâtiments, et l’accueil en fournit à ceux qui l’ont oublié. Elle durera tant que la grippe reste au-dessus du seuil épidémique en Nouvelle-Aquitaine ℹ️\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Limoges #Grippe #HauteVienne",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261212-b2454b1f-1.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "threads",
-      "dueAt": "2026-12-13T10:11:17.287Z",
-      "prochainPassage": "2026-12-13T10:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-12T13:06:06.959Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine"
-    },
     {
       "channel": "bluesky",
       "dueAt": "2026-12-13T12:25:40.527Z",
@@ -1076,7 +1059,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-13T09:21:18.723Z",
+    "genereLe": "2026-12-13T10:14:36.501Z",
     "posts": 108,
     "parReseau": {
       "facebook": {
@@ -1249,7 +1232,7 @@
       }
     },
     "publies": {
-      "threads": 35,
+      "threads": 36,
       "x": 7,
       "instagram": 21,
       "facebook": 24,
@@ -1304,30 +1287,30 @@
   },
   "couts": {
     "jour": {
-      "appels": 4,
-      "entree": 54126,
-      "sortie": 4239,
-      "cout": 0.29823,
+      "appels": 5,
+      "entree": 55413,
+      "sortie": 4301,
+      "cout": 0.301424,
       "cle": "2026-12-13"
     },
     "semaine": {
-      "appels": 92,
-      "entree": 1113794,
-      "sortie": 101244,
-      "cout": 6.38541
+      "appels": 93,
+      "entree": 1115081,
+      "sortie": 101306,
+      "cout": 6.388604000000001
     },
     "mois": {
-      "appels": 136,
-      "entree": 1544020,
-      "sortie": 144724,
-      "cout": 8.933816,
+      "appels": 137,
+      "entree": 1545307,
+      "sortie": 144786,
+      "cout": 8.93701,
       "cle": "2026-12"
     },
-    "projection": 21.3,
-    "moyenneAppel": 0.0657,
+    "projection": 21.31,
+    "moyenneAppel": 0.0652,
     "parModele": {
       "claude-opus-5-5": 94,
-      "claude-sonnet-5-5": 42
+      "claude-sonnet-5-5": 43
     },
     "serie": [
       [
@@ -1384,7 +1367,7 @@
       ],
       [
         "2026-12-13",
-        0.2982
+        0.3014
       ]
     ],
     "depuis": "2026-09-23"

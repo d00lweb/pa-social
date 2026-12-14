@@ -1,6 +1,6 @@
 {
-  "genereLe": "2026-12-14T22:20:49.187Z",
-  "jour": "2026-12-14",
+  "genereLe": "2026-12-14T23:01:19.466Z",
+  "jour": "2026-12-15",
   "reseaux": {
     "instagram": {
       "actif": true,
@@ -32,7 +32,7 @@
         "end": 7
       },
       "formats": null,
-      "aujourdhui": 4,
+      "aujourdhui": 0,
       "semaine": 16,
       "total": 136,
       "dernier": "2026-12-14T21:15:28.797Z",
@@ -42,7 +42,7 @@
       "actif": true,
       "pause": false,
       "manuel": false,
-      "maxParJour": 4,
+      "maxParJour": 3,
       "creneaux": [
         [
           "08:00",
@@ -51,10 +51,6 @@
         [
           "12:00",
           "13:30"
-        ],
-        [
-          "15:30",
-          "16:00"
         ],
         [
           "18:00",
@@ -72,7 +68,7 @@
         "image",
         "reply"
       ],
-      "aujourdhui": 4,
+      "aujourdhui": 0,
       "semaine": 22,
       "total": 150,
       "dernier": "2026-12-14T18:23:39.988Z",
@@ -108,7 +104,7 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 4,
+      "aujourdhui": 0,
       "semaine": 16,
       "total": 135,
       "dernier": "2026-12-14T20:32:25.079Z",
@@ -118,7 +114,7 @@
       "actif": true,
       "pause": false,
       "manuel": false,
-      "maxParJour": 4,
+      "maxParJour": 3,
       "creneaux": [
         [
           "07:00",
@@ -131,10 +127,6 @@
         [
           "13:00",
           "14:30"
-        ],
-        [
-          "16:00",
-          "17:00"
         ]
       ],
       "ecart": null,
@@ -146,7 +138,7 @@
       "formats": [
         "reponse"
       ],
-      "aujourdhui": 4,
+      "aujourdhui": 0,
       "semaine": 22,
       "total": 146,
       "dernier": "2026-12-14T15:36:32.124Z",
@@ -574,15 +566,6 @@
       "titre": "Sur le bassin d’Arcachon, le banc d’Arguin s’efface mais un autre îlot a déjà quadruplé en 6 mois"
     },
     {
-      "channel": "bluesky",
-      "dueAt": "2026-12-15T15:03:00.000Z",
-      "prochainPassage": "2026-12-15T15:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-14T08:03:55.560Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Ce champignon tueur décime les crapauds des lacs du Béarn"
-    },
-    {
       "channel": "facebook",
       "dueAt": "2026-12-15T16:03:00.000Z",
       "prochainPassage": "2026-12-15T16:20:00.000Z",
@@ -592,22 +575,13 @@
       "titre": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande"
     },
     {
-      "channel": "threads",
-      "dueAt": "2026-12-15T16:06:00.000Z",
-      "prochainPassage": "2026-12-15T16:20:00.000Z",
+      "channel": "bluesky",
+      "dueAt": "2026-12-15T17:32:07.548Z",
+      "prochainPassage": "2026-12-15T18:00:00.000Z",
       "nature": "actu",
-      "prevuInitialement": "2026-12-14T07:07:01.898Z",
+      "prevuInitialement": "2026-12-14T08:03:55.560Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Ce champignon tueur décime les crapauds des lacs du Béarn"
-    },
-    {
-      "channel": "bluesky",
-      "dueAt": "2026-12-15T18:23:35.655Z",
-      "prochainPassage": "2026-12-15T19:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-13T18:25:33.928Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux"
     },
     {
       "channel": "instagram",
@@ -637,6 +611,15 @@
       "titre": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande"
     },
     {
+      "channel": "threads",
+      "dueAt": "2026-12-16T07:13:39.713Z",
+      "prochainPassage": "2026-12-16T07:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-14T07:07:01.898Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Ce champignon tueur décime les crapauds des lacs du Béarn"
+    },
+    {
       "channel": "instagram",
       "dueAt": "2026-12-16T07:23:02.215Z",
       "prochainPassage": "2026-12-16T08:00:00.000Z",
@@ -653,6 +636,15 @@
       "prevuInitialement": "2026-12-13T19:27:13.990Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-16T08:26:15.183Z",
+      "prochainPassage": "2026-12-16T09:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-13T18:25:33.928Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux"
     },
     {
       "channel": "instagram",
@@ -918,7 +910,7 @@
   ],
   "jetons": {
     "v": 2,
-    "verifieLe": "2026-12-13T23:01:02.102Z",
+    "verifieLe": "2026-12-14T23:01:19.466Z",
     "meta": {
       "expireLe": null,
       "restant": null,
@@ -942,7 +934,7 @@
     },
     "threads": {
       "expireLe": "2027-01-30T23:58:32.000Z",
-      "restant": 48,
+      "restant": 47,
       "renouvellement": "automatique",
       "valide": true,
       "type": "USER",
@@ -1018,42 +1010,42 @@
   },
   "abonnes": {
     "instagram": {
-      "debut": 10135,
-      "fin": 10145,
-      "gain": 10,
-      "pct": 0.1,
-      "depuis": "2026-12-07",
-      "au": "2026-12-14"
+      "debut": 10142,
+      "fin": 10144,
+      "gain": 2,
+      "pct": 0,
+      "depuis": "2026-12-08",
+      "au": "2026-12-15"
     },
     "facebook": {
-      "debut": 42539,
-      "fin": 42607,
-      "gain": 68,
+      "debut": 42540,
+      "fin": 42619,
+      "gain": 79,
       "pct": 0.2,
-      "depuis": "2026-12-07",
-      "au": "2026-12-14"
+      "depuis": "2026-12-08",
+      "au": "2026-12-15"
     },
     "bluesky": {
       "debut": 20,
       "fin": 19,
       "gain": -1,
       "pct": -5,
-      "depuis": "2026-12-07",
-      "au": "2026-12-14"
+      "depuis": "2026-12-08",
+      "au": "2026-12-15"
     },
     "threads": {
       "debut": 1183,
       "fin": 1188,
       "gain": 5,
       "pct": 0.4,
-      "depuis": "2026-12-07",
-      "au": "2026-12-14"
+      "depuis": "2026-12-08",
+      "au": "2026-12-15"
     },
     "x": null
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-14T22:20:53.412Z",
+    "genereLe": "2026-12-14T23:01:43.742Z",
     "posts": 122,
     "parReseau": {
       "facebook": {
@@ -1247,19 +1239,19 @@
     "abonnes": {
       "instagram": {
         "debut": 10127,
-        "fin": 10145,
-        "gain": 18,
+        "fin": 10144,
+        "gain": 17,
         "pct": 0.2,
         "depuis": "2026-12-01",
-        "au": "2026-12-14"
+        "au": "2026-12-15"
       },
       "facebook": {
         "debut": 42542,
-        "fin": 42607,
-        "gain": 65,
+        "fin": 42619,
+        "gain": 77,
         "pct": 0.2,
         "depuis": "2026-12-01",
-        "au": "2026-12-14"
+        "au": "2026-12-15"
       },
       "bluesky": {
         "debut": 16,
@@ -1267,7 +1259,7 @@
         "gain": 3,
         "pct": 18.8,
         "depuis": "2026-12-01",
-        "au": "2026-12-14"
+        "au": "2026-12-15"
       },
       "threads": {
         "debut": 1179,
@@ -1275,7 +1267,7 @@
         "gain": 9,
         "pct": 0.8,
         "depuis": "2026-12-01",
-        "au": "2026-12-14"
+        "au": "2026-12-15"
       },
       "x": null
     },
@@ -1293,36 +1285,32 @@
   },
   "couts": {
     "jour": {
-      "appels": 31,
-      "entree": 285695,
-      "sortie": 32341,
-      "cout": 1.742526,
-      "cle": "2026-12-14"
+      "appels": 3,
+      "entree": 9911,
+      "sortie": 1346,
+      "cout": 0.05897,
+      "cle": "2026-12-15"
     },
     "semaine": {
-      "appels": 120,
-      "entree": 1345063,
-      "sortie": 128776,
-      "cout": 7.8142879999999995
+      "appels": 106,
+      "entree": 1143550,
+      "sortie": 110794,
+      "cout": 6.6577079999999995
     },
     "mois": {
-      "appels": 176,
-      "entree": 1919960,
-      "sortie": 185060,
-      "cout": 11.18409,
+      "appels": 179,
+      "entree": 1929871,
+      "sortie": 186406,
+      "cout": 11.24306,
       "cle": "2026-12"
     },
-    "projection": 24.76,
-    "moyenneAppel": 0.0635,
+    "projection": 23.24,
+    "moyenneAppel": 0.0628,
     "parModele": {
-      "claude-opus-5-5": 117,
-      "claude-sonnet-5-5": 59
+      "claude-opus-5-5": 118,
+      "claude-sonnet-5-5": 61
     },
     "serie": [
-      [
-        "2026-12-01",
-        0.2505
-      ],
       [
         "2026-12-02",
         0.1499
@@ -1374,6 +1362,10 @@
       [
         "2026-12-14",
         1.7425
+      ],
+      [
+        "2026-12-15",
+        0.059
       ]
     ],
     "depuis": "2026-09-23"

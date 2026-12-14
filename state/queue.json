@@ -1877,7 +1877,75 @@
     },
     "previewSent": false,
     "prevuInitialement": 1797269064762,
-    "raison": "un autre post occupait déjà ce créneau"
+    "raison": "un autre post occupait déjà ce créneau",
+    "reel": {
+      "plan": {
+        "v": 1,
+        "lieu": "Haute-Vienne",
+        "titre": "Tombé de 30 mètres, il est le deuxième chien miraculé en un mois",
+        "surlignage": "30 mètres",
+        "sujet": "Un chien de chasse sauvé d’une carrière noyée",
+        "infos": [
+          {
+            "gros": "Indemne",
+            "texte": "le bruno du Jura hissé par les pompiers à Compreignac"
+          },
+          {
+            "gros": "10 novembre",
+            "texte": "une labrador déjà secourue dans la même commune"
+          },
+          {
+            "gros": "28 février",
+            "texte": "fin de la saison de chasse en Haute-Vienne"
+          }
+        ],
+        "photos": [
+          {
+            "src": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/pompiers-chien-secouru-compreignac.jpg",
+            "credit": "© BONNET Mickaël / SDIS 87",
+            "centre": 0.377,
+            "boite": [
+              0.179,
+              0,
+              0.576,
+              0.851
+            ]
+          },
+          {
+            "src": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/pompiers-chien-harnache-compreignac.jpg",
+            "credit": "© BONNET Mickaël / SDIS 87",
+            "centre": 0.502,
+            "boite": [
+              0.388,
+              0.059,
+              0.617,
+              0.622
+            ]
+          },
+          {
+            "src": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/sauveteur-cordes-bois-compreignac.jpg",
+            "credit": "© BONNET Mickaël / SDIS 87",
+            "centre": 0.603,
+            "boite": [
+              0.573,
+              0.3,
+              0.633,
+              0.394
+            ]
+          }
+        ],
+        "miniature": {
+          "photo": 0,
+          "accroche": "Sauvé du vide, sans blessure",
+          "surlignage": "sans blessure",
+          "suite": "Le deuxième chien secouru à Compreignac"
+        },
+        "ambiance": "entrainant"
+      },
+      "empreinte": "9f73331d50d9",
+      "base": "20261208-7a8a5876",
+      "le": "2026-12-14T23:01:21.340Z"
+    }
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36550",
@@ -5926,7 +5994,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
     "channel": "bluesky",
-    "dueAt": 1797359015655,
+    "dueAt": 1797409575183,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -6553,7 +6621,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36635",
     "channel": "bluesky",
-    "dueAt": 1797346980000,
+    "dueAt": 1797355927548,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -6723,7 +6791,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36635",
     "channel": "threads",
-    "dueAt": 1797350760000,
+    "dueAt": 1797405219713,
     "status": "pending",
     "attempts": 0,
     "article": {

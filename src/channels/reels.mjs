@@ -8,6 +8,7 @@ import { config } from '../core/config.mjs';
 import { dayKey } from '../core/scheduler.mjs';
 import { REELS, PLAN_V, construireReel, refusDossier, lieuDuReel, reelEcarte } from '../brain/reel.mjs';
 import { assertPublic } from '../storage/ftp.mjs';
+import { musiquesApprouvees, musiqueApprouvee } from '../media/musique.mjs';
 
 const TZ = config.timezone;
 const HEURE = 3600e3;
@@ -20,7 +21,9 @@ const ESSAIS_PROVISOIRES = 3;
 // noms de fichiers du Reel : la même racine que les visuels du carrousel, rien d'autre
 const BASE = /^\d{8}-[0-9a-f]{8}$/;
 
-export const reelsActifs = () => REELS.actif === true && config.channels.instagram?.enabled === true;
+// l'interrupteur, et ce qu'il faut pour préparer un Reel : au moins une musique validée par la rédaction
+export const reelsOuverts = () => REELS.actif === true && config.channels.instagram?.enabled === true;
+export const reelsActifs = () => reelsOuverts() && musiquesApprouvees().length > 0;
 export const estReel = (e) => e?.channel === 'instagram' && e.format === 'reel';
 const publique = () => (process.env.PUBLIC_BASE_URL || DEFAULT_PUBLIC).replace(/\/+$/, '');
 
@@ -94,7 +97,7 @@ const lireFiche = async (url) => {
 // { raison }. Ne lève jamais.
 // dossier : celui qui part ; s'il a été réécrit depuis le plan (titre, lieu, sujet devenu sensible), la vidéo ne
 // lui correspond plus.
-export async function reelPret(item, { history = [], now = Date.now(), dossier = null, lire = lireFiche, verifier = assertPublic, actif = reelsActifs(), parJour = REELS.parJour, ecarte = reelEcarte } = {}) {
+export async function reelPret(item, { history = [], now = Date.now(), dossier = null, lire = lireFiche, verifier = assertPublic, actif = reelsOuverts(), parJour = REELS.parJour, ecarte = reelEcarte, approuvee = musiqueApprouvee } = {}) {
   if (!actif || !item?.reel?.plan) return null;
   if (ecarte(item.article)) return { raison: 'écarté par la rédaction' };
   if (!BASE.test(String(item.reel.base ?? ''))) return { raison: 'plan illisible' };
@@ -108,6 +111,8 @@ export async function reelPret(item, { history = [], now = Date.now(), dossier =
     if (fiche.v !== PLAN_V || fiche.empreinte !== item.reel.empreinte) return { raison: 'vidéo d’un autre plan' };
     // le montage a renoncé (miniature illisible, photo introuvable) et l'a écrit
     if (fiche.refus) return { raison: String(fiche.refus).slice(0, 120) };
+    // vidéo montée avant que sa musique soit validée, ou musique retirée de la liste depuis
+    if (!approuvee(fiche.musique?.id)) return { raison: 'musique non validée par la rédaction' };
     await verifier(videoUrl, { type: 'video/' });
     await verifier(coverUrl);
     return { videoUrl, coverUrl, fiche };

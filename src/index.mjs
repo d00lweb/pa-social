@@ -665,6 +665,7 @@ async function main() {
   if (DRY_RUN) return dryRun(await fetchItems(url));
   // début du passage (:00 ou :20) : borne l'attente des messages de partage en story
   const debutPassage = passageDe(Date.now());
+  const lancement = Date.now();
 
   const [history, queue, memory, controls, tg, refus] = await Promise.all([
     loadHistory(), loadQueue(), loadMemory(), loadJson('controls.json', defaultControls()), loadJson('telegram.json', { offset: 0 }), loadJson('refus.json', []),
@@ -722,8 +723,9 @@ async function main() {
     await ordonner(ctx);
     // Reels : le prochain post Instagram qui s'y prête reçoit son plan (photos, textes) ; la vidéo est fabriquée
     // à part, après ce passage (workflow « Reels »). Jamais bloquant.
-    // pas dans un passage déjà long : le plan attendra le suivant
-    if (reelsActifs() && Date.now() - debutPassage < 20 * 60e3) await preparerReels({ queue, history, memory, now: Date.now() }).catch((e) => console.error(`Reels : ${sansSecret(e.message)}`));
+    // pas dans un passage déjà long : le plan attendra le suivant (compté depuis le lancement : un passage lancé à
+    // la main, en retard sur son créneau, prépare aussi)
+    if (reelsActifs() && Date.now() - lancement < 15 * 60e3) await preparerReels({ queue, history, memory, now: Date.now() }).catch((e) => console.error(`Reels : ${sansSecret(e.message)}`));
 
     // Mesure : relevé des interactions, rapports dus, puis instantané pour la page de pilotage.
     // Lecture seule côté réseaux, et aucun réglage n'est modifié automatiquement.

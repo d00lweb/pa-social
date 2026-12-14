@@ -29,6 +29,8 @@ const actif = reglages.actif === true;
 const sansBarre = (s) => String(s ?? '').trim().replace(/\/+$/, '');
 const ecartes = new Set((Array.isArray(reglages.ecartes) ? reglages.ecartes : []).map((x) => (typeof x === 'string' ? x : x?.adresse)).filter((x) => typeof x === 'string').map(sansBarre).filter(Boolean));
 const ecarte = (q) => ecartes.has(sansBarre(q.article?.link)) || ecartes.has(sansBarre(q.guid));
+// musiques validées par la rédaction (identifiants) : sans elles, aucune vidéo n'est fabriquée
+const approuvees = new Set((Array.isArray(reglages.musique?.approuvees) ? reglages.musique.approuvees : []).map((x) => String((x && typeof x === 'object' ? x.id : x) ?? '')).filter((id) => /^\d+$/.test(id)));
 
 const lireEtat = async (nom, defaut) => {
   try { return JSON.parse(await readFile(new URL(`state/${nom}`, RACINE), 'utf8')); } catch (e) { if (e.code === 'ENOENT') return defaut; throw e; }
@@ -45,16 +47,17 @@ const lireFiche = async (base) => {
   }
 };
 
-// Les posts Instagram en attente qui ont un plan : ceux dont la vidéo reste à faire, et les fiches déjà en ligne
+// Les posts Instagram en attente qui ont un plan : ceux dont la vidéo reste à faire (ou à refaire : sa musique
+// n'est pas, ou plus, validée), et les fiches déjà en ligne
 async function aFaire() {
   const queue = await lireEtat('queue.json', []);
-  const prevus = !actif ? [] : queue.filter((q) => q.channel === 'instagram' && q.status === 'pending' && q.reel?.plan && !ecarte(q) && BASE.test(String(q.reel.base ?? '')) && /^[0-9a-f]{12}$/.test(String(q.reel.empreinte ?? ''))).sort((a, b) => a.dueAt - b.dueAt);
+  const prevus = !actif || !approuvees.size ? [] : queue.filter((q) => q.channel === 'instagram' && q.status === 'pending' && q.reel?.plan && !ecarte(q) && BASE.test(String(q.reel.base ?? '')) && /^[0-9a-f]{12}$/.test(String(q.reel.empreinte ?? ''))).sort((a, b) => a.dueAt - b.dueAt);
   const reste = [];
   const fiches = [];
   for (const q of prevus) {
     const fiche = await lireFiche(q.reel.base);
     if (fiche === undefined) { console.log(`Site muet pour « ${q.article?.title} » : on repassera.`); continue; }
-    if (fiche?.empreinte === q.reel.empreinte) fiches.push(fiche);
+    if (fiche?.empreinte === q.reel.empreinte && (fiche.refus || approuvees.has(String(fiche.musique?.id ?? '')))) fiches.push(fiche);
     else reste.push(q);
   }
   return { queue, reste, fiches };
@@ -62,7 +65,7 @@ async function aFaire() {
 
 if (option('a-faire') !== null) {
   const { reste } = await aFaire();
-  console.log(!actif ? 'Reels coupés (config/reels.json) : rien à fabriquer.' : reste.length ? `${reste.length} Reel(s) à fabriquer : ${reste.map((q) => `« ${q.article.title} »`).join(', ')}` : 'Aucun Reel à fabriquer.');
+  console.log(!actif ? 'Reels coupés (config/reels.json) : rien à fabriquer.' : !approuvees.size ? 'Aucune musique validée (config/reels.json) : rien à fabriquer.' : reste.length ? `${reste.length} Reel(s) à fabriquer : ${reste.map((q) => `« ${q.article.title} »`).join(', ')}` : 'Aucun Reel à fabriquer.');
   if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `a_faire=${reste.length ? 'true' : 'false'}\n`);
   process.exit(0);
 }
@@ -114,9 +117,9 @@ async function fabriquer({ plan, empreinte, base }, { navigateur, graph, prises 
   const mini = await rendreMiniature({ plan, source: sources[plan.miniature.photo ?? 0], navigateur });
   console.log(`   Miniature : ${mini.bilan.lignes.join(' / ')} — ${mini.bilan.suite.join(' / ')}`);
   if (!mini.bilan.valable) return renoncer('miniature illisible (accroche trop longue pour tenir en gros)');
-  const musique = await choisirMusique({ graph, ambiance: plan.ambiance, duree, prises });
-  if (!musique) { console.log('   Pas de musique disponible pour l’instant : nouvel essai au prochain tour.'); return null; }
-  console.log(`   Musique : « ${musique.titre} » (${musique.artiste}), ambiance ${plan.ambiance}`);
+  const musique = await choisirMusique({ graph, duree, prises });
+  if (!musique) { console.log('   Pas de musique validée disponible pour l’instant : nouvel essai au prochain tour.'); return null; }
+  console.log(`   Musique : « ${musique.titre} » (${musique.artiste})`);
   const tmp = join(tmpdir(), `reel-${process.pid}-${base}`);
   await mkdir(tmp, { recursive: true });
   try {
@@ -133,7 +136,7 @@ async function fabriquer({ plan, empreinte, base }, { navigateur, graph, prises 
     if (local === null) {
       await assertPublic(adresses[0], { type: 'video/' }).then(() => console.log('   Vidéo servie par le site : oui'), (e) => console.log(`::warning::Vidéo déposée mais pas servie comme une vidéo : ${sansSecret(e.message)}`));
     }
-    prises.push(musique.id);
+    prises.unshift(musique.id);
     return { ...fiche, adresses };
   } finally {
     await rm(tmp, { recursive: true, force: true });
@@ -169,7 +172,8 @@ try {
     if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, `Essai de Reel : ${fait.duree} s, ${fait.plans} plans\n\n${fait.adresses.map((a) => `- ${a}`).join('\n')}\n`);
   } else {
     const { reste, fiches } = await aFaire();
-    const prises = [...musiquesRecentes(history), ...fiches.map((f) => String(f.musique?.id ?? '')).filter(Boolean)];
+    // du plus récent au plus ancien : les Reels montés qui attendent, puis les derniers publiés
+    const prises = [...fiches.map((f) => String(f.musique?.id ?? '')).filter(Boolean), ...musiquesRecentes(history)];
     for (const q of reste.slice(0, MAX_PAR_TOUR)) {
       console.log(`Reel : « ${q.article.title} »`);
       try {
@@ -179,7 +183,7 @@ try {
         console.log(`::warning::Reel non fabriqué pour « ${q.article.title} » : ${sansSecret(e.message)}`);
       }
     }
-    if (!reste.length) console.log(actif ? 'Aucun Reel à fabriquer.' : 'Reels coupés (config/reels.json) : rien à fabriquer.');
+    if (!reste.length) console.log(!actif ? 'Reels coupés (config/reels.json) : rien à fabriquer.' : !approuvees.size ? 'Aucune musique validée (config/reels.json) : rien à fabriquer.' : 'Aucun Reel à fabriquer.');
   }
 } finally {
   await navigateur.close();

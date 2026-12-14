@@ -5,7 +5,7 @@ import { controler, refusDossier, lieuDuReel, mettreEnForme, nomImage, empreinte
 import { minutage } from '../src/media/reel.mjs';
 import { cadre, jetons } from '../src/media/miniature.mjs';
 import { deuxLignes, largeur, REGLES } from '../src/media/accroche.mjs';
-import { candidates, choisirMusique, musiquesRecentes, titreExclu } from '../src/media/musique.mjs';
+import { lireApprouvees, aPrendre, choisirMusique, musiquesRecentes, musiqueApprouvee } from '../src/media/musique.mjs';
 import { publierReel, REEL_INVITES_MAX } from '../src/channels/instagram.mjs';
 import { GraphError } from '../src/channels/meta-graph.mjs';
 import { reelAEnvoyer, prochaineEcheanceReel, partagerReel, attendreEtPartagerReel, cleReel, aEnvoyer, REEL_DELAI } from '../src/channels/stories.mjs';
@@ -74,7 +74,7 @@ test('article écarté par la rédaction : jamais candidat, plan ignoré, sa jou
   assert.equal(prochainCandidat({ queue: prevu, now, ...UN, ecarte }).guid, 'c');
   // au moment de publier : la vidéo a beau être en ligne, c'est le carrousel qui part
   const pret = { reel: { plan: { titre: 'T', lieu: '' }, base: '20261215-0123abcd', empreinte: 'abcdef012345' }, article: { link: 'https://site.fr/b/' }, dueAt: now };
-  const enLigne = { lire: async () => ({ v: PLAN_V, empreinte: 'abcdef012345' }), verifier: async () => {}, actif: true, now, parJour: 1 };
+  const enLigne = { lire: async () => ({ v: PLAN_V, empreinte: 'abcdef012345' }), verifier: async () => {}, actif: true, now, parJour: 1, approuvee: () => true };
   assert.ok((await reelPret(pret, { ...enLigne, ecarte: () => false })).videoUrl);
   assert.equal((await reelPret(pret, { ...enLigne, ecarte })).raison, 'écarté par la rédaction');
 });
@@ -125,8 +125,11 @@ test('préparation : une panne passagère se réessaie trois fois, et ne casse j
 test('au moment de publier : la vidéo du bon plan, en ligne, sinon le carrousel', async () => {
   const item = post('b', 0, { reel: { plan: {}, empreinte: 'e1', base: '20261215-abcdef12' } });
   const fiche = { v: PLAN_V, empreinte: 'e1', duree: 20.2, plans: 4, musique: { id: '7', titre: 'T', artiste: 'A', download_url: 'secret' } };
-  const ok = { lire: async () => fiche, verifier: async () => {}, actif: true, now, parJour: 1 };
+  const ok = { lire: async () => fiche, verifier: async () => {}, actif: true, now, parJour: 1, approuvee: (id) => id === '7' };
   const pret = await reelPret(item, ok);
+  // vidéo montée avec une musique que la rédaction n'a pas validée (ou plus) : le carrousel part
+  assert.match((await reelPret(item, { ...ok, approuvee: () => false })).raison, /musique non validée/);
+  assert.match((await reelPret(item, { ...ok, lire: async () => ({ ...fiche, musique: null }) })).raison, /musique non validée/);
   assert.match(pret.videoUrl, /\/20261215-abcdef12-reel\.mp4$/);
   assert.match(pret.coverUrl, /\/20261215-abcdef12-reel\.jpg$/);
   assert.equal(await reelPret(item, { ...ok, actif: false }), null);
@@ -272,27 +275,35 @@ test('miniature : le sujet entier dans le cadre, l’accroche découpée autour 
   assert.deepEqual(jetons('Ne jetez plus vos coquilles d’huîtres', 'coquilles d’huîtres'), [{ t: 'Ne' }, { t: 'jetez' }, { t: 'plus' }, { t: 'vos' }, { t: 'coquilles d’huîtres', mark: true }]);
 });
 
-test('musique : assez longue, jamais une des dernières, jamais une exclue', async () => {
-  const titres = [{ audio_id: '1', title: 'A', duration_in_ms: 90_000 }, { audio_id: '2', title: 'B', duration_in_ms: 20_000 }, { audio_id: '3', title: 'C', duration_in_ms: 60_000 }, { audio_id: '3', title: 'C', duration_in_ms: 60_000 }];
-  assert.deepEqual(candidates(titres, { duree: 22, prises: ['1'] }).map((a) => a.audio_id), ['3'], 'déjà prise, trop courte, doublon');
-  // titre de fête, d'enfants ou de gag : jamais pris (mot entier, accents et casse ignorés)
-  const mots = ['birthday', 'kids', 'noel'];
-  assert.deepEqual(['Happy Birthday Kids Quirky', 'Chant de Noël', 'Happy Days', 'Skids on the road', ''].map((t) => titreExclu(t, mots)), [true, true, false, false, false]);
-  const fete = [{ audio_id: '5', title: 'Happy Birthday Kids Quirky', duration_in_ms: 90_000 }, { audio_id: '6', title: 'Happy Days', duration_in_ms: 90_000 }];
-  assert.deepEqual(candidates(fete, { duree: 20, motsExclus: mots }).map((a) => a.audio_id), ['6']);
+test('musique : seulement un morceau validé par la rédaction, jamais un des derniers pris', async () => {
+  // la liste validée : identifiants de Meta, sans doublon ; le reste est ignoré
+  const liste = lireApprouvees({ approuvees: [{ id: '11', titre: 'A', artiste: 'X' }, '12', 13, { id: '11' }, { titre: 'sans id' }, 'abc', null] });
+  assert.deepEqual(liste.map((m) => m.id), ['11', '12', '13']);
+  assert.deepEqual(liste[0], { id: '11', titre: 'A', artiste: 'X' });
+  assert.deepEqual([lireApprouvees({}), lireApprouvees(null), lireApprouvees({ approuvees: 'tout' })], [[], [], []]);
+  assert.deepEqual([musiqueApprouvee('12', liste), musiqueApprouvee(12, liste), musiqueApprouvee('99', liste), musiqueApprouvee(undefined, liste)], [true, true, false, false]);
+  // jamais un des derniers pris, mais il reste toujours un morceau : le plus ancien des derniers revient
+  assert.deepEqual(aPrendre(liste, ['12']).map((m) => m.id), ['11', '13']);
+  assert.deepEqual(aPrendre(liste, ['12', '99', '11', '13']).map((m) => m.id), ['13'], 'un morceau hors liste ne compte pas');
+  assert.deepEqual(aPrendre([liste[0]], ['11']).map((m) => m.id), ['11'], 'un seul morceau validé : il revient');
+  assert.deepEqual(aPrendre([], ['11']), []);
   const history = [reelPublie('a', now - 3 * H, { reel: { musique: { id: '9' } } }), reelPublie('b', now - H, { reel: { musique: { id: '8' } } }), { channel: 'instagram', at: new Date(now).toISOString() }];
   assert.deepEqual(musiquesRecentes(history), ['8', '9']);
-  const appels = [];
+  const demandes = [];
   const graph = {
-    musiques: async (q) => { appels.push(q); return titres; },
-    musique: async (id) => ({ download_url: `https://exemple.test/${id}` }),
+    musiques: async () => { throw new Error('aucune recherche : la liste suffit'); },
+    musique: async (id) => { demandes.push(id); return { title: `Titre ${id}`, display_artist: 'Artiste', duration_in_ms: id === '13' ? 20_000 : 90_000, download_url: id === '12' ? null : `https://exemple.test/${id}` }; },
   };
-  const m = await choisirMusique({ graph, ambiance: 'calme', duree: 22, prises: ['1'], telecharger: async () => Buffer.alloc(60_000), hasard: () => 0.5, log: muet });
-  assert.deepEqual({ id: m.id, titre: m.titre }, { id: '3', titre: 'C' });
+  const telecharger = async () => Buffer.alloc(60_000);
+  const m = await choisirMusique({ graph, duree: 22, prises: ['12'], approuvees: liste, telecharger, hasard: () => 0.5, log: muet });
+  assert.deepEqual({ id: m.id, titre: m.titre, artiste: m.artiste }, { id: '11', titre: 'Titre 11', artiste: 'Artiste' });
   assert.equal(m.download_url, undefined, 'l’adresse de téléchargement ne sort pas');
-  // rien de disponible : pas de musique, donc pas de Reel
-  assert.equal(await choisirMusique({ graph, ambiance: 'calme', duree: 22, prises: ['1', '3'], telecharger: async () => Buffer.alloc(60_000), log: muet }), null);
-  assert.equal(await choisirMusique({ graph: { musiques: async () => { throw new Error('code 10'); } }, ambiance: 'grave', duree: 22, log: muet }), null);
+  assert.ok(!demandes.includes('12'), 'le dernier morceau pris n’est pas redemandé');
+  // trop court, plus proposé par Meta, panne, liste vide : pas de musique, donc pas de Reel
+  assert.equal(await choisirMusique({ graph, duree: 22, prises: ['11'], approuvees: liste.slice(0, 2), telecharger, log: muet }), null, 'reste le 12, que Meta ne propose plus');
+  assert.equal(await choisirMusique({ graph, duree: 22, approuvees: [liste[2]], telecharger, log: muet }), null, 'trop court pour la vidéo');
+  assert.equal(await choisirMusique({ graph: { musique: async () => { throw new Error('code 10'); } }, duree: 22, approuvees: liste, telecharger, log: muet }), null);
+  assert.equal(await choisirMusique({ graph, duree: 22, approuvees: [], telecharger, log: muet }), null);
 });
 
 // faux Meta : createReel / waitFinished / publish selon un scénario

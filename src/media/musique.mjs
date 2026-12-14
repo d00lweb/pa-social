@@ -1,55 +1,57 @@
-// Musique d'un Reel (14/12/2026) : un titre du catalogue de Meta, pris selon l'ambiance du sujet, jamais un des
-// derniers utilisés. Le fichier est téléchargé le temps du montage : aucun fichier audio dans ce dépôt.
+// Musique d'un Reel : un morceau de la bibliothèque de Meta, pris dans la liste que la rédaction a validée à
+// l'oreille (config/reels.json, « approuvees »), jamais un des derniers utilisés. Liste vide : pas de Reel.
+// Le 14/12/2026, le choix par mots-clés a mis deux fois une chanson joyeuse sur un sujet grave : un titre ne dit
+// pas ce qu'on entend. Le fichier est téléchargé le temps du montage : aucun fichier audio dans ce dépôt.
 import { readFileSync } from 'node:fs';
 import { fromRoot } from '../core/config.mjs';
 import { sansSecret } from '../core/errors.mjs';
 
-const REGLAGES = () => JSON.parse(readFileSync(fromRoot('config/reels.json'), 'utf8')).musique ?? {};
 const MARGE_S = 6; // le morceau dépasse la vidéo : le montage choisit son passage le plus plein
 const ESSAIS = 4;
 
-// Les titres déjà pris par les derniers Reels publiés (du plus récent au plus ancien)
-export function musiquesRecentes(history = [], n = REGLAGES().nePasReprendre ?? 10) {
+// Les morceaux validés (fonction pure) : [{ id, titre, artiste }], sans doublon ; tout le reste est ignoré
+export function lireApprouvees(musique) {
+  const vus = new Set();
+  return (Array.isArray(musique?.approuvees) ? musique.approuvees : [])
+    .map((x) => (x && typeof x === 'object' ? { id: String(x.id ?? ''), titre: String(x.titre ?? ''), artiste: String(x.artiste ?? '') } : { id: String(x ?? ''), titre: '', artiste: '' }))
+    .filter((x) => /^\d+$/.test(x.id) && !vus.has(x.id) && vus.add(x.id));
+}
+
+// Réglage illisible : aucune musique, donc aucun Reel (ne lève jamais, le passage le lit)
+const lire = () => { try { return JSON.parse(readFileSync(fromRoot('config/reels.json'), 'utf8')).musique ?? {}; } catch { return {}; } };
+const REGLAGES = lire();
+const APPROUVEES = lireApprouvees(REGLAGES);
+export const musiquesApprouvees = () => APPROUVEES;
+export const musiqueApprouvee = (id, liste = APPROUVEES) => liste.some((a) => a.id === String(id ?? ''));
+
+// Les morceaux déjà pris par les derniers Reels publiés (du plus récent au plus ancien)
+export function musiquesRecentes(history = [], n = REGLAGES.nePasReprendre ?? 10) {
   return history.filter((e) => e.channel === 'instagram' && e.format === 'reel' && e.reel?.musique?.id)
     .sort((a, b) => Date.parse(b.at) - Date.parse(a.at)).slice(0, n).map((e) => String(e.reel.musique.id));
 }
 
-const melange = (liste, hasard) => liste.map((x) => [hasard(), x]).sort((a, b) => a[0] - b[0]).map(([, x]) => x);
-
-// Un titre de fête, d'enfant ou de gag ne va sur aucun article (« Happy Birthday Kids Quirky », essai du 14/12/2026)
-const plat = (s) => String(s ?? '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
-export const titreExclu = (titre, mots = []) => { const t = plat(titre).split(/[^a-z0-9]+/); return mots.some((m) => t.includes(plat(m))); };
-
-// Les titres possibles (fonction pure) : assez longs, ni exclus ni déjà pris, sans mot écarté dans le titre
-export function candidates(titres = [], { duree, prises = [], exclues = [], motsExclus = [] }) {
-  const non = new Set([...prises, ...exclues].map(String));
-  const vus = new Set();
-  return titres.filter((a) => {
-    const id = String(a?.audio_id ?? '');
-    if (!id || non.has(id) || vus.has(id) || !(a.duration_in_ms / 1000 >= duree + MARGE_S) || titreExclu(a.title, motsExclus)) return false;
-    vus.add(id);
-    return true;
-  });
+// Les morceaux possibles pour ce Reel (fonction pure). prises : du plus récent au plus ancien ; on les évite tous,
+// tant qu'il reste un autre morceau (courte liste : c'est le plus ancien des derniers qui revient).
+export function aPrendre(approuvees = [], prises = []) {
+  const connus = new Set(approuvees.map((a) => a.id));
+  const recents = [...new Set(prises.map(String).filter((id) => connus.has(id)))].slice(0, Math.max(0, approuvees.length - 1));
+  return approuvees.filter((a) => !recents.includes(a.id));
 }
 
+const melange = (liste, hasard) => liste.map((x) => [hasard(), x]).sort((a, b) => a[0] - b[0]).map(([, x]) => x);
+
 // { id, titre, artiste, buffer } ou null (pas de musique : pas de Reel, le carrousel part)
-export async function choisirMusique({ graph, ambiance = 'calme', duree, prises = [], telecharger = telechargerAudio, hasard = Math.random, log = console.log }) {
-  const r = REGLAGES();
-  const recherches = melange(r.recherches?.[ambiance] ?? r.recherches?.calme ?? [], hasard);
-  let essais = 0;
-  for (const q of recherches) {
-    let titres;
-    try { titres = await graph.musiques(q); } catch (e) { log(`   Musique : recherche « ${q} » en échec (${sansSecret(e.message).slice(0, 160)})`); continue; }
-    for (const a of melange(candidates(titres, { duree, prises, exclues: r.exclues ?? [], motsExclus: r.motsExclus ?? [] }), hasard)) {
-      if (essais++ >= ESSAIS) return null;
-      try {
-        const detail = await graph.musique(a.audio_id);
-        if (!detail?.download_url) continue;
-        const buffer = await telecharger(detail.download_url);
-        if (buffer?.length > 50_000) return { id: String(a.audio_id), titre: a.title ?? '', artiste: a.display_artist ?? '', buffer };
-      } catch (e) {
-        log(`   Musique : « ${a.title} » illisible (${sansSecret(e.message).slice(0, 160)})`);
-      }
+export async function choisirMusique({ graph, duree, prises = [], approuvees = APPROUVEES, telecharger = telechargerAudio, hasard = Math.random, log = console.log }) {
+  for (const a of melange(aPrendre(approuvees, prises), hasard).slice(0, ESSAIS)) {
+    const nom = a.titre || a.id;
+    try {
+      const detail = await graph.musique(a.id);
+      if (!detail?.download_url) { log(`   Musique : « ${nom} » n’est plus proposée par Meta`); continue; }
+      if (!(detail.duration_in_ms / 1000 >= duree + MARGE_S)) { log(`   Musique : « ${nom} » trop courte pour cette vidéo`); continue; }
+      const buffer = await telecharger(detail.download_url);
+      if (buffer?.length > 50_000) return { id: a.id, titre: detail.title ?? a.titre, artiste: detail.display_artist ?? a.artiste, buffer };
+    } catch (e) {
+      log(`   Musique : « ${nom} » illisible (${sansSecret(e.message).slice(0, 160)})`);
     }
   }
   return null;

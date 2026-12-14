@@ -9073,174 +9073,79 @@
     "raison": "un autre post occupait déjà ce créneau"
   },
   {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36679",
-    "channel": "bluesky",
-    "dueAt": 1797231846383,
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36641",
+    "channel": "instagram",
+    "dueAt": 1798131981683,
     "status": "pending",
     "attempts": 0,
     "article": {
-      "title": "Pont d’Aquitaine fermé deux nuits cette semaine, avant Noël",
-      "link": "https://passion-aquitaine.ouest-france.fr/pont-aquitaine-fermeture-decembre-2026/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36679",
-      "pubDate": "Sun, 13 Dec 2026 20:09:44 +0000",
-      "date": 1797192584000,
+      "title": "Un oiseau de La Réunion vu au Cap-Ferret, à 16 000 km de chez lui",
+      "link": "https://passion-aquitaine.ouest-france.fr/petrel-barau-cap-ferret-oiseau-reunion/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36641",
+      "pubDate": "Mon, 14 Dec 2026 06:30:36 +0000",
+      "date": 1797229836000,
       "categories": [
         "Actus",
-        "Bordeaux",
-        "Économie",
+        "Animaux",
         "Gironde",
-        "Transports"
+        "Nature"
       ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/bordeaux-pont-aquitaine.jpg",
-      "description": "Le pont d’Aquitaine, à Bordeaux, fermera les nuits du 16 au 17 et du 17 au 18 décembre, ses deux dernières fermetures de 2026."
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/petrel-barau-oiseau.jpg",
+      "description": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne."
     },
     "dossier": {
-      "nature": "actu_chaude",
+      "nature": "actu",
       "sensible": false,
-      "rubrique": "Bordeaux",
-      "visuel": {
-        "titre": "Pont d’Aquitaine fermé deux nuits cette semaine, avant Noël",
-        "surlignage": "Pont d’Aquitaine",
-        "description": "La rocade A630 sera coupée dans les deux sens entre les échangeurs 2 et 4, du mercredi 16 décembre à 21 h au vendredi 18 à 6 h. Déviation par le pont François-Mitterrand.",
-        "texte_alternatif": "Le pont d’Aquitaine, pont suspendu de la rocade de Bordeaux au-dessus de la Garonne, fermé à la circulation deux nuits en décembre pour des travaux d’entretien.",
-        "essentiel": [
-          {
-            "gros": "110 000",
-            "texte": "usagers empruntent chaque jour le pont d’Aquitaine au-dessus de la Garonne"
-          },
-          {
-            "gros": "25 fermetures",
-            "texte": "prévues en 2026 sur le pont d’Aquitaine, ces deux nuits sont les dernières"
-          },
-          {
-            "gros": "Déviation",
-            "texte": "les automobilistes passeront par le pont François-Mitterrand, plus au sud"
-          }
-        ],
-        "sujet": "Rocade de Bordeaux : le pont d’Aquitaine coupé",
-        "accroche": "Inauguré en 1967, jugé surdimensionné, le pont d’Aquitaine ne suffisait déjà plus au trafic quinze ans plus tard."
-      },
-      "entites": [
-        {
-          "nom": "Pont d’Aquitaine",
-          "role": "sujet",
-          "type": "lieu"
-        },
-        {
-          "nom": "DIR Atlantique",
-          "role": "acteur",
-          "type": "organisation"
-        },
-        {
-          "nom": "Bordeaux Métropole",
-          "role": "source",
-          "type": "organisation"
-        },
-        {
-          "nom": "Pont François-Mitterrand",
-          "role": "sujet",
-          "type": "lieu"
-        },
-        {
-          "nom": "Bison Futé",
-          "role": "source",
-          "type": "organisation"
-        }
-      ],
-      "domaines": [
-        "route",
-        "transport"
-      ],
+      "rubrique": "Gironde",
+      "entites": [],
       "tags": {
         "ton": "normal",
-        "commune": true,
+        "commune": false,
         "tourisme": false
       },
-      "comptes_theme": [
-        "infotbm"
-      ],
-      "lieu": {
-        "id": "115838035093755",
-        "nom": "Bordeaux",
-        "niveau": "ville"
+      "comptes_theme": [],
+      "lieu": null,
+      "visuel": {
+        "titre": "Un oiseau de La Réunion vu au Cap-Ferret, à 16 000 km de chez lui",
+        "surlignage": "16 000 km",
+        "description": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne.",
+        "texte_alternatif": "Gironde : Un oiseau de La Réunion vu au Cap-Ferret, à 16 000 km de chez lui",
+        "sujet": "",
+        "essentiel": [],
+        "accroche": ""
       },
       "instagram": {
-        "texte": "110 000 usagers par jour, et pourtant 🌉 le pont d’Aquitaine ferme encore deux nuits avant Noël.\nLa rocade de Bordeaux sera coupée dans les deux sens entre les échangeurs 2 et 4, du mercredi 16 décembre 21 h au vendredi 18 décembre 6 h, pistes cyclables comprises. À garder : la déviation passe par le pont François-Mitterrand.",
+        "texte": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne 🐦",
         "hashtags": [
-          "#Bordeaux",
-          "#PontDAquitaine",
-          "#Rocade"
+          "#Gironde",
+          "#Nature",
+          "#NouvelleAquitaine"
         ]
       },
       "facebook": {
-        "texte": "À Bordeaux, le pont d’Aquitaine ferme deux nuits de suite dans les deux sens, pistes cyclables comprises 🚗"
+        "texte": "Une possible première européenne 🐦"
       },
       "bluesky": {
-        "texte": "🚧 Jugé surdimensionné à son ouverture, le pont d’Aquitaine voit aujourd’hui passer 110 000 usagers par jour. À Bordeaux, il ferme encore deux nuits cette semaine, les dernières de ses 25 fermetures de 2026.",
-        "hashtag": "#Bordeaux"
+        "texte": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne 🐦",
+        "hashtag": "#Gironde"
       },
       "threads": {
-        "texte": "Si vous traversez la Garonne de nuit cette semaine, prévoyez le détour 🚘 Le pont d’Aquitaine ferme du mercredi 16 à 21 h au jeudi 17 à 6 h, puis du jeudi 17 à 21 h au vendredi 18 à 6 h. Depuis le centre, suivez la rocade extérieure vers le pont François-Mitterrand ; depuis Paris et l’A10, la rocade intérieure. Bison Futé et la DIR Atlantique donnent le trafic en temps réel.",
-        "sujet": "Bordeaux"
+        "texte": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne 🐦",
+        "sujet": "Nature"
       },
       "x": {
-        "texte": "Pont d’Aquitaine : ses pylônes culminent à 105 m et 🏗️ il fêtera ses 60 ans en mai 2027. Avant, il ferme deux nuits cette semaine à Bordeaux, dernières de 25 coupures d’entretien en 2026."
+        "texte": "Une possible première européenne 🐦"
       },
-      "source": "ia",
-      "promptVersion": 17,
-      "model": "claude-opus-5-5",
-      "usage": {
-        "input": 16567,
-        "output": 1479
-      },
-      "angles": {
-        "instagram": "chiffre ou fait marquant en tête",
-        "facebook": "lieu en tête",
-        "bluesky": "effet de surprise",
-        "threads": "bénéfice pour le lecteur",
-        "x": "détail méconnu"
-      },
+      "source": "regles",
       "lieuSource": {
-        "precis": "Pont d’Aquitaine",
-        "ville": "Bordeaux",
-        "departement": "Gironde"
+        "precis": "",
+        "ville": "",
+        "departement": ""
       },
-      "lieuNom": "Pont d’Aquitaine",
-      "commune": "Bordeaux",
+      "lieuNom": "Gironde",
+      "commune": null,
       "comptes": {
-        "instagram": [
-          {
-            "nom": "Bordeaux Métropole",
-            "handle": "bordeauxmetropole",
-            "abonnes": 72709,
-            "preuve": 3,
-            "role": "source",
-            "echelon": "sujet",
-            "type": "organisation",
-            "inviter": 1
-          },
-          {
-            "nom": "Bordeaux",
-            "handle": "villedebordeaux",
-            "abonnes": 205360,
-            "preuve": 3,
-            "role": "commune",
-            "echelon": "commune",
-            "thematique": true,
-            "nature": "mairie"
-          },
-          {
-            "handle": "infotbm",
-            "nom": "TBM (Bordeaux Métropole)",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "theme",
-            "echelon": "theme",
-            "thematique": true,
-            "theme": "train-et-mobilite-en-nouvelle-aquitaine",
-            "nonInvite": true
-          }
-        ],
+        "instagram": [],
         "x": [],
         "bluesky": [],
         "threads": [],
@@ -9251,174 +9156,245 @@
     "previewSent": false
   },
   {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36679",
-    "channel": "facebook",
-    "dueAt": 1797232100504,
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36641",
+    "channel": "bluesky",
+    "dueAt": 1797408757564,
     "status": "pending",
     "attempts": 0,
     "article": {
-      "title": "Pont d’Aquitaine fermé deux nuits cette semaine, avant Noël",
-      "link": "https://passion-aquitaine.ouest-france.fr/pont-aquitaine-fermeture-decembre-2026/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36679",
-      "pubDate": "Sun, 13 Dec 2026 20:09:44 +0000",
-      "date": 1797192584000,
+      "title": "Un oiseau de La Réunion vu au Cap-Ferret, à 16 000 km de chez lui",
+      "link": "https://passion-aquitaine.ouest-france.fr/petrel-barau-cap-ferret-oiseau-reunion/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36641",
+      "pubDate": "Mon, 14 Dec 2026 06:30:36 +0000",
+      "date": 1797229836000,
       "categories": [
         "Actus",
-        "Bordeaux",
-        "Économie",
+        "Animaux",
         "Gironde",
-        "Transports"
+        "Nature"
       ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/bordeaux-pont-aquitaine.jpg",
-      "description": "Le pont d’Aquitaine, à Bordeaux, fermera les nuits du 16 au 17 et du 17 au 18 décembre, ses deux dernières fermetures de 2026."
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/petrel-barau-oiseau.jpg",
+      "description": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne."
     },
     "dossier": {
-      "nature": "actu_chaude",
+      "nature": "actu",
       "sensible": false,
-      "rubrique": "Bordeaux",
-      "visuel": {
-        "titre": "Pont d’Aquitaine fermé deux nuits cette semaine, avant Noël",
-        "surlignage": "Pont d’Aquitaine",
-        "description": "La rocade A630 sera coupée dans les deux sens entre les échangeurs 2 et 4, du mercredi 16 décembre à 21 h au vendredi 18 à 6 h. Déviation par le pont François-Mitterrand.",
-        "texte_alternatif": "Le pont d’Aquitaine, pont suspendu de la rocade de Bordeaux au-dessus de la Garonne, fermé à la circulation deux nuits en décembre pour des travaux d’entretien.",
-        "essentiel": [
-          {
-            "gros": "110 000",
-            "texte": "usagers empruntent chaque jour le pont d’Aquitaine au-dessus de la Garonne"
-          },
-          {
-            "gros": "25 fermetures",
-            "texte": "prévues en 2026 sur le pont d’Aquitaine, ces deux nuits sont les dernières"
-          },
-          {
-            "gros": "Déviation",
-            "texte": "les automobilistes passeront par le pont François-Mitterrand, plus au sud"
-          }
-        ],
-        "sujet": "Rocade de Bordeaux : le pont d’Aquitaine coupé",
-        "accroche": "Inauguré en 1967, jugé surdimensionné, le pont d’Aquitaine ne suffisait déjà plus au trafic quinze ans plus tard."
-      },
-      "entites": [
-        {
-          "nom": "Pont d’Aquitaine",
-          "role": "sujet",
-          "type": "lieu"
-        },
-        {
-          "nom": "DIR Atlantique",
-          "role": "acteur",
-          "type": "organisation"
-        },
-        {
-          "nom": "Bordeaux Métropole",
-          "role": "source",
-          "type": "organisation"
-        },
-        {
-          "nom": "Pont François-Mitterrand",
-          "role": "sujet",
-          "type": "lieu"
-        },
-        {
-          "nom": "Bison Futé",
-          "role": "source",
-          "type": "organisation"
-        }
-      ],
-      "domaines": [
-        "route",
-        "transport"
-      ],
+      "rubrique": "Gironde",
+      "entites": [],
       "tags": {
         "ton": "normal",
-        "commune": true,
+        "commune": false,
         "tourisme": false
       },
-      "comptes_theme": [
-        "infotbm"
-      ],
-      "lieu": {
-        "id": "115838035093755",
-        "nom": "Bordeaux",
-        "niveau": "ville"
+      "comptes_theme": [],
+      "lieu": null,
+      "visuel": {
+        "titre": "Un oiseau de La Réunion vu au Cap-Ferret, à 16 000 km de chez lui",
+        "surlignage": "16 000 km",
+        "description": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne.",
+        "texte_alternatif": "Gironde : Un oiseau de La Réunion vu au Cap-Ferret, à 16 000 km de chez lui",
+        "sujet": "",
+        "essentiel": [],
+        "accroche": ""
       },
       "instagram": {
-        "texte": "110 000 usagers par jour, et pourtant 🌉 le pont d’Aquitaine ferme encore deux nuits avant Noël.\nLa rocade de Bordeaux sera coupée dans les deux sens entre les échangeurs 2 et 4, du mercredi 16 décembre 21 h au vendredi 18 décembre 6 h, pistes cyclables comprises. À garder : la déviation passe par le pont François-Mitterrand.",
+        "texte": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne 🐦",
         "hashtags": [
-          "#Bordeaux",
-          "#PontDAquitaine",
-          "#Rocade"
+          "#Gironde",
+          "#Nature",
+          "#NouvelleAquitaine"
         ]
       },
       "facebook": {
-        "texte": "À Bordeaux, le pont d’Aquitaine ferme deux nuits de suite dans les deux sens, pistes cyclables comprises 🚗"
+        "texte": "Une possible première européenne 🐦"
       },
       "bluesky": {
-        "texte": "🚧 Jugé surdimensionné à son ouverture, le pont d’Aquitaine voit aujourd’hui passer 110 000 usagers par jour. À Bordeaux, il ferme encore deux nuits cette semaine, les dernières de ses 25 fermetures de 2026.",
-        "hashtag": "#Bordeaux"
+        "texte": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne 🐦",
+        "hashtag": "#Gironde"
       },
       "threads": {
-        "texte": "Si vous traversez la Garonne de nuit cette semaine, prévoyez le détour 🚘 Le pont d’Aquitaine ferme du mercredi 16 à 21 h au jeudi 17 à 6 h, puis du jeudi 17 à 21 h au vendredi 18 à 6 h. Depuis le centre, suivez la rocade extérieure vers le pont François-Mitterrand ; depuis Paris et l’A10, la rocade intérieure. Bison Futé et la DIR Atlantique donnent le trafic en temps réel.",
-        "sujet": "Bordeaux"
+        "texte": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne 🐦",
+        "sujet": "Nature"
       },
       "x": {
-        "texte": "Pont d’Aquitaine : ses pylônes culminent à 105 m et 🏗️ il fêtera ses 60 ans en mai 2027. Avant, il ferme deux nuits cette semaine à Bordeaux, dernières de 25 coupures d’entretien en 2026."
+        "texte": "Une possible première européenne 🐦"
       },
-      "source": "ia",
-      "promptVersion": 17,
-      "model": "claude-opus-5-5",
-      "usage": {
-        "input": 16567,
-        "output": 1479
-      },
-      "angles": {
-        "instagram": "chiffre ou fait marquant en tête",
-        "facebook": "lieu en tête",
-        "bluesky": "effet de surprise",
-        "threads": "bénéfice pour le lecteur",
-        "x": "détail méconnu"
-      },
+      "source": "regles",
       "lieuSource": {
-        "precis": "Pont d’Aquitaine",
-        "ville": "Bordeaux",
-        "departement": "Gironde"
+        "precis": "",
+        "ville": "",
+        "departement": ""
       },
-      "lieuNom": "Pont d’Aquitaine",
-      "commune": "Bordeaux",
+      "lieuNom": "Gironde",
+      "commune": null,
       "comptes": {
-        "instagram": [
-          {
-            "nom": "Bordeaux Métropole",
-            "handle": "bordeauxmetropole",
-            "abonnes": 72709,
-            "preuve": 3,
-            "role": "source",
-            "echelon": "sujet",
-            "type": "organisation",
-            "inviter": 1
-          },
-          {
-            "nom": "Bordeaux",
-            "handle": "villedebordeaux",
-            "abonnes": 205360,
-            "preuve": 3,
-            "role": "commune",
-            "echelon": "commune",
-            "thematique": true,
-            "nature": "mairie"
-          },
-          {
-            "handle": "infotbm",
-            "nom": "TBM (Bordeaux Métropole)",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "theme",
-            "echelon": "theme",
-            "thematique": true,
-            "theme": "train-et-mobilite-en-nouvelle-aquitaine",
-            "nonInvite": true
-          }
-        ],
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36641",
+    "channel": "facebook",
+    "dueAt": 1798054459833,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Un oiseau de La Réunion vu au Cap-Ferret, à 16 000 km de chez lui",
+      "link": "https://passion-aquitaine.ouest-france.fr/petrel-barau-cap-ferret-oiseau-reunion/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36641",
+      "pubDate": "Mon, 14 Dec 2026 06:30:36 +0000",
+      "date": 1797229836000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Gironde",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/petrel-barau-oiseau.jpg",
+      "description": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Gironde",
+      "entites": [],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "visuel": {
+        "titre": "Un oiseau de La Réunion vu au Cap-Ferret, à 16 000 km de chez lui",
+        "surlignage": "16 000 km",
+        "description": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne.",
+        "texte_alternatif": "Gironde : Un oiseau de La Réunion vu au Cap-Ferret, à 16 000 km de chez lui",
+        "sujet": "",
+        "essentiel": [],
+        "accroche": ""
+      },
+      "instagram": {
+        "texte": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne 🐦",
+        "hashtags": [
+          "#Gironde",
+          "#Nature",
+          "#NouvelleAquitaine"
+        ]
+      },
+      "facebook": {
+        "texte": "Une possible première européenne 🐦"
+      },
+      "bluesky": {
+        "texte": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne 🐦",
+        "hashtag": "#Gironde"
+      },
+      "threads": {
+        "texte": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne 🐦",
+        "sujet": "Nature"
+      },
+      "x": {
+        "texte": "Une possible première européenne 🐦"
+      },
+      "source": "regles",
+      "lieuSource": {
+        "precis": "",
+        "ville": "",
+        "departement": ""
+      },
+      "lieuNom": "Gironde",
+      "commune": null,
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 3
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36641",
+    "channel": "threads",
+    "dueAt": 1797401562254,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Un oiseau de La Réunion vu au Cap-Ferret, à 16 000 km de chez lui",
+      "link": "https://passion-aquitaine.ouest-france.fr/petrel-barau-cap-ferret-oiseau-reunion/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36641",
+      "pubDate": "Mon, 14 Dec 2026 06:30:36 +0000",
+      "date": 1797229836000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Gironde",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/petrel-barau-oiseau.jpg",
+      "description": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "rubrique": "Gironde",
+      "entites": [],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "visuel": {
+        "titre": "Un oiseau de La Réunion vu au Cap-Ferret, à 16 000 km de chez lui",
+        "surlignage": "16 000 km",
+        "description": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne.",
+        "texte_alternatif": "Gironde : Un oiseau de La Réunion vu au Cap-Ferret, à 16 000 km de chez lui",
+        "sujet": "",
+        "essentiel": [],
+        "accroche": ""
+      },
+      "instagram": {
+        "texte": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne 🐦",
+        "hashtags": [
+          "#Gironde",
+          "#Nature",
+          "#NouvelleAquitaine"
+        ]
+      },
+      "facebook": {
+        "texte": "Une possible première européenne 🐦"
+      },
+      "bluesky": {
+        "texte": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne 🐦",
+        "hashtag": "#Gironde"
+      },
+      "threads": {
+        "texte": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne 🐦",
+        "sujet": "Nature"
+      },
+      "x": {
+        "texte": "Une possible première européenne 🐦"
+      },
+      "source": "regles",
+      "lieuSource": {
+        "precis": "",
+        "ville": "",
+        "departement": ""
+      },
+      "lieuNom": "Gironde",
+      "commune": null,
+      "comptes": {
+        "instagram": [],
         "x": [],
         "bluesky": [],
         "threads": [],

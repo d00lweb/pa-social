@@ -8825,174 +8825,61 @@
     "dossier": {
       "nature": "actu",
       "sensible": false,
+      "perime": "",
       "rubrique": "Dordogne",
-      "entites": [],
-      "tags": {
-        "ton": "normal",
-        "commune": false,
-        "tourisme": false
-      },
-      "comptes_theme": [],
-      "lieu": null,
       "visuel": {
         "titre": "L’État voulait euthanasier son cheval porteur d’un virus, mais la justice le sauve",
-        "surlignage": "le sauve",
-        "description": "Porteur d’un virus sans remède, ce cheval du Bugue devait mourir. En 18 ans, les 86 chevaux porteurs en France ont tous été euthanasiés ou sont morts.",
-        "texte_alternatif": "Dordogne : L’État voulait euthanasier son cheval porteur d’un virus, mais la justice le sauve",
-        "sujet": "",
-        "essentiel": [],
-        "accroche": ""
+        "surlignage": "justice",
+        "description": "Au Bugue, Plaisir des fleurs, 23 ans, porte l’anémie infectieuse des équidés. Le tribunal administratif de Bordeaux a annulé l’arrêté préfectoral qui imposait sa mort.",
+        "texte_alternatif": "Plaisir des fleurs, un cheval de 23 ans du Bugue, en Dordogne, porteur du virus de l’anémie infectieuse des équidés, que le tribunal administratif de Bordeaux a sauvé de l’euthanasie.",
+        "essentiel": [
+          {
+            "gros": "86 chevaux",
+            "texte": "porteurs du virus en France en 18 ans : tous euthanasiés ou morts"
+          },
+          {
+            "gros": "Article 9",
+            "texte": "l’arrêté de 1992 qui ordonne d’abattre tout cheval infecté reste en vigueur"
+          },
+          {
+            "gros": "Aucun vaccin",
+            "texte": "contre l’anémie infectieuse des équidés, transmise surtout par les taons"
+          }
+        ],
+        "sujet": "Un cheval porteur d’un virus sauvé par la justice",
+        "accroche": "Le juge de Bergerac a refusé d’ouvrir la porte au préfet : c’est la propriétaire qui devait alors faire euthanasier son cheval."
       },
-      "instagram": {
-        "texte": "Porteur d’un virus sans remède, ce cheval du Bugue devait mourir. En 18 ans, les 86 chevaux porteurs en France ont tous été euthanasiés ou sont morts 🐴",
-        "hashtags": [
-          "#Dordogne",
-          "#NouvelleAquitaine",
-          "#Decouverte"
-        ]
-      },
-      "facebook": {
-        "texte": "En 18 ans, les 86 chevaux porteurs en France ont tous été euthanasiés ou sont morts 🐴"
-      },
-      "bluesky": {
-        "texte": "Porteur d’un virus sans remède, ce cheval du Bugue devait mourir. En 18 ans, les 86 chevaux porteurs en France ont tous été euthanasiés ou sont morts 🐴",
-        "hashtag": "#Dordogne"
-      },
-      "threads": {
-        "texte": "Porteur d’un virus sans remède, ce cheval du Bugue devait mourir. En 18 ans, les 86 chevaux porteurs en France ont tous été euthanasiés ou sont morts 🐴",
-        "sujet": "Dordogne"
-      },
-      "x": {
-        "texte": "En 18 ans, les 86 chevaux porteurs en France ont tous été euthanasiés ou sont morts 🐴"
-      },
-      "source": "regles",
-      "lieuSource": {
-        "precis": "",
-        "ville": "",
-        "departement": ""
-      },
-      "lieuNom": "Dordogne",
-      "commune": null,
-      "comptes": {
-        "instagram": [],
-        "x": [],
-        "bluesky": [],
-        "threads": [],
-        "facebook": []
-      },
-      "comptesV": 4
-    },
-    "previewSent": false
-  },
-  {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36704",
-    "channel": "facebook",
-    "dueAt": 1797262003544,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "L’État voulait euthanasier son cheval porteur d’un virus, mais la justice le sauve",
-      "link": "https://passion-aquitaine.ouest-france.fr/cheval-euthanasie-bugue-dordogne-justice/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36704",
-      "pubDate": "Mon, 14 Dec 2026 14:03:11 +0000",
-      "date": 1797256991000,
-      "categories": [
-        "Actus",
-        "Animaux",
-        "Dordogne",
-        "Nature"
+      "entites": [
+        {
+          "nom": "Tribunal administratif de Bordeaux",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Préfecture de la Dordogne",
+          "role": "cible",
+          "type": "organisation"
+        },
+        {
+          "nom": "Ministère de l’Agriculture",
+          "role": "cible",
+          "type": "organisation"
+        },
+        {
+          "nom": "Conseil d’État",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Anses",
+          "role": "source",
+          "type": "organisation"
+        }
       ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/cheval-sauve-plaisir-fleurs.jpg",
-      "description": "Porteur d’un virus sans remède, ce cheval du Bugue devait mourir. En 18 ans, les 86 chevaux porteurs en France ont tous été euthanasiés ou sont morts."
-    },
-    "dossier": {
-      "nature": "actu",
-      "sensible": false,
-      "rubrique": "Dordogne",
-      "entites": [],
-      "tags": {
-        "ton": "normal",
-        "commune": false,
-        "tourisme": false
-      },
-      "comptes_theme": [],
-      "lieu": null,
-      "visuel": {
-        "titre": "L’État voulait euthanasier son cheval porteur d’un virus, mais la justice le sauve",
-        "surlignage": "le sauve",
-        "description": "Porteur d’un virus sans remède, ce cheval du Bugue devait mourir. En 18 ans, les 86 chevaux porteurs en France ont tous été euthanasiés ou sont morts.",
-        "texte_alternatif": "Dordogne : L’État voulait euthanasier son cheval porteur d’un virus, mais la justice le sauve",
-        "sujet": "",
-        "essentiel": [],
-        "accroche": ""
-      },
-      "instagram": {
-        "texte": "Porteur d’un virus sans remède, ce cheval du Bugue devait mourir. En 18 ans, les 86 chevaux porteurs en France ont tous été euthanasiés ou sont morts 🐴",
-        "hashtags": [
-          "#Dordogne",
-          "#NouvelleAquitaine",
-          "#Decouverte"
-        ]
-      },
-      "facebook": {
-        "texte": "En 18 ans, les 86 chevaux porteurs en France ont tous été euthanasiés ou sont morts 🐴"
-      },
-      "bluesky": {
-        "texte": "Porteur d’un virus sans remède, ce cheval du Bugue devait mourir. En 18 ans, les 86 chevaux porteurs en France ont tous été euthanasiés ou sont morts 🐴",
-        "hashtag": "#Dordogne"
-      },
-      "threads": {
-        "texte": "Porteur d’un virus sans remède, ce cheval du Bugue devait mourir. En 18 ans, les 86 chevaux porteurs en France ont tous été euthanasiés ou sont morts 🐴",
-        "sujet": "Dordogne"
-      },
-      "x": {
-        "texte": "En 18 ans, les 86 chevaux porteurs en France ont tous été euthanasiés ou sont morts 🐴"
-      },
-      "source": "regles",
-      "lieuSource": {
-        "precis": "",
-        "ville": "",
-        "departement": ""
-      },
-      "lieuNom": "Dordogne",
-      "commune": null,
-      "comptes": {
-        "instagram": [],
-        "x": [],
-        "bluesky": [],
-        "threads": [],
-        "facebook": []
-      },
-      "comptesV": 4
-    },
-    "previewSent": false
-  },
-  {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36704",
-    "channel": "threads",
-    "dueAt": 1797262338874,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "L’État voulait euthanasier son cheval porteur d’un virus, mais la justice le sauve",
-      "link": "https://passion-aquitaine.ouest-france.fr/cheval-euthanasie-bugue-dordogne-justice/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36704",
-      "pubDate": "Mon, 14 Dec 2026 14:03:11 +0000",
-      "date": 1797256991000,
-      "categories": [
-        "Actus",
-        "Animaux",
-        "Dordogne",
-        "Nature"
+      "domaines": [
+        "équitation",
+        "vétérinaire"
       ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/cheval-sauve-plaisir-fleurs.jpg",
-      "description": "Porteur d’un virus sans remède, ce cheval du Bugue devait mourir. En 18 ans, les 86 chevaux porteurs en France ont tous été euthanasiés ou sont morts."
-    },
-    "dossier": {
-      "nature": "actu",
-      "sensible": false,
-      "rubrique": "Dordogne",
-      "entites": [],
       "tags": {
         "ton": "normal",
         "commune": false,
@@ -9000,50 +8887,113 @@
       },
       "comptes_theme": [],
       "lieu": null,
-      "visuel": {
-        "titre": "L’État voulait euthanasier son cheval porteur d’un virus, mais la justice le sauve",
-        "surlignage": "le sauve",
-        "description": "Porteur d’un virus sans remède, ce cheval du Bugue devait mourir. En 18 ans, les 86 chevaux porteurs en France ont tous été euthanasiés ou sont morts.",
-        "texte_alternatif": "Dordogne : L’État voulait euthanasier son cheval porteur d’un virus, mais la justice le sauve",
-        "sujet": "",
-        "essentiel": [],
-        "accroche": ""
-      },
       "instagram": {
-        "texte": "Porteur d’un virus sans remède, ce cheval du Bugue devait mourir. En 18 ans, les 86 chevaux porteurs en France ont tous été euthanasiés ou sont morts 🐴",
+        "texte": "Un cheval porteur d’un virus incurable peut-il échapper à l’abattage imposé par l’État ?\nAu Bugue, en Dordogne, Plaisir des fleurs, 23 ans, porte l’anémie infectieuse des équidés, sans vaccin ni remède. Le tribunal administratif de Bordeaux vient d’annuler l’arrêté qui ordonnait sa mort, une première face à une règle de 1992 🐎",
         "hashtags": [
           "#Dordogne",
-          "#NouvelleAquitaine",
-          "#Decouverte"
+          "#Cheval",
+          "#BienEtreAnimal"
         ]
       },
       "facebook": {
-        "texte": "En 18 ans, les 86 chevaux porteurs en France ont tous été euthanasiés ou sont morts 🐴"
+        "texte": "À 23 ans, Plaisir des fleurs reste porteur du virus, mais l’arrêté qui imposait sa mort est annulé ⚖️"
       },
       "bluesky": {
-        "texte": "Porteur d’un virus sans remède, ce cheval du Bugue devait mourir. En 18 ans, les 86 chevaux porteurs en France ont tous été euthanasiés ou sont morts 🐴",
+        "texte": "Au Bugue, en Dordogne, un cheval porteur de l’anémie infectieuse échappe à l’euthanasie 🏛️ Le tribunal administratif de Bordeaux estime que le règlement européen ne permet pas, à lui seul, d’imposer l’abattage systématique.",
         "hashtag": "#Dordogne"
       },
       "threads": {
-        "texte": "Porteur d’un virus sans remède, ce cheval du Bugue devait mourir. En 18 ans, les 86 chevaux porteurs en France ont tous été euthanasiés ou sont morts 🐴",
+        "texte": "Depuis 1992, une seule ligne d’un arrêté condamne chaque cheval infecté par l’anémie infectieuse des équidés. Plaisir des fleurs, vieux cheval du Bugue, aurait dû y passer 🪰 Ce virus se transmet surtout par les taons et ne touche pas l’homme. Après plus de trois ans de bras de fer, la justice a tranché : l’ordre de l’euthanasier est annulé. Il reste porteur du virus, mais la phrase de 1992 ne suffit plus.",
         "sujet": "Dordogne"
       },
       "x": {
-        "texte": "En 18 ans, les 86 chevaux porteurs en France ont tous été euthanasiés ou sont morts 🐴"
+        "texte": "Propriétaires de chevaux : le tribunal administratif de Bordeaux a annulé l’euthanasie imposée à un cheval porteur de l’anémie infectieuse au Bugue. D’autres pourraient invoquer ce jugement 🩺"
       },
-      "source": "regles",
+      "source": "ia",
+      "promptVersion": 18,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 17459,
+        "output": 2700
+      },
+      "angles": {
+        "instagram": "question intrigante",
+        "facebook": "chiffre ou fait marquant en tête",
+        "bluesky": "lieu en tête",
+        "threads": "effet de surprise",
+        "x": "bénéfice pour le lecteur"
+      },
       "lieuSource": {
         "precis": "",
-        "ville": "",
-        "departement": ""
+        "ville": "Le Bugue",
+        "departement": "Dordogne"
       },
-      "lieuNom": "Dordogne",
-      "commune": null,
+      "lieuNom": "Le Bugue",
+      "commune": "Le Bugue",
       "comptes": {
-        "instagram": [],
-        "x": [],
-        "bluesky": [],
-        "threads": [],
+        "instagram": [
+          {
+            "nom": "Conseil d’État",
+            "handle": "conseildetat_fr",
+            "abonnes": 37367,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Ministère de l’Agriculture",
+            "handle": "min_agriculture",
+            "abonnes": 33502,
+            "preuve": 3,
+            "role": "cible",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "x": [
+          {
+            "nom": "Conseil d’État",
+            "handle": "Conseil_Etat",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Ministère de l’Agriculture",
+            "handle": "Min_Agriculture",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "cible",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Conseil d’État",
+            "handle": "conseil-etat.fr",
+            "abonnes": 5162,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Conseil d’État",
+            "handle": "conseildetat_fr",
+            "abonnes": 37367,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
         "facebook": []
       },
       "comptesV": 4

@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-14T15:00:38.962Z",
+  "genereLe": "2026-12-14T15:20:57.332Z",
   "jour": "2026-12-14",
   "reseaux": {
     "instagram": {
@@ -108,11 +108,11 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 2,
-      "semaine": 14,
-      "total": 133,
-      "dernier": "2026-12-14T12:06:55.945Z",
-      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1827091136083433"
+      "aujourdhui": 3,
+      "semaine": 15,
+      "total": 134,
+      "dernier": "2026-12-14T15:29:27.861Z",
+      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1827321799393700"
     },
     "threads": {
       "actif": true,
@@ -146,11 +146,11 @@
       "formats": [
         "reponse"
       ],
-      "aujourdhui": 3,
-      "semaine": 21,
-      "total": 145,
-      "dernier": "2026-12-14T12:12:45.917Z",
-      "lienDernier": "https://www.threads.com/@lovaquitaine/post/Dg7azKfm2L4"
+      "aujourdhui": 4,
+      "semaine": 22,
+      "total": 146,
+      "dernier": "2026-12-14T15:36:32.124Z",
+      "lienDernier": "https://www.threads.com/@lovaquitaine/post/Dg7yHd0EQ3y"
     },
     "x": {
       "actif": false,
@@ -192,7 +192,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36704",
       "titre": "L’État voulait euthanasier son cheval porteur d’un virus, mais la justice le sauve",
       "lien": "https://passion-aquitaine.ouest-france.fr/cheval-euthanasie-bugue-dordogne-justice/",
-      "at": "2026-12-14T15:03:01.883Z",
+      "at": "2026-12-14T15:36:32.124Z",
       "reseaux": {
         "bluesky": {
           "texte": "Porteur d’un virus sans remède, ce cheval du Bugue devait mourir. En 18 ans, les 86 chevaux porteurs en France ont tous été euthanasiés ou sont morts 🐴 #Dordogne\n➡️ Lire l’article",
@@ -201,6 +201,22 @@
           "reponse": null,
           "sujet": null,
           "publieLe": "2026-12-14T15:03:01.883Z"
+        },
+        "facebook": {
+          "texte": "À 23 ans, Plaisir des fleurs reste porteur du virus, mais l’arrêté qui imposait sa mort est annulé ⚖️\nL’article en commentaire 👇🏻",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261214-e2d10472-fb.jpg",
+          "mode": "photo",
+          "reponse": "📍 L'histoire complète : https://passion-aquitaine.ouest-france.fr/cheval-euthanasie-bugue-dordogne-justice/",
+          "sujet": null,
+          "publieLe": "2026-12-14T15:29:27.861Z"
+        },
+        "threads": {
+          "texte": "Depuis 1992, une seule ligne d’un arrêté condamne chaque cheval infecté par l’anémie infectieuse des équidés. Plaisir des fleurs, vieux cheval du Bugue, aurait dû y passer 🪰 Ce virus se transmet surtout par les taons et ne touche pas l’homme. Après plus de trois ans de bras de fer, la justice a tranché : l’ordre de l’euthanasier est annulé. Il reste porteur du virus, mais la phrase de 1992 ne suffit plus.\n@conseildetat_fr",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261214-e2d10472-th.jpg",
+          "mode": "reponse",
+          "reponse": "📍 L'histoire complète : https://passion-aquitaine.ouest-france.fr/cheval-euthanasie-bugue-dordogne-justice/",
+          "sujet": "Le Bugue",
+          "publieLe": "2026-12-14T15:36:32.124Z"
         }
       }
     },
@@ -375,6 +391,26 @@
   ],
   "publications": [
     {
+      "channel": "threads",
+      "at": "2026-12-14T15:36:32.124Z",
+      "titre": "L’État voulait euthanasier son cheval porteur d’un virus, mais la justice le sauve",
+      "lien": "https://passion-aquitaine.ouest-france.fr/cheval-euthanasie-bugue-dordogne-justice/",
+      "lienPost": "https://www.threads.com/@lovaquitaine/post/Dg7yHd0EQ3y",
+      "format": "reponse",
+      "texte": "Depuis 1992, une seule ligne d’un arrêté condamne chaque cheval infecté par l’anémie infectieuse des équidés. Plaisir des fleurs, vieux cheval du Bugue, aurait dû y passer 🪰 Ce virus se transmet surtout par les taons et ne touche pas l’homme. Après plus de trois ans de bras de fer, la justice a tranché : l’ordre de l’euthanasier est annulé. Il reste porteur du virus, mais la phrase de 1992 ne suffit plus.\n@conseildetat_fr",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261214-e2d10472-th.jpg"
+    },
+    {
+      "channel": "facebook",
+      "at": "2026-12-14T15:29:27.861Z",
+      "titre": "L’État voulait euthanasier son cheval porteur d’un virus, mais la justice le sauve",
+      "lien": "https://passion-aquitaine.ouest-france.fr/cheval-euthanasie-bugue-dordogne-justice/",
+      "lienPost": "https://www.facebook.com/1720946116697936/posts/1827321799393700",
+      "format": "photo",
+      "texte": "À 23 ans, Plaisir des fleurs reste porteur du virus, mais l’arrêté qui imposait sa mort est annulé ⚖️\nL’article en commentaire 👇🏻",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261214-e2d10472-fb.jpg"
+    },
+    {
       "channel": "bluesky",
       "at": "2026-12-14T15:03:01.883Z",
       "titre": "L’État voulait euthanasier son cheval porteur d’un virus, mais la justice le sauve",
@@ -453,47 +489,9 @@
       "format": "photo",
       "texte": "Pour traverser la Garonne ces deux nuits, il faudra passer par le pont François-Mitterrand 🧭\nL’article en commentaire 👇🏻",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261213-f957b38a-fb.jpg"
-    },
-    {
-      "channel": "bluesky",
-      "at": "2026-12-14T07:04:08.164Z",
-      "titre": "Pont d’Aquitaine fermé deux nuits cette semaine, avant Noël",
-      "lien": "https://passion-aquitaine.ouest-france.fr/pont-aquitaine-fermeture-decembre-2026/",
-      "lienPost": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4memxg4m42w",
-      "format": "reply",
-      "texte": "🚧 Jugé surdimensionné à son ouverture, le pont d’Aquitaine voit aujourd’hui passer 110 000 usagers par jour. À #Bordeaux, il ferme encore deux nuits cette semaine, les dernières de ses 25 fermetures de 2026.",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261213-f957b38a-bsky.jpg"
-    },
-    {
-      "channel": "threads",
-      "at": "2026-12-14T06:18:56.318Z",
-      "titre": "Pont d’Aquitaine fermé deux nuits cette semaine, avant Noël",
-      "lien": "https://passion-aquitaine.ouest-france.fr/pont-aquitaine-fermeture-decembre-2026/",
-      "lienPost": "https://www.threads.com/@lovaquitaine/post/Dg6yPGiDSik",
-      "format": "reponse",
-      "texte": "Si vous traversez la Garonne de nuit cette semaine, prévoyez le détour 🚘 Le pont d’Aquitaine ferme du mercredi 16 à 21 h au jeudi 17 à 6 h, puis du jeudi 17 à 21 h au vendredi 18 à 6 h. Depuis le centre, suivez la rocade extérieure vers le pont François-Mitterrand ; depuis Paris et l’A10, la rocade intérieure. Bison Futé et la DIR Atlantique donnent le trafic en temps réel.",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261213-f957b38a-th.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-14T15:26:43.544Z",
-      "prochainPassage": "2026-12-14T16:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "L’État voulait euthanasier son cheval porteur d’un virus, mais la justice le sauve"
-    },
-    {
-      "channel": "threads",
-      "dueAt": "2026-12-14T15:32:18.874Z",
-      "prochainPassage": "2026-12-14T16:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "L’État voulait euthanasier son cheval porteur d’un virus, mais la justice le sauve"
-    },
     {
       "channel": "instagram",
       "dueAt": "2026-12-14T17:09:31.009Z",
@@ -1052,7 +1050,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-14T14:01:15.736Z"
+    "derniere": "2026-12-14T15:20:57.332Z"
   },
   "abonnes": {
     "instagram": {
@@ -1091,7 +1089,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-14T15:03:10.616Z",
+    "genereLe": "2026-12-14T15:36:36.259Z",
     "posts": 119,
     "parReseau": {
       "facebook": {
@@ -1276,10 +1274,10 @@
       }
     },
     "publies": {
-      "threads": 40,
+      "threads": 41,
       "x": 7,
       "instagram": 25,
-      "facebook": 27,
+      "facebook": 28,
       "bluesky": 41
     },
     "abonnes": {
@@ -1331,29 +1329,29 @@
   },
   "couts": {
     "jour": {
-      "appels": 18,
-      "entree": 211379,
-      "sortie": 22570,
-      "cout": 1.276484,
+      "appels": 20,
+      "entree": 246207,
+      "sortie": 26736,
+      "cout": 1.499116,
       "cle": "2026-12-14"
     },
     "semaine": {
-      "appels": 107,
-      "entree": 1270747,
-      "sortie": 119005,
-      "cout": 7.348246
+      "appels": 109,
+      "entree": 1305575,
+      "sortie": 123171,
+      "cout": 7.570878
     },
     "mois": {
-      "appels": 163,
-      "entree": 1845644,
-      "sortie": 175289,
-      "cout": 10.718048,
+      "appels": 165,
+      "entree": 1880472,
+      "sortie": 179455,
+      "cout": 10.94068,
       "cle": "2026-12"
     },
-    "projection": 23.73,
-    "moyenneAppel": 0.0658,
+    "projection": 24.23,
+    "moyenneAppel": 0.0663,
     "parModele": {
-      "claude-opus-5-5": 111,
+      "claude-opus-5-5": 113,
       "claude-sonnet-5-5": 52
     },
     "serie": [
@@ -1411,7 +1409,7 @@
       ],
       [
         "2026-12-14",
-        1.2765
+        1.4991
       ]
     ],
     "depuis": "2026-09-23"

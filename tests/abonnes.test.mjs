@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { evolution, valeurAu, valeurDepuis, resumeSemaine } from '../src/measure/abonnes.mjs';
 import { rapportMensuel, messageMensuel, messageHebdo, agreger } from '../src/measure/rapport.mjs';
+import { RESEAUX } from './fixtures/reseaux.mjs';
 
 // Suivi des abonnés, commencé le 18/09/2026 : chaque comparaison part de valeurs réellement relevées,
 // jamais inventées ; un jour sans relevé est simplement ignoré.
@@ -42,7 +43,8 @@ test('rapport mensuel : abonnés, engagement et créneaux de chaque réseau', ()
     { guid: 'c', channel: 'instagram', at: '2026-09-22T10:05:00Z', titre: 'Article C' }, // 12 h 05
   ];
   const mesures = [mesure('a', 'facebook', 40, 5, history[0].at), mesure('b', 'facebook', 100, 20, history[1].at), mesure('c', 'instagram', 300, 12, history[2].at)];
-  const r = rapportMensuel(mesures, history, '2026-09', { releves: { '2026-09-18': { facebook: 42626, instagram: 10146 }, '2026-09-30': { facebook: 42800, instagram: 10300 } } });
+  // créneaux figés : ceux du moment se règlent depuis le dashboard
+  const r = rapportMensuel(mesures, history, '2026-09', { releves: { '2026-09-18': { facebook: 42626, instagram: 10146 }, '2026-09-30': { facebook: 42800, instagram: 10300 } }, canaux: RESEAUX });
   assert.equal(r.abonnes.facebook.gain, 174);
   assert.equal(r.publies.facebook, 2);
   assert.equal(r.interactionsTotal, 477);

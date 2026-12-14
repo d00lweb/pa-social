@@ -392,15 +392,18 @@ export function selectionner(echelons, { max = MAX_MENTIONS, autres = AUTRES_MAX
         .filter((c) => c.role === 'theme' && (tags?.tourisme || !estTourisme(c)) && repos(c, REPOS_JOURS.theme) && !precedent.has(fold(c.handle)) && !pris(c));
       if (place > 0) liste.push(...rotation(candidats, parReseau(recents, reseau), place));
     }
-    // Invitations : le rang, puis l'audience ; jamais la cible d'une critique ; un compte non cité, pas
-    // plus d'une fois par 14 jours. Aucune sans jugement du rédacteur (secours, dossier ancien) ni en
-    // affaire pénale ; un article critique n'invite que des comptes qu'il cite.
+    // Invitations : le sujet, puis ceux qui ont déjà accepté, puis le rang et l'audience ; jamais la cible
+    // d'une critique ; un compte non cité, pas plus d'une fois par 14 jours. Aucune sans jugement du
+    // rédacteur (secours, dossier ancien) ni en affaire pénale ; un article critique n'invite que des
+    // comptes qu'il cite.
     if (tags?.secours || tags?.inviter === false || tags?.ton !== 'normal') continue;
     const critique = sujets.some((c) => c.role === 'cible');
     const rang = (c) => (c.role === 'cible' ? null : RANG_INVITATION[c.echelon === 'sujet' ? c.role : c.role === 'theme' ? 'theme' : c.echelon] ?? RANG_INVITATION.theme);
+    // un compte qui a déjà cosigné un post passe juste après le sujet de l'article
+    const ordre = (c) => (rang(c) === 0 ? 0 : dates[fold(c.handle)]?.accepte ? 1 : 2 + rang(c));
     const invites = liste
       .filter((c) => rang(c) !== null && !c.nonInvite && (!critique || c.echelon === 'sujet') && (c.echelon === 'sujet' || repos(c, REPOS_JOURS.invitation, 'invitation')))
-      .sort((a, b) => rang(a) - rang(b) || (b.abonnes ?? 0) - (a.abonnes ?? 0))
+      .sort((a, b) => ordre(a) - ordre(b) || (b.abonnes ?? 0) - (a.abonnes ?? 0))
       .slice(0, COLLABORATEURS_MAX);
     plan.instagram = liste.map((c) => (invites.includes(c) ? { ...c, inviter: invites.indexOf(c) + 1 } : c));
   }

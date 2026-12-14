@@ -30,11 +30,10 @@ test('réserve : ce qui dépasse le plafond part au premier créneau du lendemai
   assert.ok(heure >= quiet.end && heure < quiet.start, `créneau ouvert (${heure} h), jamais pendant la nuit`);
 });
 
-test('plafonds configurés : 2 par jour sur Facebook, un par créneau', () => {
-  const fb = config.channels.facebook;
-  assert.equal(fb.maxPerDay, 2);
-  assert.equal(fb.creneaux.length, fb.maxPerDay, 'autant de créneaux que de posts autorisés : un le matin, un le soir');
+test('plafonds configurés : un par créneau, sur chaque réseau', () => {
+  // quel que soit le réglage du moment (il se change depuis le dashboard)
   for (const [nom, canal] of Object.entries(config.channels)) {
     assert.ok(canal.maxPerDay >= 1, `${nom} : un plafond quotidien est défini`);
+    assert.equal(canal.creneaux.length, canal.maxPerDay, `${nom} : autant de créneaux que de posts autorisés`);
   }
 });

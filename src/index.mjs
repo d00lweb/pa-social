@@ -2,7 +2,8 @@ import { readFileSync } from 'node:fs';
 import { config, DRY_RUN, DRY_RUN_LATEST, enabledChannels, fromRoot } from './core/config.mjs';
 import { GuardError, DeferError, jetonInvalide, siteIndisponible, panneReseau, sansSecret } from './core/errors.mjs';
 import { loadHistory, saveHistory, loadQueue, saveQueue, loadJson, saveJson, hasPublished, lastPublishedAt } from './core/state.mjs';
-import { planDueAt, recheck, countToday, nextDay, passageDe, ordonnerFile, dayKey } from './core/scheduler.mjs';
+import { planDueAt, recheck, countToday, nextDay, passageDe, ordonnerFile, dayKey, canalElargi, natureDe, jourLimite } from './core/scheduler.mjs';
+import { scoresAilleurs } from './core/priorite.mjs';
 import { NETWORKS, NAMES, shortId, parseCommand, defaultControls, isPaused, needsValidation, targets, applyDecision, annulerListe } from './core/control.mjs';
 import { fetchItems, lireFlux, matchArticle } from './sources/rss.mjs';
 import { buildDossier, rubriqueJustifiee, avantCarrousel3 } from './brain/dossier.mjs';
@@ -11,6 +12,7 @@ import { lireEnseignes, enregistrerEnseignes, enseigner, exclure, oublier, texte
 import { resoudreLieu, lieuNomme } from './brain/lieux.mjs';
 import { recolterLieux } from './measure/recolte.mjs';
 import { collecter } from './measure/collect.mjs';
+import { releverInvitations } from './measure/invitations.mjs';
 import { releverAbonnes, saisirAbonnes, lireNombre } from './measure/abonnes.mjs';
 import { completerLiens, LECTEURS } from './measure/liens.mjs';
 import { modererCommentaires } from './measure/moderation.mjs';
@@ -52,8 +54,8 @@ const say = (text, extra, type = null) => send(text, extra, { type }).catch((e) 
 
 // Jeton qui sert à chaque réseau : un refus Meta touche Facebook et Instagram, un seul message
 const JETONS = { meta: 'Meta', threads: 'Threads' };
-// version des règles de sélection des comptes : un plan plus ancien est refait (3 : doctrine de Rem, 03/12/2026)
-const COMPTES_V = 3;
+// version des règles de sélection des comptes : un plan plus ancien est refait (3 : doctrine de Rem, 03/12/2026 ; 4 : fiches d'un autre pays, 14/12/2026)
+const COMPTES_V = 4;
 const jetonDe = (reseau) => (['instagram', 'facebook'].includes(reseau) ? 'meta' : reseau);
 
 // Un article perdu pour un réseau : un message par article, complété si d'autres réseaux échouent
@@ -311,7 +313,7 @@ async function enrichir(dossier, article = null, memory = null) {
 }
 
 // Nouveaux articles → dossier éditorial (une fois) → file, avec une heure prévue par canal
-// forcedGuid : article relancé à la main, quel que soit son âge, publié dès que les règles le permettent
+// forcedGuid : article relancé à la main, quel que soit son âge : il part au passage, comme une actualité chaude
 async function plan(items, { history, queue, memory, controls, now, forcedGuid }) {
   const fresh = items.filter((a) => a.guid === forcedGuid || now - a.date <= config.maxAgeHours * HOUR).sort((a, b) => a.date - b.date);
   for (const article of fresh) {
@@ -331,7 +333,7 @@ async function plan(items, { history, queue, memory, controls, now, forcedGuid }
       const lastPlannedAt = Math.max(0, ...queue.filter((q) => q.channel === channel.id && OPEN.includes(q.status)).map((q) => q.dueAt));
       const dueAt = article.guid === forcedGuid ? now : planDueAt({ now, lastAt: lastPublishedAt(history, channel.id), lastPlannedAt, channel, timeZone: TZ, nature: dossier.nature });
       const status = telegramEnabled() && needsValidation(controls, channel) ? 'awaiting' : 'pending';
-      queue.push({ guid: article.guid, channel: channel.id, dueAt, status, attempts: 0, article, dossier, previewSent: false, nouveau: true });
+      queue.push({ guid: article.guid, channel: channel.id, dueAt, status, attempts: 0, article, dossier, previewSent: false, nouveau: true, ...(article.guid === forcedGuid ? { presse: true, relance: true } : {}) });
       console.log(`Planifié ${channel.id} (${status}) : ${article.title} → ${paris(dueAt)} [${dossier.source}]`);
     }
   }
@@ -406,10 +408,24 @@ function prune(queue, now) {
 }
 
 // La file toujours vraie : revalidée en entier à chaque passage, minute exacte fixée à l'avance
-function ordonner({ queue, history, controls }) {
-  const canaux = Object.fromEntries(enabledChannels().filter((c) => !isPaused(controls, c.id)).map((c) => [c.id, c]));
-  const changements = ordonnerFile({ items: queue.filter((q) => q.status === 'pending'), historique: history, canaux, now: Date.now(), timeZone: TZ });
-  for (const c of changements) console.log(`Heure recalculée ${c.channel} (${c.raison}) : « ${c.titre} » ${paris(c.avant)} → ${paris(c.apres)}`);
+// Rythme du jour (14/12/2026) : les créneaux de renfort s'ouvrent quand la file du réseau se remplit, ou
+// quand un sujet daté n'aurait plus de place avant sa date. Fixé une fois par passage : un abandon en
+// cours de passage ne referme pas un créneau sous un post qui s'apprête à partir.
+const canauxDuPassage = new Map();
+const canalDuJour = (channel, { queue, history, scores = {} }) => {
+  if (!canauxDuPassage.has(channel.id)) canauxDuPassage.set(channel.id, canalElargi({ channel, items: queue, historique: history, now: Date.now(), timeZone: TZ, scores }));
+  return canauxDuPassage.get(channel.id);
+};
+
+async function ordonner({ queue, history, controls }) {
+  // les anciens passent dans l'ordre de leur résultat sur les réseaux où ils sont déjà sortis
+  const scores = scoresAilleurs(await loadJson('mesures.json', []).catch(() => []));
+  const canaux = Object.fromEntries(enabledChannels().filter((c) => !isPaused(controls, c.id)).map((c) => [c.id, canalDuJour(c, { queue, history, scores })]));
+  const changements = ordonnerFile({ items: queue.filter((q) => q.status === 'pending'), historique: history, canaux, now: Date.now(), timeZone: TZ, scores });
+  for (const c of changements) {
+    if (c.abandonne) console.log(`Abandonné ${c.channel} (${c.raison}) : « ${c.titre} »`);
+    else console.log(`Heure recalculée ${c.channel} (${c.raison}) : « ${c.titre} » ${paris(c.avant)} → ${paris(c.apres)}`);
+  }
 }
 
 // Posts de ce passage : au plus un par réseau actif et non en pause, publiés dans l'ordre de leur
@@ -418,6 +434,7 @@ async function execute({ history, queue, memory, controls, now, items: articles 
   let failed = 0;
   const aPublier = enabledChannels()
     .filter((channel) => !isPaused(controls, channel.id))
+    .map((channel) => canalDuJour(channel, { queue, history }))
     .map((channel) => ({ channel, item: queue.filter((q) => q.channel === channel.id && q.status === 'pending' && passageDe(q.dueAt) <= now).sort((a, b) => a.dueAt - b.dueAt)[0] }))
     .filter(({ item }) => item)
     .sort((a, b) => a.item.dueAt - b.item.dueAt);
@@ -432,12 +449,13 @@ async function execute({ history, queue, memory, controls, now, items: articles 
     // filets de sécurité : la file est déjà en ordre (ordonnerFile), ces cas ne devraient plus survenir
     const dejaAujourdhui = countToday(history, channel.id, Date.now(), TZ);
     if (channel.maxPerDay && dejaAujourdhui >= channel.maxPerDay) {
-      item.dueAt = planDueAt({ now: nextDay(Date.now(), channel.quietHours, TZ), channel, timeZone: TZ, nature: item.dossier?.nature });
+      item.dueAt = planDueAt({ now: nextDay(Date.now(), channel.quietHours, TZ), channel, timeZone: TZ, nature: natureDe(item) });
       console.log(`Réserve ${channel.id} : ${dejaAujourdhui}/${channel.maxPerDay} publiés aujourd'hui, « ${item.article.title} » → ${paris(item.dueAt)}`);
       continue;
     }
 
-    const later = recheck({ now: Date.now(), lastAt: lastPublishedAt(history, channel.id), channel, timeZone: TZ, nature: item.dossier?.nature });
+    // jugé à sa minute de départ, comme dans la file : à l'heure du passage, l'écart minimum peut manquer de peu
+    const later = recheck({ now: Math.max(Date.now(), item.dueAt), lastAt: lastPublishedAt(history, channel.id), channel, timeZone: TZ, nature: natureDe(item) });
     if (later) {
       item.dueAt = later;
       console.log(`Reporté ${channel.id} : ${item.article.title} → ${paris(later)}`);
@@ -478,6 +496,14 @@ async function execute({ history, queue, memory, controls, now, items: articles 
           item.dossier = frais;
           for (const autre of queue) if (autre.guid === item.guid && autre !== item) autre.dossier = frais;
         }
+      }
+      // dossier réécrit à l'instant : un sujet daté dont la date est passée ne part plus (14/12/2026)
+      const limite = jourLimite(item, TZ);
+      if (limite && dayKey(Date.now(), TZ) > limite) {
+        item.status = 'perime';
+        item.raison = 'sujet daté : sa date est passée';
+        console.log(`Abandonné ${channel.id} (${item.raison}) : « ${item.article.title} »`);
+        continue;
       }
       await enrichir(item.dossier, item.article, memory);
       // plan refait : les autres réseaux du même article le reprennent tel quel
@@ -649,7 +675,9 @@ async function main() {
     if (!forced) throw Object.assign(new Error(`Relance : aucun article du flux ne correspond à « ${relance} »`), { relance: true });
     ctx.forcedGuid = forced.guid;
     // un réseau en échec ou bloqué pour cet article repart : son entrée close lui fermait la file
-    for (const q of [...queue]) if (q.guid === forced.guid && ['failed', 'blocked'].includes(q.status)) queue.splice(queue.indexOf(q), 1);
+    for (const q of [...queue]) if (q.guid === forced.guid && ['failed', 'blocked', 'perime'].includes(q.status)) queue.splice(queue.indexOf(q), 1);
+    // ses posts déjà en attente partent au passage, comme ceux qui vont être créés
+    for (const q of queue) if (q.guid === forced.guid && q.status === 'pending') Object.assign(q, { presse: true, relance: true, dueAt: Math.min(q.dueAt, now) });
     console.log(`Relance : ${forced.title} (article du ${paris(forced.date)})`);
   }
 
@@ -660,7 +688,8 @@ async function main() {
     // partage en story du dernier carrousel, s'il est dû (deux messages Telegram, 03/12/2026)
     await partagerStories({ history, now: Date.now() }).catch((e) => console.error(`Partage en story : ${e.message}`));
     await plan(items, ctx);
-    ordonner(ctx);
+    canauxDuPassage.clear();
+    await ordonner(ctx);
     await sendPreviews(ctx);
     await expire(ctx);
     prune(queue, ctx.now);
@@ -671,7 +700,7 @@ async function main() {
     else await regler('refus', { message: messageRegle('Le site répond de nouveau au robot.') });
     await regler('site', { silencieux: true }); // ancien message « photos refusées » (05/12 matin), remplacé par « refus »
     // ce qui a été reporté pendant le passage (échec, quota) retrouve aussitôt une heure valable
-    ordonner(ctx);
+    await ordonner(ctx);
 
     // Mesure : relevé des interactions, rapports dus, puis instantané pour la page de pilotage.
     // Lecture seule côté réseaux, et aucun réglage n'est modifié automatiquement.
@@ -693,6 +722,8 @@ async function main() {
     }
     // lien direct des publications anciennes, relevé avant le 18/09/2026 : retrouvé une fois pour toutes
     await completerLiens(history).catch((e) => console.error(`Liens des publications : ${e.message}`));
+    // invitations à cosigner : qui a accepté (ils passent devant aux prochaines invitations)
+    await releverInvitations({ history, memoire: memory, now: ctx.now }).catch((e) => console.error(`Invitations : ${e.message}`));
     // Commentaires de spam : relevés et retirés à chaque passage, sous les 12 dernières publications
     await modererCommentaires({ history, now: ctx.now }).catch((e) => console.error(`Modération : ${e.message}`));
     await ecrirePilotage({ history, queue, controls, now: ctx.now });

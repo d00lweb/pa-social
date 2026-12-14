@@ -19,7 +19,8 @@ const hh = (s) => {
 // Créneau du réseau dans lequel le post est parti (« 20 h – 21 h 30 ») : c'est ce qui permet de
 // vérifier, réseau par réseau, la stratégie horaire posée le 18/09/2026.
 export function creneauReseau(iso, channel, canaux = config.channels, timeZone = config.timezone) {
-  const creneaux = canaux[channel]?.creneaux;
+  // créneaux de renfort compris : un post parti dans l'un d'eux n'est pas « hors créneau »
+  const creneaux = canaux[channel]?.creneaux && [...canaux[channel].creneaux, ...(canaux[channel].creneauxRenfort ?? []).map((r) => r.creneau)];
   if (!creneaux) return null;
   const i = creneauDe(new Date(iso).getTime(), creneaux, timeZone, 0.25);
   return i < 0 ? 'hors créneau' : `${hh(creneaux[i][0])} – ${hh(creneaux[i][1])}`;
@@ -49,7 +50,7 @@ export function parPost(mesures) {
   return [...meilleur.values()];
 }
 
-export function agreger(mesures, { history = [], depuis, jusqu = Date.now() } = {}) {
+export function agreger(mesures, { history = [], depuis, jusqu = Date.now(), canaux = config.channels } = {}) {
   const fenetre = parPost(mesures).filter((m) => {
     const t = new Date(m.publieLe).getTime();
     return (!depuis || t >= depuis) && t <= jusqu;
@@ -66,7 +67,7 @@ export function agreger(mesures, { history = [], depuis, jusqu = Date.now() } = 
       format: m.channel === 'facebook' ? null : post?.format ?? null,
       mention: Boolean(post?.mention),
       creneau: creneau(m.publieLe),
-      creneauReseau: creneauReseau(m.publieLe, m.channel),
+      creneauReseau: creneauReseau(m.publieLe, m.channel, canaux),
     };
   });
 
@@ -205,11 +206,11 @@ export function messageHebdo(bilan, { du, au, abonnes = {} } = {}) {
 
 // Rapport mensuel : figé le 1er du mois suivant, et calculé à chaque passage pour le mois en cours.
 // Court par principe : abonnés, publications, engagement, ce qui a marché, quatre conseils au plus.
-export function rapportMensuel(mesures, history, mois, { releves = {} } = {}) {
+export function rapportMensuel(mesures, history, mois, { releves = {}, canaux = config.channels } = {}) {
   const debut = new Date(`${mois}-01T00:00:00Z`).getTime();
   const fin = new Date(debut + 32 * JOUR);
   fin.setUTCDate(1);
-  const bilan = agreger(mesures, { history, depuis: debut, jusqu: fin.getTime() - 1 });
+  const bilan = agreger(mesures, { history, depuis: debut, jusqu: fin.getTime() - 1, canaux });
   const dernierJour = new Date(fin.getTime() - JOUR).toISOString().slice(0, 10);
 
   // posts réellement publiés dans le mois, mesurés ou non (le kit X compte : il est parti sur Telegram)

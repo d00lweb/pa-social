@@ -2,17 +2,19 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { planDueAt, recheck, creneauDe, dayKey, tirerMinute, FENETRE_DEPART } from '../src/core/scheduler.mjs';
 import { config } from '../src/core/config.mjs';
+import { RESEAUX } from './fixtures/reseaux.mjs';
 
 // Facebook : un post le matin, un en fin de journée, jamais deux dans le même créneau, et toujours
 // à un passage réel du robot (:00 et :20) — un instant tiré entre deux passages sortirait du créneau.
 
 const TZ = 'Europe/Paris';
-const fb = config.channels.facebook;
+// réglages figés (tests/fixtures/reseaux.mjs) : les créneaux se règlent depuis le dashboard, qui rejoue ces tests
+const fb = RESEAUX.facebook;
 const at = (s) => Date.parse(s);
 const paris = (ms) => new Intl.DateTimeFormat('fr-FR', { timeZone: TZ, hour: '2-digit', minute: '2-digit' }).format(new Date(ms));
 // En septembre, Paris est à UTC+2
 
-test('Facebook : deux créneaux, le matin et en fin de journée, deux posts par jour au plus', () => {
+test('Facebook de référence : deux créneaux, le matin et en fin de journée, deux posts par jour au plus', () => {
   assert.deepEqual(fb.creneaux, [['08:00', '09:30'], ['20:00', '21:30']]);
   assert.equal(fb.maxPerDay, 2);
 });
@@ -96,12 +98,12 @@ test('les réseaux s’étalent sur la journée au lieu de publier tous à la m�
   assert.ok(premiers.size >= 4, 'des premiers créneaux différents d’un réseau à l’autre');
 });
 
-const ig = reseaux.instagram;
+const ig = RESEAUX.instagram;
 
 test('un article ordinaire attend le créneau de son réseau', () => {
   const now = at('2026-09-18T13:05:00Z'); // 15 h 05
   assert.equal(paris(planDueAt({ now, channel: ig, timeZone: TZ, nature: 'evergreen', rng: () => 0 })), '18:00');
-  const threads = planDueAt({ now, channel: reseaux.threads, timeZone: TZ, nature: 'actu', rng: () => 0 });
+  const threads = planDueAt({ now, channel: RESEAUX.threads, timeZone: TZ, nature: 'actu', rng: () => 0 });
   assert.equal(paris(threads), '07:00', 'plus de créneau Threads aujourd’hui : demain matin');
 });
 

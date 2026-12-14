@@ -247,10 +247,11 @@ async function instagramDe(entite, { table, fiche, site, scan, liens, image, out
     }
     // Bâti sur le nom : le compte doit le porter. Depuis le domaine, deux mots propres en commun —
     // « Festival de la BD d'Angoulême » en partage deux avec le nom officiel du festival ; un
-    // quelconque @hermione n'en partagerait qu'un.
+    // quelconque @hermione n'en partagerait qu'un. Deux mots DISTINCTS : « syndicat des Bordeaux et
+    // Bordeaux Supérieur » comptait « bordeaux » deux fois et prenait @bordeaux, le compte de la ville (12/12/2026).
     const porte = artiste ? estLArtiste(nom, compte)
       : source === 'nom' ? correspond(nom, compte)
-        : motsPropres(nom).filter((m) => compact(compte.nom).includes(m)).length >= 2;
+        : [...new Set(motsPropres(nom))].filter((m) => compact(compte.nom).includes(m)).length >= 2;
     const motif = !porte ? (artiste ? `ne porte pas le nom « ${nom} » ou audience d’artiste insuffisante` : `ne porte pas le nom « ${nom} »`)
       : suspect(compte) ? 'compte de fans, d’actualité ou vide'
         : (compte.abonnes ?? 0) < AUDIENCE_MINIMALE ? `${compte.abonnes} abonnés`

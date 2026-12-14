@@ -43,6 +43,17 @@ function typeset(d) {
   };
 }
 
+// Sujet daté : la date n'est gardée que si elle est sûre. Mal formée, antérieure à la parution, à plus
+// d'un an, ou posée sur un sujet durable : ignorée (le post suit alors la file ordinaire).
+export function jourPerime(valeur, article, nature) {
+  const j = String(valeur ?? '').trim();
+  if (nature === 'evergreen' || !/^\d{4}-\d{2}-\d{2}$/.test(j)) return '';
+  const t = Date.parse(`${j}T12:00:00Z`);
+  if (Number.isNaN(t) || new Date(t).toISOString().slice(0, 10) !== j) return '';
+  const paru = new Date(article?.date ?? Date.now()).toLocaleDateString('en-CA', { timeZone: 'Europe/Paris' });
+  return j < paru || t - (article?.date ?? Date.now()) > 366 * 24 * 3600e3 ? '' : j;
+}
+
 // Rubriques que les données d'un article autorisent : les thèmes, les zones d'identité que les
 // données justifient, le département, la région, la commune détectée, les catégories du flux.
 // La rubrique s'affiche en gros sur le visuel : ce qu'elle nomme doit exister dans l'article.
@@ -154,6 +165,7 @@ export async function buildDossier(article, { memory, useCache = false, log = co
     const finaliser = async (d, note) => {
       const final = {
         ...d,
+        perime: jourPerime(d.perime, article, d.nature),
         source: 'ia',
         promptVersion: ed.promptVersion,
         model: result.model,

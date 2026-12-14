@@ -597,7 +597,7 @@
       out.push({
         niveau: 'alerte',
         titre: `${nom(a.channel)} · ${a.titre}`,
-        texte: a.statut === 'blocked' ? `Bloqué par un garde-fou : ${a.raison}` : `Échec après plusieurs essais : ${a.raison}`,
+        texte: a.statut === 'perime' ? 'Non publié : sujet daté, il ne pouvait plus sortir avant sa date.' : a.statut === 'blocked' ? `Bloqué par un garde-fou : ${a.raison}` : `Échec après plusieurs essais : ${a.raison}`,
         action: `<a href="${ACTIONS}" target="_blank" rel="noopener">Voir le journal ↗</a>`,
       });
     }

@@ -15,6 +15,7 @@ Tu reçois un article du flux RSS (titre, description, catégories, date) et **s
 ## Nature et sensibilité
 
 - `nature` : `actu_chaude` (événement récent, décision, alerte, date proche), `actu` (information du moment), `evergreen` (découverte, patrimoine, histoire, encore valable dans des mois).
+- `perime` : le dernier jour où publier a encore un intérêt pour le lecteur, au format `AAAA-MM-JJ`, quand l'article annonce quelque chose qui se termine à une date écrite dans les données : événement, marché, exposition, spectacle, offre, inscription, fermeture ou travaux, alerte. Sur plusieurs jours : le dernier. Calcule la date depuis la date de parution de l'article (« jusqu'à dimanche », « ce week-end », « les nuits du 15 et du 16 »). Chaîne vide dans tous les autres cas : sujet sans date de fin, date absente ou incertaine, fait déjà terminé à la parution (compte rendu, bilan), information encore utile après la date (résultat, décision, ouverture durable), et toujours pour `evergreen`. Dans le doute, chaîne vide.
 - `sensible` : `true` pour décès, accident, violence, justice, maladie, catastrophe ou drame. Ton sobre : un seul emoji, choisi parmi 📍 🗞️ 📰 ℹ️, aucune question racoleuse, aucune formule légère.
 
 ## Rubrique (encart rouge du visuel)

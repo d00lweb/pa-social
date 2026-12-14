@@ -25,7 +25,7 @@
       2207042
     ]
   },
-  "_horaires": "Moteur des meilleurs horaires (18/09/2026). Chaque réseau publie dans ses créneaux, un post au plus par créneau, à un passage du robot (:00 ou :20) tiré au hasard ; puis chaque réseau part à sa propre minute, tirée entre 2 et 14 min après le début du passage, au moins 1 à 3 min après un autre réseau (tirerDepart, src/core/scheduler.mjs). Une actualité chaude part au passage suivant sans attendre. Toujours : heures creuses, écart minimum avec le post précédent, plafond du jour. Chaque créneau doit tenir hors des heures creuses et laisser au moins ecartMinHeures avant le suivant : c'est vérifié par les tests.",
+  "_horaires": "Moteur des meilleurs horaires (18/09/2026). Chaque réseau publie dans ses créneaux, un post au plus par créneau, à un passage du robot (:00 ou :20) tiré au hasard ; puis chaque réseau part à sa propre minute, tirée entre 2 et 14 min après le début du passage, au moins 1 à 3 min après un autre réseau (tirerDepart, src/core/scheduler.mjs). Une actualité chaude part au passage suivant sans attendre. Toujours : heures creuses, écart minimum avec le post précédent, plafond du jour. Chaque créneau doit tenir hors des heures creuses et laisser au moins ecartMinHeures avant le suivant : c'est vérifié par les tests. Depuis le 14/12/2026, le nombre de créneaux suit la file (creneauxRenfort), et la file passe dans un ordre : actualité chaude, sujet daté proche de sa fin, article le plus récent, puis les anciens selon leur résultat ailleurs.",
   "channels": {
     "instagram": {
       "enabled": true,
@@ -41,6 +41,23 @@
           "18:00",
           "19:30"
         ]
+      ],
+      "_creneauxRenfort": "Rythme adapté à la file (14/12/2026). Ces créneaux ne s ouvrent que quand la file du réseau se remplit : des = nombre de posts (en attente + déjà partis aujourd hui) à partir duquel le créneau compte, le plafond du jour suit. File courte : seuls les créneaux de base servent. Mêmes règles que les créneaux de base (hors nuit, écart minimum avec les voisins), vérifiées par les tests. Matin (trajets, avant 8 h 30) puis fin de soirée.",
+      "creneauxRenfort": [
+        {
+          "des": 5,
+          "creneau": [
+            "07:20",
+            "08:30"
+          ]
+        },
+        {
+          "des": 13,
+          "creneau": [
+            "21:30",
+            "22:30"
+          ]
+        }
       ],
       "ecartMinHeures": 2,
       "quietHours": {
@@ -77,6 +94,16 @@
           "19:30"
         ]
       ],
+      "_creneauxRenfort": "Rythme adapté à la file (14/12/2026). Ces créneaux ne s ouvrent que quand la file du réseau se remplit : des = nombre de posts (en attente + déjà partis aujourd hui) à partir duquel le créneau compte, le plafond du jour suit. File courte : seuls les créneaux de base servent. Mêmes règles que les créneaux de base (hors nuit, écart minimum avec les voisins), vérifiées par les tests. Un seul renfort, l après-midi.",
+      "creneauxRenfort": [
+        {
+          "des": 5,
+          "creneau": [
+            "15:30",
+            "16:00"
+          ]
+        }
+      ],
       "ecartMinHeures": 2,
       "quietHours": {
         "start": 22,
@@ -101,6 +128,23 @@
           "20:00",
           "21:30"
         ]
+      ],
+      "_creneauxRenfort": "Rythme adapté à la file (14/12/2026). Ces créneaux ne s ouvrent que quand la file du réseau se remplit : des = nombre de posts (en attente + déjà partis aujourd hui) à partir duquel le créneau compte, le plafond du jour suit. File courte : seuls les créneaux de base servent. Mêmes règles que les créneaux de base (hors nuit, écart minimum avec les voisins), vérifiées par les tests. Pause de midi puis fin d après-midi.",
+      "creneauxRenfort": [
+        {
+          "des": 5,
+          "creneau": [
+            "12:30",
+            "13:20"
+          ]
+        },
+        {
+          "des": 13,
+          "creneau": [
+            "16:20",
+            "17:00"
+          ]
+        }
       ],
       "ecartMinHeures": 3,
       "quietHours": {
@@ -153,6 +197,16 @@
           "13:00",
           "14:30"
         ]
+      ],
+      "_creneauxRenfort": "Rythme adapté à la file (14/12/2026). Ces créneaux ne s ouvrent que quand la file du réseau se remplit : des = nombre de posts (en attente + déjà partis aujourd hui) à partir duquel le créneau compte, le plafond du jour suit. File courte : seuls les créneaux de base servent. Mêmes règles que les créneaux de base (hors nuit, écart minimum avec les voisins), vérifiées par les tests. Un seul renfort, l après-midi : les soirées sous-performent.",
+      "creneauxRenfort": [
+        {
+          "des": 5,
+          "creneau": [
+            "16:00",
+            "17:00"
+          ]
+        }
       ],
       "ecartMinHeures": 1.5,
       "quietHours": {

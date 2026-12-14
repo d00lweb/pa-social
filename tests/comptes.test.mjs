@@ -216,6 +216,11 @@ test('la sélection, doctrine de Rem (03/12/2026) : tous les concernés, rien su
   const repos = sel(surf, { tags: tags({ commune: true }), dates });
   assert.ok(!repos.some((x) => x.handle === 'ville2biarritz'), 'mairie taguée hier');
   assert.ok(repos.some((x) => x.handle === 'surfingfrance' && !x.inviter), 'tagué, mais invité hier : pas d’invitation');
+  // un compte qui a déjà cosigné un post passe juste après le sujet, devant les autres (14/12/2026)
+  const parc = echelons({ sujet: [c('parc', 'sujet', { abonnes: 500 }), c('asso', 'sujet', { role: 'acteur', abonnes: 90000 })], domaine: [theme('surfingfrance', 'domaine', { abonnes: 100 })] });
+  const rangs = (opts) => sel(parc, { tags: tags(), ...opts }).filter((x) => x.inviter).sort((a, b) => a.inviter - b.inviter).map((x) => x.handle);
+  assert.deepEqual(rangs(), ['parc', 'asso', 'surfingfrance']);
+  assert.deepEqual(rangs({ dates: { surfingfrance: { accepte: new Date(maintenant - 40 * 86400e3).toISOString() } } }), ['parc', 'surfingfrance', 'asso']);
   // un compte cité dans l'article n'a jamais de repos
   assert.deepEqual(ig(echelons({ sujet: [c('ville2biarritz', 'sujet', { role: 'acteur' })] }), { tags: tags(), dates }), ['ville2biarritz']);
 
@@ -415,4 +420,14 @@ test('comptes de référence par thème : choisis par le rédacteur, ancrés dan
   const plan = selectionner(e, { tags: { ton: 'normal', commune: false, tourisme: false } }).instagram;
   assert.deepEqual(plan.map((x) => x.handle), ['fest', 'zoopessac', 'la_spa']);
   assert.deepEqual(plan.filter((x) => x.inviter).map((x) => x.handle), ['fest', 'zoopessac'], 'la_spa : tag seulement');
+});
+
+test('depuis le domaine : deux mots propres distincts, pas le même mot compté deux fois', async () => {
+  // 12/12/2026 : « Syndicat des Bordeaux et Bordeaux Supérieur », site bordeaux.com → @bordeaux, le compte de la ville
+  const vins = faux({
+    fiches: { 'Syndicat des Bordeaux et Bordeaux Supérieur': { label: 'Syndicat des Bordeaux et Bordeaux Supérieur', site: 'https://www.bordeaux.com/fr' } },
+    comptes: { bordeaux: ig('bordeaux', 'Bordeaux', 250000, 'Compte officiel de la ville de Bordeaux') },
+  });
+  const r = await identifier({ nom: 'Syndicat des Bordeaux et Bordeaux Supérieur', role: 'sujet' }, { outils: vins });
+  assert.deepEqual(r.instagram.map((c) => c.handle), []);
 });

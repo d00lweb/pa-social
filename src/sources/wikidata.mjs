@@ -23,6 +23,18 @@ const valeur = (claims, prop) => {
   return typeof v === 'string' ? v : null;
 };
 
+// Fiche d'un autre pays : pays (P17) ou pays d'origine d'une œuvre (P495) renseigné, sans la France. Le
+// 12/12/2026, « ministère de la Santé » a donné @minvws, le ministère néerlandais : sa fiche porte le même
+// nom français et des comptes, la nôtre non. Et « King Kong », agence d'architecture bordelaise, la comédie
+// musicale australienne. Une telle fiche n'est gardée que si l'article en parle : un mot de sa description,
+// hors du nom cherché, s'y retrouve (« basilique de Barcelone » pour la Sagrada Família, dans un article
+// qui cite Barcelone).
+const FRANCE = 'Q142';
+export const autrePays = (claims) => {
+  const pays = ['P17', 'P495'].flatMap((p) => claims?.[p] ?? []).map((c) => c?.mainsnak?.datavalue?.value?.id).filter(Boolean);
+  return pays.length > 0 && !pays.includes(FRANCE);
+};
+
 // « Ville de Bordeaux » tombe sur un cargo, « Bordeaux » sur la ville et ses comptes :
 // on interroge donc aussi le nom débarrassé de son préfixe administratif.
 const PREFIXE = /^(?:ville|mairie|commune|conseil départemental|conseil departemental|département|departement|office de tourisme)\s+(?:de\s+|des\s+|du\s+|d[’']\s*)?/i;
@@ -105,6 +117,7 @@ function porteLeNom(nom, r, partiel) {
 // parce que sa description contenait « National ».
 async function ficheBrute(nom, contexte = '', partiel = false) {
   const mots = motsDistinctifs(contexte);
+  const duNom = motsDistinctifs(nom);
   const complet = motsCles(nom).length >= 2;
   const note = (c) => (mots.size && [...motsDistinctifs(c.description)].some((m) => mots.has(m)) ? 2 : 0)
     + (renseignee(c) ? (complet ? 3 : 1) : 0)
@@ -115,6 +128,10 @@ async function ficheBrute(nom, contexte = '', partiel = false) {
     for (const top of (recherche.search ?? []).filter((r) => porteLeNom(nom, r, partiel))) {
       const detail = await json(`${API}?action=wbgetentities&ids=${top.id}&props=claims&format=json`);
       const claims = detail.entities?.[top.id]?.claims ?? {};
+      if (mots.size && autrePays(claims) && ![...motsDistinctifs(top.description)].some((m) => !duNom.has(m) && mots.has(m))) {
+        console.log(`   Wikidata « ${nom} » : fiche ${top.id} écartée (autre pays, l'article n'en parle pas)`);
+        continue;
+      }
       const candidat = {
         id: top.id,
         label: top.label ?? nom,

@@ -95,6 +95,12 @@ export function createGraph({ userId, token, version }) {
       }
     },
 
+    // Invitations à cosigner d'un post : [{ username, invite_status }] (Accepted, Pending…)
+    async collaborators(mediaId) {
+      const { data } = await call('GET', `${mediaId}/collaborators`, { fields: 'id,username,invite_status' });
+      return data ?? [];
+    },
+
     // Permalien public du post : c'est lui qui rend l'avis Telegram cliquable d'un geste
     async permalink(mediaId) {
       const { permalink } = await call('GET', mediaId, { fields: 'permalink' });

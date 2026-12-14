@@ -1,7 +1,8 @@
 import { readFileSync } from 'node:fs';
 import { loadJson, saveJson } from '../core/state.mjs';
 import { config, fromRoot, enabledChannels } from '../core/config.mjs';
-import { countToday, dayKey, PASSAGES } from '../core/scheduler.mjs';
+import { countToday, dayKey, PASSAGES, canalElargi } from '../core/scheduler.mjs';
+import { scoresAilleurs } from '../core/priorite.mjs';
 import { resumeSemaine } from './abonnes.mjs';
 import { rapportMensuel } from './rapport.mjs';
 import { resume as resumeCouts } from '../brain/couts.mjs';
@@ -47,8 +48,11 @@ export function construire({ history, queue, mesures = [], rapports = [], mainte
   const actifs = enabledChannels().map((c) => c.id);
   const ilYaSeptJours = maintenant - 7 * 24 * 3600e3;
 
+  const scores = scoresAilleurs(mesures);
   const reseaux = Object.fromEntries(
-    Object.entries(config.channels).map(([id, canal]) => {
+    Object.entries(config.channels).map(([id, base]) => {
+      // rythme du jour : les créneaux de renfort comptent quand la file ou un sujet daté les a ouverts
+      const canal = canalElargi({ channel: base, id, items: queue, historique: history, now: maintenant, timeZone: TZ, scores });
       const publies = history.filter((e) => e.channel === id);
       return [id, {
         actif: actifs.includes(id),
@@ -99,7 +103,7 @@ export function construire({ history, queue, mesures = [], rapports = [], mainte
       // heure à laquelle le post peut réellement partir, l'échéance seule étant trompeuse
       prochainPassage: prochainPassage(q.dueAt, maintenant).toISOString(),
       // une actualité chaude part sans attendre de créneau : la page doit le savoir pour l'annoncer juste
-      nature: q.dossier?.nature ?? null,
+      nature: q.presse ? 'actu_chaude' : q.dossier?.nature ?? null,
       // transparence : quand le robot a recalculé une heure, la page montre l'ancienne et la raison
       prevuInitialement: q.prevuInitialement ? new Date(q.prevuInitialement).toISOString() : null,
       raison: q.raison ?? null,
@@ -108,8 +112,8 @@ export function construire({ history, queue, mesures = [], rapports = [], mainte
 
   // Ce qui a échoué ou a été bloqué reste visible une semaine : c'est ce qu'on veut voir en premier
   const alertes = queue
-    .filter((q) => ['blocked', 'failed'].includes(q.status))
-    .map((q) => ({ channel: q.channel, statut: q.status, titre: titre(q), raison: q.lastError ?? 'garde-fou', quand: new Date(q.dueAt).toISOString() }));
+    .filter((q) => ['blocked', 'failed', 'perime'].includes(q.status))
+    .map((q) => ({ channel: q.channel, statut: q.status, titre: titre(q), raison: q.status === 'perime' ? q.raison ?? 'sujet daté' : q.lastError ?? 'garde-fou', quand: new Date(q.dueAt).toISOString() }));
 
   return {
     genereLe: new Date(maintenant).toISOString(),

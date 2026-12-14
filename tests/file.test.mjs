@@ -1,14 +1,15 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { ordonnerFile, passageDe, creneauDe, dayKey, FENETRE_DEPART } from '../src/core/scheduler.mjs';
-import { config } from '../src/core/config.mjs';
+import { RESEAUX } from './fixtures/reseaux.mjs';
 
 // La file doit toujours dire la vérité : à chaque passage, le robot la revalide en entier et fixe la
 // minute exacte de chaque post. Le 18/09/2026, un post Threads prévu à 15:46 selon d'anciennes règles
 // s'affichait « 16:00, en retard » alors qu'il ne pouvait partir que le lendemain matin.
 
 const TZ = 'Europe/Paris';
-const canaux = config.channels;
+// réglages figés (tests/fixtures/reseaux.mjs) : les créneaux se règlent depuis le dashboard, qui rejoue ces tests
+const canaux = RESEAUX;
 const at = (s) => Date.parse(s);
 const MIN = 60e3;
 const HEURE = 3600e3;
@@ -56,11 +57,13 @@ test('un post planifié à ce passage même n’affiche pas d’heure initiale',
 test('jamais deux posts dans le même créneau : le second glisse au suivant', () => {
   const a = post('facebook', '2026-09-18T18:00:00Z'); // 20:00
   const b = post('facebook', '2026-09-18T18:20:00Z'); // 20:20, même créneau du soir
-  ordonnerFile({ items: [a, b], canaux: { facebook: canaux.facebook }, now: at('2026-09-18T14:01:00Z'), timeZone: TZ, rng: zero });
+  const changements = ordonnerFile({ items: [a, b], canaux: { facebook: canaux.facebook }, now: at('2026-09-18T14:01:00Z'), timeZone: TZ, rng: zero });
   assert.equal(paris(a.dueAt), '20:03');
   assert.equal(paris(b.dueAt), '08:03');
   assert.equal(dayKey(b.dueAt, TZ), '2026-09-19');
-  assert.match(b.raison, /occupait/);
+  // depuis le 14/12/2026, un post qui cède sa place n'affiche plus d'« heure recalculée » : le journal suffit
+  assert.match(changements[0].raison, /passe avant/);
+  assert.equal(b.raison, undefined);
 });
 
 test('plafond du jour : deux posts Facebook déjà publiés, le suivant part demain', () => {

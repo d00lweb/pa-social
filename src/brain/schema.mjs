@@ -4,6 +4,8 @@ import { z } from 'zod';
 export const DossierSchema = z.object({
   nature: z.enum(['actu_chaude', 'actu', 'evergreen']),
   sensible: z.boolean(),
+  // sujet daté (14/12/2026) : dernier jour où publier a encore un intérêt, « AAAA-MM-JJ » ; chaîne vide sinon
+  perime: z.string(),
   rubrique: z.string(),
   visuel: z.object({
     titre: z.string(),

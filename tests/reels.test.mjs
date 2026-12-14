@@ -5,7 +5,7 @@ import { controler, refusDossier, lieuDuReel, mettreEnForme, nomImage, empreinte
 import { minutage } from '../src/media/reel.mjs';
 import { cadre, jetons } from '../src/media/miniature.mjs';
 import { deuxLignes, largeur, REGLES } from '../src/media/accroche.mjs';
-import { candidates, choisirMusique, musiquesRecentes } from '../src/media/musique.mjs';
+import { candidates, choisirMusique, musiquesRecentes, titreExclu } from '../src/media/musique.mjs';
 import { publierReel, REEL_INVITES_MAX } from '../src/channels/instagram.mjs';
 import { GraphError } from '../src/channels/meta-graph.mjs';
 import { reelAEnvoyer, prochaineEcheanceReel, partagerReel, attendreEtPartagerReel, cleReel, aEnvoyer, REEL_DELAI } from '../src/channels/stories.mjs';
@@ -255,6 +255,11 @@ test('miniature : le sujet entier dans le cadre, l’accroche découpée autour 
 test('musique : assez longue, jamais une des dernières, jamais une exclue', async () => {
   const titres = [{ audio_id: '1', title: 'A', duration_in_ms: 90_000 }, { audio_id: '2', title: 'B', duration_in_ms: 20_000 }, { audio_id: '3', title: 'C', duration_in_ms: 60_000 }, { audio_id: '3', title: 'C', duration_in_ms: 60_000 }];
   assert.deepEqual(candidates(titres, { duree: 22, prises: ['1'] }).map((a) => a.audio_id), ['3'], 'déjà prise, trop courte, doublon');
+  // titre de fête, d'enfants ou de gag : jamais pris (mot entier, accents et casse ignorés)
+  const mots = ['birthday', 'kids', 'noel'];
+  assert.deepEqual(['Happy Birthday Kids Quirky', 'Chant de Noël', 'Happy Days', 'Skids on the road', ''].map((t) => titreExclu(t, mots)), [true, true, false, false, false]);
+  const fete = [{ audio_id: '5', title: 'Happy Birthday Kids Quirky', duration_in_ms: 90_000 }, { audio_id: '6', title: 'Happy Days', duration_in_ms: 90_000 }];
+  assert.deepEqual(candidates(fete, { duree: 20, motsExclus: mots }).map((a) => a.audio_id), ['6']);
   const history = [reelPublie('a', now - 3 * H, { reel: { musique: { id: '9' } } }), reelPublie('b', now - H, { reel: { musique: { id: '8' } } }), { channel: 'instagram', at: new Date(now).toISOString() }];
   assert.deepEqual(musiquesRecentes(history), ['8', '9']);
   const appels = [];

@@ -16,13 +16,17 @@ export function musiquesRecentes(history = [], n = REGLAGES().nePasReprendre ?? 
 
 const melange = (liste, hasard) => liste.map((x) => [hasard(), x]).sort((a, b) => a[0] - b[0]).map(([, x]) => x);
 
-// Les titres possibles (fonction pure) : assez longs, ni exclus ni déjà pris
-export function candidates(titres = [], { duree, prises = [], exclues = [] }) {
+// Un titre de fête, d'enfant ou de gag ne va sur aucun article (« Happy Birthday Kids Quirky », essai du 14/12/2026)
+const plat = (s) => String(s ?? '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+export const titreExclu = (titre, mots = []) => { const t = plat(titre).split(/[^a-z0-9]+/); return mots.some((m) => t.includes(plat(m))); };
+
+// Les titres possibles (fonction pure) : assez longs, ni exclus ni déjà pris, sans mot écarté dans le titre
+export function candidates(titres = [], { duree, prises = [], exclues = [], motsExclus = [] }) {
   const non = new Set([...prises, ...exclues].map(String));
   const vus = new Set();
   return titres.filter((a) => {
     const id = String(a?.audio_id ?? '');
-    if (!id || non.has(id) || vus.has(id) || !(a.duration_in_ms / 1000 >= duree + MARGE_S)) return false;
+    if (!id || non.has(id) || vus.has(id) || !(a.duration_in_ms / 1000 >= duree + MARGE_S) || titreExclu(a.title, motsExclus)) return false;
     vus.add(id);
     return true;
   });
@@ -36,7 +40,7 @@ export async function choisirMusique({ graph, ambiance = 'calme', duree, prises 
   for (const q of recherches) {
     let titres;
     try { titres = await graph.musiques(q); } catch (e) { log(`   Musique : recherche « ${q} » en échec (${sansSecret(e.message).slice(0, 160)})`); continue; }
-    for (const a of melange(candidates(titres, { duree, prises, exclues: r.exclues ?? [] }), hasard)) {
+    for (const a of melange(candidates(titres, { duree, prises, exclues: r.exclues ?? [], motsExclus: r.motsExclus ?? [] }), hasard)) {
       if (essais++ >= ESSAIS) return null;
       try {
         const detail = await graph.musique(a.audio_id);

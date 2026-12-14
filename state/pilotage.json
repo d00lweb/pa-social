@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-14T20:00:41.015Z",
+  "genereLe": "2026-12-14T20:20:40.219Z",
   "jour": "2026-12-14",
   "reseaux": {
     "instagram": {
@@ -108,11 +108,11 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 3,
-      "semaine": 15,
-      "total": 134,
-      "dernier": "2026-12-14T15:29:27.861Z",
-      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1827321799393700"
+      "aujourdhui": 4,
+      "semaine": 16,
+      "total": 135,
+      "dernier": "2026-12-14T20:32:25.079Z",
+      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1827627212696492"
     },
     "threads": {
       "actif": true,
@@ -192,7 +192,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36673",
       "titre": "Victime de Groland, le hameau de Grosland a dû changer de nom après 20 ans de panneaux volés",
       "lien": "https://passion-aquitaine.ouest-france.fr/groland-hameau-grosland-haute-vienne-panneaux-voles/",
-      "at": "2026-12-14T18:23:39.988Z",
+      "at": "2026-12-14T20:32:25.079Z",
       "reseaux": {
         "bluesky": {
           "texte": "À #Champnétery, le hameau de Grosland a payé cher sa ressemblance avec Groland 🗺️ Après une quinzaine de panneaux volés, il est devenu Grosland Haut et Grosland Bas, et la commune a même baptisé une passerelle du nom du président de la présipauté.\n➡️ Lire l’article",
@@ -201,6 +201,14 @@
           "reponse": null,
           "sujet": null,
           "publieLe": "2026-12-14T18:23:39.988Z"
+        },
+        "facebook": {
+          "texte": "Une quinzaine de panneaux volés en vingt ans : le hameau de Grosland a fini par être coupé en deux 🪧\nL’article en commentaire 👇🏻",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261213-73378ec4-fb.jpg",
+          "mode": "photo",
+          "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/groland-hameau-grosland-haute-vienne-panneaux-voles/",
+          "sujet": null,
+          "publieLe": "2026-12-14T20:32:25.079Z"
         }
       }
     },
@@ -375,6 +383,16 @@
   ],
   "publications": [
     {
+      "channel": "facebook",
+      "at": "2026-12-14T20:32:25.079Z",
+      "titre": "Victime de Groland, le hameau de Grosland a dû changer de nom après 20 ans de panneaux volés",
+      "lien": "https://passion-aquitaine.ouest-france.fr/groland-hameau-grosland-haute-vienne-panneaux-voles/",
+      "lienPost": "https://www.facebook.com/1720946116697936/posts/1827627212696492",
+      "format": "photo",
+      "texte": "Une quinzaine de panneaux volés en vingt ans : le hameau de Grosland a fini par être coupé en deux 🪧\nL’article en commentaire 👇🏻",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261213-73378ec4-fb.jpg"
+    },
+    {
       "channel": "bluesky",
       "at": "2026-12-14T18:23:39.988Z",
       "titre": "Victime de Groland, le hameau de Grosland a dû changer de nom après 20 ans de panneaux volés",
@@ -463,28 +481,9 @@
       "format": "card",
       "texte": "Un minuscule voyageur de l’océan Indien, emporté par une tempête jusqu’aux dunes de #Gironde 🌀 Le pétrel de Barau, qui vit à La Réunion, aurait été poussé par Kirk jusqu’au golfe de Gascogne.",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261214-49a0bd0a-bsky.jpg"
-    },
-    {
-      "channel": "threads",
-      "at": "2026-12-14T10:10:03.098Z",
-      "titre": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux",
-      "lien": "https://passion-aquitaine.ouest-france.fr/voiles-vignobles-2027-bordeaux-grands-voiliers/",
-      "lienPost": "https://www.threads.com/@lovaquitaine/post/Dg7Muxim67x",
-      "format": "reponse",
-      "texte": "Le dernier passage de la course à @villedebordeaux remonte à 1990. En juillet 2027, la ville ne sera plus une simple escale : ⛵ toute la flotte de la Tall Ships Races partira des quais pour La Corogne. Au programme, plus de 40 voiliers, dont une réplique de la Santa Maria de Christophe Colomb, et un village festif sur plus de trois kilomètres.\n@bordeauxmetropole",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261211-c7c75f0a-th.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-14T20:29:22.472Z",
-      "prochainPassage": "2026-12-14T21:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-22T20:03:57.780Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Victime de Groland, le hameau de Grosland a dû changer de nom après 20 ans de panneaux volés"
-    },
     {
       "channel": "instagram",
       "dueAt": "2026-12-14T21:14:56.219Z",
@@ -1055,7 +1054,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-14T20:00:45.872Z",
+    "genereLe": "2026-12-14T20:32:30.487Z",
     "posts": 122,
     "parReseau": {
       "facebook": {
@@ -1243,7 +1242,7 @@
       "threads": 41,
       "x": 7,
       "instagram": 26,
-      "facebook": 28,
+      "facebook": 29,
       "bluesky": 42
     },
     "abonnes": {

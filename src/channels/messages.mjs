@@ -112,6 +112,26 @@ export function partageStory({ rang, seul = false, titre, lienPost, comptes = []
   });
 }
 
+// Reel à partager en story (14/12/2026) : un message environ 30 min après un Reel, jamais pour un carrousel.
+// comptes : ceux que Meta a acceptés en tag, à mentionner dans la story (un bouton chacun, pour copier).
+export const COMPTES_REEL_MAX = 6;
+export function partageReel({ titre, lienPost, comptes = [] }) {
+  const a = comptes.slice(0, COMPTES_REEL_MAX);
+  return gabarit({
+    famille: 'afaire',
+    quoi: '🎬 Reel à partager en story',
+    sujet: titre,
+    lignes: [
+      'Ouvre le Reel, touche ✈️ puis « Ajouter à la story ».',
+      a.length ? `<b>À mentionner dans la story</b> : ${a.map((h) => `@${esc(h)}`).join(' ')}` : null,
+    ],
+    boutons: [
+      [lien('🎬 Ouvrir le Reel', lienPost)],
+      ...parTrois(a.map((h) => copie(`@${h}`, `@${h}`))),
+    ],
+  });
+}
+
 // ── ⚠️ Problèmes ───────────────────────────────────────────────────────────────
 // Raison d'un échec, en mots simples
 export function raisonCourte(err) {

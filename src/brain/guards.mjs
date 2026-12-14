@@ -23,10 +23,10 @@ export function similarity(a, b) {
 }
 
 // Chiffres sans séparateurs de milliers : « 2 500 » → « 2500 »
-const numbers = (s) => String(s).replace(/(\d)[   .](?=\d{3}\b)/g, '$1').match(/\d+(?:,\d+)?/g) ?? [];
+export const numbers = (s) => String(s).replace(/(\d)[   .](?=\d{3}\b)/g, '$1').match(/\d+(?:,\d+)?/g) ?? [];
 
 // Mots à majuscule hors début de ligne ou de phrase, hors hashtag : noms propres à retrouver dans les données
-function properNames(text) {
+export function properNames(text) {
   const out = [];
   for (const line of String(text).split('\n')) {
     for (const m of line.matchAll(/\p{Lu}[\p{L}’'-]{3,}/gu)) {

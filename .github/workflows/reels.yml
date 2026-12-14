@@ -1,0 +1,115 @@
+# Fabrique les vidéos des Reels Instagram, à part du passage qui publie (14/12/2026).
+# Le passage décide quel post part en Reel et en écrit le plan dans la file ; ici on monte la vidéo et sa
+# miniature, puis on les dépose sur le site. Ce travail n'écrit aucun état et ne publie rien : s'il échoue
+# ou tarde, le passage publie le carrousel comme d'habitude.
+name: Reels
+
+on:
+  # après chaque passage terminé (réussi ou non) : c'est lui qui a pu écrire un nouveau plan
+  workflow_run:
+    workflows: ['Publication réseaux sociaux']
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      essai:
+        description: "Essai sans publier : mots du titre d'un article de la file (« * » = le plus récent)"
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+
+# son propre verrou : un montage ne retarde jamais une publication
+concurrency:
+  group: pa-social-reels
+  cancel-in-progress: false
+
+jobs:
+  reels:
+    # Lancé à la main (essai, ou montage si la publication est ouverte), ou après un passage de CE dépôt :
+    # un workflow du même nom venu d'une demande de fusion extérieure ne déclenche rien ici.
+    if: >-
+      (github.event_name == 'workflow_dispatch' && (inputs.essai != '' || vars.PUBLISH_ENABLED == 'true'))
+      || (github.event_name == 'workflow_run' && vars.PUBLISH_ENABLED == 'true'
+          && github.event.workflow_run.event != 'pull_request'
+          && github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      # Actions épinglées au commit, comme dans publish.yml (ce travail a lui aussi le secret SOCIAL sous la main)
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+
+      # Sans installation et sans secret : la plupart des tours n'ont rien à fabriquer et s'arrêtent ici
+      - name: Y a-t-il un Reel à fabriquer ?
+        id: tri
+        env:
+          ESSAI: ${{ inputs.essai }}
+        run: |
+          if [ -n "$ESSAI" ]; then
+            echo "a_faire=true" >> "$GITHUB_OUTPUT"
+          else
+            node scripts/reel-rendre.mjs --a-faire
+          fi
+
+      - if: steps.tri.outputs.a_faire == 'true'
+        run: npm ci
+
+      - name: Version de Playwright
+        if: steps.tri.outputs.a_faire == 'true'
+        id: pw
+        run: echo "version=$(node -p "require('./node_modules/playwright/package.json').version")" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        if: steps.tri.outputs.a_faire == 'true'
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ steps.pw.outputs.version }}
+
+      - name: Navigateur du rendu et ffmpeg
+        if: steps.tri.outputs.a_faire == 'true'
+        run: |
+          for essai in 1 2 3; do
+            if npx playwright install --with-deps chromium; then break; fi
+            if [ "$essai" -eq 3 ]; then
+              echo "::warning::Paquets Ubuntu injoignables : navigateur installé sans eux"
+              npx playwright install chromium
+            else
+              sleep $((essai * 20))
+            fi
+          done
+          # ffmpeg vient d'Ubuntu, pas de npm : le passage qui publie n'en dépend pas
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update -qq || true
+            sudo apt-get install -y -qq ffmpeg
+          fi
+          ffmpeg -hide_banner -version | head -n 1
+
+      # Le secret SOCIAL contient le .env complet : écrit après les installations, seulement s'il y a un montage
+      - name: Préparer .env
+        if: steps.tri.outputs.a_faire == 'true'
+        env:
+          SOCIAL: ${{ secrets.SOCIAL }}
+        run: printf '%s\n' "$SOCIAL" > .env
+
+      - name: Fabriquer
+        if: steps.tri.outputs.a_faire == 'true'
+        env:
+          ESSAI: ${{ inputs.essai }}
+        run: |
+          if [ -n "$ESSAI" ]; then
+            if [ "$ESSAI" = "*" ]; then ESSAI=""; fi
+            node --env-file=.env scripts/reel-rendre.mjs "--essai=$ESSAI"
+          else
+            node --env-file=.env scripts/reel-rendre.mjs
+          fi
+
+      - name: Effacer .env
+        if: always()
+        run: rm -f .env

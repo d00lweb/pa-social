@@ -251,6 +251,7 @@ Quatre idées, expliquées simplement. Chacune est indépendante : on en prend u
 Aujourd'hui nous publions des images fixes. Le programme fabriquerait une petite vidéo verticale à partir de la même photo : léger mouvement, titre qui apparaît, sous-titres. Publiée en Reel sur Instagram et Facebook, et en vidéo sur Threads et Bluesky.
 *Pourquoi :* la vidéo est le format le plus poussé par ces réseaux ; à contenu égal, elle est montrée à bien plus de monde.
 *Ce que ça coûte :* rien de plus en argent, mais chaque publication prend une minute de calcul supplémentaire.
+*Le 14/12/2026 :* fait autrement, sur Instagram seulement et en test de trois semaines : un Reel de 20 à 25 s monté avec les photos de l'article (au moins 3), à la place de son carrousel, un par jour au plus. Voir le README, « Reels Instagram ».
 
 **2. Recyclage des articles intemporels**
 Certains articles ne périment pas : un château, une légende, une recette. Le programme les repère déjà (`nature: evergreen`). L'idée est de les republier six mois plus tard, avec un texte entièrement réécrit et un visuel différent, pour que personne ne voie de répétition.

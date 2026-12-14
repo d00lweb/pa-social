@@ -5,7 +5,7 @@
 // entremêlés). Rien la nuit, rien rattrapé le matin. Un envoi par message, gardé 30 jours (unSeul).
 import { config } from '../core/config.mjs';
 import { etatDesProblemes, unSeul, nuit } from './problemes.mjs';
-import { partageStory, notificationActive } from './messages.mjs';
+import { partageStory, partageReel, notificationActive } from './messages.mjs';
 import { envoyerMessage } from './telegram.mjs';
 
 const MIN = 60_000;
@@ -13,13 +13,75 @@ export const FENETRES = { 1: [25, 70], 2: [85, 150] };
 export const ECART_MIN = 45;
 export const cle = (rang, guid) => `story${rang}:${guid}`;
 
-// le dernier carrousel Instagram publié (un post supprimé ne compte pas)
+// le dernier carrousel Instagram publié (un post supprimé ne compte pas ; un Reel a son propre message)
 export function dernierCarrousel(history = []) {
   for (let i = history.length - 1; i >= 0; i--) {
     const e = history[i];
-    if (e?.channel === 'instagram' && e.at && !e.supprime) return e;
+    if (e?.channel === 'instagram' && e.at && !e.supprime && e.format !== 'reel') return e;
   }
   return null;
+}
+
+// ── Reel (14/12/2026, décision de Rem) : pas de story automatique, l'API ne repartage pas un Reel. Un seul
+// message Telegram, environ 30 min après la publication, avec le lien du Reel et les comptes à mentionner.
+// Jamais pour un carrousel. La nuit (22 h – 8 h), il attend le matin ; au-delà de 12 h, il ne part plus.
+export const REEL_DELAI = 30;
+export const REEL_FIN = 12 * 60;
+export const cleReel = (guid) => `storyreel:${guid}`;
+
+export function dernierReel(history = []) {
+  for (let i = history.length - 1; i >= 0; i--) {
+    const e = history[i];
+    if (e?.channel === 'instagram' && e.format === 'reel' && e.at && !e.supprime) return e;
+  }
+  return null;
+}
+
+// Le Reel dont le message est dû maintenant, ou null (fonction pure)
+export function reelAEnvoyer({ history = [], envoyes = {}, now = Date.now() }) {
+  const r = dernierReel(history);
+  if (!r || envoyes[cleReel(r.guid)]) return null;
+  const age = (now - Date.parse(r.at)) / MIN;
+  return age >= REEL_DELAI && age <= REEL_FIN ? r : null;
+}
+
+// L'heure où le message du dernier Reel deviendra dû (ms), ou null
+export function prochaineEcheanceReel({ history = [], envoyes = {}, now = Date.now() }) {
+  const r = dernierReel(history);
+  if (!r || envoyes[cleReel(r.guid)]) return null;
+  const du = Date.parse(r.at) + REEL_DELAI * MIN;
+  return du > now ? du : null;
+}
+
+// comptes à mentionner : ceux que Meta a acceptés (même si un tag a dû être retiré pour publier le Reel)
+const comptesDuReel = (r) => (r.reel?.aMentionner?.length ? r.reel.aMentionner : (r.tags?.poses ?? []).map((t) => t.handle)).filter(Boolean);
+
+// Envoie le message s'il est dû. Rend vrai s'il est parti.
+export async function partagerReel({ history, now = Date.now(), log = console.log, envoyer = envoyerMessage, actif = notificationActive('reel-story') }) {
+  if (!actif || nuit(now, config.timezone)) return false;
+  const { envoyes } = await etatDesProblemes();
+  const r = reelAEnvoyer({ history, envoyes, now });
+  if (!r) return false;
+  // sans lien direct du Reel (relevé au passage suivant), on attend
+  if (!r.lienPost) {
+    log(`   Reel « ${r.titre} » : lien pas encore connu, message au passage suivant`);
+    return false;
+  }
+  const message = partageReel({ titre: r.titre, lienPost: r.lienPost, comptes: comptesDuReel(r) });
+  if (!(await unSeul(cleReel(r.guid), () => envoyer(message, { type: 'reel-story' }), { maintenant: now }))) return false;
+  log(`   Reel à partager en story, message envoyé sur Telegram : ${r.titre}`);
+  return true;
+}
+
+// En fin de passage : si le message tombe avant la limite du passage, on l'attend puis on l'envoie
+export async function attendreEtPartagerReel({ history, debut, log = console.log, attendre = (ms) => new Promise((r) => setTimeout(r, ms)), maintenant = () => Date.now(), actif = notificationActive('reel-story'), envoyer = envoyerMessage }) {
+  if (!actif) return;
+  const { envoyes } = await etatDesProblemes();
+  const prochaine = prochaineEcheanceReel({ history, envoyes, now: maintenant() });
+  if (!prochaine || prochaine > limiteDuPassage(debut)) return;
+  log(`Reel à partager : message dû à ${new Date(prochaine).toISOString().slice(11, 16)} UTC, attente de ${Math.round((prochaine - maintenant()) / 1000)} s`);
+  await attendre(Math.max(0, prochaine - maintenant()) + 5000);
+  await partagerReel({ history, now: maintenant(), log, actif, envoyer });
 }
 
 // Ce qui est dû maintenant, sans rien envoyer (fonction pure). envoyes : clé → date ISO d'envoi.

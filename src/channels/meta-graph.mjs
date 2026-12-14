@@ -66,6 +66,26 @@ export function createGraph({ userId, token, version }) {
       return id;
     },
 
+    // Reel (14/12/2026) : une vidéo 9:16 déjà en ligne, sa miniature, les tags (sans position), les invités
+    // à cosigner (3 au plus) et le lieu. `share_to_feed` : le Reel paraît aussi dans le fil et la grille.
+    async createReel(videoUrl, caption, { coverUrl, userTags, collaborators, locationId } = {}) {
+      const params = { media_type: 'REELS', video_url: videoUrl, caption, share_to_feed: 'true' };
+      if (coverUrl) params.cover_url = coverUrl;
+      if (userTags?.length) params.user_tags = JSON.stringify(userTags.map((u) => ({ username: u.username })));
+      if (collaborators?.length) params.collaborators = JSON.stringify(collaborators);
+      if (locationId) params.location_id = String(locationId);
+      const { id } = await call('POST', `${userId}/media`, params);
+      return id;
+    },
+
+    // Musiques de la bibliothèque de Meta (libres pour un Reel) : [{ audio_id, title, display_artist, duration_in_ms }]
+    async musiques(recherche = '') {
+      const json = await call('GET', 'ig_audio', { audio_type: 'music', user_id: userId, ...(recherche ? { search_query: recherche } : {}) });
+      return json.audio ?? [];
+    },
+    // Une musique et son adresse de téléchargement (valable peu de temps)
+    musique: (audioId) => call('GET', String(audioId), { user_id: userId }),
+
     // Meta télécharge l'image pendant cette attente
     async waitFinished(id, { interval = 2000, tries = 30 } = {}) {
       for (let i = 1; i <= tries; i++) {
@@ -93,6 +113,18 @@ export function createGraph({ userId, token, version }) {
           await sleep(attentes[i]);
         }
       }
+    },
+
+    // État d'un conteneur : IN_PROGRESS, FINISHED, PUBLISHED, ERROR, EXPIRED
+    async etatConteneur(id) {
+      const { status_code: code } = await call('GET', id, { fields: 'status_code' });
+      return code ?? null;
+    },
+
+    // Derniers posts du compte, le plus récent d'abord : [{ id, media_product_type, timestamp }]
+    async derniersPosts(n = 5) {
+      const { data } = await call('GET', `${userId}/media`, { fields: 'id,media_product_type,timestamp', limit: String(n) });
+      return data ?? [];
     },
 
     // Invitations à cosigner d'un post : [{ username, invite_status }] (Accepted, Pending…)

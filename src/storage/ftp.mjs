@@ -105,14 +105,35 @@ export async function uploadFiles(files, { host, user, pass, dir }) {
 }
 
 // Meta télécharge l'image : elle doit être servie publiquement en JPEG
-export async function assertPublic(url) {
+// `type` : début du type attendu (« image/ » par défaut, « video/ » pour un Reel)
+export async function assertPublic(url, { type: attendu = 'image/' } = {}) {
   // sans délai, une réponse qui ne vient jamais fige toute l'exécution
   const res = await fetch(url, { cache: 'no-store', redirect: 'manual', signal: AbortSignal.timeout(20000) }).catch((e) => {
     throw new Error(`Image non accessible publiquement (délai, ${e.name === 'TimeoutError' ? 'aucune réponse en 20 s' : e.cause?.code ?? e.message}) : ${url}`);
   });
   await res.body?.cancel();
   const type = res.headers.get('content-type') ?? '';
-  if (!res.ok || !type.startsWith('image/')) {
+  if (!res.ok || !type.startsWith(attendu)) {
     throw new Error(`Image non accessible publiquement (${res.status} ${type}) : ${url}`);
   }
+}
+
+// Reels : les vidéos déjà publiées (Meta en garde sa copie) ne restent pas sur le site. Retire les fichiers
+// dont le nom finit par `suffixe` et qui ont plus de `jours` jours. Rend les noms retirés.
+export async function supprimerAnciens({ host, user, pass, dir }, { suffixe, jours, maintenant = Date.now() }) {
+  const [hostname, port = '21'] = host.split(':');
+  const client = await ouvrir({ hostname, port: Number(port), user, pass });
+  const retires = [];
+  try {
+    if (dir && dir !== '/') await client.cd(dir);
+    for (const f of await client.list()) {
+      const date = f.modifiedAt instanceof Date ? f.modifiedAt.getTime() : NaN;
+      if (!f.isFile || !f.name.endsWith(suffixe) || !(maintenant - date > jours * 24 * 3600e3)) continue;
+      await client.remove(f.name);
+      retires.push(f.name);
+    }
+  } finally {
+    client.close();
+  }
+  return retires;
 }

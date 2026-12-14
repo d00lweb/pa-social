@@ -1,0 +1,22 @@
+{
+  "_aide": "Reels Instagram (14/12/2026, test de trois semaines décidé par la rédaction). Un article d'au moins 3 photos créditées sort en Reel à la place de son carrousel, un par jour au plus ; tout le reste part en carrousel, comme avant. La vidéo est fabriquée à part (workflow « Reels ») et déposée sur le site : si elle n'est pas prête ou si Meta la refuse, le carrousel part à sa place. « actif: false » coupe tout : plus aucun Reel, plus aucune vidéo fabriquée.",
+  "actif": false,
+  "effort": "medium",
+  "appelsParJour": 4,
+  "parJour": 1,
+  "photosMin": 3,
+  "plansMax": 5,
+  "dureeMax": 25,
+  "largeurMin": 1000,
+  "garderJours": 5,
+  "_musique": "Bibliothèque de Meta (libre pour un Reel), choisie selon l'ambiance du sujet. Jamais un morceau des « nePasReprendre » derniers Reels. « exclues » : identifiants de morceaux à ne plus jamais prendre.",
+  "musique": {
+    "nePasReprendre": 10,
+    "recherches": {
+      "calme": ["acoustic guitar", "piano", "ambient", "calm"],
+      "entrainant": ["upbeat acoustic", "feel good", "indie folk", "happy"],
+      "grave": ["cinematic", "documentary", "emotional piano"]
+    },
+    "exclues": []
+  }
+}

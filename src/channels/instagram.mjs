@@ -9,8 +9,9 @@ import { createRenderer } from '../media/render.mjs';
 import { uploadFiles, assertPublic } from '../storage/ftp.mjs';
 import { createGraph, GraphError } from './meta-graph.mjs';
 import { MAX_MENTIONS, COLLABORATEURS_MAX } from '../brain/comptes.mjs';
-import { GuardError, DeferError, sansSecret } from '../core/errors.mjs';
+import { GuardError, DeferError, sansSecret, panneReseau } from '../core/errors.mjs';
 import { config, fromRoot } from '../core/config.mjs';
+import { traceReel } from './reels.mjs';
 
 export const id = 'instagram';
 
@@ -47,7 +48,9 @@ export function buildCaption(dossier, description) {
 }
 
 // Rendu des 3 visuels + garde-fous de contenu ; GuardError si l'article ne peut pas être publié
-export async function prepare(article, { dossier = fallbackDossier(article), renderer: shared, log = console.log } = {}) {
+// reel : { videoUrl, coverUrl, fiche } quand la vidéo de ce post est prête (src/channels/reels.mjs) ; le carrousel est
+// préparé dans tous les cas, il part si Meta refuse le Reel
+export async function prepare(article, { dossier = fallbackDossier(article), renderer: shared, log = console.log, reel = null } = {}) {
   log(`\n━━ ${article.title}\n   ${article.link}`);
   const parts = splitAround(dossier.visuel.titre, dossier.visuel.surlignage);
   const description = frenchTypography(article.description);
@@ -135,7 +138,7 @@ export async function prepare(article, { dossier = fallbackDossier(article), ren
   if (problems.length) throw new GuardError(article, problems);
   // textes alternatifs, image par image
   const alts = [v.texte_alternatif ?? '', n ? `${v.sujet}. L’essentiel : ${v.essentiel.map((f) => `${f.gros}, ${f.texte}`).join('. ')}` : (v.description ?? ''), ...(n === 3 ? [alt3] : [])];
-  return { article, dossier, files, alts, caption: buildCaption(dossier, description) };
+  return { article, dossier, files, alts, caption: buildCaption(dossier, description), ...(reel?.videoUrl ? { reel } : {}) };
 }
 
 // 2ᵉ photo de l'article pour la 3ᵉ slide : une autre que celle du titre, jamais une image générée par IA,
@@ -248,7 +251,79 @@ export async function creerCarrousel(graph, children, caption, { locationId = nu
   }
 }
 
-// Carrousel Instagram + story envoyée sur Telegram
+// Reel (14/12/2026) : la vidéo déjà en ligne, sa miniature, les tags que Meta vient d'accepter sur la 1ʳᵉ image,
+// trois invités au plus, le lieu. Meta refuse ? On retire les invitations, puis le lieu, puis les tags.
+// Rend { mediaId, collaborateurs, poses } ou null : le carrousel part alors à sa place, dans le même passage.
+// Une limite, une restriction, un jeton refusé remontent tels quels. Réponse douteuse au moment de publier :
+// le conteneur dit si le Reel est sorti quand même (reelSorti) ; il ne faut jamais publier deux fois.
+export const REEL_INVITES_MAX = 3;
+
+// Meta a répondu par une erreur douteuse à la publication : le Reel est-il sorti quand même ?
+// Rend son identifiant, null s'il n'est pas sorti ; publié mais introuvable : on bloque, pas de carrousel par-dessus.
+async function reelSorti(graph, conteneur, { depuis, attentes = [0, 5000, 15000], log }) {
+  let publie = false;
+  for (const ms of attentes) {
+    if (ms) await new Promise((r) => setTimeout(r, ms));
+    const etat = await graph.etatConteneur(conteneur).catch(() => null);
+    if (etat !== 'PUBLISHED') continue;
+    publie = true;
+    const posts = await graph.derniersPosts(5).catch(() => []);
+    const reel = posts.find((p) => p.media_product_type === 'REELS' && Date.parse(p.timestamp) >= depuis - 60e3);
+    if (reel) { log('   Reel sorti malgré une réponse en erreur de Meta'); return reel.id; }
+  }
+  if (publie) throw Object.assign(new Error('Reel publié chez Instagram mais introuvable par l’API'), { reelIntrouvable: true });
+  return null;
+}
+export async function publierReel(graph, { videoUrl, coverUrl, caption, userTags = [], collaborators = [], locationId = null }, { log = console.error, attente = { interval: 5000, tries: 36 }, limiteMs = 6 * 60e3, doute, maintenant = () => Date.now() } = {}) {
+  const invites = collaborators.slice(0, REEL_INVITES_MAX);
+  const variantes = [
+    { userTags, collaborators: invites, locationId },
+    ...(invites.length ? [{ userTags, collaborators: [], locationId }] : []),
+    ...(locationId ? [{ userTags, collaborators: [], locationId: null }] : []),
+    ...(userTags.length ? [{ userTags: [], collaborators: [], locationId: null }] : []),
+  ];
+  const debut = maintenant();
+  for (const [i, v] of variantes.entries()) {
+    if (maintenant() - debut > limiteMs) { log('   Reel : trop long à préparer chez Meta'); return null; }
+    const suite = i + 1 < variantes.length ? ' — nouvel essai allégé' : '';
+    let id;
+    try {
+      id = await graph.createReel(videoUrl, caption, { coverUrl, ...v });
+    } catch (err) {
+      if (sousRestriction(err)) throw err;
+      // panne (réseau, réponse illisible) : rien n'est créé, le carrousel suit son cours
+      if (!(err instanceof GraphError) || panneReseau(err)) { log(`   Reel : ${raisonPublique(err)}`); return null; }
+      log(`   Reel refusé : ${raisonPublique(err)}${suite}`);
+      continue;
+    }
+    try {
+      await graph.waitFinished(id, attente);
+    } catch (err) {
+      if (sousRestriction(err)) throw err;
+      // vidéo en erreur ou pas prête chez Meta : ni un tag ni une invitation n'y sont pour rien, on n'en crée pas d'autre
+      log(`   Reel : ${raisonPublique(err)}`);
+      return null;
+    }
+    try {
+      const mediaId = await graph.publish(id);
+      return { mediaId, collaborateurs: v.collaborators, poses: v.userTags.map((u) => u.username), lieu: Boolean(v.locationId) };
+    } catch (err) {
+      if (err?.code === 9007 || err?.subcode === 2207027) { log(`   Reel pas publiable chez Meta : ${raisonPublique(err)}`); return null; }
+      // Seul un refus net de Meta permet un nouvel essai allégé. Limite, panne, réponse douteuse : on ne sait pas
+      // si le Reel est sorti, l'erreur remonte et rien d'autre n'est publié dans ce passage.
+      if (!refusCertain(err) || panneReseau(err)) {
+        if (sousRestriction(err)) throw err;
+        const sorti = await reelSorti(graph, id, { depuis: debut, attentes: doute, log });
+        if (!sorti) throw err;
+        return { mediaId: sorti, collaborateurs: v.collaborators, poses: v.userTags.map((u) => u.username), lieu: Boolean(v.locationId) };
+      }
+      log(`   Reel refusé à la publication : ${raisonPublique(err)}${suite}`);
+    }
+  }
+  return null;
+}
+
+// Carrousel Instagram, ou Reel quand sa vidéo est prête
 export async function publish(pkg, { channel }) {
   const graph = createGraph({ userId: process.env.IG_USER_ID, token: process.env.IG_TOKEN, version: process.env.GRAPH_VERSION });
   const { usage } = await graph.publishingLimit();
@@ -270,12 +345,40 @@ export async function publish(pkg, { channel }) {
 
   // la 1ʳᵉ image porte la description du sujet ; la 2ᵉ n'est que du texte, son texte alternatif est ce texte
   const alts = pkg.alts ?? [pkg.dossier.visuel?.texte_alternatif ?? '', pkg.dossier.visuel?.description ?? ''];
+  // trace des tags (03/12/2026) : qui, pourquoi (échelon, rôle, preuve), et ce que Meta a accepté
+  const detail = (h) => {
+    const c = comptes.find((x) => x.handle === h) ?? {};
+    return { handle: h, nom: c.nom ?? '', echelon: c.echelon ?? null, role: c.role ?? null, preuve: c.preuve ?? null, abonnes: c.abonnes ?? null };
+  };
+  const traceDe = (t) => ({ poses: t.poses.map(detail), refuses: t.refuses.map((r) => ({ ...detail(r.handle), raison: r.raison })), incertains: (t.incertains ?? []).map((r) => ({ ...detail(r.handle), raison: r.raison })) });
   const children = [];
   let tags = { poses: [], refuses: [] };
   for (const [i, url] of images.entries()) {
     const { id: enfant, trace } = await creerImage(graph, url, i === 0 ? userTags : [], alts[i]);
     if (i === 0) tags = trace;
     children.push(enfant);
+    // Reel : tenté dès que les tags sont triés sur la 1ʳᵉ image ; refusé, le carrousel continue
+    if (i === 0 && pkg.reel?.videoUrl) {
+      const acceptes = userTags.filter((u) => tags.poses.includes(u.username));
+      let reel;
+      try {
+        reel = await publierReel(graph, { videoUrl: pkg.reel.videoUrl, coverUrl: pkg.reel.coverUrl, caption: pkg.caption, userTags: acceptes, collaborators: invites.filter((h) => tags.poses.includes(h)), locationId: lieu?.id ?? null });
+      } catch (err) {
+        // l'échec vient de l'essai du Reel : le passage le note, l'article repartira en carrousel
+        // sorti mais introuvable : l'article est bloqué, aucun carrousel ne part par-dessus
+        if (err?.reelIntrouvable) throw Object.assign(new GuardError(pkg.article, [`${err.message} : rien d’autre n’est publié pour cet article. Le Reel est à vérifier sur le compte.`]), { reelTente: true });
+        if (err && typeof err === 'object') err.reelTente = true;
+        throw err;
+      }
+      if (reel) {
+        console.log(`   Reel publié${reel.collaborateurs.length ? ` · invités : ${reel.collaborateurs.map((h) => `@${h}`).join(' ')}` : ''}`);
+        const lien = await graph.permalink(reel.mediaId).catch(() => null);
+        // tags acceptés sur l'image mais retirés pour faire passer le Reel : notés incertains, jamais contre le compte
+        const retires = tags.poses.filter((h) => !reel.poses.includes(h)).map((h) => ({ handle: h, raison: 'retiré pour publier le Reel' }));
+        return { mediaId: reel.mediaId, lien, collaborateurs: reel.collaborateurs, format: 'reel', reel: traceReel(pkg.reel, tags.poses), tags: traceDe({ poses: reel.poses, refuses: tags.refuses, incertains: [...(tags.incertains ?? []), ...retires] }) };
+      }
+      console.error('   Reel non publié : le carrousel part à sa place');
+    }
   }
   for (const child of children) await graph.waitFinished(child);
   // seulement un compte dont le tag est passé
@@ -303,12 +406,6 @@ export async function publish(pkg, { channel }) {
   // permalien pour l'avis Telegram : un échec ici ne doit rien casser, le post est déjà en ligne
   const lien = await graph.permalink(mediaId).catch(() => null);
 
-  // story : plus de message ici depuis le 03/12/2026 ; deux messages « partage en story » partent
-  // ensuite, au bon moment, depuis src/channels/stories.mjs
-  // trace des tags (03/12/2026) : qui, pourquoi (échelon, rôle, preuve), et ce que Meta a accepté
-  const detail = (h) => {
-    const c = comptes.find((x) => x.handle === h) ?? {};
-    return { handle: h, nom: c.nom ?? '', echelon: c.echelon ?? null, role: c.role ?? null, preuve: c.preuve ?? null, abonnes: c.abonnes ?? null };
-  };
-  return { mediaId, lien, collaborateurs: proposes, tags: { poses: tags.poses.map(detail), refuses: tags.refuses.map((r) => ({ ...detail(r.handle), raison: r.raison })), incertains: (tags.incertains ?? []).map((r) => ({ ...detail(r.handle), raison: r.raison })) } };
+  // story : plus de message ici depuis le 03/12/2026 (src/channels/stories.mjs)
+  return { mediaId, lien, collaborateurs: proposes, tags: traceDe(tags) };
 }

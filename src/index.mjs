@@ -26,7 +26,8 @@ import { telegramEnabled, send, sendPhotos, getUpdates, answerCallback, clearBut
 import { buildPreviewText, previewButtons } from './channels/preview.mjs';
 import { esc, publicationRatee, raisonCourte, jetonRefuse, pauseAuto, flux as fluxMessage, picRefus, passageEnEchec, messageRegle } from './channels/messages.mjs';
 import { signaler, regler, ajouterCause, retirerCause, distribuer, ouverts, etatDesProblemes, activerDisque } from './channels/problemes.mjs';
-import { partagerStories, attendreEtPartager } from './channels/stories.mjs';
+import { partagerStories, attendreEtPartager, partagerReel, attendreEtPartagerReel } from './channels/stories.mjs';
+import { preparerReels, reelPret, reelsActifs } from './channels/reels.mjs';
 import * as instagram from './channels/instagram.mjs';
 import * as x from './channels/x.mjs';
 import * as bluesky from './channels/bluesky.mjs';
@@ -173,7 +174,9 @@ function fileText({ queue, now }) {
 // /aide : ce que le bot envoie, puis les commandes (22/11/2026)
 const HELP = [
   '💬 <b>Ce que je t’envoie</b>',
-  '📌 <b>À faire</b> : rien pour l’instant. Le kit X et la story à poster sont arrêtés depuis le 03/12 ; bientôt, deux messages pour partager chaque carrousel en story.',
+  reelsActifs()
+    ? '📌 <b>À faire</b> : après chaque Reel Instagram (un par jour au plus), un message environ 30 min plus tard pour le partager en story, avec les comptes à mentionner. Rien pour les carrousels.'
+    : '📌 <b>À faire</b> : rien pour l’instant. Le kit X et les messages de partage en story sont arrêtés.',
   '⚠️ <b>Problème</b> : seulement quand il faut agir (article pas parti, jeton refusé ou bientôt fini, réseau en pause, site ou rédacteur injoignable, budget dépassé). Un message, un rappel par semaine au plus, puis ✅ <b>Réglé</b>. Rien entre 22 h et 8 h.',
   'Les chiffres sont dans le dashboard, onglet Réseaux sociaux.',
   '',
@@ -513,15 +516,23 @@ async function execute({ history, queue, memory, controls, now, items: articles 
       const dossierPub = channel.id === 'instagram' && item.dossier.comptes?.instagram
         ? { ...item.dossier, comptes: { ...item.dossier.comptes, instagram: appliquerRepos(item.dossier.comptes.instagram, memory?.tagsDates ?? {}, Date.now()) } }
         : item.dossier;
+      // Instagram : le Reel de ce post, si sa vidéo est en ligne et qu'aucun Reel n'est sorti aujourd'hui ; sinon le carrousel
+      let reel = null;
+      let reelManque = null;
+      if (channel.id === 'instagram' && item.reel?.plan) {
+        const etat = await reelPret(item, { history, dossier: dossierPub, now: Math.max(Date.now(), item.dueAt) });
+        if (etat?.videoUrl) reel = etat;
+        else if (etat?.raison) { reelManque = etat.raison; console.log(`   Reel prévu mais pas publié en Reel (${etat.raison}) : carrousel`); }
+      }
       // Facebook : history (visuel Instagram réutilisable), quand (le jour fixe le format) ; plus de repli en lien au dernier essai (05/12/2026)
-      const pkg = await impl.prepare(item.article, { dossier: dossierPub, history, quand: Math.max(Date.now(), item.dueAt) });
+      const pkg = await impl.prepare(item.article, { dossier: dossierPub, history, quand: Math.max(Date.now(), item.dueAt), ...(reel ? { reel } : {}) });
       // minute de départ fixée à l'avance par ordonnerFile : on l'attend, les visuels déjà prêts
       const attente = item.dueAt - Date.now();
       if (attente > 0) {
         console.log(`Départ ${channel.id} à ${paris(item.dueAt)} : attente de ${Math.round(attente / 1000)} s`);
         await new Promise((r) => setTimeout(r, attente));
       }
-      const { mediaId, lien: publieLien = null, collaborateurs = [], tags = null } = await impl.publish(pkg, { channel });
+      const { mediaId, lien: publieLien = null, collaborateurs = [], tags = null, format: formatPublie = null, reel: reelPublie = null } = await impl.publish(pkg, { channel });
       // Lien direct, tout de suite : Instagram ne le renvoie pas à la publication, et sans lui le
       // message Telegram n'aurait pas de bouton pour aller voir le post. En cas d'échec, la reprise
       // de completerLiens le retrouvera au passage suivant.
@@ -539,7 +550,11 @@ async function execute({ history, queue, memory, controls, now, items: articles 
         titre: item.article.title,
         lien: item.article.link,
         lienPost,
-        format: pkg.mode ?? null,
+        // Instagram : « reel » quand le post est sorti en Reel ; un carrousel reste sans format
+        format: formatPublie ?? pkg.mode ?? null,
+        ...(reelPublie ? { reel: reelPublie } : {}),
+        // un Reel était prévu, le carrousel est parti à sa place : la raison, pour le suivi du test
+        ...(!reelPublie && (reelManque || reel) ? { reelManque: reelManque ?? 'refusé par Instagram' } : {}),
         // Facebook : format du jour, quand la publication a dû partir autrement (repli en lien)
         ...(pkg.formatPrevu && pkg.formatPrevu !== pkg.mode ? { formatPrevu: pkg.formatPrevu } : {}),
         // Instagram : les tags réellement posés, pas ceux prévus (03/12/2026)
@@ -558,6 +573,8 @@ async function execute({ history, queue, memory, controls, now, items: articles 
       // plus de « publication faite » sur Telegram (22/11/2026) ; un jeton qui publie de nouveau est réglé
       await retirerCause(`jeton:${jetonDe(channel.id)}`, channel.id, { message: messageRegle(`Jeton ${JETONS[jetonDe(channel.id)] ?? NAMES[channel.id]} : les publications reprennent.`) });
     } catch (err) {
+      // un Reel n'a droit qu'à un essai : après un échec pendant sa publication, l'article repartira en carrousel
+      if (err?.reelTente && item.reel?.plan) item.reel = { non: 'Reel abandonné après un échec de publication', le: new Date().toISOString() };
       if (err instanceof DeferError) {
         item.dueAt = now + HOUR;
         console.log(`Reporté ${channel.id} (${err.message}) → ${paris(item.dueAt)}`);
@@ -687,6 +704,8 @@ async function main() {
     await annuler(ctx);
     // partage en story du dernier carrousel, s'il est dû (deux messages Telegram, 03/12/2026)
     await partagerStories({ history, now: Date.now() }).catch((e) => console.error(`Partage en story : ${e.message}`));
+    // Reel sorti il y a 30 min ou plus : le message pour le partager en story (14/12/2026)
+    await partagerReel({ history, now: Date.now() }).catch((e) => console.error(`Reel à partager : ${e.message}`));
     await plan(items, ctx);
     canauxDuPassage.clear();
     await ordonner(ctx);
@@ -701,6 +720,10 @@ async function main() {
     await regler('site', { silencieux: true }); // ancien message « photos refusées » (05/12 matin), remplacé par « refus »
     // ce qui a été reporté pendant le passage (échec, quota) retrouve aussitôt une heure valable
     await ordonner(ctx);
+    // Reels : le prochain post Instagram qui s'y prête reçoit son plan (photos, textes) ; la vidéo est fabriquée
+    // à part, après ce passage (workflow « Reels »). Jamais bloquant.
+    // pas dans un passage déjà long : le plan attendra le suivant
+    if (reelsActifs() && Date.now() - debutPassage < 20 * 60e3) await preparerReels({ queue, history, memory, now: Date.now() }).catch((e) => console.error(`Reels : ${sansSecret(e.message)}`));
 
     // Mesure : relevé des interactions, rapports dus, puis instantané pour la page de pilotage.
     // Lecture seule côté réseaux, et aucun réglage n'est modifié automatiquement.
@@ -745,6 +768,7 @@ async function main() {
   }
   // l'état est enregistré : un message de partage dû avant la fin du passage est attendu puis envoyé
   await attendreEtPartager({ history, debut: debutPassage }).catch((e) => console.error(`Partage en story : ${e.message}`));
+  await attendreEtPartagerReel({ history, debut: debutPassage }).catch((e) => console.error(`Reel à partager : ${e.message}`));
   const open = queue.filter((q) => OPEN.includes(q.status));
   console.log(open.length ? `File : ${open.map((q) => `${q.channel} ${q.status} ${paris(q.dueAt)}`).join(' · ')}` : 'File vide.');
   if (failed) process.exitCode = 1;

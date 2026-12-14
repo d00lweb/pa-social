@@ -24,6 +24,17 @@
       "actif": false
     },
     {
+      "id": "reel-story",
+      "famille": "livrable",
+      "titre": "Reel à partager en story",
+      "quand": "environ 30 min après chaque Reel Instagram, avec les comptes à mentionner ; jamais la nuit, jamais pour un carrousel",
+      "frequence": "1 message par Reel (un Reel par jour au plus)",
+      "copiable": true,
+      "module": "channels/stories.mjs",
+      "reglable": true,
+      "actif": true
+    },
+    {
       "id": "apercu",
       "famille": "livrable",
       "titre": "Aperçu à valider",

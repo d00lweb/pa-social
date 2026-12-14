@@ -10433,6 +10433,15 @@
       "mode": null,
       "reponse": null,
       "sujet": null
+    },
+    "invitations": {
+      "le": "2026-12-14T11:20:43.762Z",
+      "etats": {
+        "villeangouleme": "attente",
+        "infinimentcharentes": "attente",
+        "angoulemetourisme": "attente",
+        "charente_tourisme": "attente"
+      }
     }
   },
   {
@@ -10829,6 +10838,14 @@
       "mode": null,
       "reponse": null,
       "sujet": null
+    },
+    "invitations": {
+      "le": "2026-12-14T11:20:43.762Z",
+      "etats": {
+        "commune.montaut": "attente",
+        "qualitelandes": "attente",
+        "foiegrasperigord": "attente"
+      }
     }
   },
   {
@@ -11093,6 +11110,16 @@
       "mode": null,
       "reponse": null,
       "sujet": null
+    },
+    "invitations": {
+      "le": "2026-12-14T11:20:43.762Z",
+      "etats": {
+        "universitedebordeaux": "attente",
+        "univ_poitiers": "attente",
+        "girondetourisme": "attente",
+        "ville_de_pessac": "attente",
+        "capsciences": "attente"
+      }
     }
   },
   {
@@ -11208,6 +11235,16 @@
       "mode": null,
       "reponse": null,
       "sujet": null
+    },
+    "invitations": {
+      "le": "2026-12-14T11:20:43.762Z",
+      "etats": {
+        "ville_de_saintsever": "attente",
+        "les_landes": "attente",
+        "montdemarsantourisme": "accepte",
+        "montdemarsan_ville": "attente",
+        "daxtourisme": "attente"
+      }
     }
   },
   {
@@ -11297,6 +11334,14 @@
       "mode": null,
       "reponse": null,
       "sujet": null
+    },
+    "invitations": {
+      "le": "2026-12-14T11:20:43.762Z",
+      "etats": {
+        "villedebordeaux": "attente",
+        "visitbordeaux": "attente",
+        "vinsdebordeaux": "attente"
+      }
     }
   },
   {
@@ -11853,6 +11898,14 @@
       "mode": null,
       "reponse": null,
       "sujet": null
+    },
+    "invitations": {
+      "le": "2026-12-14T11:20:43.762Z",
+      "etats": {
+        "elephant_haven_europe": "attente",
+        "parczooreynou": "attente",
+        "code_animal": "attente"
+      }
     }
   },
   {
@@ -12676,6 +12729,24 @@
       "mode": "reponse",
       "reponse": "👉 Tous les détails : https://passion-aquitaine.ouest-france.fr/voiles-vignobles-2027-bordeaux-grands-voiliers/",
       "sujet": "Bordeaux"
+    }
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36641",
+    "channel": "bluesky",
+    "at": "2026-12-14T11:27:35.993Z",
+    "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4mte3b5pu2r",
+    "titre": "Un oiseau de La Réunion vu au Cap-Ferret, à 16 000 km de chez lui",
+    "lien": "https://passion-aquitaine.ouest-france.fr/petrel-barau-cap-ferret-oiseau-reunion/",
+    "lienPost": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4mte3b5pu2r",
+    "format": "card",
+    "mention": false,
+    "apercu": {
+      "texte": "Un minuscule voyageur de l’océan Indien, emporté par une tempête jusqu’aux dunes de #Gironde 🌀 Le pétrel de Barau, qui vit à La Réunion, aurait été poussé par Kirk jusqu’au golfe de Gascogne.",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261214-49a0bd0a-bsky.jpg",
+      "mode": "card",
+      "reponse": null,
+      "sujet": null
     }
   }
 ]

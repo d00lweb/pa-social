@@ -8825,145 +8825,149 @@
     "dossier": {
       "nature": "actu",
       "sensible": false,
+      "perime": "",
       "rubrique": "Gironde",
-      "entites": [],
-      "tags": {
-        "ton": "normal",
-        "commune": false,
-        "tourisme": false
-      },
-      "comptes_theme": [],
-      "lieu": null,
       "visuel": {
         "titre": "Un oiseau de La Réunion vu au Cap-Ferret, à 16 000 km de chez lui",
         "surlignage": "16 000 km",
-        "description": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne.",
-        "texte_alternatif": "Gironde : Un oiseau de La Réunion vu au Cap-Ferret, à 16 000 km de chez lui",
-        "sujet": "",
-        "essentiel": [],
-        "accroche": ""
+        "description": "Un pétrel de Barau, qui ne niche qu’à La Réunion, a longé la plage du Grand Crohot. Ce serait une première en Europe, toujours en attente de validation officielle.",
+        "texte_alternatif": "Un pétrel de Barau, oiseau marin qui ne niche qu’à La Réunion, observé au large de la plage du Grand Crohot, à Lège-Cap-Ferret, en Gironde.",
+        "essentiel": [
+          {
+            "gros": "Kirk",
+            "texte": "La tempête Kirk aurait poussé le pétrel jusqu’au golfe de Gascogne"
+          },
+          {
+            "gros": "300 mètres",
+            "texte": "Le pétrel de Barau filait à environ 300 mètres du rivage du Grand Crohot"
+          },
+          {
+            "gros": "En danger",
+            "texte": "Le pétrel de Barau est classé en danger d’extinction depuis 2000"
+          }
+        ],
+        "sujet": "Un pétrel de La Réunion observé en Gironde",
+        "accroche": "Décrit par la science seulement en 1964, le pétrel de Barau creuse ses terriers à plus de 2 200 mètres d’altitude."
       },
-      "instagram": {
-        "texte": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne 🐦",
-        "hashtags": [
-          "#Gironde",
-          "#Nature",
-          "#NouvelleAquitaine"
-        ]
-      },
-      "facebook": {
-        "texte": "Une possible première européenne 🐦"
-      },
-      "bluesky": {
-        "texte": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne 🐦",
-        "hashtag": "#Gironde"
-      },
-      "threads": {
-        "texte": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne 🐦",
-        "sujet": "Nature"
-      },
-      "x": {
-        "texte": "Une possible première européenne 🐦"
-      },
-      "source": "regles",
-      "lieuSource": {
-        "precis": "",
-        "ville": "",
-        "departement": ""
-      },
-      "lieuNom": "Gironde",
-      "commune": null,
-      "comptes": {
-        "instagram": [],
-        "x": [],
-        "bluesky": [],
-        "threads": [],
-        "facebook": []
-      },
-      "comptesV": 3
-    },
-    "previewSent": false
-  },
-  {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36641",
-    "channel": "bluesky",
-    "dueAt": 1797247653505,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "Un oiseau de La Réunion vu au Cap-Ferret, à 16 000 km de chez lui",
-      "link": "https://passion-aquitaine.ouest-france.fr/petrel-barau-cap-ferret-oiseau-reunion/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36641",
-      "pubDate": "Mon, 14 Dec 2026 06:30:36 +0000",
-      "date": 1797229836000,
-      "categories": [
-        "Actus",
-        "Animaux",
-        "Gironde",
-        "Nature"
+      "entites": [
+        {
+          "nom": "LPO",
+          "role": "theme",
+          "type": "organisation"
+        },
+        {
+          "nom": "Comité d'homologation aquitain",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Comité d'homologation national",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Société d'études ornithologiques de La Réunion",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Grand Crohot",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Lège-Cap-Ferret",
+          "role": "sujet",
+          "type": "lieu"
+        }
       ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/petrel-barau-oiseau.jpg",
-      "description": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne."
-    },
-    "dossier": {
-      "nature": "actu",
-      "sensible": false,
-      "rubrique": "Gironde",
-      "entites": [],
+      "domaines": [
+        "ornithologie",
+        "biodiversité"
+      ],
       "tags": {
         "ton": "normal",
-        "commune": false,
-        "tourisme": false
+        "commune": true,
+        "tourisme": true
       },
-      "comptes_theme": [],
+      "comptes_theme": [
+        "lpo_officiel",
+        "lpo.aquitaine"
+      ],
       "lieu": null,
-      "visuel": {
-        "titre": "Un oiseau de La Réunion vu au Cap-Ferret, à 16 000 km de chez lui",
-        "surlignage": "16 000 km",
-        "description": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne.",
-        "texte_alternatif": "Gironde : Un oiseau de La Réunion vu au Cap-Ferret, à 16 000 km de chez lui",
-        "sujet": "",
-        "essentiel": [],
-        "accroche": ""
-      },
       "instagram": {
-        "texte": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne 🐦",
+        "texte": "Un oiseau qui ne niche qu’au sommet de La Réunion a longé la plage du Grand Crohot, à Lège-Cap-Ferret.\nLe pétrel de Barau pourrait devenir une première en Europe. Bon à savoir : jusqu’à la mi-mars, la LPO invite les promeneurs à signaler les oiseaux marins trouvés sur le sable, photo à l’appui, via l’application ICAO 🌊",
         "hashtags": [
-          "#Gironde",
-          "#Nature",
-          "#NouvelleAquitaine"
+          "#CapFerret",
+          "#Ornithologie",
+          "#Gironde"
         ]
       },
       "facebook": {
-        "texte": "Une possible première européenne 🐦"
+        "texte": "Le pétrel de Barau, vu au Cap-Ferret, ne pèse que 400 grammes pour près d’un mètre d’envergure 🪶"
       },
       "bluesky": {
-        "texte": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne 🐦",
+        "texte": "Un minuscule voyageur de l’océan Indien, emporté par une tempête jusqu’aux dunes de Gironde 🌀 Le pétrel de Barau, qui vit à La Réunion, aurait été poussé par Kirk jusqu’au golfe de Gascogne.",
         "hashtag": "#Gironde"
       },
       "threads": {
-        "texte": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne 🐦",
-        "sujet": "Nature"
+        "texte": "Comment un oiseau qui ne vit qu’à La Réunion se retrouve-t-il au large du Cap-Ferret ? Un ornithologue a vu passer un pétrel de Barau devant la dune du Grand Crohot, et la piste privilégiée est 🌀 la tempête Kirk, ancien ouragan. L’observation attend encore le verdict du comité national. Vous guettez aussi l’horizon les jours de coup de vent ?",
+        "sujet": "Ornithologie"
       },
       "x": {
-        "texte": "Une possible première européenne 🐦"
+        "texte": "16 000 km : c’est la distance qui séparait de La Réunion le pétrel de Barau vu au Cap-Ferret. Une possible première en Europe, toujours en attente d’homologation 🔭"
       },
-      "source": "regles",
+      "source": "ia",
+      "promptVersion": 18,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 16690,
+        "output": 2439
+      },
+      "angles": {
+        "instagram": "bénéfice pour le lecteur",
+        "facebook": "détail méconnu",
+        "bluesky": "image évocatrice",
+        "threads": "question intrigante",
+        "x": "chiffre ou fait marquant en tête"
+      },
       "lieuSource": {
-        "precis": "",
-        "ville": "",
-        "departement": ""
+        "precis": "Plage du Grand Crohot",
+        "ville": "Lège-Cap-Ferret",
+        "departement": "Gironde"
       },
-      "lieuNom": "Gironde",
-      "commune": null,
+      "lieuNom": "Plage du Grand Crohot",
+      "commune": "Lège-Cap-Ferret",
       "comptes": {
-        "instagram": [],
-        "x": [],
+        "instagram": [
+          {
+            "nom": "Ville de Lège-Cap Ferret_officiel",
+            "handle": "villedelegecapferret",
+            "abonnes": 23727,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie",
+            "inviter": 1
+          }
+        ],
+        "x": [
+          {
+            "nom": "Lège-Cap-Ferret",
+            "handle": "capferret",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          }
+        ],
         "bluesky": [],
         "threads": [],
         "facebook": []
       },
-      "comptesV": 3
+      "comptesV": 4
     },
     "previewSent": false
   },
@@ -8991,62 +8995,149 @@
     "dossier": {
       "nature": "actu",
       "sensible": false,
+      "perime": "",
       "rubrique": "Gironde",
-      "entites": [],
-      "tags": {
-        "ton": "normal",
-        "commune": false,
-        "tourisme": false
-      },
-      "comptes_theme": [],
-      "lieu": null,
       "visuel": {
         "titre": "Un oiseau de La Réunion vu au Cap-Ferret, à 16 000 km de chez lui",
         "surlignage": "16 000 km",
-        "description": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne.",
-        "texte_alternatif": "Gironde : Un oiseau de La Réunion vu au Cap-Ferret, à 16 000 km de chez lui",
-        "sujet": "",
-        "essentiel": [],
-        "accroche": ""
+        "description": "Un pétrel de Barau, qui ne niche qu’à La Réunion, a longé la plage du Grand Crohot. Ce serait une première en Europe, toujours en attente de validation officielle.",
+        "texte_alternatif": "Un pétrel de Barau, oiseau marin qui ne niche qu’à La Réunion, observé au large de la plage du Grand Crohot, à Lège-Cap-Ferret, en Gironde.",
+        "essentiel": [
+          {
+            "gros": "Kirk",
+            "texte": "La tempête Kirk aurait poussé le pétrel jusqu’au golfe de Gascogne"
+          },
+          {
+            "gros": "300 mètres",
+            "texte": "Le pétrel de Barau filait à environ 300 mètres du rivage du Grand Crohot"
+          },
+          {
+            "gros": "En danger",
+            "texte": "Le pétrel de Barau est classé en danger d’extinction depuis 2000"
+          }
+        ],
+        "sujet": "Un pétrel de La Réunion observé en Gironde",
+        "accroche": "Décrit par la science seulement en 1964, le pétrel de Barau creuse ses terriers à plus de 2 200 mètres d’altitude."
       },
+      "entites": [
+        {
+          "nom": "LPO",
+          "role": "theme",
+          "type": "organisation"
+        },
+        {
+          "nom": "Comité d'homologation aquitain",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Comité d'homologation national",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Société d'études ornithologiques de La Réunion",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Grand Crohot",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Lège-Cap-Ferret",
+          "role": "sujet",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "ornithologie",
+        "biodiversité"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "lpo_officiel",
+        "lpo.aquitaine"
+      ],
+      "lieu": null,
       "instagram": {
-        "texte": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne 🐦",
+        "texte": "Un oiseau qui ne niche qu’au sommet de La Réunion a longé la plage du Grand Crohot, à Lège-Cap-Ferret.\nLe pétrel de Barau pourrait devenir une première en Europe. Bon à savoir : jusqu’à la mi-mars, la LPO invite les promeneurs à signaler les oiseaux marins trouvés sur le sable, photo à l’appui, via l’application ICAO 🌊",
         "hashtags": [
-          "#Gironde",
-          "#Nature",
-          "#NouvelleAquitaine"
+          "#CapFerret",
+          "#Ornithologie",
+          "#Gironde"
         ]
       },
       "facebook": {
-        "texte": "Une possible première européenne 🐦"
+        "texte": "Le pétrel de Barau, vu au Cap-Ferret, ne pèse que 400 grammes pour près d’un mètre d’envergure 🪶"
       },
       "bluesky": {
-        "texte": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne 🐦",
+        "texte": "Un minuscule voyageur de l’océan Indien, emporté par une tempête jusqu’aux dunes de Gironde 🌀 Le pétrel de Barau, qui vit à La Réunion, aurait été poussé par Kirk jusqu’au golfe de Gascogne.",
         "hashtag": "#Gironde"
       },
       "threads": {
-        "texte": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne 🐦",
-        "sujet": "Nature"
+        "texte": "Comment un oiseau qui ne vit qu’à La Réunion se retrouve-t-il au large du Cap-Ferret ? Un ornithologue a vu passer un pétrel de Barau devant la dune du Grand Crohot, et la piste privilégiée est 🌀 la tempête Kirk, ancien ouragan. L’observation attend encore le verdict du comité national. Vous guettez aussi l’horizon les jours de coup de vent ?",
+        "sujet": "Ornithologie"
       },
       "x": {
-        "texte": "Une possible première européenne 🐦"
+        "texte": "16 000 km : c’est la distance qui séparait de La Réunion le pétrel de Barau vu au Cap-Ferret. Une possible première en Europe, toujours en attente d’homologation 🔭"
       },
-      "source": "regles",
+      "source": "ia",
+      "promptVersion": 18,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 16690,
+        "output": 2439
+      },
+      "angles": {
+        "instagram": "bénéfice pour le lecteur",
+        "facebook": "détail méconnu",
+        "bluesky": "image évocatrice",
+        "threads": "question intrigante",
+        "x": "chiffre ou fait marquant en tête"
+      },
       "lieuSource": {
-        "precis": "",
-        "ville": "",
-        "departement": ""
+        "precis": "Plage du Grand Crohot",
+        "ville": "Lège-Cap-Ferret",
+        "departement": "Gironde"
       },
-      "lieuNom": "Gironde",
-      "commune": null,
+      "lieuNom": "Plage du Grand Crohot",
+      "commune": "Lège-Cap-Ferret",
       "comptes": {
-        "instagram": [],
-        "x": [],
+        "instagram": [
+          {
+            "nom": "Ville de Lège-Cap Ferret_officiel",
+            "handle": "villedelegecapferret",
+            "abonnes": 23727,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie",
+            "inviter": 1
+          }
+        ],
+        "x": [
+          {
+            "nom": "Lège-Cap-Ferret",
+            "handle": "capferret",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          }
+        ],
         "bluesky": [],
         "threads": [],
         "facebook": []
       },
-      "comptesV": 3
+      "comptesV": 4
     },
     "previewSent": false
   },
@@ -9074,62 +9165,149 @@
     "dossier": {
       "nature": "actu",
       "sensible": false,
+      "perime": "",
       "rubrique": "Gironde",
-      "entites": [],
-      "tags": {
-        "ton": "normal",
-        "commune": false,
-        "tourisme": false
-      },
-      "comptes_theme": [],
-      "lieu": null,
       "visuel": {
         "titre": "Un oiseau de La Réunion vu au Cap-Ferret, à 16 000 km de chez lui",
         "surlignage": "16 000 km",
-        "description": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne.",
-        "texte_alternatif": "Gironde : Un oiseau de La Réunion vu au Cap-Ferret, à 16 000 km de chez lui",
-        "sujet": "",
-        "essentiel": [],
-        "accroche": ""
+        "description": "Un pétrel de Barau, qui ne niche qu’à La Réunion, a longé la plage du Grand Crohot. Ce serait une première en Europe, toujours en attente de validation officielle.",
+        "texte_alternatif": "Un pétrel de Barau, oiseau marin qui ne niche qu’à La Réunion, observé au large de la plage du Grand Crohot, à Lège-Cap-Ferret, en Gironde.",
+        "essentiel": [
+          {
+            "gros": "Kirk",
+            "texte": "La tempête Kirk aurait poussé le pétrel jusqu’au golfe de Gascogne"
+          },
+          {
+            "gros": "300 mètres",
+            "texte": "Le pétrel de Barau filait à environ 300 mètres du rivage du Grand Crohot"
+          },
+          {
+            "gros": "En danger",
+            "texte": "Le pétrel de Barau est classé en danger d’extinction depuis 2000"
+          }
+        ],
+        "sujet": "Un pétrel de La Réunion observé en Gironde",
+        "accroche": "Décrit par la science seulement en 1964, le pétrel de Barau creuse ses terriers à plus de 2 200 mètres d’altitude."
       },
+      "entites": [
+        {
+          "nom": "LPO",
+          "role": "theme",
+          "type": "organisation"
+        },
+        {
+          "nom": "Comité d'homologation aquitain",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Comité d'homologation national",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Société d'études ornithologiques de La Réunion",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Grand Crohot",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Lège-Cap-Ferret",
+          "role": "sujet",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "ornithologie",
+        "biodiversité"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "lpo_officiel",
+        "lpo.aquitaine"
+      ],
+      "lieu": null,
       "instagram": {
-        "texte": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne 🐦",
+        "texte": "Un oiseau qui ne niche qu’au sommet de La Réunion a longé la plage du Grand Crohot, à Lège-Cap-Ferret.\nLe pétrel de Barau pourrait devenir une première en Europe. Bon à savoir : jusqu’à la mi-mars, la LPO invite les promeneurs à signaler les oiseaux marins trouvés sur le sable, photo à l’appui, via l’application ICAO 🌊",
         "hashtags": [
-          "#Gironde",
-          "#Nature",
-          "#NouvelleAquitaine"
+          "#CapFerret",
+          "#Ornithologie",
+          "#Gironde"
         ]
       },
       "facebook": {
-        "texte": "Une possible première européenne 🐦"
+        "texte": "Le pétrel de Barau, vu au Cap-Ferret, ne pèse que 400 grammes pour près d’un mètre d’envergure 🪶"
       },
       "bluesky": {
-        "texte": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne 🐦",
+        "texte": "Un minuscule voyageur de l’océan Indien, emporté par une tempête jusqu’aux dunes de Gironde 🌀 Le pétrel de Barau, qui vit à La Réunion, aurait été poussé par Kirk jusqu’au golfe de Gascogne.",
         "hashtag": "#Gironde"
       },
       "threads": {
-        "texte": "Le 10 octobre 2024, un pétrel de Barau, oiseau qui ne niche qu’à La Réunion, a été vu au Cap-Ferret. Une possible première européenne 🐦",
-        "sujet": "Nature"
+        "texte": "Comment un oiseau qui ne vit qu’à La Réunion se retrouve-t-il au large du Cap-Ferret ? Un ornithologue a vu passer un pétrel de Barau devant la dune du Grand Crohot, et la piste privilégiée est 🌀 la tempête Kirk, ancien ouragan. L’observation attend encore le verdict du comité national. Vous guettez aussi l’horizon les jours de coup de vent ?",
+        "sujet": "Ornithologie"
       },
       "x": {
-        "texte": "Une possible première européenne 🐦"
+        "texte": "16 000 km : c’est la distance qui séparait de La Réunion le pétrel de Barau vu au Cap-Ferret. Une possible première en Europe, toujours en attente d’homologation 🔭"
       },
-      "source": "regles",
+      "source": "ia",
+      "promptVersion": 18,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 16690,
+        "output": 2439
+      },
+      "angles": {
+        "instagram": "bénéfice pour le lecteur",
+        "facebook": "détail méconnu",
+        "bluesky": "image évocatrice",
+        "threads": "question intrigante",
+        "x": "chiffre ou fait marquant en tête"
+      },
       "lieuSource": {
-        "precis": "",
-        "ville": "",
-        "departement": ""
+        "precis": "Plage du Grand Crohot",
+        "ville": "Lège-Cap-Ferret",
+        "departement": "Gironde"
       },
-      "lieuNom": "Gironde",
-      "commune": null,
+      "lieuNom": "Plage du Grand Crohot",
+      "commune": "Lège-Cap-Ferret",
       "comptes": {
-        "instagram": [],
-        "x": [],
+        "instagram": [
+          {
+            "nom": "Ville de Lège-Cap Ferret_officiel",
+            "handle": "villedelegecapferret",
+            "abonnes": 23727,
+            "preuve": 3,
+            "role": "commune",
+            "echelon": "commune",
+            "thematique": true,
+            "nature": "mairie",
+            "inviter": 1
+          }
+        ],
+        "x": [
+          {
+            "nom": "Lège-Cap-Ferret",
+            "handle": "capferret",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          }
+        ],
         "bluesky": [],
         "threads": [],
         "facebook": []
       },
-      "comptesV": 3
+      "comptesV": 4
     },
     "previewSent": false
   }

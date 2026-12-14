@@ -9,6 +9,10 @@
   "dureeMax": 25,
   "largeurMin": 1000,
   "garderJours": 5,
+  "_ecartes": "Articles qui ne sortent jamais en Reel : leur adresse. Leur carrousel part comme d'habitude ; un plan déjà fait est ignoré et sa vidéo n'est plus fabriquée (pour retirer une vidéo déjà déposée : scripts/reel-retirer.mjs).",
+  "ecartes": [
+    { "adresse": "https://passion-aquitaine.ouest-france.fr/groland-hameau-grosland-haute-vienne-panneaux-voles/", "le": "2026-12-14" }
+  ],
   "_musique": "Bibliothèque de Meta (libre pour un Reel), choisie selon l'ambiance du sujet. Jamais un morceau des « nePasReprendre » derniers Reels. « exclues » : identifiants de morceaux à ne plus jamais prendre. « motsExclus » : un titre qui contient un de ces mots n'est jamais pris (fête, enfants, gag).",
   "musique": {
     "nePasReprendre": 10,

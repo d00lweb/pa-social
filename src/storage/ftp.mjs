@@ -118,6 +118,21 @@ export async function assertPublic(url, { type: attendu = 'image/' } = {}) {
   }
 }
 
+// Retire du site des fichiers nommés (un Reel annulé) ; un fichier déjà absent n'est pas une erreur. Rend les noms retirés.
+export async function supprimerFichiers({ host, user, pass, dir }, noms = []) {
+  const [hostname, port = '21'] = host.split(':');
+  const client = await ouvrir({ hostname, port: Number(port), user, pass });
+  const retires = [];
+  try {
+    if (dir && dir !== '/') await client.cd(dir);
+    const presents = new Set((await client.list()).filter((f) => f.isFile).map((f) => f.name));
+    for (const nom of noms) if (presents.has(nom)) { await client.remove(nom); retires.push(nom); }
+  } finally {
+    client.close();
+  }
+  return retires;
+}
+
 // Reels : les vidéos déjà publiées (Meta en garde sa copie) ne restent pas sur le site. Retire les fichiers
 // dont le nom finit par `suffixe` et qui ont plus de `jours` jours. Rend les noms retirés.
 export async function supprimerAnciens({ host, user, pass, dir }, { suffixe, jours, maintenant = Date.now() }) {

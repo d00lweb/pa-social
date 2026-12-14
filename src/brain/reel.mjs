@@ -18,12 +18,15 @@ import { numbers, properNames } from './guards.mjs';
 
 // Réglages : un fichier absent ou mal écrit coupe les Reels, il ne casse jamais le passage. Les règles de la
 // rédaction (3 photos au moins, 5 plans et 25 s au plus) ne se dépassent pas par un réglage.
-const DEFAUT = { actif: false, parJour: 1, photosMin: 3, plansMax: 5, dureeMax: 25, largeurMin: 1000, garderJours: 5, appelsParJour: 4 };
+const DEFAUT = { actif: false, parJour: 1, photosMin: 3, plansMax: 5, dureeMax: 25, largeurMin: 1000, garderJours: 5, appelsParJour: 4, ecartes: [] };
+// Articles que la rédaction ne veut pas en Reel (« ecartes » : adresse ou guid) : leur carrousel part comme d'habitude
+const sansBarre = (s) => String(s ?? '').trim().replace(/\/+$/, '');
+const adressesEcartees = (liste) => (Array.isArray(liste) ? liste : []).map((x) => (typeof x === 'string' ? x : x?.adresse)).filter((x) => typeof x === 'string').map(sansBarre).filter(Boolean);
 export function lireReglages(texte) {
   try {
     const r = { ...DEFAUT, ...JSON.parse(texte) };
     const entre = (v, min, max, d) => (Number.isFinite(Number(v)) ? Math.min(max, Math.max(min, Number(v))) : d);
-    return { ...r, actif: r.actif === true, parJour: entre(r.parJour, 0, 3, 1), photosMin: entre(r.photosMin, 3, 8, 3), plansMax: entre(r.plansMax, 3, 5, 5), dureeMax: entre(r.dureeMax, 15, 25, 25), appelsParJour: entre(r.appelsParJour, 1, 8, 4) };
+    return { ...r, actif: r.actif === true, ecartes: adressesEcartees(r.ecartes), parJour: entre(r.parJour, 0, 3, 1), photosMin: entre(r.photosMin, 3, 8, 3), plansMax: entre(r.plansMax, 3, 5, 5), dureeMax: entre(r.dureeMax, 15, 25, 25), appelsParJour: entre(r.appelsParJour, 1, 8, 4) };
   } catch (e) {
     console.error(`config/reels.json illisible (${e.message}) : Reels coupés`);
     return { ...DEFAUT };
@@ -31,6 +34,7 @@ export function lireReglages(texte) {
 }
 const lireFichier = () => { try { return readFileSync(fromRoot('config/reels.json'), 'utf8'); } catch { return ''; } };
 export const REELS = lireReglages(lireFichier());
+export const reelEcarte = (article, liste = REELS.ecartes ?? []) => { const cles = new Set(liste.map(sansBarre)); return cles.has(sansBarre(article?.link)) || cles.has(sansBarre(article?.guid)); };
 const ed = JSON.parse(readFileSync(fromRoot('config/editorial.json'), 'utf8'));
 const consigne = () => readFileSync(fromRoot('prompts/reel.md'), 'utf8');
 

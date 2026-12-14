@@ -6,7 +6,7 @@
 import { createHash } from 'node:crypto';
 import { config } from '../core/config.mjs';
 import { dayKey } from '../core/scheduler.mjs';
-import { REELS, PLAN_V, construireReel, refusDossier, lieuDuReel } from '../brain/reel.mjs';
+import { REELS, PLAN_V, construireReel, refusDossier, lieuDuReel, reelEcarte } from '../brain/reel.mjs';
 import { assertPublic } from '../storage/ftp.mjs';
 
 const TZ = config.timezone;
@@ -41,12 +41,13 @@ export const reelPossibleLe = (history, ms, tz = TZ, parJour = REELS.parJour) =>
 
 // Le prochain post Instagram à examiner (fonction pure) : le premier de la file, dans l'ordre de départ, pas encore
 // examiné, qui part dans les 48 h un jour où aucun Reel n'est sorti ni prévu. Un plan déjà fait retient son jour.
-export function prochainCandidat({ queue = [], history = [], now = Date.now(), tz = TZ, parJour = REELS.parJour }) {
+// Un article écarté par la rédaction n'est jamais candidat, et son plan ne retient plus son jour.
+export function prochainCandidat({ queue = [], history = [], now = Date.now(), tz = TZ, parJour = REELS.parJour, ecarte = reelEcarte }) {
   const attente = queue.filter((q) => q.channel === 'instagram' && q.status === 'pending').sort((a, b) => a.dueAt - b.dueAt);
   const pris = joursDeReel(history, tz);
   const jourDe = (q) => dayKey(Math.max(q.dueAt, now), tz);
-  for (const q of attente) if (q.reel?.plan) pris.set(jourDe(q), (pris.get(jourDe(q)) ?? 0) + 1);
-  return attente.find((q) => !q.reel?.plan && !q.reel?.non && q.dueAt - now >= AVANCE_MIN * 60e3 && q.dueAt - now <= HORIZON_H * HEURE && (pris.get(jourDe(q)) ?? 0) < parJour) ?? null;
+  for (const q of attente) if (q.reel?.plan && !ecarte(q.article)) pris.set(jourDe(q), (pris.get(jourDe(q)) ?? 0) + 1);
+  return attente.find((q) => !q.reel?.plan && !q.reel?.non && !ecarte(q.article) && q.dueAt - now >= AVANCE_MIN * 60e3 && q.dueAt - now <= HORIZON_H * HEURE && (pris.get(jourDe(q)) ?? 0) < parJour) ?? null;
 }
 
 // Dans le passage : examine deux posts au plus, et n'en soumet qu'un au rédacteur (3 essais au plus), pour ne pas
@@ -93,8 +94,9 @@ const lireFiche = async (url) => {
 // { raison }. Ne lève jamais.
 // dossier : celui qui part ; s'il a été réécrit depuis le plan (titre, lieu, sujet devenu sensible), la vidéo ne
 // lui correspond plus.
-export async function reelPret(item, { history = [], now = Date.now(), dossier = null, lire = lireFiche, verifier = assertPublic, actif = reelsActifs(), parJour = REELS.parJour } = {}) {
+export async function reelPret(item, { history = [], now = Date.now(), dossier = null, lire = lireFiche, verifier = assertPublic, actif = reelsActifs(), parJour = REELS.parJour, ecarte = reelEcarte } = {}) {
   if (!actif || !item?.reel?.plan) return null;
+  if (ecarte(item.article)) return { raison: 'écarté par la rédaction' };
   if (!BASE.test(String(item.reel.base ?? ''))) return { raison: 'plan illisible' };
   if (dossier && (refusDossier(dossier) || dossier.visuel?.titre !== item.reel.plan.titre || lieuDuReel(dossier) !== item.reel.plan.lieu)) return { raison: 'dossier réécrit depuis le plan' };
   if (!reelPossibleLe(history, now, TZ, parJour)) return { raison: 'un Reel est déjà sorti aujourd’hui' };

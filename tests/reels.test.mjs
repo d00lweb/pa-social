@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { prochainCandidat, preparerReels, reelPret, traceReel, fichiersReel, baseDe, estReel } from '../src/channels/reels.mjs';
-import { controler, refusDossier, lieuDuReel, mettreEnForme, nomImage, empreinte, lireReglages, photosDuReel, construireReel, PLAN_V, REELS, LIMITES } from '../src/brain/reel.mjs';
+import { controler, refusDossier, lieuDuReel, mettreEnForme, nomImage, empreinte, lireReglages, photosDuReel, construireReel, reelEcarte, PLAN_V, REELS, LIMITES } from '../src/brain/reel.mjs';
 import { minutage } from '../src/media/reel.mjs';
 import { cadre, jetons } from '../src/media/miniature.mjs';
 import { deuxLignes, largeur, REGLES } from '../src/media/accroche.mjs';
@@ -57,6 +57,26 @@ test('un Reel par jour : un Reel déjà sorti ou déjà prévu retient sa journ�
   assert.equal(prochainCandidat({ queue: prevu.slice(0, 2), now, ...UN }), null);
   // un Reel d'hier ne retient pas aujourd'hui
   assert.equal(prochainCandidat({ queue: file, history: [reelPublie('x', now - 20 * H)], now, ...UN }).guid, 'b');
+});
+
+test('article écarté par la rédaction : jamais candidat, plan ignoré, sa journée libérée, vidéo jamais publiée', async () => {
+  // la liste : adresse (avec ou sans barre finale) ou guid, sous forme d'objet ou de texte
+  const liste = lireReglages(JSON.stringify({ ecartes: [{ adresse: 'https://site.fr/b/', le: '2026-12-14' }, 'https://site.fr/z', { autre: 1 }, null] })).ecartes;
+  assert.deepEqual(liste, ['https://site.fr/b', 'https://site.fr/z']);
+  assert.deepEqual(lireReglages('{}').ecartes, []);
+  const ecarte = (a) => reelEcarte(a, liste);
+  assert.deepEqual([ecarte({ link: 'https://site.fr/b/' }), ecarte({ link: 'https://site.fr/b' }), ecarte({ guid: 'https://site.fr/z' }), ecarte({ link: 'https://site.fr/c/' }), ecarte(null)], [true, true, true, false, false]);
+  // jamais candidat
+  assert.equal(prochainCandidat({ queue: [post('b', 2 * H), post('c', 5 * H)], now, ...UN, ecarte }).guid, 'c');
+  // son plan déjà fait ne retient plus la journée : un autre article du jour peut partir en Reel
+  const prevu = [post('b', 2 * H, { reel: { plan: {} } }), post('c', 5 * H)];
+  assert.equal(prochainCandidat({ queue: prevu, now, ...UN, ecarte: () => false }), null, 'sans écart : la journée est prise');
+  assert.equal(prochainCandidat({ queue: prevu, now, ...UN, ecarte }).guid, 'c');
+  // au moment de publier : la vidéo a beau être en ligne, c'est le carrousel qui part
+  const pret = { reel: { plan: { titre: 'T', lieu: '' }, base: '20261215-0123abcd', empreinte: 'abcdef012345' }, article: { link: 'https://site.fr/b/' }, dueAt: now };
+  const enLigne = { lire: async () => ({ v: PLAN_V, empreinte: 'abcdef012345' }), verifier: async () => {}, actif: true, now, parJour: 1 };
+  assert.ok((await reelPret(pret, { ...enLigne, ecarte: () => false })).videoUrl);
+  assert.equal((await reelPret(pret, { ...enLigne, ecarte })).raison, 'écarté par la rédaction');
 });
 
 test('préparation : coupée par défaut, un plan par passage, demandes au rédacteur plafonnées par jour', async () => {

@@ -23,7 +23,12 @@ const sansSecret = (s) => String(s ?? '').replace(/[A-Za-z0-9_\-|]{30,}/g, '<mas
 // noms de fichiers : la racine des visuels du carrousel, rien d'autre (elle sert de nom sur le site et sur le disque)
 const BASE = /^\d{8}-[0-9a-f]{8}$/;
 // l'interrupteur, lu sans dépendance : coupé, plus aucune vidéo n'est fabriquée (l'essai reste possible)
-const actif = await readFile(new URL('config/reels.json', RACINE), 'utf8').then((t) => JSON.parse(t).actif === true, () => false);
+const reglages = await readFile(new URL('config/reels.json', RACINE), 'utf8').then((t) => JSON.parse(t), () => ({}));
+const actif = reglages.actif === true;
+// articles écartés par la rédaction (adresse ou guid) : leur vidéo n'est plus fabriquée
+const sansBarre = (s) => String(s ?? '').trim().replace(/\/+$/, '');
+const ecartes = new Set((Array.isArray(reglages.ecartes) ? reglages.ecartes : []).map((x) => (typeof x === 'string' ? x : x?.adresse)).filter((x) => typeof x === 'string').map(sansBarre).filter(Boolean));
+const ecarte = (q) => ecartes.has(sansBarre(q.article?.link)) || ecartes.has(sansBarre(q.guid));
 
 const lireEtat = async (nom, defaut) => {
   try { return JSON.parse(await readFile(new URL(`state/${nom}`, RACINE), 'utf8')); } catch (e) { if (e.code === 'ENOENT') return defaut; throw e; }
@@ -43,7 +48,7 @@ const lireFiche = async (base) => {
 // Les posts Instagram en attente qui ont un plan : ceux dont la vidéo reste à faire, et les fiches déjà en ligne
 async function aFaire() {
   const queue = await lireEtat('queue.json', []);
-  const prevus = !actif ? [] : queue.filter((q) => q.channel === 'instagram' && q.status === 'pending' && q.reel?.plan && BASE.test(String(q.reel.base ?? '')) && /^[0-9a-f]{12}$/.test(String(q.reel.empreinte ?? ''))).sort((a, b) => a.dueAt - b.dueAt);
+  const prevus = !actif ? [] : queue.filter((q) => q.channel === 'instagram' && q.status === 'pending' && q.reel?.plan && !ecarte(q) && BASE.test(String(q.reel.base ?? '')) && /^[0-9a-f]{12}$/.test(String(q.reel.empreinte ?? ''))).sort((a, b) => a.dueAt - b.dueAt);
   const reste = [];
   const fiches = [];
   for (const q of prevus) {

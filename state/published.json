@@ -11951,6 +11951,13 @@
       "mode": null,
       "reponse": null,
       "sujet": null
+    },
+    "invitations": {
+      "le": "2026-12-14T11:00:47.248Z",
+      "etats": {
+        "chu.bordeauxfeed": "attente",
+        "minvws": "attente"
+      }
     }
   },
   {
@@ -12085,6 +12092,15 @@
       "mode": null,
       "reponse": null,
       "sujet": null
+    },
+    "invitations": {
+      "le": "2026-12-14T11:00:47.248Z",
+      "etats": {
+        "santepubliquefrance": "attente",
+        "ville_de_limoges": "attente",
+        "chudelimoges": "attente",
+        "chu_de_poitiers": "attente"
+      }
     }
   },
   {
@@ -12235,6 +12251,15 @@
       "mode": null,
       "reponse": null,
       "sujet": null
+    },
+    "invitations": {
+      "le": "2026-12-14T11:00:47.248Z",
+      "etats": {
+        "dunedupilat": "attente",
+        "villearcachon": "attente",
+        "ffparachutisme": "attente",
+        "destination_arcachon": "attente"
+      }
     }
   },
   {
@@ -12387,6 +12412,12 @@
       "mode": null,
       "reponse": null,
       "sujet": null
+    },
+    "invitations": {
+      "le": "2026-12-14T11:00:47.248Z",
+      "etats": {},
+      "clos": true,
+      "disparu": true
     }
   },
   {
@@ -12494,6 +12525,16 @@
       "mode": null,
       "reponse": null,
       "sujet": null
+    },
+    "invitations": {
+      "le": "2026-12-14T11:00:47.248Z",
+      "etats": {
+        "libournefr": "attente",
+        "oliviaruizofficiel": "attente",
+        "michel_bussi": "attente",
+        "nicolasvanierofficiel": "attente",
+        "laposte": "attente"
+      }
     }
   },
   {
@@ -12610,6 +12651,13 @@
       "mode": null,
       "reponse": null,
       "sujet": null
+    },
+    "invitations": {
+      "le": "2026-12-14T11:00:47.248Z",
+      "etats": {
+        "villedebordeaux": "attente",
+        "bordeauxmetropole": "attente"
+      }
     }
   },
   {

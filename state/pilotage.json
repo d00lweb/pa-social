@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-14T12:20:48.989Z",
+  "genereLe": "2026-12-14T13:00:43.454Z",
   "jour": "2026-12-14",
   "reseaux": {
     "instagram": {
@@ -910,7 +910,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 1035,
+    "releves": 1037,
     "parReseau": {
       "instagram": {
         "posts": 120,
@@ -1072,8 +1072,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-14T12:20:56.704Z",
-    "posts": 117,
+    "genereLe": "2026-12-14T13:00:50.100Z",
+    "posts": 118,
     "parReseau": {
       "facebook": {
         "posts": 24,
@@ -1088,7 +1088,7 @@
         "moyenne": 6.4
       },
       "bluesky": {
-        "posts": 36,
+        "posts": 37,
         "moyenne": 0.2
       }
     },
@@ -1097,11 +1097,11 @@
         "posts": 36,
         "moyenne": 26.8
       },
-      "reply": {
-        "posts": 12,
-        "moyenne": 0.3
-      },
       "card": {
+        "posts": 13,
+        "moyenne": 0.2
+      },
+      "reply": {
         "posts": 13,
         "moyenne": 0.2
       },
@@ -1116,8 +1116,8 @@
         "moyenne": 45.4
       },
       "après-midi": {
-        "posts": 36,
-        "moyenne": 18.6
+        "posts": 37,
+        "moyenne": 18.1
       },
       "soir": {
         "posts": 16,
@@ -1193,7 +1193,7 @@
           "moyenne": 0.1
         },
         "12 h – 13 h 30": {
-          "posts": 11,
+          "posts": 12,
           "moyenne": 0.1
         },
         "15 h 30 – 16 h": {
@@ -1227,29 +1227,29 @@
       "creneauReseau": "8 h – 9 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36607",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36562",
       "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4juq3jlur2w",
-      "publieLe": "2026-12-13T07:14:13.439Z",
-      "format": "card",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4kg537eah2r",
+      "publieLe": "2026-12-13T12:25:43.359Z",
+      "format": "reply",
       "jalon": 1,
-      "releveLe": "2026-12-14T07:21:13.863Z",
+      "releveLe": "2026-12-14T13:00:43.454Z",
       "likes": 0,
-      "commentairesBruts": 0,
+      "commentairesBruts": 1,
       "partages": 0,
       "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Choisie pour deux réacteurs EPR2, la centrale du Blayais ne produira rien avant 2050",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4juq3jlur2w",
+      "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4kg537eah2r",
       "mention": true,
-      "creneau": "matin",
-      "creneauReseau": "8 h – 9 h 30"
+      "creneau": "après-midi",
+      "creneauReseau": "12 h – 13 h 30"
     },
     "mentions": {
       "avec": {
-        "posts": 44,
-        "moyenne": 6.7
+        "posts": 45,
+        "moyenne": 6.6
       },
       "sans": {
         "posts": 73,

@@ -8295,7 +8295,86 @@
     },
     "previewSent": false,
     "prevuInitialement": 1798046629462,
-    "raison": "un autre post occupait déjà ce créneau"
+    "raison": "un autre post occupait déjà ce créneau",
+    "reel": {
+      "plan": {
+        "v": 1,
+        "lieu": "Haute-Vienne",
+        "titre": "Victime de Groland, le hameau de Grosland a changé de nom après 20 ans de panneaux volés",
+        "surlignage": "Grosland",
+        "sujet": "Grosland, le hameau double de Groland",
+        "infos": [
+          {
+            "gros": "À l’unanimité",
+            "texte": "une passerelle baptisée Christophe Salengro"
+          },
+          {
+            "gros": "Grosland Haut",
+            "texte": "et Grosland Bas, les deux nouveaux noms depuis 2020"
+          },
+          {
+            "gros": "13 km",
+            "texte": "de boucle : le circuit de la Presipauté de Grosland"
+          }
+        ],
+        "photos": [
+          {
+            "src": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/panneau-grosland-champnetery-haute.jpg",
+            "credit": "© Hameau de Grosland / Champnétery",
+            "centre": 0.399,
+            "boite": [
+              0.124,
+              0.24,
+              0.675,
+              1
+            ]
+          },
+          {
+            "src": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/homme-voiture-grise-groland.jpg",
+            "credit": "© Pablo Tupin-Noriega",
+            "centre": 0.353,
+            "boite": [
+              0.291,
+              0.035,
+              0.415,
+              0.249
+            ]
+          },
+          {
+            "src": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/eglise-clocher-route-champnetery.jpg",
+            "credit": "© Krzysztof Golik",
+            "centre": 0.561,
+            "boite": [
+              0.275,
+              0.099,
+              0.846,
+              0.822
+            ]
+          },
+          {
+            "src": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/drapeau-amphore-presipaute-grosland.jpg",
+            "credit": "© Présipauté de Grosland",
+            "centre": 0.5,
+            "boite": [
+              0.396,
+              0.17,
+              0.604,
+              0.833
+            ]
+          }
+        ],
+        "miniature": {
+          "photo": 0,
+          "accroche": "Le vrai Grosland rebaptisé",
+          "surlignage": "rebaptisé",
+          "suite": "Une quinzaine de panneaux volés"
+        },
+        "ambiance": "entrainant"
+      },
+      "empreinte": "d55619e0c322",
+      "base": "20261213-73378ec4",
+      "le": "2026-12-14T16:01:18.343Z"
+    }
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36673",
@@ -8998,6 +9077,10 @@
       },
       "comptesV": 4
     },
-    "previewSent": false
+    "previewSent": false,
+    "reel": {
+      "non": "2 photo(s) assez grande(s), il en faut 3",
+      "le": "2026-12-14T16:01:18.343Z"
+    }
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-14T15:48:14.467Z",
+  "genereLe": "2026-12-14T16:01:17.062Z",
   "jour": "2026-12-14",
   "reseaux": {
     "instagram": {
@@ -1089,7 +1089,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-14T15:48:17.892Z",
+    "genereLe": "2026-12-14T16:01:47.561Z",
     "posts": 119,
     "parReseau": {
       "facebook": {
@@ -1329,30 +1329,30 @@
   },
   "couts": {
     "jour": {
-      "appels": 20,
-      "entree": 246207,
-      "sortie": 26736,
-      "cout": 1.499116,
+      "appels": 25,
+      "entree": 259818,
+      "sortie": 28519,
+      "cout": 1.574478,
       "cle": "2026-12-14"
     },
     "semaine": {
-      "appels": 109,
-      "entree": 1305575,
-      "sortie": 123171,
-      "cout": 7.570878
+      "appels": 114,
+      "entree": 1319186,
+      "sortie": 124954,
+      "cout": 7.646240000000001
     },
     "mois": {
-      "appels": 165,
-      "entree": 1880472,
-      "sortie": 179455,
-      "cout": 10.94068,
+      "appels": 170,
+      "entree": 1894083,
+      "sortie": 181238,
+      "cout": 11.016041999999999,
       "cle": "2026-12"
     },
-    "projection": 24.23,
-    "moyenneAppel": 0.0663,
+    "projection": 24.39,
+    "moyenneAppel": 0.0648,
     "parModele": {
-      "claude-opus-5-5": 113,
-      "claude-sonnet-5-5": 52
+      "claude-opus-5-5": 114,
+      "claude-sonnet-5-5": 56
     },
     "serie": [
       [
@@ -1409,7 +1409,7 @@
       ],
       [
         "2026-12-14",
-        1.4991
+        1.5745
       ]
     ],
     "depuis": "2026-09-23"

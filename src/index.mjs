@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { config, DRY_RUN, DRY_RUN_LATEST, enabledChannels, fromRoot } from './core/config.mjs';
-import { GuardError, DeferError, jetonInvalide, siteIndisponible, sansSecret } from './core/errors.mjs';
+import { GuardError, DeferError, jetonInvalide, siteIndisponible, panneReseau, sansSecret } from './core/errors.mjs';
 import { loadHistory, saveHistory, loadQueue, saveQueue, loadJson, saveJson, hasPublished, lastPublishedAt } from './core/state.mjs';
 import { planDueAt, recheck, countToday, nextDay, passageDe, ordonnerFile, dayKey } from './core/scheduler.mjs';
 import { NETWORKS, NAMES, shortId, parseCommand, defaultControls, isPaused, needsValidation, targets, applyDecision, annulerListe } from './core/control.mjs';
@@ -583,7 +583,9 @@ async function execute({ history, queue, memory, controls, now, items: articles 
         noterRefus(refus, { le: new Date().toISOString(), source: channel.id, message: err.message });
         continue;
       }
-      failed++;
+      // Panne passagère de Meta sur un essai qui repart seul : pas un passage en échec (le 14/12/2026, un tel
+      // essai a valu un mail d'échec à la rédaction ; le carrousel est parti au passage suivant)
+      if (!(panneReseau(err) && item.attempts + 1 < config.retry.maxAttempts)) failed++;
       item.attempts += 1;
       item.lastError = sansSecret(err.message);
       // Telegram seulement quand l'article est perdu pour ce réseau (bloqué, ou trois essais ratés) :

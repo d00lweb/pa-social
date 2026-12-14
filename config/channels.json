@@ -120,8 +120,7 @@
         ],
         "alternance": "jour"
       },
-      "_utm": "Adresse de l article marquée par format, sur Facebook seulement ({format} devient lien ou photo), avec les paramètres de campagne de Piano. Jamais utm_ : le 22/11/2026, Facebook ne lisait plus les balises de nos articles dès qu un paramètre utm_ figurait dans l adresse (carte sans titre ni image), quand at_campaign, xtor ou tout autre paramètre passaient. Supprimer la clé pour publier l adresse nue.",
-      "utm": "at_medium=social&at_campaign=fb-{format}",
+      "_utm": "Retiré le 14/12/2026 (décision de la rédaction) : le lien du premier commentaire est l adresse directe de l article, sans paramètre de suivi ; le test photo ou lien est terminé, la photo est le format de Facebook. Pour marquer de nouveau l adresse par format : clé utm, valeur at_medium=social&at_campaign=fb-{format} ({format} devient lien ou photo, paramètres de campagne de Piano). Jamais utm_ : le 22/11/2026, Facebook ne lisait plus les balises de nos articles dès qu un paramètre utm_ figurait dans l adresse (carte sans titre ni image).",
       "ligneCommentaire": "L’article en commentaire 👇🏻",
       "commentDelayMinutes": [
         1,

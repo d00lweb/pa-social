@@ -11,7 +11,15 @@ const carte = (W, H, chaud) => {
 };
 
 test('indispensable : boîte de l’IA en pixels ramenée en fractions, incohérente refusée', () => {
-  assert.deepEqual(normaliser({ quoi: 'tête', x0: 512, y0: 0, x1: 256, y1: 288, w: 1024, h: 576 }), { sujet: 'tête', x0: 0.25, y0: 0, x1: 0.5, y1: 0.5 });
+  assert.deepEqual(normaliser({ quoi: 'tête', x0: 512, y0: 0, x1: 256, y1: 288, w: 1024, h: 576 }), { sujet: 'tête', vivant: true, x0: 0.25, y0: 0, x1: 0.5, y1: 0.5 });
+  // genre donné par l'IA (14/12/2026) : il fait foi ; sans lui (réponses gardées d'avant), la description
+  const b = { x0: 0, y0: 0, x1: 500, y1: 300, w: 1024, h: 576 };
+  assert.equal(normaliser({ ...b, quoi: 'pont suspendu illuminé (pylône et tablier)', genre: 'objet' }).vivant, false);
+  assert.equal(normaliser({ ...b, quoi: 'cigogne sur son nid', genre: 'animal' }).vivant, true);
+  assert.equal(normaliser({ ...b, quoi: 'le maire devant la mairie', genre: 'visage' }).vivant, true);
+  assert.equal(normaliser({ ...b, quoi: 'tête de pont', genre: 'objet' }).vivant, false, 'le genre passe avant les mots');
+  assert.equal(normaliser({ ...b, quoi: 'visages des soldats aux mains levées' }).vivant, true);
+  assert.equal(normaliser({ ...b, quoi: 'le pont suspendu (tablier rouge, pylône et câbles)' }).vivant, false);
   assert.equal(normaliser({ quoi: 'x', x0: 10, y0: 10, x1: 12, y1: 300, w: 1024, h: 576 }), null, 'trop étroite');
   assert.equal(normaliser({ quoi: 'x', x0: 10, y0: 10, x1: 300, y1: 300 }), null, 'sans taille d’image');
 });
@@ -32,17 +40,48 @@ test('fenêtre : la carte de détail tire vers les taches du cou, la tête reste
 test('cadrage : l’indispensable reste dans l’image finale, élargie si besoin', async () => {
   const buffer = await sharp({ create: { width: 1200, height: 675, channels: 3, background: '#4a7' } }).png().toBuffer();
   const src = { buffer, width: 1200, height: 675 };
-  const r = await cropTo(src, SLIDE, { sujet: { sujet: 'tête', x0: 0.27, y0: 0.01, x1: 0.78, y1: 0.75 } });
+  const r = await cropTo(src, SLIDE, { sujet: { sujet: 'tête', vivant: true, x0: 0.27, y0: 0.01, x1: 0.78, y1: 0.75 } });
   assert.match(r.info, /« tête » gardé entier/);
   assert.match(r.info, /ratio 1(\.\d+)?,/, 'cadre élargi au-delà de 0,8');
   // une tête qui tient en 4:5 : photo pleine, pas de fond flouté
-  const petit = await cropTo(src, SLIDE, { sujet: { sujet: 'tête', x0: 0.5, y0: 0.1, x1: 0.8, y1: 0.6 } });
+  const petit = await cropTo(src, SLIDE, { sujet: { sujet: 'tête', vivant: true, x0: 0.5, y0: 0.1, x1: 0.8, y1: 0.6 } });
   assert.match(petit.info, /^plein cadre, ratio 0\.8,/);
-  // trop large pour tout cadre : le plus large, centré sur lui, dit coupé
-  const groupe = await cropTo(src, SLIDE, { sujet: { sujet: 'groupe', x0: 0, y0: 0.2, x1: 1, y1: 0.8 } });
+  // des visages trop larges pour tout cadre : le cadre qui en garde le plus, élargi s'il le faut, dit coupé
+  const groupe = await cropTo(src, SLIDE, { sujet: { sujet: 'groupe', vivant: true, x0: 0, y0: 0.2, x1: 1, y1: 0.8 } });
   assert.match(groupe.info, /ratio 1\.6, « groupe » trop grand, coupé/);
+  // le même en objet : un cadre habituel, jamais élargi
+  const etal = await cropTo(src, SLIDE, { sujet: { sujet: 'étal', vivant: false, x0: 0, y0: 0.2, x1: 1, y1: 0.8 } });
+  assert.match(etal.info, /ratio 1\.25, « étal » trop grand, coupé/);
   const sans = await cropTo(src, SLIDE, { sujet: null });
   assert.match(sans.info, /carte de détail/);
+});
+
+// 14/12/2026 : le pont d'Aquitaine gardé entier (86 % de la largeur) laissait la moitié du visuel dans le flou
+test('cadrage : un objet trop large se recadre, seuls des visages valent un cadre élargi, flou en haut', async () => {
+  // rayures verticales : nettes dans la photo, effacées dans le fond flouté
+  const [W, H] = [1200, 675];
+  const brut = Buffer.alloc(W * H * 3);
+  for (let i = 0; i < W * H; i++) brut.fill((i % W) % 16 < 8 ? 235 : 20, i * 3, i * 3 + 3);
+  const src = { buffer: await sharp(brut, { raw: { width: W, height: H, channels: 3 } }).png().toBuffer(), width: W, height: H };
+  const large = { x0: 0.1, y0: 0.1, x1: 0.9, y1: 0.9 };
+  // netteté d'une bande horizontale du visuel : écart moyen entre deux points voisins
+  const nettete = async (jpeg, haut) => {
+    const { data, info } = await sharp(jpeg).extract({ left: 0, top: haut, width: SLIDE.width, height: 40 }).greyscale().raw().toBuffer({ resolveWithObject: true });
+    let somme = 0;
+    for (let i = 1; i < data.length; i++) if (i % info.width) somme += Math.abs(data[i] - data[i - 1]);
+    return somme / data.length;
+  };
+  const bas = Math.round(SLIDE.width / SLIDE.ratios.at(-1)); // 1 152 px : là où finit le plus large des cadres habituels
+
+  const pont = await cropTo(src, SLIDE, { sujet: { sujet: 'pont', vivant: false, ...large } });
+  assert.match(pont.info, /ratio 1\.25, « pont » trop grand, coupé/);
+  assert.ok(await nettete(pont.buffer, 20) > 5 && await nettete(pont.buffer, bas - 300) > 5, 'photo nette du haut jusqu’au titre');
+
+  const equipe = await cropTo(src, SLIDE, { sujet: { sujet: 'visages', vivant: true, ...large } });
+  assert.match(equipe.info, /cadre élargi, ratio 1\.(5|6)\d*, « visages » gardé entier/);
+  assert.ok(await nettete(equipe.buffer, 20) < 2, 'le flou est en haut, derrière le bandeau');
+  assert.ok(await nettete(equipe.buffer, bas - 300) > 5, 'photo nette juste au-dessus du titre');
+  assert.ok(await nettete(equipe.buffer, bas + 60) < 2, 'sous la photo, le fond flouté que couvre le titre');
 });
 
 test('sujet : une photo n’est demandée qu’une fois, une panne ne se répète pas dans le passage', async () => {

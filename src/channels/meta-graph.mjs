@@ -8,6 +8,7 @@ export class GraphError extends Error {
     const detail = [error.message, error.error_user_title, error.error_user_msg].filter(Boolean).join(' — ');
     super(`Meta HTTP ${status} · ${code.join(' · ')} : ${detail}${error.fbtrace_id ? ` (fbtrace ${error.fbtrace_id})` : ''}`);
     this.name = 'GraphError';
+    this.status = status;
     this.code = error.code;
     this.subcode = error.error_subcode;
   }

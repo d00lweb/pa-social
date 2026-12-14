@@ -11,7 +11,9 @@ const COVERAGE_MIN = 0.7; // part du sujet à garder, sinon on élargit le cadre
 const FADE_RATIO = 0.13; // hauteur du fondu, en part de la largeur du visuel
 
 // Cadres candidats (largeur/hauteur), du plus serré au plus large. `ratioSujet` : cadre le plus large
-// admis pour ne pas couper l'indispensable repéré par l'IA (photo nette en haut, fond flouté dessous)
+// admis pour ne pas couper un visage ou une tête d'animal repérés par l'IA (photo nette calée sur le bas
+// des cadres habituels, fond flouté au-dessus, derrière le bandeau). Un objet, un bâtiment ou un paysage
+// trop larges se recadrent : gardés entiers, ils laissaient la moitié du visuel dans le flou (14/12/2026)
 export const SLIDE = { width: 1440, height: 1800, ratios: [0.8, 0.9, 1, 1.125, 1.25], photoCenter: null, ratioSujet: 1.6 };
 export const X_FORMAT = { width: 1600, height: 900, ratios: [1.78, 1.9, 2.1], photoCenter: 0.5, ratioSujet: 2.4 };
 export const STORY = { width: 1080, height: 1920, ratios: [0.5625, 0.66, 0.8, 0.9, 1], photoCenter: 0.43, ratioSujet: 1.25 };
@@ -161,7 +163,7 @@ export async function cropTo(src, { width, height, ratios, photoCenter, ratioSuj
   // un échec du repérage ne bloque jamais une publication
   const boite = sujet === undefined ? await sujetDe(src, { log }).catch(() => null) : sujet;
   const candidats = [...ratios];
-  if (boite && ratioSujet > ratios.at(-1)) {
+  if (boite?.vivant && ratioSujet > ratios.at(-1)) {
     for (let r = ratios.at(-1) + 0.1; r < ratioSujet - 1e-9; r += 0.1) candidats.push(Math.round(r * 100) / 100);
     candidats.push(ratioSujet);
   }
@@ -176,7 +178,8 @@ export async function cropTo(src, { width, height, ratios, photoCenter, ratioSuj
     if (win) break;
   }
   const entier = Boolean(boite && win);
-  // trop grand pour tout cadre : le cadre qui en garde le plus, centré sur lui
+  // trop grand pour tout cadre : celui qui en garde le plus, centré sur lui (pour un objet, un cadre habituel :
+  // coupé de toute façon, un cadre élargi ne lui apporterait qu'une bande floue)
   if (boite && !win) {
     const part = (r) => { const t = taille(sal, r); return Math.min(1, t.fw / (boite.x1 - boite.x0)) * Math.min(1, t.fh / (boite.y1 - boite.y0)); };
     ratio = candidats.reduce((m, r) => (part(r) > part(m) + 1e-6 ? r : m), candidats[0]);
@@ -212,9 +215,18 @@ export async function cropTo(src, { width, height, ratios, photoCenter, ratioSuj
   } else {
     // photo nette + même photo floutée en fond, raccord en fondu
     mode = 'cadre élargi';
-    const photoTop = photoCenter == null ? 0 : Math.max(0, Math.min(height - photoH, Math.round(photoCenter * height - photoH / 2)));
+    // sans centre imposé, la photo part du haut ; un cadre plus large que les cadres habituels (visages gardés
+    // entiers) finit là où finit le plus large d'entre eux, juste au-dessus du titre : son flou est en haut, pas au milieu
+    const bas = Math.round(width / ratios.at(-1));
+    const calee = ratio > ratios.at(-1) ? Math.max(0, Math.min(height - photoH, bas - photoH)) : 0;
+    const photoTop = photoCenter == null
+      ? calee
+      : Math.max(0, Math.min(height - photoH, Math.round(photoCenter * height - photoH / 2)));
     const fade = Math.round(width * FADE_RATIO);
-    const fadeTop = photoTop > 0 ? fade / photoH : 0;
+    // photo calée : le fondu du haut s'arrête au sujet (un tiers au moins, pour ne pas laisser d'arête)
+    const air = boite ? Math.max(0, Math.round((boite.y0 * src.height - top) * photoH / h)) : fade;
+    const fonduHaut = photoCenter == null ? Math.max(Math.round(fade / 3), Math.min(fade, air)) : fade;
+    const fadeTop = photoTop > 0 ? fonduHaut / photoH : 0;
     const fadeBottom = photoTop + photoH < height ? fade / photoH : 0;
     const mask = `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${photoH}">
       <defs><linearGradient id="f" x1="0" y1="0" x2="0" y2="1">

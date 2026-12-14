@@ -12,7 +12,9 @@ const LARGEUR_ENVOI = 1024;
 
 // Coordonnées en pixels de l'image envoyée : bien plus justes que des millièmes (essai du 03/12/2026 :
 // en millièmes, la boîte de la vétérinaire tombait sur le cheval ; en pixels, sur son visage)
-export const SujetSchema = z.object({ quoi: z.string(), x0: z.number(), y0: z.number(), x1: z.number(), y1: z.number() });
+// « genre » (14/12/2026) : seuls un visage ou une tête d'animal valent un cadre élargi sur fond flouté ;
+// un pont gardé entier laissait la moitié du visuel dans le flou
+export const SujetSchema = z.object({ quoi: z.string(), genre: z.enum(['visage', 'animal', 'objet']), x0: z.number(), y0: z.number(), x1: z.number(), y1: z.number() });
 
 const CONSIGNE = (w, h) => [
   `Photo de presse de ${w} × ${h} pixels, à recadrer pour les réseaux sociaux.`,
@@ -20,18 +22,21 @@ const CONSIGNE = (w, h) => [
   'les visages (de face ou de profil, la tête entière), la tête entière d’un animal (du bout du museau, du bec ou des naseaux jusqu’aux oreilles ou aux cornes),',
   'ou, sans visage ni animal, l’objet ou le bâtiment principal. Pas toute la scène : seulement l’indispensable.',
   '« quoi » : ce que contient le rectangle, en quelques mots.',
+  '« genre » : « visage » si le rectangle entoure un ou plusieurs visages, « animal » s’il entoure la tête d’un animal vivant, « objet » dans tous les autres cas (objet, aliment, produit, bâtiment, pont, paysage, foule vue de loin).',
 ].join(' ');
 
 const cle = (url) => createHash('sha1').update(String(url).split('?')[0]).digest('hex').slice(0, 16);
 
 // Boîte en fractions de l'image (x0 < x1, y0 < y1, au moins 2 % de côté), sinon null
+// `vivant` : visage ou tête d'animal ; une réponse d'avant le 14/12/2026, sans genre, se lit dans sa description
 export function normaliser(r) {
   if (!r || r.vide || !(r.w > 0) || !(r.h > 0)) return null;
   const f = (v, t) => Math.max(0, Math.min(1, Number(v) / t));
   const [x0, x1] = [f(r.x0, r.w), f(r.x1, r.w)].sort((a, b) => a - b);
   const [y0, y1] = [f(r.y0, r.h), f(r.y1, r.h)].sort((a, b) => a - b);
   if (!(x1 - x0 >= 0.02 && y1 - y0 >= 0.02)) return null;
-  return { sujet: String(r.quoi ?? '').slice(0, 80), x0, y0, x1, y1 };
+  const vivant = r.genre ? r.genre !== 'objet' : /visage|tête|tete/i.test(String(r.quoi ?? ''));
+  return { sujet: String(r.quoi ?? '').slice(0, 80), vivant, x0, y0, x1, y1 };
 }
 
 let client;

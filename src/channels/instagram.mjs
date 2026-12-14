@@ -150,7 +150,8 @@ export async function secondePhoto(article, { lire = lireArticle, charger = load
   try {
     const src = await charger(choix.src);
     if (src.width < 800) return null;
-    return { photo: await cadrer(src, SLIDE), credit: choix.credit, legende: choix.legende };
+    // photo en haut (centre imposé à 0) : sur la slide 3, le texte occupe le bas
+    return { photo: await cadrer(src, { ...SLIDE, photoCenter: 0 }), credit: choix.credit, legende: choix.legende };
   } catch {
     return null;
   }

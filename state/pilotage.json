@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-14T07:01:09.586Z",
+  "genereLe": "2026-12-14T07:21:13.863Z",
   "jour": "2026-12-14",
   "reseaux": {
     "instagram": {
@@ -89,7 +89,7 @@
       },
       "formats": null,
       "aujourdhui": 1,
-      "semaine": 15,
+      "semaine": 14,
       "total": 132,
       "dernier": "2026-12-14T07:10:18.576Z",
       "lienDernier": "https://www.facebook.com/1720946116697936/posts/1826763756116171"
@@ -939,7 +939,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 1024,
+    "releves": 1026,
     "parReseau": {
       "instagram": {
         "posts": 118,
@@ -950,7 +950,7 @@
         "interactionsMoyennes": 0.1
       },
       "facebook": {
-        "posts": 117,
+        "posts": 118,
         "interactionsMoyennes": 5.3
       },
       "threads": {
@@ -1062,7 +1062,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-14T06:21:10.966Z"
+    "derniere": "2026-12-14T07:21:13.863Z"
   },
   "abonnes": {
     "instagram": {
@@ -1101,12 +1101,12 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-14T07:10:20.911Z",
-    "posts": 114,
+    "genereLe": "2026-12-14T07:21:19.776Z",
+    "posts": 115,
     "parReseau": {
       "facebook": {
         "posts": 23,
-        "moyenne": 107
+        "moyenne": 107.1
       },
       "threads": {
         "posts": 35,
@@ -1117,7 +1117,7 @@
         "moyenne": 6.2
       },
       "bluesky": {
-        "posts": 35,
+        "posts": 36,
         "moyenne": 0.2
       }
     },
@@ -1126,13 +1126,13 @@
         "posts": 35,
         "moyenne": 27.5
       },
-      "card": {
-        "posts": 12,
-        "moyenne": 0.3
-      },
       "reply": {
         "posts": 12,
         "moyenne": 0.3
+      },
+      "card": {
+        "posts": 13,
+        "moyenne": 0.2
       },
       "image": {
         "posts": 11,
@@ -1141,8 +1141,8 @@
     },
     "parCreneau": {
       "matin": {
-        "posts": 62,
-        "moyenne": 45.5
+        "posts": 63,
+        "moyenne": 44.9
       },
       "après-midi": {
         "posts": 36,
@@ -1189,7 +1189,7 @@
       "facebook": {
         "8 h – 9 h 30": {
           "posts": 12,
-          "moyenne": 141.6
+          "moyenne": 141.8
         },
         "hors créneau": {
           "posts": 6,
@@ -1210,7 +1210,7 @@
           "moyenne": 0.3
         },
         "8 h – 9 h 30": {
-          "posts": 12,
+          "posts": 13,
           "moyenne": 0.1
         },
         "12 h – 13 h 30": {
@@ -1219,7 +1219,7 @@
         }
       }
     },
-    "interactionsTotal": 3558,
+    "interactionsTotal": 3561,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -1244,29 +1244,29 @@
       "creneauReseau": "8 h – 9 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36522",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36607",
       "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4hvrg64ky2g",
-      "publieLe": "2026-12-12T12:27:32.447Z",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4juq3jlur2w",
+      "publieLe": "2026-12-13T07:14:13.439Z",
       "format": "card",
       "jalon": 1,
-      "releveLe": "2026-12-13T13:00:47.236Z",
+      "releveLe": "2026-12-14T07:21:13.863Z",
       "likes": 0,
       "commentairesBruts": 0,
       "partages": 0,
       "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Après les incendies en Gironde, cet oiseau rare renaît des cendres",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4hvrg64ky2g",
+      "titre": "Choisie pour deux réacteurs EPR2, la centrale du Blayais ne produira rien avant 2050",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4juq3jlur2w",
       "mention": true,
-      "creneau": "après-midi",
-      "creneauReseau": "12 h – 13 h 30"
+      "creneau": "matin",
+      "creneauReseau": "8 h – 9 h 30"
     },
     "mentions": {
       "avec": {
-        "posts": 42,
-        "moyenne": 6.9
+        "posts": 43,
+        "moyenne": 6.7
       },
       "sans": {
         "posts": 72,
@@ -1322,7 +1322,7 @@
     },
     "conseils": [
       "Threads : le créneau 13 h – 14 h 30 fait 4,9 fois mieux que 10 h – 11 h 30 (66.6 contre 13.7 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Facebook : le créneau 8 h – 9 h 30 fait 16,9 fois mieux que 20 h – 21 h 30 (141.6 contre 8.4 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Facebook : le créneau 8 h – 9 h 30 fait 16,9 fois mieux que 20 h – 21 h 30 (141.8 contre 8.4 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Bluesky : le créneau 18 h – 19 h 30 fait 3 fois mieux que 12 h – 13 h 30 (0.3 contre 0.1 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Le format « reponse » fait 275 fois mieux que « image » (27.5 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
     ]

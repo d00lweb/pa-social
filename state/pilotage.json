@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-14T17:20:50.828Z",
+  "genereLe": "2026-12-14T18:00:49.267Z",
   "jour": "2026-12-14",
   "reseaux": {
     "instagram": {
@@ -926,7 +926,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 1039,
+    "releves": 1040,
     "parReseau": {
       "instagram": {
         "posts": 120,
@@ -1088,8 +1088,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-14T17:20:57.235Z",
-    "posts": 119,
+    "genereLe": "2026-12-14T18:00:55.062Z",
+    "posts": 120,
     "parReseau": {
       "facebook": {
         "posts": 24,
@@ -1104,7 +1104,7 @@
         "moyenne": 6.4
       },
       "bluesky": {
-        "posts": 37,
+        "posts": 38,
         "moyenne": 0.1
       }
     },
@@ -1114,7 +1114,7 @@
         "moyenne": 26.1
       },
       "card": {
-        "posts": 13,
+        "posts": 14,
         "moyenne": 0.2
       },
       "reply": {
@@ -1136,8 +1136,8 @@
         "moyenne": 17.6
       },
       "soir": {
-        "posts": 16,
-        "moyenne": 4.1
+        "posts": 17,
+        "moyenne": 3.9
       }
     },
     "parCreneauReseau": {
@@ -1209,7 +1209,7 @@
           "moyenne": 0.1
         },
         "18 h – 19 h 30": {
-          "posts": 8,
+          "posts": 9,
           "moyenne": 0.1
         },
         "15 h 30 – 16 h": {
@@ -1243,24 +1243,24 @@
       "creneauReseau": "8 h – 9 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36562",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36582",
       "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4kg537eah2r",
-      "publieLe": "2026-12-13T12:25:43.359Z",
-      "format": "reply",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4kx3e42qv2b",
+      "publieLe": "2026-12-13T17:28:58.841Z",
+      "format": "card",
       "jalon": 1,
-      "releveLe": "2026-12-14T13:00:43.454Z",
+      "releveLe": "2026-12-14T18:00:49.267Z",
       "likes": 0,
-      "commentairesBruts": 1,
+      "commentairesBruts": 0,
       "partages": 0,
       "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4kg537eah2r",
-      "mention": true,
-      "creneau": "après-midi",
-      "creneauReseau": "12 h – 13 h 30"
+      "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4kx3e42qv2b",
+      "mention": false,
+      "creneau": "soir",
+      "creneauReseau": "18 h – 19 h 30"
     },
     "mentions": {
       "avec": {
@@ -1268,8 +1268,8 @@
         "moyenne": 6.6
       },
       "sans": {
-        "posts": 74,
-        "moyenne": 45.8
+        "posts": 75,
+        "moyenne": 45.2
       }
     },
     "publies": {

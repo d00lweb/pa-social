@@ -13,9 +13,16 @@
   "ecartes": [
     { "adresse": "https://passion-aquitaine.ouest-france.fr/groland-hameau-grosland-haute-vienne-panneaux-voles/", "le": "2026-12-14" }
   ],
-  "_musique": "Bibliothèque de Meta (libre pour un Reel). Seuls les morceaux de « approuvees » sont pris ({ id, titre, artiste }) : la rédaction les a écoutés un par un (musique d'actualité, sans chant, ni joyeuse ni lyrique). Liste vide : aucun Reel, tout part en carrousel. Jamais un des « nePasReprendre » derniers morceaux utilisés, tant qu'il en reste un autre. Voir ce que propose Meta : scripts/reel-musiques.mjs.",
+  "_musique": "Bibliothèque de Meta (libre pour un Reel). Seuls les morceaux de « approuvees » sont pris ({ id, titre, artiste }) : la rédaction les a écoutés un par un (musique de fond calme, sans chant, ni joyeuse ni dramatique). Liste vide : aucun Reel, tout part en carrousel. Jamais un des « nePasReprendre » derniers morceaux utilisés, tant qu'il en reste un autre. Voir ce que propose Meta : scripts/reel-musiques.mjs.",
   "musique": {
     "nePasReprendre": 10,
-    "approuvees": []
+    "approuvees": [
+      { "id": "1450347925774368", "titre": "Emotions", "artiste": "Tokay" },
+      { "id": "957044555314519", "titre": "Soft Murmurs", "artiste": "Marshall Watson" },
+      { "id": "1955898858137826", "titre": "Obsession", "artiste": "Daria Novo" },
+      { "id": "28740766638859492", "titre": "Gentle Resolve", "artiste": "Fellow Travelers" },
+      { "id": "1801209686924519", "titre": "Where The Forest Will Take You", "artiste": "Ross Lara" },
+      { "id": "1606763111170419", "titre": "Clear Signal", "artiste": "Neon Avenue" }
+    ]
   }
 }

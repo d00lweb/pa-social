@@ -62,8 +62,9 @@ export function prochaineEcheance({ history = [], envoyes = {}, now = Date.now()
 const comptesDe = (c) => (c.tags?.poses ?? []).map((t) => t.handle).filter(Boolean);
 
 // Envoie ce qui est dû. Rend le nombre de messages partis.
-export async function partagerStories({ history, now = Date.now(), log = console.log, envoyer = envoyerMessage }) {
-  if (!notificationActive('story-partage')) return 0;
+// actif : le réglage « Partage en story » (coupé le 14/12/2026 : plus aucun message, plus aucune attente)
+export async function partagerStories({ history, now = Date.now(), log = console.log, envoyer = envoyerMessage, actif = notificationActive('story-partage') }) {
+  if (!actif) return 0;
   if (nuit(now, config.timezone)) return 0;
   const { envoyes } = await etatDesProblemes();
   let n = 0;
@@ -89,7 +90,8 @@ export function limiteDuPassage(debut) {
   return debut + (minute >= 20 && minute < 40 ? 30 : 17) * MIN;
 }
 
-export async function attendreEtPartager({ history, debut, log = console.log, attendre = (ms) => new Promise((r) => setTimeout(r, ms)), maintenant = () => Date.now() }) {
+export async function attendreEtPartager({ history, debut, log = console.log, attendre = (ms) => new Promise((r) => setTimeout(r, ms)), maintenant = () => Date.now(), actif = notificationActive('story-partage') }) {
+  if (!actif) return;
   const limite = limiteDuPassage(debut);
   for (let tour = 0; tour < 2; tour++) {
     const { envoyes } = await etatDesProblemes();
@@ -97,6 +99,6 @@ export async function attendreEtPartager({ history, debut, log = console.log, at
     if (!prochaine || prochaine > limite) return;
     log(`Partage en story : message dû à ${new Date(prochaine).toISOString().slice(11, 16)} UTC, attente de ${Math.round((prochaine - maintenant()) / 1000)} s`);
     await attendre(Math.max(0, prochaine - maintenant()) + 5000);
-    await partagerStories({ history, now: maintenant(), log });
+    await partagerStories({ history, now: maintenant(), log, actif });
   }
 }

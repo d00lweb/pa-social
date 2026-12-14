@@ -55,8 +55,11 @@ test('envoi : un message par rang, le lien du carrousel et 4 comptes au plus, ri
   reinitialiser();
   const partis = [];
   const envoyer = async (m) => partis.push(m);
-  assert.equal(await partagerStories({ history: h(), now: at + 30 * MIN, envoyer, log: () => {} }), 1);
-  assert.equal(await partagerStories({ history: h(), now: at + 35 * MIN, envoyer, log: () => {} }), 0, 'pas de doublon');
+  // réglage coupé : rien ne part
+  assert.equal(await partagerStories({ history: h(), now: at + 30 * MIN, envoyer, log: () => {}, actif: false }), 0);
+  assert.equal(partis.length, 0);
+  assert.equal(await partagerStories({ history: h(), now: at + 30 * MIN, envoyer, log: () => {}, actif: true }), 1);
+  assert.equal(await partagerStories({ history: h(), now: at + 35 * MIN, envoyer, log: () => {}, actif: true }), 0, 'pas de doublon');
   assert.match(partis[0].text, /1ᵉʳ partage en story/);
   const boutons = JSON.parse(partis[0].reply_markup).inline_keyboard.flat();
   assert.equal(boutons[0].url, 'https://www.instagram.com/p/g1/');
@@ -66,10 +69,10 @@ test('envoi : un message par rang, le lien du carrousel et 4 comptes au plus, ri
   reinitialiser();
   const soir = Date.parse('2026-12-03T20:45:00Z');
   const tard = [carrousel('g3', { at: new Date(soir).toISOString() })];
-  assert.equal(await partagerStories({ history: tard, now: soir + 25 * MIN, envoyer, log: () => {} }), 0);
+  assert.equal(await partagerStories({ history: tard, now: soir + 25 * MIN, envoyer, log: () => {}, actif: true }), 0);
   // sans lien direct : on attend le passage suivant
   reinitialiser();
-  assert.equal(await partagerStories({ history: [carrousel('g4', { lienPost: null })], now: at + 30 * MIN, envoyer, log: () => {} }), 0);
+  assert.equal(await partagerStories({ history: [carrousel('g4', { lienPost: null })], now: at + 30 * MIN, envoyer, log: () => {}, actif: true }), 0);
 });
 
 test('fin de passage : le message dû avant la limite est attendu puis envoyé, sinon rien', async () => {
@@ -77,15 +80,20 @@ test('fin de passage : le message dû avant la limite est attendu puis envoyé, 
   let horloge = at + 15 * MIN;
   const attentes = [];
   const debut = Date.parse('2026-12-03T11:40:00Z'); // :40 n'existe pas : limite courte de 17 min → 11:57
-  await attendreEtPartager({ history: h(), debut, log: () => {}, maintenant: () => horloge, attendre: async (ms) => { attentes.push(ms); horloge += ms; } });
+  await attendreEtPartager({ history: h(), debut, log: () => {}, actif: true, maintenant: () => horloge, attendre: async (ms) => { attentes.push(ms); horloge += ms; } });
   assert.equal(attentes.length, 1, 'échéance 11:55 avant la limite 11:57 : une attente');
   assert.ok((await etatDesProblemes()).envoyes[cle(1, 'g1')], 'envoyé après l’attente');
   // échéance après la limite : aucune attente
   reinitialiser();
   horloge = at;
   const rien = [];
-  await attendreEtPartager({ history: h(), debut: Date.parse('2026-12-03T11:20:00Z'), log: () => {}, maintenant: () => horloge, attendre: async (ms) => rien.push(ms) });
+  await attendreEtPartager({ history: h(), debut: Date.parse('2026-12-03T11:20:00Z'), log: () => {}, actif: true, maintenant: () => horloge, attendre: async (ms) => rien.push(ms) });
   assert.deepEqual(rien, [], 'échéance 11:55 après la limite 11:50 : on laisse au passage suivant');
+  // réglage coupé : le passage n'attend plus rien
+  reinitialiser();
+  horloge = at + 15 * MIN;
+  await attendreEtPartager({ history: h(), debut, log: () => {}, actif: false, maintenant: () => horloge, attendre: async (ms) => rien.push(ms) });
+  assert.deepEqual(rien, [], 'coupé : aucune attente');
 });
 
 test('le message : consigne différente pour le 2e, intitulé sans rang si le 1er a manqué', () => {

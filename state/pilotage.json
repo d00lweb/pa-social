@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-15T06:21:05.120Z",
+  "genereLe": "2026-12-15T07:00:43.646Z",
   "jour": "2026-12-15",
   "reseaux": {
     "instagram": {
@@ -42,7 +42,7 @@
       "actif": true,
       "pause": false,
       "manuel": false,
-      "maxParJour": 3,
+      "maxParJour": 4,
       "creneaux": [
         [
           "08:00",
@@ -51,6 +51,10 @@
         [
           "12:00",
           "13:30"
+        ],
+        [
+          "15:30",
+          "16:00"
         ],
         [
           "18:00",
@@ -68,11 +72,11 @@
         "image",
         "reply"
       ],
-      "aujourdhui": 0,
-      "semaine": 22,
-      "total": 150,
-      "dernier": "2026-12-14T18:23:39.988Z",
-      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4nkm2pcrx24"
+      "aujourdhui": 1,
+      "semaine": 23,
+      "total": 151,
+      "dernier": "2026-12-15T07:09:53.766Z",
+      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4ovg6pvhm2v"
     },
     "facebook": {
       "actif": true,
@@ -114,7 +118,7 @@
       "actif": true,
       "pause": false,
       "manuel": false,
-      "maxParJour": 3,
+      "maxParJour": 4,
       "creneaux": [
         [
           "07:00",
@@ -127,6 +131,10 @@
         [
           "13:00",
           "14:30"
+        ],
+        [
+          "16:00",
+          "17:00"
         ]
       ],
       "ecart": null,
@@ -139,7 +147,7 @@
         "reponse"
       ],
       "aujourdhui": 1,
-      "semaine": 23,
+      "semaine": 22,
       "total": 147,
       "dernier": "2026-12-15T06:34:55.387Z",
       "lienDernier": "https://www.threads.com/@lovaquitaine/post/Dg9Y69vFWyb"
@@ -180,6 +188,22 @@
     }
   },
   "articles": [
+    {
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36647",
+      "titre": "Ces séismes de midi dans les Deux-Sèvres sont des tirs de mine",
+      "lien": "https://passion-aquitaine.ouest-france.fr/seismes-deux-sevres-tirs-de-mine-carrieres/",
+      "at": "2026-12-15T07:09:53.766Z",
+      "reseaux": {
+        "bluesky": {
+          "texte": "Magnitude 1,9 à 12 h 05, près de Bressuire. Dans les #DeuxSevres, les petits séismes de midi n’ont rien de naturel : ce sont des tirs de mine de carrières, que les sismographes repèrent jusqu’à des dizaines de kilomètres 🪨\n➡️ Lire l’article",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261213-f428626f-bsky.jpg",
+          "mode": "image",
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-12-15T07:09:53.766Z"
+        }
+      }
+    },
     {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36673",
       "titre": "Victime de Groland, le hameau de Grosland a dû changer de nom après 20 ans de panneaux volés",
@@ -355,41 +379,19 @@
           "publieLe": "2026-12-14T08:49:47.775Z"
         }
       }
-    },
-    {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36517",
-      "titre": "Singes volés à Lescar et La Palmyre, quatre restent introuvables",
-      "lien": "https://passion-aquitaine.ouest-france.fr/singes-voles-lescar-palmyre-tamarins-ouistitis/",
-      "at": "2026-12-13T19:14:18.408Z",
-      "reseaux": {
-        "threads": {
-          "texte": "ℹ️ Lescar, près de Pau : à l’Exotic Park, onze petits singes réapprennent la confiance. Fin octobre, des voleurs avaient emporté treize ouistitis et tamarins, déjà sauvés autrefois d’une cave. Trois personnes ont été mises en examen et restent présumées innocentes. Deux ouistitis manquent toujours, et à La Palmyre, deux bébés tamarins volés cet été n’ont jamais reparu. Le directeur soupçonne une commande passée à l’avance.",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261206-aa6107df-th.jpg",
-          "mode": "reponse",
-          "reponse": "🔎 Pour tout savoir : https://passion-aquitaine.ouest-france.fr/singes-voles-lescar-palmyre-tamarins-ouistitis/",
-          "sujet": "Lescar",
-          "publieLe": "2026-12-08T06:33:47.077Z"
-        },
-        "bluesky": {
-          "texte": "Treize singes volés en une nuit à #Lescar, en #Béarn, et onze retrouvés près de Tarbes. Deux ouistitis manquent encore, tout comme deux bébés tamarins enlevés au #zoo de La Palmyre 📰",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261206-aa6107df-bsky.jpg",
-          "mode": "reply",
-          "reponse": "📍 L'histoire complète : https://passion-aquitaine.ouest-france.fr/singes-voles-lescar-palmyre-tamarins-ouistitis/",
-          "sujet": null,
-          "publieLe": "2026-12-08T08:06:31.365Z"
-        },
-        "facebook": {
-          "texte": "Deux bébés tamarins du zoo de La Palmyre, pas encore sevrés, n’ont jamais été retrouvés 🗞️\nL’article en commentaire 👇🏻",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261206-aa6107df-fb.jpg",
-          "mode": "photo",
-          "reponse": "📍 L'histoire complète : https://passion-aquitaine.ouest-france.fr/singes-voles-lescar-palmyre-tamarins-ouistitis/?at_medium=social&at_campaign=fb-photo",
-          "sujet": null,
-          "publieLe": "2026-12-13T19:14:18.408Z"
-        }
-      }
     }
   ],
   "publications": [
+    {
+      "channel": "bluesky",
+      "at": "2026-12-15T07:09:53.766Z",
+      "titre": "Ces séismes de midi dans les Deux-Sèvres sont des tirs de mine",
+      "lien": "https://passion-aquitaine.ouest-france.fr/seismes-deux-sevres-tirs-de-mine-carrieres/",
+      "lienPost": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4ovg6pvhm2v",
+      "format": "image",
+      "texte": "Magnitude 1,9 à 12 h 05, près de Bressuire. Dans les #DeuxSevres, les petits séismes de midi n’ont rien de naturel : ce sont des tirs de mine de carrières, que les sismographes repèrent jusqu’à des dizaines de kilomètres 🪨\n➡️ Lire l’article",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261213-f428626f-bsky.jpg"
+    },
     {
       "channel": "threads",
       "at": "2026-12-15T06:34:55.387Z",
@@ -479,32 +481,40 @@
       "format": null,
       "texte": "Un oiseau qui ne niche qu’au sommet de La Réunion a longé la plage du Grand Crohot, à Lège-Cap-Ferret.\n⠀\nLe pétrel de Barau pourrait devenir une première en Europe. Bon à savoir : jusqu’à la mi-mars, la LPO invite les promeneurs à signaler les oiseaux marins trouvés sur le sable, photo à l’appui, via l’application ICAO 🌊\n⠀\n➡️ Article complet : lien en bio\n⠀\n#CapFerret #Ornithologie #Gironde",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261214-49a0bd0a-1.jpg"
-    },
-    {
-      "channel": "threads",
-      "at": "2026-12-14T12:12:45.917Z",
-      "titre": "Un oiseau de La Réunion vu au Cap-Ferret, à 16 000 km de chez lui",
-      "lien": "https://passion-aquitaine.ouest-france.fr/petrel-barau-cap-ferret-oiseau-reunion/",
-      "lienPost": "https://www.threads.com/@lovaquitaine/post/Dg7azKfm2L4",
-      "format": "reponse",
-      "texte": "Comment un oiseau qui ne vit qu’à La Réunion se retrouve-t-il au large du Cap-Ferret ? Un ornithologue a vu passer un pétrel de Barau devant la dune du Grand Crohot, et la piste privilégiée est 🌀 la tempête Kirk, ancien ouragan. L’observation attend encore le verdict du comité national. Vous guettez aussi l’horizon les jours de coup de vent ?",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261214-49a0bd0a-th.jpg"
     }
   ],
   "file": [
     {
-      "channel": "bluesky",
-      "dueAt": "2026-12-15T07:09:51.508Z",
-      "prochainPassage": "2026-12-15T07:20:00.000Z",
-      "nature": "evergreen",
-      "prevuInitialement": "2026-12-15T08:04:59.148Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Ces séismes de midi dans les Deux-Sèvres sont des tirs de mine"
+      "channel": "instagram",
+      "dueAt": "2026-12-15T07:26:41.491Z",
+      "prochainPassage": "2026-12-15T08:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Câble France-Espagne, un gouffre l’oblige à sortir de l’océan"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-15T07:32:49.845Z",
+      "prochainPassage": "2026-12-15T08:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Câble France-Espagne, un gouffre l’oblige à sortir de l’océan"
+    },
+    {
+      "channel": "threads",
+      "dueAt": "2026-12-15T10:29:45.523Z",
+      "prochainPassage": "2026-12-15T11:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Câble France-Espagne, un gouffre l’oblige à sortir de l’océan"
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-15T07:27:55.198Z",
-      "prochainPassage": "2026-12-15T08:00:00.000Z",
+      "dueAt": "2026-12-15T11:28:04.736Z",
+      "prochainPassage": "2026-12-15T12:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-11T18:27:31.128Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -512,17 +522,26 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-15T08:12:37.826Z",
-      "prochainPassage": "2026-12-15T08:20:00.000Z",
+      "dueAt": "2026-12-15T12:04:23.948Z",
+      "prochainPassage": "2026-12-15T12:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-17T07:08:13.925Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Fusillés par les maquisards en Corrèze, 35 soldats allemands n’ont jamais été retrouvés"
     },
     {
+      "channel": "bluesky",
+      "dueAt": "2026-12-15T12:24:21.795Z",
+      "prochainPassage": "2026-12-15T13:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Câble France-Espagne, un gouffre l’oblige à sortir de l’océan"
+    },
+    {
       "channel": "threads",
-      "dueAt": "2026-12-15T10:05:36.062Z",
-      "prochainPassage": "2026-12-15T10:20:00.000Z",
+      "dueAt": "2026-12-15T13:26:04.016Z",
+      "prochainPassage": "2026-12-15T14:00:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": "2026-12-15T07:03:18.807Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -530,26 +549,17 @@
     },
     {
       "channel": "bluesky",
-      "dueAt": "2026-12-15T11:04:22.594Z",
-      "prochainPassage": "2026-12-15T11:20:00.000Z",
+      "dueAt": "2026-12-15T15:03:00.000Z",
+      "prochainPassage": "2026-12-15T15:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-14T18:24:08.270Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Sur le bassin d’Arcachon, le banc d’Arguin s’efface mais un autre îlot a déjà quadruplé en 6 mois"
     },
     {
-      "channel": "instagram",
-      "dueAt": "2026-12-15T12:09:10.169Z",
-      "prochainPassage": "2026-12-15T12:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-18T11:29:40.349Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Fusillés par les maquisards en Corrèze, 35 soldats allemands n’ont jamais été retrouvés"
-    },
-    {
       "channel": "facebook",
-      "dueAt": "2026-12-15T12:13:47.850Z",
-      "prochainPassage": "2026-12-15T12:20:00.000Z",
+      "dueAt": "2026-12-15T15:27:51.550Z",
+      "prochainPassage": "2026-12-15T16:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-14T20:09:37.052Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -557,21 +567,12 @@
     },
     {
       "channel": "threads",
-      "dueAt": "2026-12-15T12:33:44.130Z",
-      "prochainPassage": "2026-12-15T13:00:00.000Z",
+      "dueAt": "2026-12-15T16:03:00.000Z",
+      "prochainPassage": "2026-12-15T16:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-14T12:13:35.064Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Sur le bassin d’Arcachon, le banc d’Arguin s’efface mais un autre îlot a déjà quadruplé en 6 mois"
-    },
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-15T16:03:00.000Z",
-      "prochainPassage": "2026-12-15T16:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-18T07:26:34.675Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Choisie pour deux réacteurs EPR2, la centrale du Blayais ne produira rien avant 2050"
     },
     {
       "channel": "bluesky",
@@ -584,39 +585,30 @@
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-15T18:27:32.805Z",
+      "dueAt": "2026-12-15T18:26:00.280Z",
       "prochainPassage": "2026-12-15T19:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-18T11:29:40.349Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Fusillés par les maquisards en Corrèze, 35 soldats allemands n’ont jamais été retrouvés"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-15T20:25:50.001Z",
+      "prochainPassage": "2026-12-15T21:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-18T07:26:34.675Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Choisie pour deux réacteurs EPR2, la centrale du Blayais ne produira rien avant 2050"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-15T21:27:19.851Z",
+      "prochainPassage": "2026-12-15T22:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-15T17:23:36.004Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande"
-    },
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-15T19:28:20.175Z",
-      "prochainPassage": "2026-12-15T20:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-13T19:27:13.990Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois"
-    },
-    {
-      "channel": "instagram",
-      "dueAt": "2026-12-15T21:25:35.022Z",
-      "prochainPassage": "2026-12-15T22:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-12T12:25:56.712Z",
-      "raison": "le nombre de posts du jour était atteint",
-      "titre": "Singes volés à Lescar et La Palmyre, quatre restent introuvables"
-    },
-    {
-      "channel": "instagram",
-      "dueAt": "2026-12-16T06:29:04.863Z",
-      "prochainPassage": "2026-12-16T07:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-19T12:05:14.436Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Choisie pour deux réacteurs EPR2, la centrale du Blayais ne produira rien avant 2050"
     },
     {
       "channel": "threads",
@@ -628,13 +620,22 @@
       "titre": "Ce champignon tueur décime les crapauds des lacs du Béarn"
     },
     {
-      "channel": "facebook",
-      "dueAt": "2026-12-16T07:26:35.943Z",
+      "channel": "instagram",
+      "dueAt": "2026-12-16T07:25:50.913Z",
       "prochainPassage": "2026-12-16T08:00:00.000Z",
-      "nature": "evergreen",
-      "prevuInitialement": "2026-12-15T19:23:56.977Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-12T12:25:56.712Z",
+      "raison": "le nombre de posts du jour était atteint",
+      "titre": "Singes volés à Lescar et La Palmyre, quatre restent introuvables"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-16T07:33:11.266Z",
+      "prochainPassage": "2026-12-16T08:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-13T19:27:13.990Z",
       "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Le plus grand hibou d’Europe élève ses petits au milieu des engins de chantier"
+      "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois"
     },
     {
       "channel": "bluesky",
@@ -647,8 +648,35 @@
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-16T12:03:06.611Z",
+      "dueAt": "2026-12-16T12:07:15.059Z",
       "prochainPassage": "2026-12-16T12:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-19T12:05:14.436Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Choisie pour deux réacteurs EPR2, la centrale du Blayais ne produira rien avant 2050"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-16T12:23:00.000Z",
+      "prochainPassage": "2026-12-16T13:00:00.000Z",
+      "nature": "evergreen",
+      "prevuInitialement": "2026-12-15T19:23:56.977Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Le plus grand hibou d’Europe élève ses petits au milieu des engins de chantier"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-16T16:03:00.000Z",
+      "prochainPassage": "2026-12-16T16:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-17T20:05:47.069Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Après les incendies en Gironde, cet oiseau rare renaît des cendres"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-16T17:11:10.889Z",
+      "prochainPassage": "2026-12-16T17:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-14T17:24:24.762Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -656,17 +684,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-16T12:12:48.828Z",
-      "prochainPassage": "2026-12-16T12:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-17T20:05:47.069Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Après les incendies en Gironde, cet oiseau rare renaît des cendres"
-    },
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-16T16:03:00.000Z",
-      "prochainPassage": "2026-12-16T16:20:00.000Z",
+      "dueAt": "2026-12-16T19:30:42.760Z",
+      "prochainPassage": "2026-12-16T20:00:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": "2026-12-22T08:09:56.607Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -674,17 +693,26 @@
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-16T17:25:50.859Z",
-      "prochainPassage": "2026-12-16T18:00:00.000Z",
+      "dueAt": "2026-12-16T21:10:27.808Z",
+      "prochainPassage": "2026-12-16T21:20:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": "2026-12-16T17:10:45.123Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Le plus grand hibou d’Europe élève ses petits au milieu des engins de chantier"
     },
     {
+      "channel": "instagram",
+      "dueAt": "2026-12-17T07:04:51.702Z",
+      "prochainPassage": "2026-12-17T07:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-18T18:04:37.211Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Après les incendies en Gironde, cet oiseau rare renaît des cendres"
+    },
+    {
       "channel": "facebook",
-      "dueAt": "2026-12-16T20:03:07.379Z",
-      "prochainPassage": "2026-12-16T20:20:00.000Z",
+      "dueAt": "2026-12-17T07:33:07.047Z",
+      "prochainPassage": "2026-12-17T08:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-21T19:32:38.876Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -692,17 +720,8 @@
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-16T21:24:01.463Z",
-      "prochainPassage": "2026-12-16T22:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-18T18:04:37.211Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Après les incendies en Gironde, cet oiseau rare renaît des cendres"
-    },
-    {
-      "channel": "instagram",
-      "dueAt": "2026-12-17T07:25:20.656Z",
-      "prochainPassage": "2026-12-17T08:00:00.000Z",
+      "dueAt": "2026-12-17T12:07:20.208Z",
+      "prochainPassage": "2026-12-17T12:20:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": "2026-12-23T11:10:34.499Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -710,17 +729,26 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-17T08:09:45.513Z",
-      "prochainPassage": "2026-12-17T08:20:00.000Z",
+      "dueAt": "2026-12-17T12:23:00.000Z",
+      "prochainPassage": "2026-12-17T13:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-20T20:10:12.094Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Ce champignon tueur décime les crapauds des lacs du Béarn"
     },
     {
+      "channel": "facebook",
+      "dueAt": "2026-12-17T16:03:00.000Z",
+      "prochainPassage": "2026-12-17T16:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-20T07:24:37.538Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux"
+    },
+    {
       "channel": "instagram",
-      "dueAt": "2026-12-17T12:11:40.944Z",
-      "prochainPassage": "2026-12-17T12:20:00.000Z",
+      "dueAt": "2026-12-17T18:28:47.462Z",
+      "prochainPassage": "2026-12-17T19:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-22T17:08:19.843Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -728,17 +756,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-17T12:23:00.000Z",
-      "prochainPassage": "2026-12-17T13:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-20T07:24:37.538Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux"
-    },
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-17T16:03:00.000Z",
-      "prochainPassage": "2026-12-17T16:20:00.000Z",
+      "dueAt": "2026-12-17T20:28:54.636Z",
+      "prochainPassage": "2026-12-17T21:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-16T07:03:02.619Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -746,17 +765,26 @@
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-17T17:12:09.042Z",
-      "prochainPassage": "2026-12-17T17:20:00.000Z",
+      "dueAt": "2026-12-17T21:11:07.513Z",
+      "prochainPassage": "2026-12-17T21:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-21T18:03:47.528Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Ce champignon tueur décime les crapauds des lacs du Béarn"
     },
     {
+      "channel": "instagram",
+      "dueAt": "2026-12-18T06:34:33.840Z",
+      "prochainPassage": "2026-12-18T07:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-21T12:13:45.470Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux"
+    },
+    {
       "channel": "facebook",
-      "dueAt": "2026-12-17T20:24:19.263Z",
-      "prochainPassage": "2026-12-17T21:00:00.000Z",
+      "dueAt": "2026-12-18T07:27:40.566Z",
+      "prochainPassage": "2026-12-18T08:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-13T08:23:22.970Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -764,17 +792,8 @@
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-17T21:04:17.087Z",
-      "prochainPassage": "2026-12-17T21:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-21T12:13:45.470Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux"
-    },
-    {
-      "channel": "instagram",
-      "dueAt": "2026-12-18T07:28:57.963Z",
-      "prochainPassage": "2026-12-18T08:00:00.000Z",
+      "dueAt": "2026-12-18T11:12:46.464Z",
+      "prochainPassage": "2026-12-18T11:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-17T11:33:06.112Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -782,17 +801,26 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-18T08:23:35.351Z",
-      "prochainPassage": "2026-12-18T09:00:00.000Z",
+      "dueAt": "2026-12-18T12:12:13.678Z",
+      "prochainPassage": "2026-12-18T12:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-19T08:06:19.360Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers"
     },
     {
+      "channel": "facebook",
+      "dueAt": "2026-12-18T15:32:43.957Z",
+      "prochainPassage": "2026-12-18T16:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-12T19:11:33.288Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Près de 1000 logements menacés pour finir la Sagrada Família, les riverains résistent"
+    },
+    {
       "channel": "instagram",
-      "dueAt": "2026-12-18T11:05:53.819Z",
-      "prochainPassage": "2026-12-18T11:20:00.000Z",
+      "dueAt": "2026-12-18T17:24:49.390Z",
+      "prochainPassage": "2026-12-18T18:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-14T11:06:34.687Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -800,17 +828,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-18T12:11:08.172Z",
-      "prochainPassage": "2026-12-18T12:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-12T19:11:33.288Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Près de 1000 logements menacés pour finir la Sagrada Família, les riverains résistent"
-    },
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-18T16:03:00.000Z",
-      "prochainPassage": "2026-12-18T16:20:00.000Z",
+      "dueAt": "2026-12-18T19:04:10.027Z",
+      "prochainPassage": "2026-12-18T19:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-18T20:05:12.280Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -818,44 +837,35 @@
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-18T18:10:50.819Z",
-      "prochainPassage": "2026-12-18T18:20:00.000Z",
+      "dueAt": "2026-12-18T21:03:51.723Z",
+      "prochainPassage": "2026-12-18T21:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-20T11:29:30.337Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers"
     },
     {
-      "channel": "facebook",
-      "dueAt": "2026-12-18T19:32:25.754Z",
-      "prochainPassage": "2026-12-18T20:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-16T20:03:25.545Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Poitiers va climatiser ses écoles dès l’été, sans hausse d’impôts"
-    },
-    {
       "channel": "instagram",
-      "dueAt": "2026-12-18T21:06:53.594Z",
-      "prochainPassage": "2026-12-18T21:20:00.000Z",
+      "dueAt": "2026-12-19T06:29:54.666Z",
+      "prochainPassage": "2026-12-19T07:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-13T17:33:55.568Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Près de 1000 logements menacés pour finir la Sagrada Família, les riverains résistent"
     },
     {
-      "channel": "instagram",
-      "dueAt": "2026-12-19T06:34:42.157Z",
-      "prochainPassage": "2026-12-19T07:00:00.000Z",
+      "channel": "facebook",
+      "dueAt": "2026-12-19T08:07:22.330Z",
+      "prochainPassage": "2026-12-19T08:20:00.000Z",
       "nature": "actu",
-      "prevuInitialement": "2026-12-19T17:13:02.968Z",
+      "prevuInitialement": "2026-12-16T20:03:25.545Z",
       "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine"
+      "titre": "Poitiers va climatiser ses écoles dès l’été, sans hausse d’impôts"
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-19T08:27:25.964Z",
-      "prochainPassage": "2026-12-19T09:00:00.000Z",
+      "dueAt": "2026-12-19T12:05:31.291Z",
+      "prochainPassage": "2026-12-19T12:20:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": "2026-12-12T07:34:46.566Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -863,8 +873,17 @@
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-19T12:10:11.701Z",
+      "dueAt": "2026-12-19T12:09:30.367Z",
       "prochainPassage": "2026-12-19T12:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-19T17:13:02.968Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-19T17:28:59.856Z",
+      "prochainPassage": "2026-12-19T18:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-17T17:11:23.560Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -872,8 +891,8 @@
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-19T18:08:00.968Z",
-      "prochainPassage": "2026-12-19T18:20:00.000Z",
+      "dueAt": "2026-12-19T21:04:28.243Z",
+      "prochainPassage": "2026-12-19T21:20:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": "2026-12-13T11:31:03.894Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -882,7 +901,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 1043,
+    "releves": 1044,
     "parReseau": {
       "instagram": {
         "posts": 120,
@@ -897,7 +916,7 @@
         "interactionsMoyennes": 5.3
       },
       "threads": {
-        "posts": 124,
+        "posts": 125,
         "interactionsMoyennes": 15
       }
     }
@@ -1044,7 +1063,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-15T06:34:58.392Z",
+    "genereLe": "2026-12-15T07:10:03.795Z",
     "posts": 123,
     "parReseau": {
       "facebook": {
@@ -1233,7 +1252,7 @@
       "x": 7,
       "instagram": 27,
       "facebook": 29,
-      "bluesky": 42
+      "bluesky": 43
     },
     "abonnes": {
       "instagram": {
@@ -1284,30 +1303,30 @@
   },
   "couts": {
     "jour": {
-      "appels": 3,
-      "entree": 9911,
-      "sortie": 1346,
-      "cout": 0.05897,
+      "appels": 5,
+      "entree": 28401,
+      "sortie": 2892,
+      "cout": 0.160334,
       "cle": "2026-12-15"
     },
     "semaine": {
-      "appels": 106,
-      "entree": 1143550,
-      "sortie": 110794,
-      "cout": 6.6577079999999995
+      "appels": 108,
+      "entree": 1162040,
+      "sortie": 112340,
+      "cout": 6.759072
     },
     "mois": {
-      "appels": 179,
-      "entree": 1929871,
-      "sortie": 186406,
-      "cout": 11.24306,
+      "appels": 181,
+      "entree": 1948361,
+      "sortie": 187952,
+      "cout": 11.344424,
       "cle": "2026-12"
     },
-    "projection": 23.24,
-    "moyenneAppel": 0.0628,
+    "projection": 23.45,
+    "moyenneAppel": 0.0627,
     "parModele": {
-      "claude-opus-5-5": 118,
-      "claude-sonnet-5-5": 61
+      "claude-opus-5-5": 119,
+      "claude-sonnet-5-5": 62
     },
     "serie": [
       [
@@ -1364,7 +1383,7 @@
       ],
       [
         "2026-12-15",
-        0.059
+        0.1603
       ]
     ],
     "depuis": "2026-09-23"

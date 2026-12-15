@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-15T17:01:12.481Z",
+  "genereLe": "2026-12-15T17:20:39.994Z",
   "jour": "2026-12-15",
   "reseaux": {
     "instagram": {
@@ -890,7 +890,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 1063,
+    "releves": 1064,
     "parReseau": {
       "instagram": {
         "posts": 122,
@@ -1052,8 +1052,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-15T17:01:15.944Z",
-    "posts": 134,
+    "genereLe": "2026-12-15T17:20:44.135Z",
+    "posts": 135,
     "parReseau": {
       "facebook": {
         "posts": 28,
@@ -1064,8 +1064,8 @@
         "moyenne": 25.6
       },
       "instagram": {
-        "posts": 24,
-        "moyenne": 6.9
+        "posts": 25,
+        "moyenne": 6.8
       },
       "bluesky": {
         "posts": 41,
@@ -1100,7 +1100,7 @@
         "moyenne": 19.5
       },
       "soir": {
-        "posts": 19,
+        "posts": 20,
         "moyenne": 3.7
       }
     },
@@ -1137,8 +1137,8 @@
           "moyenne": 6.5
         },
         "18 h – 19 h 30": {
-          "posts": 4,
-          "moyenne": 6.3
+          "posts": 5,
+          "moyenne": 5.6
         },
         "hors créneau": {
           "posts": 7,
@@ -1190,7 +1190,7 @@
         }
       }
     },
-    "interactionsTotal": 3912,
+    "interactionsTotal": 3915,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -1236,8 +1236,8 @@
     },
     "mentions": {
       "avec": {
-        "posts": 50,
-        "moyenne": 8.1
+        "posts": 51,
+        "moyenne": 8
       },
       "sans": {
         "posts": 84,
@@ -1293,37 +1293,37 @@
     },
     "conseils": [
       "Threads : le créneau 13 h – 14 h 30 fait 4,3 fois mieux que 10 h – 11 h 30 (52.8 contre 12.3 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Instagram : le créneau 12 h – 13 h 30 fait 1,7 fois mieux que 18 h – 19 h 30 (9.3 contre 5.6 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Facebook : le créneau 8 h – 9 h 30 fait 18,7 fois mieux que 20 h – 21 h 30 (140 contre 7.5 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Le format « reponse » fait 256 fois mieux que « image » (25.6 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json.",
-      "Abonnés : Threads progresse le plus (+9, +0,8 %)."
+      "Le format « reponse » fait 256 fois mieux que « image » (25.6 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
     ]
   },
   "couts": {
     "jour": {
-      "appels": 15,
-      "entree": 124519,
-      "sortie": 10552,
-      "cout": 0.679622,
+      "appels": 19,
+      "entree": 180375,
+      "sortie": 16035,
+      "cout": 1.00765,
       "cle": "2026-12-15"
     },
     "semaine": {
-      "appels": 118,
-      "entree": 1258158,
-      "sortie": 120000,
-      "cout": 7.27836
+      "appels": 122,
+      "entree": 1314014,
+      "sortie": 125483,
+      "cout": 7.606388
     },
     "mois": {
-      "appels": 191,
-      "entree": 2044479,
-      "sortie": 195612,
-      "cout": 11.863712,
+      "appels": 195,
+      "entree": 2100335,
+      "sortie": 201095,
+      "cout": 12.19174,
       "cle": "2026-12"
     },
-    "projection": 24.52,
-    "moyenneAppel": 0.0621,
+    "projection": 25.2,
+    "moyenneAppel": 0.0625,
     "parModele": {
-      "claude-opus-5-5": 124,
-      "claude-sonnet-5-5": 67
+      "claude-opus-5-5": 127,
+      "claude-sonnet-5-5": 68
     },
     "serie": [
       [
@@ -1380,7 +1380,7 @@
       ],
       [
         "2026-12-15",
-        0.6796
+        1.0077
       ]
     ],
     "depuis": "2026-09-23"

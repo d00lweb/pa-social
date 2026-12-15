@@ -77,7 +77,7 @@ async function visuel(article, dossier, { history, renderer: shared, log }) {
     }
   }
   if (!article.image) throw new GuardError(article, ['aucune image (enclosure) dans le flux']);
-  const source = await loadSource(article.image);
+  const source = await loadSource(article.image, { titre: article.title });
   const renderer = shared ?? (await createRenderer());
   let rendu;
   try {

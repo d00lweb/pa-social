@@ -63,7 +63,7 @@ export async function prepare(article, { dossier = fallbackDossier(article), ren
   if (!article.image) {
     problems.push('aucune image (enclosure) dans le flux');
   } else {
-    source = await loadSource(article.image);
+    source = await loadSource(article.image, { titre: article.title });
     log(`   Image source : ${source.width}x${source.height}`);
     if (source.width < MIN_SOURCE_WIDTH) problems.push(`image source trop petite : ${source.width}px de large (min ${MIN_SOURCE_WIDTH})`);
   }

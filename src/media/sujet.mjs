@@ -14,15 +14,24 @@ const LARGEUR_ENVOI = 1024;
 // en millièmes, la boîte de la vétérinaire tombait sur le cheval ; en pixels, sur son visage)
 // « genre » (14/12/2026) : seuls un visage ou une tête d'animal valent un cadre élargi sur fond flouté ;
 // un pont gardé entier laissait la moitié du visuel dans le flou
-export const SujetSchema = z.object({ quoi: z.string(), genre: z.enum(['visage', 'animal', 'objet']), x0: z.number(), y0: z.number(), x1: z.number(), y1: z.number() });
+// « avec » (15/12/2026) : ce dont parle l'article, vu ailleurs sur la photo. L'éleveuse d'autruches était cadrée
+// seule, à côté d'une autruche sans tête, quand une autre se voyait en entier de l'autre côté.
+// Champs à plat (toujours rendus, vides ou à 0 sans second rectangle) : la forme la plus simple pour la sortie structurée
+export const SujetSchema = z.object({
+  quoi: z.string(), genre: z.enum(['visage', 'animal', 'objet']), x0: z.number(), y0: z.number(), x1: z.number(), y1: z.number(),
+  avecQuoi: z.string(), avecGenre: z.enum(['aucun', 'animal', 'objet']), ax0: z.number(), ay0: z.number(), ax1: z.number(), ay1: z.number(),
+});
 
-const CONSIGNE = (w, h) => [
+export const consigne = (w, h, titre = '') => [
   `Photo de presse de ${w} × ${h} pixels, à recadrer pour les réseaux sociaux.`,
   'Donne, en pixels de cette image, le rectangle le plus serré qui contient ce qu’on ne doit jamais couper :',
   'les visages (de face ou de profil, la tête entière), la tête entière d’un animal (du bout du museau, du bec ou des naseaux jusqu’aux oreilles ou aux cornes),',
   'ou, sans visage ni animal, l’objet ou le bâtiment principal. Pas toute la scène : seulement l’indispensable.',
   '« quoi » : ce que contient le rectangle, en quelques mots.',
   '« genre » : « visage » si le rectangle entoure un ou plusieurs visages, « animal » s’il entoure la tête d’un animal vivant, « objet » dans tous les autres cas (objet, aliment, produit, bâtiment, pont, paysage, foule vue de loin).',
+  titre
+    ? `Second rectangle, « avec », à chercher seulement après avoir choisi le premier comme si tu ne savais rien de l’article : la photo illustre l’article « ${titre} ». Si ce dont parle cet article (un animal, un objet, un produit, un plat) se voit sur la photo en dehors du premier rectangle, donne aussi son rectangle le plus serré dans ax0, ay0, ax1, ay1, dis ce que c’est dans « avecQuoi » et son genre dans « avecGenre » (« animal » ou « objet ») : pour un animal, la tête entière de celui qu’on voit le mieux, jamais un animal de dos, caché ou coupé par le bord. Sinon, « avecQuoi » vide, « avecGenre » à « aucun » et les quatre nombres à 0.`
+    : '« avecQuoi » vide, « avecGenre » à « aucun » et ax0, ay0, ax1, ay1 à 0.',
 ].join(' ');
 
 const cle = (url) => createHash('sha1').update(String(url).split('?')[0]).digest('hex').slice(0, 16);
@@ -32,15 +41,21 @@ const cle = (url) => createHash('sha1').update(String(url).split('?')[0]).digest
 export function normaliser(r) {
   if (!r || r.vide || !(r.w > 0) || !(r.h > 0)) return null;
   const f = (v, t) => Math.max(0, Math.min(1, Number(v) / t));
-  const [x0, x1] = [f(r.x0, r.w), f(r.x1, r.w)].sort((a, b) => a - b);
-  const [y0, y1] = [f(r.y0, r.h), f(r.y1, r.h)].sort((a, b) => a - b);
-  if (!(x1 - x0 >= 0.02 && y1 - y0 >= 0.02)) return null;
+  const cadre = (a0, b0, a1, b1) => {
+    const [x0, x1] = [f(a0, r.w), f(a1, r.w)].sort((a, b) => a - b);
+    const [y0, y1] = [f(b0, r.h), f(b1, r.h)].sort((a, b) => a - b);
+    return x1 - x0 >= 0.02 && y1 - y0 >= 0.02 ? { x0, y0, x1, y1 } : null;
+  };
+  const boite = cadre(r.x0, r.y0, r.x1, r.y1);
+  if (!boite) return null;
   const vivant = r.genre ? r.genre !== 'objet' : /visage|tête|tete/i.test(String(r.quoi ?? ''));
-  return { sujet: String(r.quoi ?? '').slice(0, 80), vivant, x0, y0, x1, y1 };
+  // le sujet de l'article, vu ailleurs sur la photo ; absent des réponses gardées d'avant le 15/12/2026
+  const avec = String(r.avecQuoi ?? '').trim() ? cadre(r.ax0, r.ay0, r.ax1, r.ay1) : null;
+  return { sujet: String(r.quoi ?? '').slice(0, 80), vivant, ...boite, ...(avec ? { avec: { sujet: String(r.avecQuoi).trim().slice(0, 80), vivant: r.avecGenre === 'animal', ...avec } } : {}) };
 }
 
 let client;
-export async function demanderSujet(buffer) {
+export async function demanderSujet(buffer, { titre = '' } = {}) {
   const { default: Anthropic } = await import('@anthropic-ai/sdk');
   const { zodOutputFormat } = await import('@anthropic-ai/sdk/helpers/zod');
   const { enregistrer } = await import('../brain/couts.mjs');
@@ -52,7 +67,7 @@ export async function demanderSujet(buffer) {
     output_config: { effort: 'low', format: zodOutputFormat(SujetSchema) },
     messages: [{ role: 'user', content: [
       { type: 'image', source: { type: 'base64', media_type: 'image/jpeg', data: image.toString('base64') } },
-      { type: 'text', text: CONSIGNE(info.width, info.height) },
+      { type: 'text', text: consigne(info.width, info.height, String(titre ?? '').trim().slice(0, 200)) },
     ] }],
   }, { timeout: 20_000, maxRetries: 1 }); // jamais plus d'une minute de retard sur une publication
   await enregistrer({ modele: response.model, usage: response.usage, quoi: 'cadrage' });
@@ -84,7 +99,7 @@ export function sujetDe(src, { demander = demanderSujet, charger, enregistrer, l
       if (connus[k]) return normaliser(connus[k]);
       let r;
       try {
-        r = await demander(src.buffer);
+        r = await demander(src.buffer, { titre: src.titre });
       } catch (e) {
         // panne : carte de détail pour tout ce passage, nouvel essai au passage suivant
         log(`   Cadrage : indispensable non repéré (${e.message}), carte de détail seule`);
@@ -98,7 +113,7 @@ export function sujetDe(src, { demander = demanderSujet, charger, enregistrer, l
       } catch (e) {
         log(`   Cadrage : réponse non gardée (${e.message})`);
       }
-      log(sujet ? `   Cadrage : « ${sujet.sujet} » repéré par l'IA, gardé entier` : '   Cadrage : réponse de l’IA inutilisable, carte de détail seule');
+      log(sujet ? `   Cadrage : « ${sujet.sujet} »${sujet.avec ? ` et « ${sujet.avec.sujet} »` : ''} repéré par l'IA` : '   Cadrage : réponse de l’IA inutilisable, carte de détail seule');
       return sujet;
     })());
   }

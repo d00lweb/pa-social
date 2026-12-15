@@ -19,7 +19,8 @@ export const X_FORMAT = { width: 1600, height: 900, ratios: [1.78, 1.9, 2.1], ph
 export const STORY = { width: 1080, height: 1920, ratios: [0.5625, 0.66, 0.8, 0.9, 1], photoCenter: 0.43, ratioSujet: 1.25 };
 const MARGE = 0.03; // air autour du sujet, en part de la fenêtre
 
-export async function loadSource(url) {
+// `titre` : celui de l'article, pour que le cadrage sache de quoi parle la photo
+export async function loadSource(url, { titre } = {}) {
   // délai : une réponse qui ne vient jamais figeait le passage ; site injoignable = reporté (siteIndisponible)
   const res = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(60000) }).catch((e) => {
     throw new Error(`Image injoignable (${e.name === 'TimeoutError' ? 'délai dépassé' : e.cause?.code ?? e.message}) : ${url}`);
@@ -31,7 +32,7 @@ export async function loadSource(url) {
     .rotate()
     .png({ compressionLevel: 1 })
     .toBuffer({ resolveWithObject: true });
-  return { buffer: data, width: info.width, height: info.height, url };
+  return { buffer: data, width: info.width, height: info.height, url, titre };
 }
 
 export async function toMetaJpeg(input) {
@@ -162,17 +163,34 @@ export async function cropTo(src, { width, height, ratios, photoCenter, ratioSuj
   // l'indispensable repéré par l'IA (visages, tête d'un animal) ne se coupe jamais
   // un échec du repérage ne bloque jamais une publication
   const boite = sujet === undefined ? await sujetDe(src, { log }).catch(() => null) : sujet;
-  const candidats = [...ratios];
-  if (boite?.vivant && ratioSujet > ratios.at(-1)) {
-    for (let r = ratios.at(-1) + 0.1; r < ratioSujet - 1e-9; r += 0.1) candidats.push(Math.round(r * 100) / 100);
-    candidats.push(ratioSujet);
+  const larges = [];
+  if (ratioSujet > ratios.at(-1)) {
+    for (let r = ratios.at(-1) + 0.1; r < ratioSujet - 1e-9; r += 0.1) larges.push(Math.round(r * 100) / 100);
+    larges.push(ratioSujet);
   }
+  const candidats = boite?.vivant ? [...ratios, ...larges] : [...ratios];
 
   // avec l'indispensable : le cadre le plus serré qui le garde entier (photo pleine, la plus grande) ;
   // sans : le plus serré qui garde assez de détail
   let win = null;
   let ratio;
-  for (const r of boite ? candidats : []) {
+  // ce dont parle l'article, vu ailleurs sur la photo : gardé avec l'indispensable si un cadre les contient tous les
+  // deux. Un animal vaut un cadre plus large ; un objet ne coûte jamais de place à la photo (le cadre que
+  // l'indispensable aurait eu seul, pas plus large). Sinon l'indispensable seul, comme avant.
+  let garde = boite;
+  if (boite?.avec) {
+    const a = boite.avec;
+    const ensemble = { sujet: `${boite.sujet} + ${a.sujet}`, x0: Math.min(boite.x0, a.x0), y0: Math.min(boite.y0, a.y0), x1: Math.max(boite.x1, a.x1), y1: Math.max(boite.y1, a.y1) };
+    const seul = candidats.find((r) => bestWindow(sal, r, boite));
+    for (const r of a.vivant ? [...ratios, ...larges] : ratios.filter((x) => seul !== undefined && x <= seul)) {
+      win = bestWindow(sal, r, ensemble);
+      if (!win) continue;
+      ratio = r;
+      garde = ensemble;
+      break;
+    }
+  }
+  for (const r of boite && !win ? candidats : []) {
     win = bestWindow(sal, r, boite);
     ratio = r;
     if (win) break;
@@ -200,9 +218,9 @@ export async function cropTo(src, { width, height, ratios, photoCenter, ratioSuj
   // fenêtre descendue de 10 % : le sujet remonte au-dessus du bloc titre, sans couper l'indispensable
   if (h < src.height) {
     top = Math.min(src.height - h, Math.round(top + h * FOCUS_SHIFT));
-    if (entier) top = Math.max(0, Math.min(top, Math.floor(boite.y0 * src.height - Math.min(h * MARGE, boite.y0 * src.height))));
+    if (entier) top = Math.max(0, Math.min(top, Math.floor(garde.y0 * src.height - Math.min(h * MARGE, garde.y0 * src.height))));
   }
-  const quoi = boite ? `« ${boite.sujet} » ${entier ? 'gardé entier' : 'trop grand, coupé'}` : `carte de détail, sujet gardé ${Math.round(win.coverage * 100)} %`;
+  const quoi = boite ? `« ${garde.sujet} » ${entier ? 'gardé entier' : 'trop grand, coupé'}` : `carte de détail, sujet gardé ${Math.round(win.coverage * 100)} %`;
 
   const photoH = Math.min(height, Math.round(width / (w / h)));
   const window = sharp(src.buffer).extract({ left, top, width: w, height: h });
@@ -224,7 +242,7 @@ export async function cropTo(src, { width, height, ratios, photoCenter, ratioSuj
       : Math.max(0, Math.min(height - photoH, Math.round(photoCenter * height - photoH / 2)));
     const fade = Math.round(width * FADE_RATIO);
     // photo calée : le fondu du haut s'arrête au sujet (un tiers au moins, pour ne pas laisser d'arête)
-    const air = boite ? Math.max(0, Math.round((boite.y0 * src.height - top) * photoH / h)) : fade;
+    const air = boite ? Math.max(0, Math.round((garde.y0 * src.height - top) * photoH / h)) : fade;
     const fonduHaut = photoCenter == null ? Math.max(Math.round(fade / 3), Math.min(fade, air)) : fade;
     const fadeTop = photoTop > 0 ? fonduHaut / photoH : 0;
     const fadeBottom = photoTop + photoH < height ? fade / photoH : 0;

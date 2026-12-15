@@ -44,7 +44,7 @@ export async function prepare(article, { dossier, renderer: shared, log = consol
   const mode = modeFor(article.guid);
 
   if (!article.image) throw new GuardError(article, ['aucune image (enclosure) dans le flux']);
-  const source = await loadSource(article.image);
+  const source = await loadSource(article.image, { titre: article.title });
   const renderer = shared ?? (await createRenderer());
   let visual;
   try {

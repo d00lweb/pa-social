@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import sharp from 'sharp';
 import { bestWindow, cropTo, SLIDE } from '../src/media/crop.mjs';
-import { normaliser, sujetDe } from '../src/media/sujet.mjs';
+import { consigne, normaliser, sujetDe } from '../src/media/sujet.mjs';
 
 const carte = (W, H, chaud) => {
   const map = new Float32Array(W * H).fill(0.05);
@@ -123,4 +123,53 @@ test('sujet : réponse inutilisable gardée (pas repayée), fichier illisible sa
   assert.equal(appels, 1);
   const lecture = { ...outils, charger: async () => { throw new Error('JSON tronqué'); } };
   assert.equal(await sujetDe({ url: 'https://site.fr/u/d.jpg', buffer: Buffer.alloc(1) }, lecture), null);
+});
+
+// 15/12/2026 : l'éleveuse d'autruches cadrée seule, à côté d'une autruche sans tête, quand une autre se voyait
+// en entier de l'autre côté. Le cadrage connaît maintenant le titre de l'article.
+test('sujet de l’article : second rectangle lu, gardé avec le visage quand un cadre les contient', async () => {
+  const titre = 'Cette éleveuse veut mettre de l’autruche sur votre table';
+  assert.ok(consigne(1024, 576, titre).includes(`« ${titre} »`), 'la consigne porte le titre');
+  assert.ok(!consigne(1024, 576).includes('illustre l’article'), 'sans titre, pas de second rectangle demandé');
+  // réponse de l'IA : visage, et tête de l'autruche à sa gauche
+  const lu = { quoi: 'visage', genre: 'visage', x0: 484, y0: 92, x1: 655, y1: 308, avecQuoi: 'tête de l’autruche', avecGenre: 'animal', ax0: 268, ay0: 123, ax1: 322, ay1: 163, w: 1024, h: 576 };
+  const boite = normaliser(lu);
+  assert.equal(boite.avec.sujet, 'tête de l’autruche');
+  assert.equal(boite.avec.vivant, true);
+  assert.ok(Math.abs(boite.avec.x0 - 268 / 1024) < 1e-9 && Math.abs(boite.avec.y1 - 163 / 576) < 1e-9, 'second rectangle en fractions');
+  assert.equal(normaliser({ ...lu, avecQuoi: '', avecGenre: 'aucun', ax0: 0, ay0: 0, ax1: 0, ay1: 0 }).avec, undefined, 'vide : pas de second rectangle');
+  assert.equal(normaliser({ ...lu, ax0: 300, ax1: 301 }).avec, undefined, 'second rectangle incohérent : ignoré, le premier reste');
+  assert.equal(normaliser({ ...lu, avecGenre: 'objet' }).avec.vivant, false);
+
+  // carte de détail qui tire à droite, comme sur la vraie photo : sans le second rectangle, l'autruche de gauche sort
+  const sal = carte(200, 112, { x0: 130, y0: 40, x1: 200, y1: 112 });
+  const visage = { x0: boite.x0, y0: boite.y0, x1: boite.x1, y1: boite.y1 };
+  const seul = bestWindow(sal, 0.8, visage);
+  assert.ok(seul.x > boite.avec.x0 * 200, 'visage seul : la tête de l’autruche est hors cadre');
+  const buffer = await sharp({ create: { width: 1024, height: 576, channels: 3, background: '#7a9' } }).png().toBuffer();
+  const src = { buffer, width: 1024, height: 576 };
+  const r = await cropTo(src, SLIDE, { sujet: boite });
+  assert.match(r.info, /^plein cadre, ratio 0\.8, « visage \+ tête de l’autruche » gardé entier/);
+
+  // un animal loin du visage : cadre élargi plutôt que de le couper
+  const loin = await cropTo(src, SLIDE, { sujet: { sujet: 'visage', vivant: true, x0: 0.7, y0: 0.2, x1: 0.85, y1: 0.6, avec: { sujet: 'tête', vivant: true, x0: 0.08, y0: 0.2, x1: 0.18, y1: 0.4 } } });
+  assert.match(loin.info, /ratio 1\.[3-6]\d*, « visage \+ tête » gardé entier/);
+  // trop loin pour tout cadre : le visage seul, comme avant
+  const tropLoin = await cropTo(src, SLIDE, { sujet: { sujet: 'visage', vivant: true, x0: 0.85, y0: 0.2, x1: 0.99, y1: 0.6, avec: { sujet: 'tête', vivant: true, x0: 0.01, y0: 0.2, x1: 0.1, y1: 0.4 } } });
+  assert.match(tropLoin.info, /^plein cadre, ratio 0\.8, « visage » gardé entier/);
+  // un objet ne coûte jamais de place à la photo : pris s'il tient dans le cadre du visage seul, sinon laissé
+  const objetPres = await cropTo(src, SLIDE, { sujet: { sujet: 'visage', vivant: true, x0: 0.5, y0: 0.2, x1: 0.62, y1: 0.6, avec: { sujet: 'bouteilles', vivant: false, x0: 0.36, y0: 0.5, x1: 0.46, y1: 0.8 } } });
+  assert.match(objetPres.info, /^plein cadre, ratio 0\.8, « visage \+ bouteilles » gardé entier/);
+  const objetLoin = await cropTo(src, SLIDE, { sujet: { sujet: 'visage', vivant: true, x0: 0.35, y0: 0, x1: 0.52, y1: 0.34, avec: { sujet: 'bouteilles', vivant: false, x0: 0.7, y0: 0.29, x1: 0.96, y1: 0.73 } } });
+  assert.match(objetLoin.info, /^plein cadre, ratio 0\.8, « visage » gardé entier/);
+});
+
+test('sujet de l’article : le titre de la photo chargée part avec la demande', async () => {
+  let recu;
+  const outils = {
+    demander: async (_buffer, options) => { recu = options; return { quoi: 'visage', genre: 'visage', x0: 100, y0: 0, x1: 500, y1: 400, avecQuoi: '', avecGenre: 'aucun', ax0: 0, ay0: 0, ax1: 0, ay1: 0, w: 1000, h: 500 }; },
+    charger: async () => ({}), enregistrer: async () => {}, log: () => {},
+  };
+  await sujetDe({ url: 'https://site.fr/u/titre.jpg', buffer: Buffer.alloc(1), titre: 'Un titre' }, outils);
+  assert.deepEqual(recu, { titre: 'Un titre' });
 });

@@ -96,7 +96,7 @@ export async function prepare(article, { dossier, renderer: shared, log = consol
   if (places.length) log(`   Mentions : ${places.map((c) => `@${c.handle}`).join(' ')}`);
   if (graphemes(text) > MAX_GRAPHEMES) throw new GuardError(article, [`texte Bluesky trop long : ${graphemes(text)} / ${MAX_GRAPHEMES}`]);
 
-  const source = await loadSource(article.image);
+  const source = await loadSource(article.image, { titre: article.title });
   const renderer = shared ?? (await createRenderer());
   let buffer;
   try {

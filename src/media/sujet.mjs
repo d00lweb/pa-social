@@ -109,6 +109,10 @@ export function sujetDe(src, { demander = demanderSujet, charger, enregistrer, l
         return connus[k] ? normaliser(connus[k]) : null;
       }
       const sujet = normaliser(r);
+      if (!sujet && connus[k]) {
+        log('   Cadrage : nouvelle réponse inutilisable, ancienne réponse gardée');
+        return normaliser(connus[k]);
+      }
       try {
         const tous = { ...(await lireSur()), [k]: { ...(sujet ? r : { vide: true, raison: r?.raison ?? 'boîte incohérente' }), ...(titre ? { v: AVEC_TITRE } : {}), url: String(src.url).split('?')[0], at: new Date().toISOString() } };
         const garde = Object.entries(tous).sort((a, b) => String(b[1].at).localeCompare(String(a[1].at))).slice(0, GARDES);

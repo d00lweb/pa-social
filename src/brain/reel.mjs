@@ -84,7 +84,8 @@ export async function photosDuReel(article, { lire = lireArticle, charger = load
     retenues.push(x);
   }
   if (1 + retenues.length < REELS.photosMin) return { ok: false, raison: `${1 + retenues.length} photo(s) créditée(s), il en faut ${REELS.photosMin}` };
-  const ouvrir = async (src) => charger(original(src)).catch(() => (original(src) === src ? null : charger(src).catch(() => null)));
+  const titre = { titre: article.title };
+  const ouvrir = async (src) => charger(original(src), titre).catch(() => (original(src) === src ? null : charger(src, titre).catch(() => null)));
   const une = await ouvrir(article.image);
   if (!une) return { ok: false, raison: 'photo d’en-tête illisible pour l’instant', provisoire: true };
   const corps = [];

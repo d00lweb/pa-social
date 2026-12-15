@@ -151,7 +151,7 @@ export async function secondePhoto(article, { lire = lireArticle, charger = load
   const choix = images.find((x) => !x.ia && x.credit?.replace(/^©\s*/, '').trim() && nomImage(x.src) !== nomImage(article.image));
   if (!choix) return null;
   try {
-    const src = await charger(choix.src);
+    const src = await charger(choix.src, { titre: article.title });
     if (src.width < 800) return null;
     // photo en haut (centre imposé à 0) : sur la slide 3, le texte occupe le bas
     return { photo: await cadrer(src, { ...SLIDE, photoCenter: 0 }), credit: choix.credit, legende: choix.legende };

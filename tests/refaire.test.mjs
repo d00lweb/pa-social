@@ -39,13 +39,12 @@ test('refaire : table absente, illisible ou incomplète sans effet', () => {
   }
 });
 
-test('refaire : la vraie table se lit, et l’historique chargé en tient compte', async () => {
-  assert.ok(lireRefaits().has('facebook|227437307428711_1828697045922842'), 'config/refaire.json');
+test('refaire : la vraie table se lit (vidée un jour, rien ne casse), et l’historique chargé en tient compte', async () => {
+  assert.ok(lireRefaits() instanceof Set, 'config/refaire.json lisible');
   const dir = await mkdtemp(join(tmpdir(), 'refaire-'));
   try {
-    const vrai = { ...ancien, mediaId: '227437307428711_1828697045922842' };
-    await writeFile(join(dir, 'published.json'), JSON.stringify([vrai, insta]));
-    const h = await loadHistory(dir);
+    await writeFile(join(dir, 'published.json'), JSON.stringify([ancien, insta]));
+    const h = await loadHistory(dir, { refaits: lireRefaits(table([{ reseau: 'facebook', mediaId: 'page_111' }])) });
     assert.deepEqual(h.map((e) => e.channel), ['instagram']);
     assert.equal(JSON.parse(await readFile(join(dir, 'published.json'), 'utf8')).length, 2, 'le fichier n’est pas réécrit à la lecture');
   } finally {

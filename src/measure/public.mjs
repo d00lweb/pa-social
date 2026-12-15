@@ -66,7 +66,7 @@ export function visuelSource(history, guid, flux = new Map()) {
   return `${BASE_PUBLIQUE()}/${stamp}-${createHash('sha1').update(guid).digest('hex').slice(0, 8)}-1.jpg`;
 }
 // Vignette légère déposée à côté du visuel : 600 × 750, une soixantaine de Ko au lieu de 300 à 950
-export const nomVignette = (source) => source.split('/').pop().replace(/\.(jpe?g|png)$/i, '') + '-vignette.jpg';
+export const nomVignette = (source) => source.split('?')[0].split('/').pop().replace(/\.(jpe?g|png)$/i, '') + '-vignette.jpg';
 
 // Le visuel affiché pour un article : sa vignette 4:5 si elle existe, sinon la photo de l'article
 function visuel(history, guid, flux, vignette) {

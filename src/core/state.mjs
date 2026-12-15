@@ -22,9 +22,9 @@ async function writeJson(dir, name, data) {
 }
 
 // Historique { guid, channel, at, mediaId } ; les entrées d'avant l'étape 1 (sans canal) sont des publications Instagram
-export async function loadHistory(dir = DEFAULT_DIR) {
+export async function loadHistory(dir = DEFAULT_DIR, { refaits } = {}) {
   const raw = await readJson(join(dir, 'published.json'), []);
-  return sansRefaits(raw.map((e) => (typeof e === 'string' ? { guid: e, channel: 'instagram', at: null } : { channel: 'instagram', ...e })));
+  return sansRefaits(raw.map((e) => (typeof e === 'string' ? { guid: e, channel: 'instagram', at: null } : { channel: 'instagram', ...e })), refaits);
 }
 
 // Publications supprimées chez le réseau pour être refaites (config/refaire.json, 15/12/2026) : retirées de

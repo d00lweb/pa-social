@@ -151,3 +151,7 @@ test('données publiques : un post supprimé disparaît de la page', () => {
   assert.ok(!s.includes('Article supprimé') && !s.includes('/p/supprime'));
   assert.ok(s.includes('Article 1'));
 });
+
+test('vignette : l’adresse du visuel Facebook porte son empreinte (?v=), le nom de la vignette ne la garde pas', () => {
+  assert.equal(nomVignette('https://site.fr/social/20261215-89d3d7d0-fb.jpg?v=1a2b3c4d'), '20261215-89d3d7d0-fb-vignette.jpg');
+});

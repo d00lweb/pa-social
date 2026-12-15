@@ -210,3 +210,24 @@ test('sujet : une réponse gardée sans le titre est redemandée une fois avec l
   assert.equal(r5.avec, undefined);
   assert.equal(Object.values(s5.v)[0].v, undefined);
 });
+
+test('sujet : nouvelle réponse inutilisable, l’ancienne bonne réponse reste', async () => {
+  const cle = (url) => createHash('sha1').update(url).digest('hex').slice(0, 16);
+  const ancienne = { quoi: 'visage', genre: 'visage', x0: 480, y0: 92, x1: 666, y1: 330, w: 1024, h: 576, url: 'https://site.fr/u/b1.jpg', at: '2026-12-15T15:00:00.000Z' };
+  const stock = { v: { [cle('https://site.fr/u/b1.jpg')]: ancienne } };
+  const outils = { demander: async () => ({ vide: true, raison: 'max_tokens' }), charger: async () => stock.v, enregistrer: async (v) => { stock.v = v; }, log: () => {} };
+  const r = await sujetDe({ url: 'https://site.fr/u/b1.jpg', buffer: Buffer.alloc(1), titre: 'Un titre' }, outils);
+  assert.equal(r.sujet, 'visage');
+  assert.deepEqual(Object.values(stock.v)[0], ancienne, 'rien n’est réécrit');
+});
+
+test('cadrage : un animal vu à côté d’un objet n’élargit pas le cadre (le défaut du pont du 14/12)', async () => {
+  const W = 1500; const H = 1000;
+  const { data } = await sharp({ create: { width: W, height: H, channels: 3, background: '#778899' } }).png().toBuffer({ resolveWithObject: true });
+  const src = { buffer: data, width: W, height: H };
+  const pont = { quoi: 'pont', genre: 'objet', x0: 75, y0: 300, x1: 1425, y1: 600, w: W, h: H };
+  const seul = await cropTo(src, SLIDE, { sujet: normaliser(pont) });
+  const avecVache = await cropTo(src, SLIDE, { sujet: normaliser({ ...pont, avecQuoi: 'vache', avecGenre: 'animal', ax0: 600, ay0: 350, ax1: 750, ay1: 500 }) });
+  assert.equal(avecVache.info, seul.info, 'même cadre que le pont seul');
+  assert.match(seul.info, /ratio 1\.25,/);
+});

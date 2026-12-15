@@ -182,7 +182,8 @@ export async function cropTo(src, { width, height, ratios, photoCenter, ratioSuj
     const a = boite.avec;
     const ensemble = { sujet: `${boite.sujet} + ${a.sujet}`, x0: Math.min(boite.x0, a.x0), y0: Math.min(boite.y0, a.y0), x1: Math.max(boite.x1, a.x1), y1: Math.max(boite.y1, a.y1) };
     const seul = candidats.find((r) => bestWindow(sal, r, boite));
-    for (const r of a.vivant ? [...ratios, ...larges] : ratios.filter((x) => seul !== undefined && x <= seul)) {
+    // animal : cadre élargi seulement si le premier sujet est vivant ; objet : jamais plus grand que le cadre du sujet seul
+    for (const r of a.vivant ? (boite.vivant ? [...ratios, ...larges] : ratios) : ratios.filter((x) => seul !== undefined && x <= seul)) {
       win = bestWindow(sal, r, ensemble);
       if (!win) continue;
       ratio = r;

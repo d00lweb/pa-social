@@ -96,7 +96,8 @@ async function visuel(article, dossier, { history, renderer: shared, log }) {
   const name = nomFichier(article, 'fb');
   await mkdir(fromRoot('out'), { recursive: true });
   await writeFile(fromRoot('out', name), rendu.buffer);
-  return { imageUrl: `${base()}/${name}`, files: [{ name, buffer: rendu.buffer }] };
+  // ?v= : l'empreinte du visuel, pour qu'un visuel refait sous le même nom ne soit jamais lu dans un cache
+  return { imageUrl: `${base()}/${name}?v=${createHash('sha1').update(rendu.buffer).digest('hex').slice(0, 8)}`, files: [{ name, buffer: rendu.buffer }] };
 }
 
 // `quand` : l'instant de la publication, qui fixe le format du jour ; `fabriquer` : remplaçable par les tests.

@@ -1,0 +1,12 @@
+{
+  "_aide": "Publications supprimées chez un réseau pour être refaites. Chaque ligne retire de l'historique la publication de cet identifiant : le robot peut republier l'article sur ce réseau, une seule fois (la nouvelle publication a un autre identifiant). Pour le faire partir tout de suite : lancement manuel du workflow, « relance » avec un mot de son titre.",
+  "posts": [
+    {
+      "reseau": "facebook",
+      "mediaId": "227437307428711_1828697045922842",
+      "titre": "Cette éleveuse rochelaise veut mettre de l’autruche sur votre table de Noël",
+      "supprimeLe": "2026-12-15",
+      "raison": "cadrage : autruche coupée, l'autruche à la tête entière hors du visuel ; refait avec le cadrage qui lit le titre de l'article"
+    }
+  ]
+}

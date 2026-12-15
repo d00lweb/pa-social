@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync, existsSync, cpSync } from 'node:fs';
 import { join } from 'node:path';
 import { fromRoot } from '../src/core/config.mjs';
+import { lireRefaits, sansRefaits } from '../src/core/state.mjs';
 
 // Fusionne l'état d'une exécution avec celui déjà enregistré sur GitHub.
 // Deux exécutions peuvent se croiser : aucune ne doit effacer les publications de l'autre,
@@ -64,8 +65,10 @@ const ecrire = (nom, valeur) => writeFileSync(fromRoot('state', nom), `${JSON.st
 // `localDir` : copie de l'état produit par l'exécution ; `state/` contient la version du dépôt ;
 // `baseDir` : l'état tel que l'exécution l'avait repris à son départ (sert au relevé des coûts)
 export function fusionnerDossiers(localDir, baseDir = null) {
-  const distant = lire(fromRoot('state'), 'published.json', []);
-  const local = lire(localDir, 'published.json', []);
+  // une publication à refaire (config/refaire.json) ne revient pas par la version du dépôt
+  const refaits = lireRefaits();
+  const distant = sansRefaits(lire(fromRoot('state'), 'published.json', []), refaits);
+  const local = sansRefaits(lire(localDir, 'published.json', []), refaits);
   const fileLocale = lire(localDir, 'queue.json', lire(fromRoot('state'), 'queue.json', []));
 
   const { historique, file } = fusionner({ distant, local, file: fileLocale });

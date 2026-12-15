@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fromRoot } from './config.mjs';
@@ -23,8 +24,20 @@ async function writeJson(dir, name, data) {
 // Historique { guid, channel, at, mediaId } ; les entrées d'avant l'étape 1 (sans canal) sont des publications Instagram
 export async function loadHistory(dir = DEFAULT_DIR) {
   const raw = await readJson(join(dir, 'published.json'), []);
-  return raw.map((e) => (typeof e === 'string' ? { guid: e, channel: 'instagram', at: null } : { channel: 'instagram', ...e }));
+  return sansRefaits(raw.map((e) => (typeof e === 'string' ? { guid: e, channel: 'instagram', at: null } : { channel: 'instagram', ...e })));
 }
+
+// Publications supprimées chez le réseau pour être refaites (config/refaire.json, 15/12/2026) : retirées de
+// l'historique, l'article peut repartir sur ce réseau. Une fois : la nouvelle porte un autre identifiant.
+export function lireRefaits(lire = () => readFileSync(fromRoot('config/refaire.json'), 'utf8')) {
+  try {
+    const posts = JSON.parse(String(lire()).replace(/^\uFEFF/, '')).posts ?? [];
+    return new Set(posts.filter((p) => p?.reseau && p?.mediaId).map((p) => `${p.reseau}|${p.mediaId}`));
+  } catch {
+    return new Set();
+  }
+}
+export const sansRefaits = (history, refaits = lireRefaits()) => history.filter((e) => !refaits.has(`${e?.channel ?? 'instagram'}|${e?.mediaId}`));
 export const saveHistory = (history, dir = DEFAULT_DIR) => writeJson(dir, 'published.json', history);
 
 // File { guid, channel, dueAt, status: pending | blocked | failed, attempts, lastError, article }

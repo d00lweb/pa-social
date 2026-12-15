@@ -8,6 +8,7 @@ import { createHash } from 'node:crypto';
 export const MODELE_SUJET = 'claude-sonnet-5-5'; // boîtes identiques à Opus 5.5 sur 5 photos, deux fois moins cher
 const FICHIER = 'cadrages.json';
 const GARDES = 400; // photos retenues
+const AVEC_TITRE = 2; // réponse écrite avec le titre de l'article (15/12/2026)
 const LARGEUR_ENVOI = 1024;
 
 // Coordonnées en pixels de l'image envoyée : bien plus justes que des millièmes (essai du 03/12/2026 :
@@ -96,18 +97,20 @@ export function sujetDe(src, { demander = demanderSujet, charger, enregistrer, l
       // un fichier illisible vaut un fichier vide
       const lireSur = async () => { try { const v = await lire(); return v && typeof v === 'object' && !Array.isArray(v) ? v : {}; } catch { return {}; } };
       const connus = await lireSur();
-      if (connus[k]) return normaliser(connus[k]);
+      const titre = String(src.titre ?? '').trim();
+      // réponse d'avant le 15/12/2026, écrite sans le titre de l'article : redemandée une fois avec lui
+      if (connus[k] && (connus[k].v >= AVEC_TITRE || !titre)) return normaliser(connus[k]);
       let r;
       try {
-        r = await demander(src.buffer, { titre: src.titre });
+        r = await demander(src.buffer, { titre });
       } catch (e) {
-        // panne : carte de détail pour tout ce passage, nouvel essai au passage suivant
-        log(`   Cadrage : indispensable non repéré (${e.message}), carte de détail seule`);
-        return null;
+        // panne : l'ancienne réponse s'il y en a une, sinon la carte de détail ; nouvel essai au passage suivant
+        log(`   Cadrage : indispensable non repéré (${e.message})${connus[k] ? ', ancienne réponse' : ', carte de détail seule'}`);
+        return connus[k] ? normaliser(connus[k]) : null;
       }
       const sujet = normaliser(r);
       try {
-        const tous = { ...(await lireSur()), [k]: { ...(sujet ? r : { vide: true, raison: r?.raison ?? 'boîte incohérente' }), url: String(src.url).split('?')[0], at: new Date().toISOString() } };
+        const tous = { ...(await lireSur()), [k]: { ...(sujet ? r : { vide: true, raison: r?.raison ?? 'boîte incohérente' }), ...(titre ? { v: AVEC_TITRE } : {}), url: String(src.url).split('?')[0], at: new Date().toISOString() } };
         const garde = Object.entries(tous).sort((a, b) => String(b[1].at).localeCompare(String(a[1].at))).slice(0, GARDES);
         await ecrire(Object.fromEntries(garde));
       } catch (e) {

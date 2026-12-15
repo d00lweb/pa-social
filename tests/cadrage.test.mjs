@@ -1,4 +1,5 @@
 import { test } from 'node:test';
+import { createHash } from 'node:crypto';
 import assert from 'node:assert/strict';
 import sharp from 'sharp';
 import { bestWindow, cropTo, SLIDE } from '../src/media/crop.mjs';
@@ -172,4 +173,40 @@ test('sujet de l’article : le titre de la photo chargée part avec la demande'
   };
   await sujetDe({ url: 'https://site.fr/u/titre.jpg', buffer: Buffer.alloc(1), titre: 'Un titre' }, outils);
   assert.deepEqual(recu, { titre: 'Un titre' });
+});
+
+test('sujet : une réponse gardée sans le titre est redemandée une fois avec lui ; l’ancienne sert en cas de panne', async () => {
+  const cle = (url) => createHash('sha1').update(url).digest('hex').slice(0, 16);
+  const ancienne = { quoi: 'visage', genre: 'visage', x0: 480, y0: 92, x1: 666, y1: 330, w: 1024, h: 576, at: '2026-12-15T15:00:00.000Z' };
+  const avec = { ...ancienne, avecQuoi: 'tête de l’autruche', avecGenre: 'animal', ax0: 268, ay0: 123, ax1: 322, ay1: 163 };
+  const appels = [];
+  const outils = (stock, demander) => ({ demander, charger: async () => stock.v, enregistrer: async (v) => { stock.v = v; }, log: () => {} });
+  const repond = async (_b, o) => { appels.push(o?.titre ?? ''); return avec; };
+  const photo = (nom, titre) => ({ url: `https://site.fr/u/${nom}.jpg?ver=1`, buffer: Buffer.alloc(1), ...(titre === undefined ? {} : { titre }) });
+  const garde = (nom, extra = {}) => ({ [cle(`https://site.fr/u/${nom}.jpg`)]: { ...ancienne, url: `https://site.fr/u/${nom}.jpg`, ...extra } });
+
+  // sans titre : l'ancienne réponse suffit, rien n'est demandé
+  const s1 = { v: garde('a1') };
+  assert.equal((await sujetDe(photo('a1'), outils(s1, repond))).sujet, 'visage');
+  assert.equal(appels.length, 0);
+  // titre connu, réponse d'avant : redemandée avec le titre (nettoyé), puis marquée
+  const s2 = { v: garde('a2') };
+  const r2 = await sujetDe(photo('a2', ' Des autruches pour Noël '), outils(s2, repond));
+  assert.deepEqual(appels, ['Des autruches pour Noël']);
+  assert.ok(r2.avec, 'le second rectangle est lu');
+  assert.equal(Object.values(s2.v)[0].v, 2);
+  // réponse déjà écrite avec le titre : pas redemandée
+  const s3 = { v: garde('a3', { v: 2, avecQuoi: 'tête', avecGenre: 'animal', ax0: 268, ay0: 123, ax1: 322, ay1: 163 }) };
+  assert.ok((await sujetDe(photo('a3', 'Des autruches'), outils(s3, repond))).avec);
+  assert.equal(appels.length, 1);
+  // réponse neuve sans titre : non marquée (elle sera redemandée quand le titre sera connu)
+  const s4 = { v: {} };
+  await sujetDe(photo('a4'), outils(s4, async () => ancienne));
+  assert.equal(Object.values(s4.v)[0].v, undefined);
+  // panne de l'IA sur une ancienne réponse : l'ancienne sert, rien n'est réécrit
+  const s5 = { v: garde('a5') };
+  const r5 = await sujetDe(photo('a5', 'Des autruches'), outils(s5, async () => { throw new Error('panne'); }));
+  assert.equal(r5.sujet, 'visage');
+  assert.equal(r5.avec, undefined);
+  assert.equal(Object.values(s5.v)[0].v, undefined);
 });

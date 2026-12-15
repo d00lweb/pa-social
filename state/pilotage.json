@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-15T11:00:41.824Z",
+  "genereLe": "2026-12-15T11:20:39.176Z",
   "jour": "2026-12-15",
   "reseaux": {
     "instagram": {
@@ -32,11 +32,11 @@
         "end": 7
       },
       "formats": null,
-      "aujourdhui": 1,
+      "aujourdhui": 2,
       "semaine": 16,
-      "total": 137,
-      "dernier": "2026-12-15T07:27:23.259Z",
-      "lienDernier": "https://www.instagram.com/p/Dg9fYm5DQfD/"
+      "total": 138,
+      "dernier": "2026-12-15T11:33:50.645Z",
+      "lienDernier": "https://www.instagram.com/p/Dg97lW5HwHn/"
     },
     "bluesky": {
       "actif": true,
@@ -72,11 +72,11 @@
         "image",
         "reply"
       ],
-      "aujourdhui": 1,
-      "semaine": 21,
-      "total": 151,
-      "dernier": "2026-12-15T07:09:53.766Z",
-      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4ovg6pvhm2v"
+      "aujourdhui": 2,
+      "semaine": 22,
+      "total": 152,
+      "dernier": "2026-12-15T11:23:22.056Z",
+      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4pdlgjrvr2o"
     },
     "facebook": {
       "actif": true,
@@ -192,7 +192,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36710",
       "titre": "Depuis 1660, cette famille béarnaise fabrique des cloches reconnues à l’oreille",
       "lien": "https://passion-aquitaine.ouest-france.fr/sonnailles-daban-bearn/",
-      "at": "2026-12-15T09:33:51.522Z",
+      "at": "2026-12-15T11:33:50.645Z",
       "reseaux": {
         "threads": {
           "texte": "🔔 Une sonnaille ne se contente pas de faire « ding ding ». Chez Daban, à Nay, la cloche est façonnée, moulée dans l’argile, recouverte de laiton, cuite… puis vient la mise à son : l’artisan modifie l’ouverture, manipule le battant et écoute. Résultat, chaque pièce a sa sonorité. Les éleveurs choisissent leur son comme on choisit une voix. Vous saviez qu’une cloche de troupeau se réglait à l’oreille ?",
@@ -201,6 +201,22 @@
           "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/sonnailles-daban-bearn/",
           "sujet": "Nay",
           "publieLe": "2026-12-15T09:33:51.522Z"
+        },
+        "bluesky": {
+          "texte": "Choisir une sonnaille, c’est choisir un son : en #Béarn, la famille Daban règle chaque cloche à l’oreille pour que l’éleveur repère et reconnaisse ses bêtes, même dans le brouillard de montagne 🐑",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261215-82e567d2-bsky.jpg",
+          "mode": "card",
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-12-15T11:23:22.056Z"
+        },
+        "instagram": {
+          "texte": "À Nay, dans le Béarn, chaque sonnaille Daban sort de l’atelier avec sa propre voix 🔔\n⠀\nL’ultime étape s’appelle la mise à son : l’artisan ouvre la cloche, ajuste le battant et écoute. Les éleveurs s’en servent pour regrouper et reconnaître leurs bêtes, et les tons graves restent audibles dans le brouillard de montagne 🐄\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Béarn #Sonnailles #SavoirFaire",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261215-82e567d2-1.jpg",
+          "mode": null,
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-12-15T11:33:50.645Z"
         }
       }
     },
@@ -367,6 +383,26 @@
   ],
   "publications": [
     {
+      "channel": "instagram",
+      "at": "2026-12-15T11:33:50.645Z",
+      "titre": "Depuis 1660, cette famille béarnaise fabrique des cloches reconnues à l’oreille",
+      "lien": "https://passion-aquitaine.ouest-france.fr/sonnailles-daban-bearn/",
+      "lienPost": "https://www.instagram.com/p/Dg97lW5HwHn/",
+      "format": null,
+      "texte": "À Nay, dans le Béarn, chaque sonnaille Daban sort de l’atelier avec sa propre voix 🔔\n⠀\nL’ultime étape s’appelle la mise à son : l’artisan ouvre la cloche, ajuste le battant et écoute. Les éleveurs s’en servent pour regrouper et reconnaître leurs bêtes, et les tons graves restent audibles dans le brouillard de montagne 🐄\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Béarn #Sonnailles #SavoirFaire",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261215-82e567d2-1.jpg"
+    },
+    {
+      "channel": "bluesky",
+      "at": "2026-12-15T11:23:22.056Z",
+      "titre": "Depuis 1660, cette famille béarnaise fabrique des cloches reconnues à l’oreille",
+      "lien": "https://passion-aquitaine.ouest-france.fr/sonnailles-daban-bearn/",
+      "lienPost": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4pdlgjrvr2o",
+      "format": "card",
+      "texte": "Choisir une sonnaille, c’est choisir un son : en #Béarn, la famille Daban règle chaque cloche à l’oreille pour que l’éleveur repère et reconnaisse ses bêtes, même dans le brouillard de montagne 🐑",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261215-82e567d2-bsky.jpg"
+    },
+    {
       "channel": "threads",
       "at": "2026-12-15T09:33:51.522Z",
       "titre": "Depuis 1660, cette famille béarnaise fabrique des cloches reconnues à l’oreille",
@@ -445,47 +481,9 @@
       "format": "image",
       "texte": "À #Champnétery, le hameau de Grosland a payé cher sa ressemblance avec Groland 🗺️ Après une quinzaine de panneaux volés, il est devenu Grosland Haut et Grosland Bas, et la commune a même baptisé une passerelle du nom du président de la présipauté.\n➡️ Lire l’article",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261213-73378ec4-bsky.jpg"
-    },
-    {
-      "channel": "instagram",
-      "at": "2026-12-14T17:10:13.806Z",
-      "titre": "L’État voulait euthanasier son cheval porteur d’un virus, mais la justice le sauve",
-      "lien": "https://passion-aquitaine.ouest-france.fr/cheval-euthanasie-bugue-dordogne-justice/",
-      "lienPost": "https://www.instagram.com/p/Dg79SSKD7_J/",
-      "format": null,
-      "texte": "Un cheval porteur d’un virus incurable peut-il échapper à l’abattage imposé par l’État ?\n⠀\nAu Bugue, en Dordogne, Plaisir des fleurs, 23 ans, porte l’anémie infectieuse des équidés, sans vaccin ni remède. Le tribunal administratif de Bordeaux vient d’annuler l’arrêté qui ordonnait sa mort, une première face à une règle de 1992 🐎\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Dordogne #Cheval #BienEtreAnimal",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261214-e2d10472-1.jpg"
-    },
-    {
-      "channel": "threads",
-      "at": "2026-12-14T15:36:32.124Z",
-      "titre": "L’État voulait euthanasier son cheval porteur d’un virus, mais la justice le sauve",
-      "lien": "https://passion-aquitaine.ouest-france.fr/cheval-euthanasie-bugue-dordogne-justice/",
-      "lienPost": "https://www.threads.com/@lovaquitaine/post/Dg7yHd0EQ3y",
-      "format": "reponse",
-      "texte": "Depuis 1992, une seule ligne d’un arrêté condamne chaque cheval infecté par l’anémie infectieuse des équidés. Plaisir des fleurs, vieux cheval du Bugue, aurait dû y passer 🪰 Ce virus se transmet surtout par les taons et ne touche pas l’homme. Après plus de trois ans de bras de fer, la justice a tranché : l’ordre de l’euthanasier est annulé. Il reste porteur du virus, mais la phrase de 1992 ne suffit plus.\n@conseildetat_fr",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261214-e2d10472-th.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "bluesky",
-      "dueAt": "2026-12-15T11:23:20.263Z",
-      "prochainPassage": "2026-12-15T12:00:00.000Z",
-      "nature": "evergreen",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Depuis 1660, cette famille béarnaise fabrique des cloches reconnues à l’oreille"
-    },
-    {
-      "channel": "instagram",
-      "dueAt": "2026-12-15T11:33:19.377Z",
-      "prochainPassage": "2026-12-15T12:00:00.000Z",
-      "nature": "evergreen",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Depuis 1660, cette famille béarnaise fabrique des cloches reconnues à l’oreille"
-    },
     {
       "channel": "facebook",
       "dueAt": "2026-12-15T12:23:00.000Z",
@@ -894,11 +892,11 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 1054,
+    "releves": 1055,
     "parReseau": {
       "instagram": {
-        "posts": 121,
-        "interactionsMoyennes": 10.9
+        "posts": 122,
+        "interactionsMoyennes": 11
       },
       "bluesky": {
         "posts": 130,
@@ -1056,7 +1054,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-15T11:00:46.739Z",
+    "genereLe": "2026-12-15T11:33:57.179Z",
     "posts": 127,
     "parReseau": {
       "facebook": {
@@ -1069,7 +1067,7 @@
       },
       "instagram": {
         "posts": 23,
-        "moyenne": 6.3
+        "moyenne": 6.5
       },
       "bluesky": {
         "posts": 39,
@@ -1101,7 +1099,7 @@
       },
       "après-midi": {
         "posts": 38,
-        "moyenne": 17.6
+        "moyenne": 17.8
       },
       "soir": {
         "posts": 19,
@@ -1130,7 +1128,7 @@
       "instagram": {
         "12 h – 13 h 30": {
           "posts": 10,
-          "moyenne": 8
+          "moyenne": 8.6
         },
         "7 h 20 – 8 h 30": {
           "posts": 2,
@@ -1186,7 +1184,7 @@
         }
       }
     },
-    "interactionsTotal": 3704,
+    "interactionsTotal": 3710,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -1233,7 +1231,7 @@
     "mentions": {
       "avec": {
         "posts": 48,
-        "moyenne": 6.5
+        "moyenne": 6.6
       },
       "sans": {
         "posts": 79,
@@ -1243,9 +1241,9 @@
     "publies": {
       "threads": 43,
       "x": 7,
-      "instagram": 28,
+      "instagram": 29,
       "facebook": 30,
-      "bluesky": 43
+      "bluesky": 44
     },
     "abonnes": {
       "instagram": {

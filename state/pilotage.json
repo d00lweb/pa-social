@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-15T08:00:44.810Z",
+  "genereLe": "2026-12-15T08:20:39.158Z",
   "jour": "2026-12-15",
   "reseaux": {
     "instagram": {
@@ -73,7 +73,7 @@
         "reply"
       ],
       "aujourdhui": 1,
-      "semaine": 23,
+      "semaine": 22,
       "total": 151,
       "dernier": "2026-12-15T07:09:53.766Z",
       "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4ovg6pvhm2v"
@@ -109,7 +109,7 @@
       },
       "formats": null,
       "aujourdhui": 1,
-      "semaine": 17,
+      "semaine": 16,
       "total": 136,
       "dernier": "2026-12-15T07:34:18.415Z",
       "lienDernier": "https://www.facebook.com/1720946116697936/posts/1828193479306532"
@@ -903,18 +903,18 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 1045,
+    "releves": 1047,
     "parReseau": {
       "instagram": {
         "posts": 120,
         "interactionsMoyennes": 11
       },
       "bluesky": {
-        "posts": 128,
+        "posts": 129,
         "interactionsMoyennes": 0.1
       },
       "facebook": {
-        "posts": 119,
+        "posts": 120,
         "interactionsMoyennes": 5.3
       },
       "threads": {
@@ -1065,7 +1065,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-15T08:00:50.160Z",
+    "genereLe": "2026-12-15T08:20:43.639Z",
     "posts": 124,
     "parReseau": {
       "facebook": {
@@ -1177,10 +1177,6 @@
           "posts": 2,
           "moyenne": 1
         },
-        "8 h – 9 h 30": {
-          "posts": 14,
-          "moyenne": 0.1
-        },
         "12 h – 13 h 30": {
           "posts": 12,
           "moyenne": 0.1
@@ -1189,13 +1185,17 @@
           "posts": 9,
           "moyenne": 0.1
         },
+        "8 h – 9 h 30": {
+          "posts": 14,
+          "moyenne": 0
+        },
         "15 h 30 – 16 h": {
           "posts": 2,
           "moyenne": 0
         }
       }
     },
-    "interactionsTotal": 3690,
+    "interactionsTotal": 3689,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",

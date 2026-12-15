@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-15T15:21:11.509Z",
+  "genereLe": "2026-12-15T16:01:04.118Z",
   "jour": "2026-12-15",
   "reseaux": {
     "instagram": {
@@ -108,11 +108,11 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 2,
-      "semaine": 16,
-      "total": 137,
-      "dernier": "2026-12-15T12:24:26.370Z",
-      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1828452282613985"
+      "aujourdhui": 3,
+      "semaine": 17,
+      "total": 138,
+      "dernier": "2026-12-15T16:07:19.198Z",
+      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1828697045922842"
     },
     "threads": {
       "actif": true,
@@ -192,7 +192,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36739",
       "titre": "Cette éleveuse rochelaise veut mettre de l’autruche sur votre table de Noël",
       "lien": "https://passion-aquitaine.ouest-france.fr/viande-autruche-marsilly-noel/",
-      "at": "2026-12-15T15:34:02.428Z",
+      "at": "2026-12-15T16:07:19.198Z",
       "reseaux": {
         "threads": {
           "texte": "Imaginez huit hectares de luzerne face à la mer, au nord de La Rochelle. Plus d’une centaine d’autruches y grattent le sol, entre coquilles d’huîtres concassées et œufs d’un kilo et demi. C’est la ferme de Laurette Druaud, à Marsilly, installée sur l’exploitation familiale depuis bientôt trente ans. Et cet hiver, sa viande file vers les tables de Noël 🍽️",
@@ -217,6 +217,14 @@
           "reponse": null,
           "sujet": null,
           "publieLe": "2026-12-15T15:34:02.428Z"
+        },
+        "facebook": {
+          "texte": "Rôti, tournedos et saucisson d’autruche de Marsilly se commandent encore pour le réveillon 🎄\nL’article en commentaire 👇🏻",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261215-89d3d7d0-fb.jpg",
+          "mode": "photo",
+          "reponse": "🔎 Pour tout savoir : https://passion-aquitaine.ouest-france.fr/viande-autruche-marsilly-noel/",
+          "sujet": null,
+          "publieLe": "2026-12-15T16:07:19.198Z"
         }
       }
     },
@@ -391,6 +399,16 @@
   ],
   "publications": [
     {
+      "channel": "facebook",
+      "at": "2026-12-15T16:07:19.198Z",
+      "titre": "Cette éleveuse rochelaise veut mettre de l’autruche sur votre table de Noël",
+      "lien": "https://passion-aquitaine.ouest-france.fr/viande-autruche-marsilly-noel/",
+      "lienPost": "https://www.facebook.com/1720946116697936/posts/1828697045922842",
+      "format": "photo",
+      "texte": "Rôti, tournedos et saucisson d’autruche de Marsilly se commandent encore pour le réveillon 🎄\nL’article en commentaire 👇🏻",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261215-89d3d7d0-fb.jpg"
+    },
+    {
       "channel": "instagram",
       "at": "2026-12-15T15:34:02.428Z",
       "titre": "Cette éleveuse rochelaise veut mettre de l’autruche sur votre table de Noël",
@@ -479,28 +497,9 @@
       "format": "photo",
       "texte": "À Seignosse, le câble électrique géant vers l’Espagne sort de l’océan pour 27 km sous les pins 🔌\nL’article en commentaire 👇🏻",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261215-4cbbeb8b-fb.jpg"
-    },
-    {
-      "channel": "instagram",
-      "at": "2026-12-15T07:27:23.259Z",
-      "titre": "Câble France-Espagne, un gouffre l’oblige à sortir de l’océan",
-      "lien": "https://passion-aquitaine.ouest-france.fr/cable-france-espagne-un-gouffre-loblige-a-sortir-de-locean/",
-      "lienPost": "https://www.instagram.com/p/Dg9fYm5DQfD/",
-      "format": null,
-      "texte": "400 km de câble électrique, et un canyon sous-marin qui lui barre la route au pied des plages de Capbreton ⚡\n⠀\nLe gouf oblige la ligne France-Espagne à sortir de l’océan à Seignosse et à filer 27 km sous les Landes. Mise en service prévue en 2028 🌊\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Capbreton #Landes #Energie",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261215-4cbbeb8b-1.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-15T16:04:28.074Z",
-      "prochainPassage": "2026-12-15T16:20:00.000Z",
-      "nature": "actu_chaude",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Cette éleveuse rochelaise veut mettre de l’autruche sur votre table de Noël"
-    },
     {
       "channel": "instagram",
       "dueAt": "2026-12-15T18:06:34.131Z",
@@ -891,7 +890,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 1061,
+    "releves": 1063,
     "parReseau": {
       "instagram": {
         "posts": 122,
@@ -963,9 +962,9 @@
     },
     "facebook": {
       "publications": 5,
-      "vues": 122507,
+      "vues": 88415,
       "invisible": false,
-      "depuis": "2026-12-12T10:35:23.606Z"
+      "depuis": "2026-12-13T08:26:13.409Z"
     },
     "alertes": {
       "threads": "2026-11-S3",
@@ -1053,16 +1052,16 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-15T15:34:07.149Z",
-    "posts": 132,
+    "genereLe": "2026-12-15T16:07:22.194Z",
+    "posts": 134,
     "parReseau": {
       "facebook": {
-        "posts": 27,
-        "moyenne": 97.1
+        "posts": 28,
+        "moyenne": 96.2
       },
       "threads": {
-        "posts": 40,
-        "moyenne": 24.5
+        "posts": 41,
+        "moyenne": 25.6
       },
       "instagram": {
         "posts": 24,
@@ -1075,8 +1074,8 @@
     },
     "parFormat": {
       "reponse": {
-        "posts": 40,
-        "moyenne": 24.5
+        "posts": 41,
+        "moyenne": 25.6
       },
       "card": {
         "posts": 15,
@@ -1097,8 +1096,8 @@
         "moyenne": 42.3
       },
       "après-midi": {
-        "posts": 43,
-        "moyenne": 17.1
+        "posts": 45,
+        "moyenne": 19.5
       },
       "soir": {
         "posts": 19,
@@ -1107,6 +1106,10 @@
     },
     "parCreneauReseau": {
       "threads": {
+        "16 h – 17 h": {
+          "posts": 1,
+          "moyenne": 72
+        },
         "13 h – 14 h 30": {
           "posts": 9,
           "moyenne": 52.8
@@ -1151,6 +1154,10 @@
           "posts": 6,
           "moyenne": 119.7
         },
+        "16 h 20 – 17 h": {
+          "posts": 1,
+          "moyenne": 71
+        },
         "12 h 30 – 13 h 20": {
           "posts": 2,
           "moyenne": 19.5
@@ -1183,7 +1190,7 @@
         }
       }
     },
-    "interactionsTotal": 3769,
+    "interactionsTotal": 3912,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -1229,19 +1236,19 @@
     },
     "mentions": {
       "avec": {
-        "posts": 49,
-        "moyenne": 6.8
+        "posts": 50,
+        "moyenne": 8.1
       },
       "sans": {
-        "posts": 83,
-        "moyenne": 41.4
+        "posts": 84,
+        "moyenne": 41.8
       }
     },
     "publies": {
       "threads": 45,
       "x": 7,
       "instagram": 30,
-      "facebook": 31,
+      "facebook": 32,
       "bluesky": 45
     },
     "abonnes": {
@@ -1281,13 +1288,13 @@
     },
     "engagement": {
       "facebook": 0.23,
-      "threads": 2.06,
+      "threads": 2.15,
       "instagram": 0.07
     },
     "conseils": [
       "Threads : le créneau 13 h – 14 h 30 fait 4,3 fois mieux que 10 h – 11 h 30 (52.8 contre 12.3 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Facebook : le créneau 8 h – 9 h 30 fait 18,7 fois mieux que 20 h – 21 h 30 (140 contre 7.5 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Le format « reponse » fait 245 fois mieux que « image » (24.5 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json.",
+      "Le format « reponse » fait 256 fois mieux que « image » (25.6 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json.",
       "Abonnés : Threads progresse le plus (+9, +0,8 %)."
     ]
   },

@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-15T21:01:15.282Z",
+  "genereLe": "2026-12-15T21:21:24.010Z",
   "jour": "2026-12-15",
   "reseaux": {
     "instagram": {
@@ -880,7 +880,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 1067,
+    "releves": 1068,
     "parReseau": {
       "instagram": {
         "posts": 122,
@@ -1003,7 +1003,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-15T20:01:38.661Z"
+    "derniere": "2026-12-15T21:21:24.010Z"
   },
   "abonnes": {
     "instagram": {
@@ -1042,8 +1042,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-15T21:01:22.164Z",
-    "posts": 137,
+    "genereLe": "2026-12-15T21:21:32.141Z",
+    "posts": 138,
     "parReseau": {
       "facebook": {
         "posts": 29,
@@ -1054,7 +1054,7 @@
         "moyenne": 25.6
       },
       "instagram": {
-        "posts": 25,
+        "posts": 26,
         "moyenne": 6.8
       },
       "bluesky": {
@@ -1090,8 +1090,8 @@
         "moyenne": 19.5
       },
       "soir": {
-        "posts": 22,
-        "moyenne": 3.4
+        "posts": 23,
+        "moyenne": 3.6
       }
     },
     "parCreneauReseau": {
@@ -1121,6 +1121,10 @@
         "12 h – 13 h 30": {
           "posts": 11,
           "moyenne": 9.3
+        },
+        "21 h 30 – 22 h 30": {
+          "posts": 1,
+          "moyenne": 8
         },
         "7 h 20 – 8 h 30": {
           "posts": 2,
@@ -1180,7 +1184,7 @@
         }
       }
     },
-    "interactionsTotal": 3916,
+    "interactionsTotal": 3924,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -1226,7 +1230,7 @@
     },
     "mentions": {
       "avec": {
-        "posts": 51,
+        "posts": 52,
         "moyenne": 8
       },
       "sans": {

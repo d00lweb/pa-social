@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-16T12:20:43.704Z",
+  "genereLe": "2026-12-16T13:00:37.378Z",
   "jour": "2026-12-16",
   "reseaux": {
     "instagram": {
@@ -73,7 +73,7 @@
         "reply"
       ],
       "aujourdhui": 2,
-      "semaine": 24,
+      "semaine": 23,
       "total": 156,
       "dernier": "2026-12-16T12:07:44.441Z",
       "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4rwjoqssk2p"
@@ -867,14 +867,14 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 1081,
+    "releves": 1083,
     "parReseau": {
       "instagram": {
         "posts": 124,
         "interactionsMoyennes": 10.9
       },
       "bluesky": {
-        "posts": 132,
+        "posts": 133,
         "interactionsMoyennes": 0.1
       },
       "facebook": {
@@ -939,9 +939,9 @@
     },
     "facebook": {
       "publications": 5,
-      "vues": 70513,
+      "vues": 70647,
       "invisible": false,
-      "depuis": "2026-12-14T08:49:05.034Z"
+      "depuis": "2026-12-14T12:06:55.945Z"
     },
     "alertes": {
       "threads": "2026-11-S3",
@@ -1029,12 +1029,12 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-16T12:24:56.430Z",
-    "posts": 145,
+    "genereLe": "2026-12-16T13:00:44.067Z",
+    "posts": 146,
     "parReseau": {
       "facebook": {
-        "posts": 30,
-        "moyenne": 91.8
+        "posts": 31,
+        "moyenne": 88.9
       },
       "threads": {
         "posts": 43,
@@ -1073,8 +1073,8 @@
         "moyenne": 40.5
       },
       "après-midi": {
-        "posts": 47,
-        "moyenne": 18.8
+        "posts": 48,
+        "moyenne": 18.5
       },
       "soir": {
         "posts": 23,
@@ -1140,8 +1140,8 @@
           "moyenne": 71
         },
         "12 h 30 – 13 h 20": {
-          "posts": 2,
-          "moyenne": 19.5
+          "posts": 3,
+          "moyenne": 14.3
         },
         "20 h – 21 h 30": {
           "posts": 7,
@@ -1171,7 +1171,7 @@
         }
       }
     },
-    "interactionsTotal": 4006,
+    "interactionsTotal": 4010,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -1221,8 +1221,8 @@
         "moyenne": 7.9
       },
       "sans": {
-        "posts": 91,
-        "moyenne": 39.4
+        "posts": 92,
+        "moyenne": 39
       }
     },
     "publies": {
@@ -1268,7 +1268,7 @@
       "x": null
     },
     "engagement": {
-      "facebook": 0.22,
+      "facebook": 0.21,
       "threads": 2.08,
       "instagram": 0.07
     },
@@ -1281,30 +1281,30 @@
   },
   "couts": {
     "jour": {
-      "appels": 18,
-      "entree": 166075,
-      "sortie": 15458,
-      "cout": 0.92712,
+      "appels": 20,
+      "entree": 186181,
+      "sortie": 17082,
+      "cout": 1.03469,
       "cle": "2026-12-16"
     },
     "semaine": {
-      "appels": 123,
-      "entree": 1272524,
-      "sortie": 119736,
-      "cout": 7.2932999999999995
+      "appels": 125,
+      "entree": 1292630,
+      "sortie": 121360,
+      "cout": 7.400869999999999
     },
     "mois": {
-      "appels": 216,
-      "entree": 2304272,
-      "sortie": 219588,
-      "cout": 13.32595,
+      "appels": 218,
+      "entree": 2324378,
+      "sortie": 221212,
+      "cout": 13.43352,
       "cle": "2026-12"
     },
-    "projection": 25.82,
-    "moyenneAppel": 0.0617,
+    "projection": 26.03,
+    "moyenneAppel": 0.0616,
     "parModele": {
-      "claude-opus-5-5": 138,
-      "claude-sonnet-5-5": 78
+      "claude-opus-5-5": 139,
+      "claude-sonnet-5-5": 79
     },
     "serie": [
       [
@@ -1361,7 +1361,7 @@
       ],
       [
         "2026-12-16",
-        0.9271
+        1.0347
       ]
     ],
     "depuis": "2026-09-23"

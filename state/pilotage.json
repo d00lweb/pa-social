@@ -1,6 +1,6 @@
 {
-  "genereLe": "2026-12-16T22:24:44.345Z",
-  "jour": "2026-12-16",
+  "genereLe": "2026-12-16T23:00:53.150Z",
+  "jour": "2026-12-17",
   "reseaux": {
     "instagram": {
       "actif": true,
@@ -32,7 +32,7 @@
         "end": 7
       },
       "formats": null,
-      "aujourdhui": 4,
+      "aujourdhui": 0,
       "semaine": 20,
       "total": 144,
       "dernier": "2026-12-16T21:26:33.295Z",
@@ -42,7 +42,7 @@
       "actif": true,
       "pause": false,
       "manuel": false,
-      "maxParJour": 4,
+      "maxParJour": 3,
       "creneaux": [
         [
           "08:00",
@@ -51,10 +51,6 @@
         [
           "12:00",
           "13:30"
-        ],
-        [
-          "15:30",
-          "16:00"
         ],
         [
           "18:00",
@@ -72,7 +68,7 @@
         "image",
         "reply"
       ],
-      "aujourdhui": 4,
+      "aujourdhui": 0,
       "semaine": 24,
       "total": 158,
       "dernier": "2026-12-16T18:24:47.626Z",
@@ -108,7 +104,7 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 4,
+      "aujourdhui": 0,
       "semaine": 19,
       "total": 142,
       "dernier": "2026-12-16T20:29:22.082Z",
@@ -118,7 +114,7 @@
       "actif": true,
       "pause": false,
       "manuel": false,
-      "maxParJour": 4,
+      "maxParJour": 3,
       "creneaux": [
         [
           "07:00",
@@ -131,10 +127,6 @@
         [
           "13:00",
           "14:30"
-        ],
-        [
-          "16:00",
-          "17:00"
         ]
       ],
       "ecart": null,
@@ -146,7 +138,7 @@
       "formats": [
         "reponse"
       ],
-      "aujourdhui": 4,
+      "aujourdhui": 0,
       "semaine": 24,
       "total": 154,
       "dernier": "2026-12-16T15:29:41.226Z",
@@ -855,7 +847,7 @@
   ],
   "jetons": {
     "v": 2,
-    "verifieLe": "2026-12-15T23:00:56.940Z",
+    "verifieLe": "2026-12-16T23:00:53.150Z",
     "meta": {
       "expireLe": null,
       "restant": null,
@@ -878,8 +870,8 @@
       "emisLe": "2026-09-23T07:22:45.000Z"
     },
     "threads": {
-      "expireLe": "2027-01-30T23:58:32.000Z",
-      "restant": 46,
+      "expireLe": "2027-02-14T16:04:34.000Z",
+      "restant": 60,
       "renouvellement": "automatique",
       "valide": true,
       "type": "USER",
@@ -896,7 +888,7 @@
         "threads_profile_discovery",
         "threads_share_to_instagram"
       ],
-      "emisLe": "2026-12-01T23:58:32.000Z"
+      "emisLe": "2026-12-16T16:04:34.000Z"
     },
     "facebook": {
       "publications": 5,
@@ -951,7 +943,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-16T22:00:43.900Z"
+    "derniere": "2026-12-16T23:00:53.150Z"
   },
   "abonnes": {
     "instagram": {
@@ -959,38 +951,38 @@
       "fin": 10145,
       "gain": 3,
       "pct": 0,
-      "depuis": "2026-12-09",
-      "au": "2026-12-16"
+      "depuis": "2026-12-10",
+      "au": "2026-12-17"
     },
     "facebook": {
-      "debut": 42539,
-      "fin": 42630,
-      "gain": 91,
-      "pct": 0.2,
-      "depuis": "2026-12-09",
-      "au": "2026-12-16"
+      "debut": 42538,
+      "fin": 42661,
+      "gain": 123,
+      "pct": 0.3,
+      "depuis": "2026-12-10",
+      "au": "2026-12-17"
     },
     "bluesky": {
-      "debut": 21,
+      "debut": 20,
       "fin": 19,
-      "gain": -2,
-      "pct": -9.5,
-      "depuis": "2026-12-09",
-      "au": "2026-12-16"
+      "gain": -1,
+      "pct": -5,
+      "depuis": "2026-12-10",
+      "au": "2026-12-17"
     },
     "threads": {
-      "debut": 1183,
-      "fin": 1188,
-      "gain": 5,
-      "pct": 0.4,
-      "depuis": "2026-12-09",
-      "au": "2026-12-16"
+      "debut": 1184,
+      "fin": 1190,
+      "gain": 6,
+      "pct": 0.5,
+      "depuis": "2026-12-10",
+      "au": "2026-12-17"
     },
     "x": null
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-16T22:24:51.047Z",
+    "genereLe": "2026-12-16T23:01:04.117Z",
     "posts": 152,
     "parReseau": {
       "facebook": {
@@ -1204,15 +1196,15 @@
         "gain": 18,
         "pct": 0.2,
         "depuis": "2026-12-01",
-        "au": "2026-12-16"
+        "au": "2026-12-17"
       },
       "facebook": {
         "debut": 42542,
-        "fin": 42630,
-        "gain": 88,
-        "pct": 0.2,
+        "fin": 42661,
+        "gain": 119,
+        "pct": 0.3,
         "depuis": "2026-12-01",
-        "au": "2026-12-16"
+        "au": "2026-12-17"
       },
       "bluesky": {
         "debut": 16,
@@ -1220,15 +1212,15 @@
         "gain": 3,
         "pct": 18.8,
         "depuis": "2026-12-01",
-        "au": "2026-12-16"
+        "au": "2026-12-17"
       },
       "threads": {
         "debut": 1179,
-        "fin": 1188,
-        "gain": 9,
-        "pct": 0.8,
+        "fin": 1190,
+        "gain": 11,
+        "pct": 0.9,
         "depuis": "2026-12-01",
-        "au": "2026-12-16"
+        "au": "2026-12-17"
       },
       "x": null
     },
@@ -1246,17 +1238,17 @@
   },
   "couts": {
     "jour": {
-      "appels": 23,
-      "entree": 194248,
-      "sortie": 17577,
-      "cout": 1.06654,
-      "cle": "2026-12-16"
+      "appels": 0,
+      "entree": 0,
+      "sortie": 0,
+      "cout": 0,
+      "cle": "2026-12-17"
     },
     "semaine": {
-      "appels": 128,
-      "entree": 1300697,
-      "sortie": 121855,
-      "cout": 7.432719999999999
+      "appels": 112,
+      "entree": 1107136,
+      "sortie": 104124,
+      "cout": 6.320053999999999
     },
     "mois": {
       "appels": 221,
@@ -1265,17 +1257,13 @@
       "cout": 13.46537,
       "cle": "2026-12"
     },
-    "projection": 26.09,
+    "projection": 24.55,
     "moyenneAppel": 0.0609,
     "parModele": {
       "claude-opus-5-5": 140,
       "claude-sonnet-5-5": 81
     },
     "serie": [
-      [
-        "2026-12-03",
-        0.3021
-      ],
       [
         "2026-12-04",
         0.7993
@@ -1327,6 +1315,10 @@
       [
         "2026-12-16",
         1.0665
+      ],
+      [
+        "2026-12-17",
+        0
       ]
     ],
     "depuis": "2026-09-23"

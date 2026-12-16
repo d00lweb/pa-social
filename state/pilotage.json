@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-16T07:00:46.448Z",
+  "genereLe": "2026-12-16T07:20:45.629Z",
   "jour": "2026-12-16",
   "reseaux": {
     "instagram": {
@@ -73,7 +73,7 @@
         "reply"
       ],
       "aujourdhui": 1,
-      "semaine": 24,
+      "semaine": 23,
       "total": 155,
       "dernier": "2026-12-16T07:04:43.223Z",
       "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4rfltzs3s24"
@@ -108,11 +108,11 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 0,
+      "aujourdhui": 1,
       "semaine": 17,
-      "total": 138,
-      "dernier": "2026-12-15T18:12:39.711Z",
-      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1828836935908853"
+      "total": 139,
+      "dernier": "2026-12-16T07:33:46.640Z",
+      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1829463879179492"
     },
     "threads": {
       "actif": true,
@@ -188,6 +188,22 @@
     }
   },
   "articles": [
+    {
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36747",
+      "titre": "Sans acheter un hectare, ce Néerlandais veut faire repousser la forêt basque grâce aux éleveurs",
+      "lien": "https://passion-aquitaine.ouest-france.fr/pays-basque-relier-forets-ustaritz-saint-pee/",
+      "at": "2026-12-16T07:33:46.640Z",
+      "reseaux": {
+        "facebook": {
+          "texte": "Et si des brebis sur des terres communales suffisaient à faire repousser une forêt entre Ustaritz et Saint-Pée ? 🌳\nL’article en commentaire 👇🏻",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261216-a3304181-fb.jpg?v=0ae6f913",
+          "mode": "photo",
+          "reponse": "👉 Tous les détails : https://passion-aquitaine.ouest-france.fr/pays-basque-relier-forets-ustaritz-saint-pee/",
+          "sujet": null,
+          "publieLe": "2026-12-16T07:33:46.640Z"
+        }
+      }
+    },
     {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36661",
       "titre": "Sur le bassin d’Arcachon, le banc d’Arguin s’efface mais un autre îlot a déjà quadruplé en 6 mois",
@@ -339,49 +355,19 @@
           "publieLe": "2026-12-15T18:12:39.711Z"
         }
       }
-    },
-    {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36505",
-      "titre": "Privé d’eau fin mai, ce village girondin attend un data center géant de 730 000 foyers",
-      "lien": "https://passion-aquitaine.ouest-france.fr/data-center-gauriaguet-gironde-eau-electricite/",
-      "at": "2026-12-15T18:07:37.756Z",
-      "reseaux": {
-        "threads": {
-          "texte": "730 000 foyers : c’est l’électricité que consommerait le futur data center de Gauriaguet une fois plein ⚡ Dans ce village de Haute-Gironde, l’eau a manqué fin mai, le maire assure qu’il suffit de creuser, et des riverains ont lancé une pétition. Les emplois espérés sont passés de 700 à environ 300. Ce projet vous paraît compatible avec la ressource locale ?",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261206-19a7a0a6-th.jpg",
-          "mode": "reponse",
-          "reponse": "👉 Tous les détails : https://passion-aquitaine.ouest-france.fr/data-center-gauriaguet-gironde-eau-electricite/",
-          "sujet": "Gauriaguet",
-          "publieLe": "2026-12-07T10:11:33.954Z"
-        },
-        "bluesky": {
-          "texte": "🚰 Un village de #Gironde qui a manqué d’eau peut-il accueillir un data center ? À #Gauriaguet, le campus prévu consommerait l’eau de 209 000 personnes selon une estimation associative. La présidente de l’intercommunalité s’interroge.",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261206-19a7a0a6-bsky.jpg",
-          "mode": "reply",
-          "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/data-center-gauriaguet-gironde-eau-electricite/",
-          "sujet": null,
-          "publieLe": "2026-12-07T17:04:00.264Z"
-        },
-        "facebook": {
-          "texte": "Les robinets ont faibli à Gauriaguet, là où un campus de serveurs géant doit s’installer 💧\nL’article en commentaire 👇🏻",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261206-19a7a0a6-fb.jpg",
-          "mode": "photo",
-          "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/data-center-gauriaguet-gironde-eau-electricite/?at_medium=social&at_campaign=fb-photo",
-          "sujet": null,
-          "publieLe": "2026-12-13T08:26:13.409Z"
-        },
-        "instagram": {
-          "texte": "Un terrain promis à quatre entrepôts va peut-être accueillir 💻 un campus pour l’intelligence artificielle.\n⠀\nÀ Gauriaguet, en Haute-Gironde, le futur data center d’Altarea consommerait autant d’électricité que 730 000 foyers selon Data for Good. Un chiffre calculé pour un campus plein : la première année, la méthode ne compte qu’un cinquième de la puissance maximale.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Gironde #DataCenter #Eau",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261206-19a7a0a6-1.jpg",
-          "mode": null,
-          "reponse": null,
-          "sujet": null,
-          "publieLe": "2026-12-15T18:07:37.756Z"
-        }
-      }
     }
   ],
   "publications": [
+    {
+      "channel": "facebook",
+      "at": "2026-12-16T07:33:46.640Z",
+      "titre": "Sans acheter un hectare, ce Néerlandais veut faire repousser la forêt basque grâce aux éleveurs",
+      "lien": "https://passion-aquitaine.ouest-france.fr/pays-basque-relier-forets-ustaritz-saint-pee/",
+      "lienPost": "https://www.facebook.com/1720946116697936/posts/1829463879179492",
+      "format": "photo",
+      "texte": "Et si des brebis sur des terres communales suffisaient à faire repousser une forêt entre Ustaritz et Saint-Pée ? 🌳\nL’article en commentaire 👇🏻",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261216-a3304181-fb.jpg?v=0ae6f913"
+    },
     {
       "channel": "bluesky",
       "at": "2026-12-16T07:04:43.223Z",
@@ -471,28 +457,9 @@
       "format": "reponse",
       "texte": "Imaginez huit hectares de luzerne face à la mer, au nord de La Rochelle. Plus d’une centaine d’autruches y grattent le sol, entre coquilles d’huîtres concassées et œufs d’un kilo et demi. C’est la ferme de Laurette Druaud, à Marsilly, installée sur l’exploitation familiale depuis bientôt trente ans. Et cet hiver, sa viande file vers les tables de Noël 🍽️",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261215-89d3d7d0-th.jpg"
-    },
-    {
-      "channel": "threads",
-      "at": "2026-12-15T13:29:36.393Z",
-      "titre": "Câble France-Espagne, un gouffre l’oblige à sortir de l’océan",
-      "lien": "https://passion-aquitaine.ouest-france.fr/cable-france-espagne-un-gouffre-loblige-a-sortir-de-locean/",
-      "lienPost": "https://www.threads.com/@lovaquitaine/post/Dg-IYu6FscB",
-      "format": "reponse",
-      "texte": "Seignosse, Soorts-Hossegor, Angresse, Bénesse-Maremne, Capbreton : le câble France-Espagne passe sous vos pieds ⚡ Le gouf l’empêche de rester en mer, alors il file 27 km sous terre, à plus de 10 mètres sous la dune. Le premier tracé traversait les quartiers, RTE l’a repoussé hors des zones urbanisées face aux maires. Mise en service prévue en 2028.",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261215-4cbbeb8b-th.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-16T07:31:38.197Z",
-      "prochainPassage": "2026-12-16T08:00:00.000Z",
-      "nature": "evergreen",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Sans acheter un hectare, ce Néerlandais veut faire repousser la forêt basque grâce aux éleveurs"
-    },
     {
       "channel": "threads",
       "dueAt": "2026-12-16T09:06:37.135Z",
@@ -901,18 +868,18 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 1071,
+    "releves": 1074,
     "parReseau": {
       "instagram": {
         "posts": 123,
         "interactionsMoyennes": 11
       },
       "bluesky": {
-        "posts": 131,
+        "posts": 132,
         "interactionsMoyennes": 0.1
       },
       "facebook": {
-        "posts": 121,
+        "posts": 122,
         "interactionsMoyennes": 5.2
       },
       "threads": {
@@ -1063,12 +1030,12 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-16T07:05:17.959Z",
-    "posts": 139,
+    "genereLe": "2026-12-16T07:33:49.856Z",
+    "posts": 140,
     "parReseau": {
       "facebook": {
         "posts": 29,
-        "moyenne": 92.9
+        "moyenne": 93
       },
       "threads": {
         "posts": 42,
@@ -1079,7 +1046,7 @@
         "moyenne": 6.8
       },
       "bluesky": {
-        "posts": 42,
+        "posts": 43,
         "moyenne": 0.1
       }
     },
@@ -1097,14 +1064,14 @@
         "moyenne": 0.1
       },
       "image": {
-        "posts": 13,
+        "posts": 14,
         "moyenne": 0
       }
     },
     "parCreneau": {
       "matin": {
-        "posts": 71,
-        "moyenne": 41.8
+        "posts": 72,
+        "moyenne": 41.3
       },
       "après-midi": {
         "posts": 45,
@@ -1163,7 +1130,7 @@
       "facebook": {
         "8 h – 9 h 30": {
           "posts": 13,
-          "moyenne": 140
+          "moyenne": 140.2
         },
         "hors créneau": {
           "posts": 6,
@@ -1196,7 +1163,7 @@
           "moyenne": 0.1
         },
         "8 h – 9 h 30": {
-          "posts": 14,
+          "posts": 15,
           "moyenne": 0
         },
         "15 h 30 – 16 h": {
@@ -1205,7 +1172,7 @@
         }
       }
     },
-    "interactionsTotal": 3931,
+    "interactionsTotal": 3933,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -1230,24 +1197,24 @@
       "creneauReseau": "8 h – 9 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36673",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36647",
       "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4nkm2pcrx24",
-      "publieLe": "2026-12-14T18:23:39.988Z",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4ovg6pvhm2v",
+      "publieLe": "2026-12-15T07:09:53.766Z",
       "format": "image",
       "jalon": 1,
-      "releveLe": "2026-12-15T19:01:17.830Z",
+      "releveLe": "2026-12-16T07:20:45.629Z",
       "likes": 0,
       "commentairesBruts": 0,
       "partages": 0,
       "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Victime de Groland, le hameau de Grosland a dû changer de nom après 20 ans de panneaux volés",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4nkm2pcrx24",
+      "titre": "Ces séismes de midi dans les Deux-Sèvres sont des tirs de mine",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4ovg6pvhm2v",
       "mention": false,
-      "creneau": "soir",
-      "creneauReseau": "18 h – 19 h 30"
+      "creneau": "matin",
+      "creneauReseau": "8 h – 9 h 30"
     },
     "mentions": {
       "avec": {
@@ -1255,15 +1222,15 @@
         "moyenne": 8
       },
       "sans": {
-        "posts": 87,
-        "moyenne": 40.4
+        "posts": 88,
+        "moyenne": 40
       }
     },
     "publies": {
       "threads": 46,
       "x": 7,
       "instagram": 32,
-      "facebook": 32,
+      "facebook": 33,
       "bluesky": 47
     },
     "abonnes": {
@@ -1309,7 +1276,7 @@
     "conseils": [
       "Threads : le créneau 13 h – 14 h 30 fait 4,3 fois mieux que 10 h – 11 h 30 (52.8 contre 12.3 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Instagram : le créneau 12 h – 13 h 30 fait 1,7 fois mieux que 18 h – 19 h 30 (9.3 contre 5.6 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Facebook : le créneau 8 h – 9 h 30 fait 21,2 fois mieux que 20 h – 21 h 30 (140 contre 6.6 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Facebook : le créneau 8 h – 9 h 30 fait 21,2 fois mieux que 20 h – 21 h 30 (140.2 contre 6.6 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Le format « reponse » fait 252 fois mieux que « image » (25.2 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
     ]
   },

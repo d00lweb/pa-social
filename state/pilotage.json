@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-16T06:00:52.806Z",
+  "genereLe": "2026-12-16T06:20:46.970Z",
   "jour": "2026-12-16",
   "reseaux": {
     "instagram": {
@@ -32,11 +32,11 @@
         "end": 7
       },
       "formats": null,
-      "aujourdhui": 0,
+      "aujourdhui": 1,
       "semaine": 18,
-      "total": 140,
-      "dernier": "2026-12-15T18:07:37.756Z",
-      "lienDernier": "https://www.instagram.com/reel/Dg-ol0OKlrG/"
+      "total": 141,
+      "dernier": "2026-12-16T06:33:25.441Z",
+      "lienDernier": "https://www.instagram.com/p/Dg_-AXnFhBe/"
     },
     "bluesky": {
       "actif": true,
@@ -138,11 +138,11 @@
       "formats": [
         "reponse"
       ],
-      "aujourdhui": 0,
+      "aujourdhui": 1,
       "semaine": 23,
-      "total": 150,
-      "dernier": "2026-12-15T15:26:42.773Z",
-      "lienDernier": "https://www.threads.com/@lovaquitaine/post/Dg-V-AnGloA"
+      "total": 151,
+      "dernier": "2026-12-16T06:32:02.204Z",
+      "lienDernier": "https://www.threads.com/@lovaquitaine/post/Dg_9mhMHBs-"
     },
     "x": {
       "actif": false,
@@ -180,6 +180,62 @@
     }
   },
   "articles": [
+    {
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36599",
+      "titre": "Fusillés par les maquisards en Corrèze, 35 soldats allemands n’ont jamais été retrouvés",
+      "lien": "https://passion-aquitaine.ouest-france.fr/soldats-allemands-fusilles-meymac-correze/",
+      "at": "2026-12-16T06:33:25.441Z",
+      "reseaux": {
+        "threads": {
+          "texte": "Le secret a été révélé publiquement par un ancien maquisard. Edmond Réveil, alias « Papillon », a raconté l’exécution de soldats allemands faits prisonniers en juin 1944 à Meymac. Mais les fouilles dans le bois d’Encaux n’ont livré que des douilles et des pièces de monnaie d’avant 1943 📍 Les corps de 35 soldats reposeraient encore sous les arbres, et personne ne sait dire où.",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261209-763b289f-th.jpg",
+          "mode": "reponse",
+          "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/soldats-allemands-fusilles-meymac-correze/",
+          "sujet": "Meymac",
+          "publieLe": "2026-12-12T06:28:19.430Z"
+        },
+        "bluesky": {
+          "texte": "À #Meymac, en Haute-Corrèze, la roche a trompé le géoradar ℹ️ Les échos d’une possible fosse de soldats allemands fusillés en juin 1944 venaient de veines rocheuses à 1,70 mètre. La préfecture et le Volksbund ont arrêté les recherches.\n➡️ Lire l’article",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261209-763b289f-bsky.jpg",
+          "mode": "image",
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-12-12T07:25:09.295Z"
+        },
+        "instagram": {
+          "texte": "Des douilles et des pièces d’avant 1943 : c’est tout ce qu’a livré la fouille du bois d’Encaux, à Meymac.\n⠀\nLes corps de 35 soldats allemands fusillés par des maquisards en juin 1944 reposeraient encore sous les arbres de Haute-Corrèze. La préfecture et le Volksbund ont arrêté les recherches, faute d’élément nouveau 🗞️\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Meymac #Corrèze #Histoire",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261209-763b289f-1.jpg",
+          "mode": null,
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-12-16T06:33:25.441Z"
+        }
+      }
+    },
+    {
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36647",
+      "titre": "Ces séismes de midi dans les Deux-Sèvres sont des tirs de mine",
+      "lien": "https://passion-aquitaine.ouest-france.fr/seismes-deux-sevres-tirs-de-mine-carrieres/",
+      "at": "2026-12-16T06:32:02.204Z",
+      "reseaux": {
+        "bluesky": {
+          "texte": "Magnitude 1,9 à 12 h 05, près de Bressuire. Dans les #DeuxSevres, les petits séismes de midi n’ont rien de naturel : ce sont des tirs de mine de carrières, que les sismographes repèrent jusqu’à des dizaines de kilomètres 🪨\n➡️ Lire l’article",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261213-f428626f-bsky.jpg",
+          "mode": "image",
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-12-15T07:09:53.766Z"
+        },
+        "threads": {
+          "texte": "🧨 Parthenay, Thouars, Bressuire : dans le nord des Deux-Sèvres, la terre frémit souvent à l’heure du déjeuner. Le Réseau national de surveillance sismique a tranché : ces secousses viennent des carrières qui abattent la roche à l’explosif. L’indice qui les trahit se lit dans les ondes enregistrées.",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261213-f428626f-th.jpg",
+          "mode": "reponse",
+          "reponse": "🔎 Pour tout savoir : https://passion-aquitaine.ouest-france.fr/seismes-deux-sevres-tirs-de-mine-carrieres/",
+          "sujet": "Parthenay",
+          "publieLe": "2026-12-16T06:32:02.204Z"
+        }
+      }
+    },
     {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36692",
       "titre": "Câble France-Espagne, un gouffre l’oblige à sortir de l’océan",
@@ -339,65 +395,29 @@
           "publieLe": "2026-12-15T12:24:26.370Z"
         }
       }
-    },
-    {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36647",
-      "titre": "Ces séismes de midi dans les Deux-Sèvres sont des tirs de mine",
-      "lien": "https://passion-aquitaine.ouest-france.fr/seismes-deux-sevres-tirs-de-mine-carrieres/",
-      "at": "2026-12-15T07:09:53.766Z",
-      "reseaux": {
-        "bluesky": {
-          "texte": "Magnitude 1,9 à 12 h 05, près de Bressuire. Dans les #DeuxSevres, les petits séismes de midi n’ont rien de naturel : ce sont des tirs de mine de carrières, que les sismographes repèrent jusqu’à des dizaines de kilomètres 🪨\n➡️ Lire l’article",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261213-f428626f-bsky.jpg",
-          "mode": "image",
-          "reponse": null,
-          "sujet": null,
-          "publieLe": "2026-12-15T07:09:53.766Z"
-        }
-      }
-    },
-    {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36673",
-      "titre": "Victime de Groland, le hameau de Grosland a dû changer de nom après 20 ans de panneaux volés",
-      "lien": "https://passion-aquitaine.ouest-france.fr/groland-hameau-grosland-haute-vienne-panneaux-voles/",
-      "at": "2026-12-15T06:34:55.387Z",
-      "reseaux": {
-        "bluesky": {
-          "texte": "À #Champnétery, le hameau de Grosland a payé cher sa ressemblance avec Groland 🗺️ Après une quinzaine de panneaux volés, il est devenu Grosland Haut et Grosland Bas, et la commune a même baptisé une passerelle du nom du président de la présipauté.\n➡️ Lire l’article",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261213-73378ec4-bsky.jpg",
-          "mode": "image",
-          "reponse": null,
-          "sujet": null,
-          "publieLe": "2026-12-14T18:23:39.988Z"
-        },
-        "facebook": {
-          "texte": "Une quinzaine de panneaux volés en vingt ans : le hameau de Grosland a fini par être coupé en deux 🪧\nL’article en commentaire 👇🏻",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261213-73378ec4-fb.jpg",
-          "mode": "photo",
-          "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/groland-hameau-grosland-haute-vienne-panneaux-voles/",
-          "sujet": null,
-          "publieLe": "2026-12-14T20:32:25.079Z"
-        },
-        "instagram": {
-          "texte": "Une quinzaine de panneaux volés en vingt ans : et si votre hameau portait presque le nom de Groland ?\n⠀\nÀ Champnétery, en Haute-Vienne, Grosland a été coupé en deux en 2020. La commune en a aussi tiré une randonnée de 13 km, à 35 minutes de Limoges, avec une passerelle Christophe Salengro 📺\n⠀\n➡️ Article complet : lien en bio\n⠀\n#HauteVienne #Groland #Randonnee",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261213-73378ec4-1.jpg",
-          "mode": null,
-          "reponse": null,
-          "sujet": null,
-          "publieLe": "2026-12-14T21:15:28.797Z"
-        },
-        "threads": {
-          "texte": "Pendant que Groland faisait ses adieux à la télé, un vrai Grosland continue d’exister en Haute-Vienne. À Champnétery, les panneaux du hameau disparaissaient si souvent qu’il a été scindé en deux en 2020. Et plutôt que de fuir la blague, les élus ont 🌉 voté à l’unanimité le nom de Christophe Salengro pour une passerelle du sentier local.",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261213-73378ec4-th.jpg",
-          "mode": "reponse",
-          "reponse": "📍 L'histoire complète : https://passion-aquitaine.ouest-france.fr/groland-hameau-grosland-haute-vienne-panneaux-voles/",
-          "sujet": "Champnétery",
-          "publieLe": "2026-12-15T06:34:55.387Z"
-        }
-      }
     }
   ],
   "publications": [
+    {
+      "channel": "instagram",
+      "at": "2026-12-16T06:33:25.441Z",
+      "titre": "Fusillés par les maquisards en Corrèze, 35 soldats allemands n’ont jamais été retrouvés",
+      "lien": "https://passion-aquitaine.ouest-france.fr/soldats-allemands-fusilles-meymac-correze/",
+      "lienPost": "https://www.instagram.com/p/Dg_-AXnFhBe/",
+      "format": null,
+      "texte": "Des douilles et des pièces d’avant 1943 : c’est tout ce qu’a livré la fouille du bois d’Encaux, à Meymac.\n⠀\nLes corps de 35 soldats allemands fusillés par des maquisards en juin 1944 reposeraient encore sous les arbres de Haute-Corrèze. La préfecture et le Volksbund ont arrêté les recherches, faute d’élément nouveau 🗞️\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Meymac #Corrèze #Histoire",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261209-763b289f-1.jpg"
+    },
+    {
+      "channel": "threads",
+      "at": "2026-12-16T06:32:02.204Z",
+      "titre": "Ces séismes de midi dans les Deux-Sèvres sont des tirs de mine",
+      "lien": "https://passion-aquitaine.ouest-france.fr/seismes-deux-sevres-tirs-de-mine-carrieres/",
+      "lienPost": "https://www.threads.com/@lovaquitaine/post/Dg_9mhMHBs-",
+      "format": "reponse",
+      "texte": "🧨 Parthenay, Thouars, Bressuire : dans le nord des Deux-Sèvres, la terre frémit souvent à l’heure du déjeuner. Le Réseau national de surveillance sismique a tranché : ces secousses viennent des carrières qui abattent la roche à l’explosif. L’indice qui les trahit se lit dans les ondes enregistrées.",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261213-f428626f-th.jpg"
+    },
     {
       "channel": "bluesky",
       "at": "2026-12-15T18:24:32.316Z",
@@ -477,47 +497,9 @@
       "format": "photo",
       "texte": "Dans les ateliers Daban, une cloche n’est terminée qu’après une dernière étape : la mise à son 🔔\nL’article en commentaire 👇🏻",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261215-82e567d2-1.jpg"
-    },
-    {
-      "channel": "instagram",
-      "at": "2026-12-15T11:33:50.645Z",
-      "titre": "Depuis 1660, cette famille béarnaise fabrique des cloches reconnues à l’oreille",
-      "lien": "https://passion-aquitaine.ouest-france.fr/sonnailles-daban-bearn/",
-      "lienPost": "https://www.instagram.com/p/Dg97lW5HwHn/",
-      "format": null,
-      "texte": "À Nay, dans le Béarn, chaque sonnaille Daban sort de l’atelier avec sa propre voix 🔔\n⠀\nL’ultime étape s’appelle la mise à son : l’artisan ouvre la cloche, ajuste le battant et écoute. Les éleveurs s’en servent pour regrouper et reconnaître leurs bêtes, et les tons graves restent audibles dans le brouillard de montagne 🐄\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Béarn #Sonnailles #SavoirFaire",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261215-82e567d2-1.jpg"
-    },
-    {
-      "channel": "bluesky",
-      "at": "2026-12-15T11:23:22.056Z",
-      "titre": "Depuis 1660, cette famille béarnaise fabrique des cloches reconnues à l’oreille",
-      "lien": "https://passion-aquitaine.ouest-france.fr/sonnailles-daban-bearn/",
-      "lienPost": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4pdlgjrvr2o",
-      "format": "card",
-      "texte": "Choisir une sonnaille, c’est choisir un son : en #Béarn, la famille Daban règle chaque cloche à l’oreille pour que l’éleveur repère et reconnaisse ses bêtes, même dans le brouillard de montagne 🐑",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261215-82e567d2-bsky.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "threads",
-      "dueAt": "2026-12-16T06:29:38.991Z",
-      "prochainPassage": "2026-12-16T07:00:00.000Z",
-      "nature": "evergreen",
-      "prevuInitialement": "2026-12-15T07:03:18.807Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Ces séismes de midi dans les Deux-Sèvres sont des tirs de mine"
-    },
-    {
-      "channel": "instagram",
-      "dueAt": "2026-12-16T06:32:53.954Z",
-      "prochainPassage": "2026-12-16T07:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-18T11:29:40.349Z",
-      "raison": "le nombre de posts du jour était atteint",
-      "titre": "Fusillés par les maquisards en Corrèze, 35 soldats allemands n’ont jamais été retrouvés"
-    },
     {
       "channel": "bluesky",
       "dueAt": "2026-12-16T07:04:41.402Z",
@@ -872,10 +854,10 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 1068,
+    "releves": 1070,
     "parReseau": {
       "instagram": {
-        "posts": 122,
+        "posts": 123,
         "interactionsMoyennes": 11
       },
       "bluesky": {
@@ -887,8 +869,8 @@
         "interactionsMoyennes": 5.2
       },
       "threads": {
-        "posts": 127,
-        "interactionsMoyennes": 14.8
+        "posts": 128,
+        "interactionsMoyennes": 14.7
       }
     }
   },
@@ -995,7 +977,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-16T05:00:52.863Z"
+    "derniere": "2026-12-16T06:20:46.970Z"
   },
   "abonnes": {
     "instagram": {
@@ -1034,7 +1016,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-16T06:00:57.450Z",
+    "genereLe": "2026-12-16T06:33:35.746Z",
     "posts": 138,
     "parReseau": {
       "facebook": {
@@ -1231,9 +1213,9 @@
       }
     },
     "publies": {
-      "threads": 45,
+      "threads": 46,
       "x": 7,
-      "instagram": 31,
+      "instagram": 32,
       "facebook": 32,
       "bluesky": 46
     },
@@ -1286,30 +1268,30 @@
   },
   "couts": {
     "jour": {
-      "appels": 0,
-      "entree": 0,
-      "sortie": 0,
-      "cout": 0,
+      "appels": 3,
+      "entree": 5913,
+      "sortie": 338,
+      "cout": 0.015206,
       "cle": "2026-12-16"
     },
     "semaine": {
-      "appels": 105,
-      "entree": 1106449,
-      "sortie": 104278,
-      "cout": 6.36618
+      "appels": 108,
+      "entree": 1112362,
+      "sortie": 104616,
+      "cout": 6.381386
     },
     "mois": {
-      "appels": 198,
-      "entree": 2138197,
-      "sortie": 204130,
-      "cout": 12.39883,
+      "appels": 201,
+      "entree": 2144110,
+      "sortie": 204468,
+      "cout": 12.414036,
       "cle": "2026-12"
     },
-    "projection": 24.02,
-    "moyenneAppel": 0.0626,
+    "projection": 24.05,
+    "moyenneAppel": 0.0618,
     "parModele": {
       "claude-opus-5-5": 129,
-      "claude-sonnet-5-5": 69
+      "claude-sonnet-5-5": 72
     },
     "serie": [
       [
@@ -1366,7 +1348,7 @@
       ],
       [
         "2026-12-16",
-        0
+        0.0152
       ]
     ],
     "depuis": "2026-09-23"

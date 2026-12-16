@@ -13836,5 +13836,81 @@
       "reponse": "📍 L'histoire complète : https://passion-aquitaine.ouest-france.fr/paries-noel-2026-cacahuete-soustons-makila/",
       "sujet": null
     }
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36747",
+    "channel": "instagram",
+    "at": "2026-12-16T17:32:12.488Z",
+    "mediaId": "18114504124922965",
+    "titre": "Sans acheter un hectare, ce Néerlandais veut faire repousser la forêt basque grâce aux éleveurs",
+    "lien": "https://passion-aquitaine.ouest-france.fr/pays-basque-relier-forets-ustaritz-saint-pee/",
+    "lienPost": "https://www.instagram.com/reel/DhBJVJfztqI/",
+    "format": "reel",
+    "reel": {
+      "duree": 24.2,
+      "plans": 5,
+      "musique": {
+        "id": "1606763111170419",
+        "titre": "Clear Signal",
+        "artiste": "Neon Avenue"
+      },
+      "miniature": "https://passion-aquitaine.ouest-france.fr/social/20261216-a3304181-reel.jpg",
+      "aMentionner": [
+        "uztaritze",
+        "departement64",
+        "onf_officiel"
+      ]
+    },
+    "mention": true,
+    "tags": {
+      "poses": [
+        {
+          "handle": "uztaritze",
+          "nom": "Ustaritz",
+          "echelon": "sujet",
+          "role": "sujet",
+          "preuve": 3,
+          "abonnes": 1684
+        },
+        {
+          "handle": "departement64",
+          "nom": "Département des Pyrénées-Atlantiques",
+          "echelon": "sujet",
+          "role": "acteur",
+          "preuve": 3,
+          "abonnes": 10937
+        },
+        {
+          "handle": "onf_officiel",
+          "nom": "Office national des forêts",
+          "echelon": "sujet",
+          "role": "tutelle",
+          "preuve": 3,
+          "abonnes": 118314
+        }
+      ],
+      "refuses": [],
+      "incertains": []
+    },
+    "collaborateurs": [
+      "uztaritze",
+      "departement64",
+      "onf_officiel"
+    ],
+    "apercu": {
+      "texte": "Des brebis manech et des pottoks sur les terres des communes, pour que haies et bois repoussent ailleurs 🐑\n⠀\nAu Pays basque, Joost Hagedoorn veut relier les forêts d’Ustaritz et de Saint-Pée-sur-Nivelle sans acheter un hectare. Le projet Oihan Berria couvre 10 566 hectares et dix communes, avec des premiers sites pilotes prévus en 2027.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#PaysBasque #Foret #Elevage",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261216-a3304181-1.jpg",
+      "mode": null,
+      "reponse": null,
+      "sujet": null
+    },
+    "invitations": {
+      "le": "2026-12-16T17:21:18.448Z",
+      "etats": {
+        "uztaritze": "attente",
+        "departement64": "attente",
+        "onf_officiel": "attente"
+      }
+    }
   }
 ]

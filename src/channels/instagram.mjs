@@ -17,7 +17,6 @@ export const id = 'instagram';
 
 const ed = JSON.parse(readFileSync(fromRoot('config/editorial.json'), 'utf8'));
 const MIN_SOURCE_WIDTH = 1200;
-const MAX_DESC = 300;
 // Plafond de la sélection (src/brain/comptes.mjs) : douze tags, tous sur la première image (décision de Rem, 03/12/2026).
 const MAX_TAGS = MAX_MENTIONS.instagram;
 
@@ -54,8 +53,6 @@ export async function prepare(article, { dossier = fallbackDossier(article), ren
   log(`\n━━ ${article.title}\n   ${article.link}`);
   const parts = splitAround(dossier.visuel.titre, dossier.visuel.surlignage);
   const description = frenchTypography(article.description);
-  // 2ᵉ image : texte rédigé par l'IA, sinon la description de l'article
-  const slideText = dossier.visuel.description?.trim() || description;
   log(`   [${dossier.source}] Rubrique : ${dossier.rubrique} | Titre : ${show(dossier.visuel.titre)} | Surligné : « ${show(parts.highlight)} » | ${dossier.instagram.hashtags.join(' ')}`);
 
   const problems = [];
@@ -67,15 +64,15 @@ export async function prepare(article, { dossier = fallbackDossier(article), ren
     log(`   Image source : ${source.width}x${source.height}`);
     if (source.width < MIN_SOURCE_WIDTH) problems.push(`image source trop petite : ${source.width}px de large (min ${MIN_SOURCE_WIDTH})`);
   }
-  if (!slideText) problems.push('description vide');
-  else if (slideText.length > MAX_DESC) problems.push(`texte de la 2ᵉ image trop long : ${slideText.length} caractères (max ${MAX_DESC})`);
   if (!source) throw new GuardError(article, problems);
 
   // Carrousel (maquettes v3 du 03/12/2026) : slide 2 « L'essentiel » avec le sujet en gros, slide 3 la
-  // 2ᵉ photo de l'article et son accroche ; sans 2ᵉ photo, 2 slides. Dossier plus ancien : l'ancien carrousel.
+  // 2ᵉ photo de l'article et son accroche ; sans 2ᵉ photo ou sans accroche, 2 slides. Sans « L'essentiel »
+  // (rédacteur injoignable, ou carrousel impossible même redemandé) : la photo seule. L'ancien carrousel
+  // (photo, puis aplat rouge) ne part plus depuis le 16/12/2026.
   const v = dossier.visuel ?? {};
   const nouveau = Array.isArray(v.essentiel) && v.essentiel.length === 3 && Boolean(v.sujet?.trim());
-  let n = 0; // nombre de slides du nouveau carrousel ; 0 : ancien carrousel à 2 images
+  let n = 0; // nombre de slides du carrousel ; 0 : la photo seule
   const renderer = shared ?? (await createRenderer());
   let slides;
   let alt3 = '';
@@ -105,30 +102,28 @@ export async function prepare(article, { dossier = fallbackDossier(article), ren
             [slides.s1, slides.s2] = [await une(), await essentiel()];
           }
         }
-        log(`   Carrousel à ${n} slides${n === 3 ? ` : 2ᵉ photo (${seconde.credit})` : ' (pas de 2ᵉ photo créditée)'}${credit ? ` · crédit de la une : ${credit}` : ''}`);
+        log(`   Carrousel à ${n} slides${n === 3 ? ` : 2ᵉ photo (${seconde.credit})` : v.accroche?.trim() ? ' (pas de 2ᵉ photo créditée)' : ' (sans accroche)'}${credit ? ` · crédit de la une : ${credit}` : ''}`);
       } catch (e) {
-        // « L'essentiel » qui ne tient pas ou un rendu en échec : l'ancien carrousel plutôt qu'un post bloqué
-        log(`   Nouveau carrousel impossible (${e.message}) : carrousel à 2 images`);
+        // « L'essentiel » qui ne tient pas ou un rendu en échec : la photo seule plutôt qu'un post bloqué
+        log(`   Carrousel impossible (${e.message}) : la photo seule`);
         n = 0;
         slides.s1 = await une();
       }
-    }
-    if (!n) slides.s2 = await renderer.render('slide2', { description: slideText });
+    } else log('   Pas de « L’essentiel » dans le dossier : la photo seule');
   } finally {
     if (!shared) await renderer.close();
   }
   const fmt = ({ size, fits }) => `${size}px${fits ? '' : ' (NE TIENT PAS)'}`;
-  log(`   Police : titre ${fmt(slides.s1.title)} · story ${fmt(slides.story.title)}${n ? '' : ` · description ${fmt(slides.s2.description)}`}`);
+  log(`   Police : titre ${fmt(slides.s1.title)} · story ${fmt(slides.story.title)}`);
   if (!slides.s1.title.fits) problems.push('titre trop long : ne tient pas à 44 px sur 4 lignes (slide 1)');
   // story : plus envoyée depuis le 03/12/2026, son titre ne bloque plus le carrousel
-  if (!n && !slides.s2.description.fits) problems.push('description trop longue : ne tient pas à 40 px sur 9 lignes');
 
   // fichiers écrits même bloqués, pour contrôle visuel
   const stamp = new Date(article.date).toISOString().slice(0, 10).replaceAll('-', '');
   const base = `${stamp}-${createHash('sha1').update(article.guid).digest('hex').slice(0, 8)}`;
   const files = [
     { name: `${base}-1.jpg`, buffer: slides.s1.buffer },
-    { name: `${base}-2.jpg`, buffer: slides.s2.buffer },
+    ...(n ? [{ name: `${base}-2.jpg`, buffer: slides.s2.buffer }] : []),
     ...(n === 3 ? [{ name: `${base}-3.jpg`, buffer: slides.s3.buffer }] : []),
     { name: `${base}-story.jpg`, buffer: slides.story.buffer },
   ];
@@ -137,7 +132,7 @@ export async function prepare(article, { dossier = fallbackDossier(article), ren
 
   if (problems.length) throw new GuardError(article, problems);
   // textes alternatifs, image par image
-  const alts = [v.texte_alternatif ?? '', n ? `${v.sujet}. L’essentiel : ${v.essentiel.map((f) => `${f.gros}, ${f.texte}`).join('. ')}` : (v.description ?? ''), ...(n === 3 ? [alt3] : [])];
+  const alts = [v.texte_alternatif ?? '', ...(n ? [`${v.sujet}. L’essentiel : ${v.essentiel.map((f) => `${f.gros}, ${f.texte}`).join('. ')}`] : []), ...(n === 3 ? [alt3] : [])];
   return { article, dossier, files, alts, caption: buildCaption(dossier, description), ...(reel?.videoUrl ? { reel } : {}) };
 }
 
@@ -186,16 +181,18 @@ const refusCertain = (e) => e instanceof GraphError && !sousRestriction(e) && (e
 // la raison va dans l'historique public : ni jeton, ni identifiant de trace Meta
 const raisonPublique = (e) => sansSecret(String(e?.message ?? e).replace(/\(?\s*fbtrace[_ ]?(id)?[^)]*\)?/gi, '')).trim().slice(0, 200);
 
-export async function creerImage(graph, url, userTags, altText, log = console.error) {
+// `seule` : la photo seule (16/12/2026), un post à part entière qui porte la légende, hors carrousel
+export async function creerImage(graph, url, userTags, altText, log = console.error, { seule = false, caption } = {}) {
+  const base = seule ? { caption } : { carouselItem: true };
   const trace = { poses: userTags.map((u) => u.username), refuses: [], incertains: [] };
   try {
-    return { id: await graph.createImage(url, { carouselItem: true, userTags, altText }), trace };
+    return { id: await graph.createImage(url, { ...base, userTags, altText }), trace };
   } catch (err) {
     if (!userTags.length || !(err instanceof GraphError) || sousRestriction(err)) throw err;
     // Témoin sans tag : s'il échoue aussi, la cause n'est pas un tag — l'erreur d'origine remonte, rien n'est noté
     let temoin;
     try {
-      temoin = await graph.createImage(url, { carouselItem: true, altText });
+      temoin = await graph.createImage(url, { ...base, altText });
     } catch {
       throw err;
     }
@@ -203,7 +200,7 @@ export async function creerImage(graph, url, userTags, altText, log = console.er
     const bons = [];
     for (const u of userTags) {
       try {
-        await graph.createImage(url, { carouselItem: true, userTags: [u], altText });
+        await graph.createImage(url, { ...base, userTags: [u], altText });
         bons.push(u);
       } catch (e) {
         if (sousRestriction(e)) throw e; // limite atteinte en cours d'essai : on s'arrête là
@@ -216,7 +213,7 @@ export async function creerImage(graph, url, userTags, altText, log = console.er
     // les tags gardés reprennent une répartition régulière
     const places = bons.map((u, i) => ({ ...u, x: (i + 0.5) / bons.length }));
     try {
-      const id = await graph.createImage(url, { carouselItem: true, userTags: places, altText });
+      const id = await graph.createImage(url, { ...base, userTags: places, altText });
       trace.poses = bons.map((u) => u.username);
       return { id, trace };
     } catch (e) {
@@ -353,8 +350,10 @@ export async function publish(pkg, { channel }) {
   const traceDe = (t) => ({ poses: t.poses.map(detail), refuses: t.refuses.map((r) => ({ ...detail(r.handle), raison: r.raison })), incertains: (t.incertains ?? []).map((r) => ({ ...detail(r.handle), raison: r.raison })) });
   const children = [];
   let tags = { poses: [], refuses: [] };
+  // une seule image : la photo seule (16/12/2026), publiée sans carrousel ; ni invitation ni lieu
+  const seule = images.length === 1;
   for (const [i, url] of images.entries()) {
-    const { id: enfant, trace } = await creerImage(graph, url, i === 0 ? userTags : [], alts[i]);
+    const { id: enfant, trace } = await creerImage(graph, url, i === 0 ? userTags : [], alts[i], console.error, seule ? { seule, caption: pkg.caption } : {});
     if (i === 0) tags = trace;
     children.push(enfant);
     // Reel : tenté dès que les tags sont triés sur la 1ʳᵉ image ; refusé, le carrousel continue
@@ -381,6 +380,18 @@ export async function publish(pkg, { channel }) {
     }
   }
   for (const child of children) await graph.waitFinished(child);
+  if (seule) {
+    let mediaId;
+    try {
+      mediaId = await graph.publish(children[0]);
+    } catch (err) {
+      if (err.code === 9007 || err.subcode === 2207027) throw new DeferError(`Instagram n’a pas fini de préparer la photo (${err.message})`);
+      throw err;
+    }
+    console.error('   Photo seule publiée (pas de « L’essentiel »)');
+    const lien = await graph.permalink(mediaId).catch(() => null);
+    return { mediaId, lien, collaborateurs: [], tags: traceDe(tags), photoSeule: true };
+  }
   // seulement un compte dont le tag est passé
   const invitables = invites.filter((h) => tags.poses.includes(h));
   // Des invitations refusées seulement à la préparation ou à la publication (pas à la création) ne

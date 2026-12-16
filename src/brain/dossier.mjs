@@ -4,7 +4,8 @@ import { createHash } from 'node:crypto';
 import { fromRoot } from '../core/config.mjs';
 import { frenchTypography } from './editorial.mjs';
 import { resolvePlace, candidateZones, placeNames, geo, fold } from './geo.mjs';
-import { checkDossier } from './guards.mjs';
+import { checkDossier, checkCarrousel } from './guards.mjs';
+import { CarrouselSchema } from './schema.mjs';
 import { fallbackDossier, sansDate } from './fallback.mjs';
 import { signalerIaIndisponible, iaRetablie, verifierBudget, COUPER_AU_PLAFOND } from './couts.mjs';
 import { nextAngles, nextEmojiPositions } from './memory.mjs';
@@ -77,10 +78,74 @@ export function avantCarrousel3(dossier) {
   return dossier?.source === 'ia' && !dossier.promptVersion && !Array.isArray(dossier.visuel?.essentiel);
 }
 
+// Le carrousel est complet : « L'essentiel » et le sujet (l'accroche peut manquer : 2 slides)
+export const carrouselComplet = (d) => Array.isArray(d?.visuel?.essentiel) && d.visuel.essentiel.length === 3 && Boolean(d.visuel.sujet?.trim());
+
+// Ce que le rédacteur a lu de l'article : sert aussi au contrôle « rien d'inventé »
+const sourceDe = (article, corps) => [article.title, article.description, cleanCategories(article.categories ?? []).join(', '), frDate(article.date), new Date(article.date).toISOString().slice(0, 10), corps].join('\n');
+
+// Consigne courte du carrousel : ses règles sont reprises de la charte, jamais recopiées
+export const REGLES_CARROUSEL = system.split('\n').filter((l) => /^- (\*\*Les slides 2 et 3|`sujet` \(|`essentiel` \(|`accroche` \()/.test(l)).join('\n');
+const SYSTEM_CARROUSEL = `Tu es le rédacteur des réseaux sociaux de Passion Aquitaine. Les textes des réseaux sont déjà écrits ; il ne manque que les champs du carrousel Instagram (slides 2 et 3). Écris seulement \`sujet\`, \`essentiel\` et \`accroche\`, d'après l'article fourni.
+
+${REGLES_CARROUSEL}
+
+- N'invente rien : chaque chiffre et chaque nom propre viennent de l'article, écrits comme dans l'article.
+- Les longueurs sont des maximums stricts, comptés en caractères, espaces compris, et tu as tendance à les dépasser : vise plus court, ${Math.round(ed.limits.sujetSlides * 0.85)} caractères pour \`sujet\`, ${Math.round(ed.limits.essentielTexte * 0.85)} pour chaque \`texte\` de \`essentiel\`, ${Math.round(ed.limits.accroche * 0.85)} pour \`accroche\`. Une ligne courte et claire vaut mieux qu'une ligne trop longue.
+- \`premier_jet\`, s'il est fourni, a été refusé pour les raisons données dans \`corrections\` : garde ce qui était bon, raccourcis ou corrige le reste.
+- Ne reprends pas la tournure des \`accroches_recentes\`.`;
+
+const typesetCarrousel = (c) => {
+  const t = (s) => frenchTypography(String(s).replace(/'/g, '’'));
+  return { sujet: t(c.sujet), essentiel: c.essentiel.map((f) => ({ gros: t(f.gros), texte: t(f.texte) })), accroche: t(c.accroche) };
+};
+
+// Les seuls champs du carrousel, redemandés au rédacteur (16/12/2026) : quand ses trois essais n'ont pas
+// tenu les longueurs, l'article partait avec l'ancien carrousel (photo, puis aplat rouge). Rend les champs
+// contrôlés, sans l'accroche si elle seule ne tient pas (2 slides), ou null.
+export async function completerCarrousel(article, dossier, { memory = {}, log = console.log, depart = null, corrections = null, demander = null, lire = lireArticle, essais = 3 } = {}) {
+  if (!demander && !process.env.ANTHROPIC_API_KEY) return null;
+  const askEditor = demander ?? (await import('./ai.mjs')).askEditor;
+  const { texte: corps = '' } = await lire(article.link).catch(() => ({ texte: '' }));
+  const ctx = { source: sourceDe(article, corps), limits: ed.limits, knownNames: [...ed.knownNames, ...placeNames(), ...ed.themes.map((t) => t.rubrique)], rubrique: dossier.rubrique };
+  const payload = {
+    article: { titre: article.title, description: article.description, categories: cleanCategories(article.categories ?? []), date: frDate(article.date), texte: corps },
+    rubrique: dossier.rubrique,
+    titre_du_visuel: dossier.visuel?.titre ?? '',
+    accroches_recentes: memory.angles3 ?? [],
+    limites: { sujet: ed.limits.sujetSlides, essentiel_gros: ed.limits.essentielGros, essentiel_texte: ed.limits.essentielTexte, accroche: ed.limits.accroche },
+    ...(depart ? { premier_jet: depart } : {}),
+  };
+  let corr = corrections;
+  let deuxSlides = null;
+  for (let essai = 1; essai <= essais; essai++) {
+    let r;
+    try {
+      r = await askEditor({ system: SYSTEM_CARROUSEL, payload: corr ? { ...payload, corrections: corr } : payload, model: ed.model, effort: ed.effort, schema: CarrouselSchema, quoi: 'carrousel' });
+    } catch (err) {
+      log(`   Carrousel : rédacteur indisponible (${err.message})`);
+      break;
+    }
+    const champs = typesetCarrousel(r.dossier);
+    const problems = checkCarrousel(champs, ctx);
+    if (!problems.length) {
+      log(`   Carrousel écrit à part (essai ${essai})`);
+      return champs;
+    }
+    const { accroche, ...sansAccroche } = champs;
+    if (!deuxSlides && !checkCarrousel(sansAccroche, ctx).length) deuxSlides = sansAccroche;
+    log(`   Carrousel, essai ${essai} refusé : ${problems.join(' | ')}`);
+    corr = problems;
+  }
+  if (deuxSlides) log('   Carrousel écrit à part, sans 3ᵉ slide');
+  return deuxSlides;
+}
+
 // Dossier de publication d'un article : IA contrôlée, sinon règles de secours
 // `modele` et `effort` ne servent qu'aux essais comparatifs (scripts/essai-modele.mjs) : la
 // production prend ceux de config/editorial.json, pour que l'essai passe par le même code qu'elle.
-export async function buildDossier(article, { memory, useCache = false, log = console.log, modele = ed.model, effort = ed.effort } = {}) {
+// `demander` et `lire` remplacent l'appel au rédacteur et la lecture de l'article dans les tests.
+export async function buildDossier(article, { memory, useCache = false, log = console.log, modele = ed.model, effort = ed.effort, demander = null, lire = lireArticle } = {}) {
   const place = resolvePlace(article);
   const angles = nextAngles(memory, ed.angles, ed.networks);
   const emojiPlacement = nextEmojiPositions(memory, ed.emojiPositions, ed.networks);
@@ -102,7 +167,7 @@ export async function buildDossier(article, { memory, useCache = false, log = co
       // pas en cache
     }
   }
-  if (!process.env.ANTHROPIC_API_KEY) {
+  if (!demander && !process.env.ANTHROPIC_API_KEY) {
     log('   IA : pas de clé API, règles de secours');
     return fallbackDossier(article);
   }
@@ -116,11 +181,11 @@ export async function buildDossier(article, { memory, useCache = false, log = co
     return { ...fallbackDossier(article), raison: 'budget-atteint' };
   }
 
-  const { askEditor } = await import('./ai.mjs');
+  const askEditor = demander ?? (await import('./ai.mjs')).askEditor;
   // texte complet de l'article (03/12/2026) : les acteurs et les faits du corps, et les comptes Instagram
   // qu'il cite ; sans page lisible, le rédacteur travaille comme avant, sur le titre et la description
-  const { texte: corps, instagram: instagramCites } = await lireArticle(article.link).catch(() => ({ texte: '', instagram: [] }));
-  const source = [article.title, article.description, cleanCategories(article.categories).join(', '), frDate(article.date), new Date(article.date).toISOString().slice(0, 10), corps].join('\n');
+  const { texte: corps = '', instagram: instagramCites = [] } = await lire(article.link).catch(() => ({ texte: '', instagram: [] }));
+  const source = sourceDe(article, corps);
   const payload = {
     article: { titre: article.title, description: article.description, categories: cleanCategories(article.categories), date: frDate(article.date), texte: corps },
     instagram_cites: instagramCites,
@@ -144,7 +209,8 @@ export async function buildDossier(article, { memory, useCache = false, log = co
   };
 
   let corrections = null;
-  let sansCarrousel = null;
+  let reste = null;
+  let deuxSlides = null;
   for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
     let result;
     try {
@@ -186,17 +252,28 @@ export async function buildDossier(article, { memory, useCache = false, log = co
     const { repare, faits } = reparer(dossier, problems, { emojiPlacement, recentEmojis: memory.emojis ?? {}, sensitiveEmojis: ed.sensitiveEmojis, limits: ed.limits });
     if (faits.length && !controle(repare).length) return finaliser(repare, `, réparé : ${faits.join(', ')}`);
 
-    // seuls les champs du carrousel à 3 fautent : le dossier vaut pour 2 images, gardé si les essais suivants échouent
-    if (!sansCarrousel && Array.isArray(dossier.visuel.essentiel)) {
-      const d2 = { ...dossier, visuel: { ...dossier.visuel } };
-      delete d2.visuel.essentiel; delete d2.visuel.sujet; delete d2.visuel.accroche;
-      if (!controle(d2).length) sansCarrousel = () => finaliser(d2, ', sans 3 slides');
+    // Seuls les champs du carrousel fautent : le reste du dossier est gardé si les essais suivants échouent,
+    // et le carrousel est redemandé seul (16/12/2026). Jusque-là, l'article partait avec l'ancien carrousel.
+    const corrige = faits.length ? repare : dossier;
+    if (Array.isArray(corrige.visuel.essentiel)) {
+      const { essentiel, sujet, accroche, ...visuelSeul } = corrige.visuel;
+      const d2 = { ...corrige, visuel: visuelSeul };
+      if (!reste && !controle(d2).length) reste = { d2, depart: { sujet, essentiel, accroche }, problemes: problems, finaliser };
+      // l'accroche seule faute : 2 slides possibles, sans nouvel appel
+      const sansAccroche = { ...corrige, visuel: { ...visuelSeul, sujet, essentiel } };
+      if (!deuxSlides && !controle(sansAccroche).length) deuxSlides = { dossier: sansAccroche, finaliser };
     }
 
     log(`   IA essai ${attempt} refusé : ${problems.join(' | ')}`);
     corrections = problems;
   }
-  if (sansCarrousel) return sansCarrousel();
+  if (reste) {
+    const champs = await completerCarrousel(article, reste.d2, { memory, log, depart: reste.depart, corrections: reste.problemes, demander: askEditor, lire: async () => ({ texte: corps }) });
+    if (champs) return reste.finaliser({ ...reste.d2, visuel: { ...reste.d2.visuel, ...champs } }, champs.accroche ? ', carrousel écrit à part' : ', carrousel écrit à part, 2 slides');
+    if (deuxSlides) return deuxSlides.finaliser(deuxSlides.dossier, ', 2 slides');
+    // Instagram le redemandera juste avant de publier (src/index.mjs)
+    return reste.finaliser(reste.d2, ', carrousel à redemander');
+  }
   log('   IA : contrôles non satisfaits, règles de secours');
   return fallbackDossier(article);
 }

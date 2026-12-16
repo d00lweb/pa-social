@@ -43,3 +43,10 @@ export const DossierSchema = z.object({
   threads: z.object({ texte: z.string(), sujet: z.string() }),
   x: z.object({ texte: z.string() }),
 });
+
+// Les seuls champs du carrousel, redemandés quand le dossier n'a pas pu les tenir (16/12/2026)
+export const CarrouselSchema = z.object({
+  sujet: z.string(),
+  essentiel: z.array(z.object({ gros: z.string(), texte: z.string() })),
+  accroche: z.string(),
+});

@@ -6,7 +6,7 @@ import { planDueAt, recheck, countToday, nextDay, passageDe, ordonnerFile, dayKe
 import { scoresAilleurs } from './core/priorite.mjs';
 import { NETWORKS, NAMES, shortId, parseCommand, defaultControls, isPaused, needsValidation, targets, applyDecision, annulerListe } from './core/control.mjs';
 import { fetchItems, lireFlux, matchArticle } from './sources/rss.mjs';
-import { buildDossier, rubriqueJustifiee, avantCarrousel3 } from './brain/dossier.mjs';
+import { buildDossier, rubriqueJustifiee, avantCarrousel3, carrouselComplet, completerCarrousel } from './brain/dossier.mjs';
 import { resoudreComptes, noterDates, jugementTags, appliquerRepos } from './brain/comptes.mjs';
 import { lireEnseignes, enregistrerEnseignes, enseigner, exclure, oublier, texteEnseignes } from './brain/enseignes.mjs';
 import { resoudreLieu, lieuNomme } from './brain/lieux.mjs';
@@ -500,6 +500,15 @@ async function execute({ history, queue, memory, controls, now, items: articles 
           for (const autre of queue) if (autre.guid === item.guid && autre !== item) autre.dossier = frais;
         }
       }
+      // Dossier gardé sans « L'essentiel » (longueurs non tenues) : le carrousel est redemandé seul avant
+      // Instagram (16/12/2026). L'ancien carrousel (photo, puis aplat rouge) ne part plus ; à défaut, la photo seule.
+      if (channel.id === 'instagram' && item.dossier.source === 'ia' && !carrouselComplet(item.dossier) && process.env.ANTHROPIC_API_KEY) {
+        const champs = await completerCarrousel(item.article, item.dossier, { memory });
+        if (champs) {
+          item.dossier = { ...item.dossier, visuel: { ...item.dossier.visuel, ...champs } };
+          for (const autre of queue) if (autre.guid === item.guid && autre !== item) autre.dossier = item.dossier;
+        } else console.log('   « L’essentiel » toujours impossible : la photo seule');
+      }
       // dossier réécrit à l'instant : un sujet daté dont la date est passée ne part plus (14/12/2026)
       const limite = jourLimite(item, TZ);
       if (limite && dayKey(Date.now(), TZ) > limite) {
@@ -532,7 +541,7 @@ async function execute({ history, queue, memory, controls, now, items: articles 
         console.log(`Départ ${channel.id} à ${paris(item.dueAt)} : attente de ${Math.round(attente / 1000)} s`);
         await new Promise((r) => setTimeout(r, attente));
       }
-      const { mediaId, lien: publieLien = null, collaborateurs = [], tags = null, format: formatPublie = null, reel: reelPublie = null } = await impl.publish(pkg, { channel });
+      const { mediaId, lien: publieLien = null, collaborateurs = [], tags = null, format: formatPublie = null, reel: reelPublie = null, photoSeule = false } = await impl.publish(pkg, { channel });
       // Lien direct, tout de suite : Instagram ne le renvoie pas à la publication, et sans lui le
       // message Telegram n'aurait pas de bouton pour aller voir le post. En cas d'échec, la reprise
       // de completerLiens le retrouvera au passage suivant.
@@ -553,6 +562,8 @@ async function execute({ history, queue, memory, controls, now, items: articles 
         // Instagram : « reel » quand le post est sorti en Reel ; un carrousel reste sans format
         format: formatPublie ?? pkg.mode ?? null,
         ...(reelPublie ? { reel: reelPublie } : {}),
+        // Instagram : la photo seule, faute de « L'essentiel » (16/12/2026) ; jamais plus l'ancien carrousel
+        ...(photoSeule ? { photoSeule: true } : {}),
         // un Reel était prévu, le carrousel est parti à sa place : la raison, pour le suivi du test
         ...(!reelPublie && (reelManque || reel) ? { reelManque: reelManque ?? 'refusé par Instagram' } : {}),
         // Facebook : format du jour, quand la publication a dû partir autrement (repli en lien)

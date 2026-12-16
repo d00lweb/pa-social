@@ -47,6 +47,51 @@ const EMOJIS = /\p{Extended_Pictographic}️?/gu;
 const bareEmoji = (e) => e.replace(/️/g, '');
 export const extractEmojis = (text) => (String(text).match(EMOJIS) ?? []).map(bareEmoji);
 
+// Carrousel à 3 slides (03/12/2026) : trois faits courts, le sujet, l'accroche de la 3ᵉ slide.
+// Sans « L'essentiel » (dossier d'avant le 03/12) : rien à contrôler. Accroche retirée par le robot
+// (16/12/2026) : carrousel à 2 slides, elle n'est plus contrôlée.
+// Le rédacteur compte mal : la longueur trouvée et ce qu'il faut retirer partent avec la correction (16/12/2026)
+const exces = (s, max) => (graphemes(s) > max ? ` (${graphemes(s)} : retire au moins ${graphemes(s) - max})` : '');
+export function problemesCarrousel(v, limits) {
+  const problems = [];
+  if (!Array.isArray(v.essentiel)) return problems;
+  const ess = v.essentiel;
+  const [maxGros, maxTexte, maxSujet, maxAccroche] = [limits.essentielGros ?? 16, limits.essentielTexte ?? 80, limits.sujetSlides ?? 50, limits.accroche ?? 130];
+  if (ess.length !== 3) problems.push(`« L’essentiel » : 3 faits attendus (${ess.length})`);
+  for (const [i, f] of ess.entries()) {
+    if (!f.gros?.trim() || graphemes(f.gros) > maxGros) problems.push(`« L’essentiel » ${i + 1} : chiffre ou mot de ${maxGros} caractères au plus${exces(f.gros ?? '', maxGros)}`);
+    if (!f.texte?.trim() || graphemes(f.texte) > maxTexte) problems.push(`« L’essentiel » ${i + 1} : ligne de ${maxTexte} caractères au plus${exces(f.texte ?? '', maxTexte)}`);
+    if (EMOJI.test(`${f.gros}${f.texte}`)) problems.push(`« L’essentiel » ${i + 1} : pas d’emoji`);
+  }
+  const sujet = v.sujet ?? '';
+  if (!sujet.trim() || graphemes(sujet) > maxSujet) problems.push(`sujet des slides 2 et 3 : ${maxSujet} caractères au plus${exces(sujet, maxSujet)}`);
+  if (typeof v.accroche === 'string') {
+    if (!v.accroche.trim() || graphemes(v.accroche) > maxAccroche) problems.push(`accroche de la 3ᵉ slide : ${maxAccroche} caractères au plus${exces(v.accroche, maxAccroche)}`);
+    if (/saviez[- ]vous|à découvrir|à ne pas manquer/i.test(v.accroche)) problems.push('accroche creuse interdite (« Le saviez-vous », « À découvrir », « À ne pas manquer »)');
+  }
+  if (EMOJI.test(sujet + (v.accroche ?? ''))) problems.push('sujet et accroche : pas d’emoji');
+  return problems;
+}
+const champsCarrousel = (v) => [...(v.essentiel ?? []).flatMap((f) => [f.gros, f.texte]), v.sujet ?? '', v.accroche ?? ''];
+
+// anti-invention : chaque chiffre et chaque nom propre produits viennent des données
+function inventions(produced, { src, srcNumbers, allowed }) {
+  const problems = [];
+  for (const n of new Set(produced.flatMap(numbers))) if (!srcNumbers.has(n)) problems.push(`chiffre absent des données : ${n}`);
+  for (const name of new Set(produced.flatMap(properNames))) {
+    const f = fold(name);
+    if (!src.includes(f) && !allowed.some((k) => k.includes(f))) problems.push(`nom propre absent des données : ${name}`);
+  }
+  return problems;
+}
+
+// Les seuls champs du carrousel, écrits après coup (16/12/2026) : mêmes règles, rien d'inventé
+export function checkCarrousel(v, { source, limits, knownNames = [], rubrique = '' }) {
+  const problems = Array.isArray(v.essentiel) ? problemesCarrousel(v, limits) : ['« L’essentiel » absent'];
+  problems.push(...inventions(champsCarrousel(v), { src: fold(source), srcNumbers: new Set(numbers(source)), allowed: [...knownNames, rubrique].map(fold) }));
+  return [...new Set(problems)];
+}
+
 export function checkDossier(d, { source, limits, stopwords, genericCategories, internalCategoryPattern, bannedHashtags, knownNames, similarityMax, memorySimilarityMax, memory = {}, questions = {}, baitPatterns = [], sensitiveEmojis = [], recentEmojis = {}, emojiPlacement = {}, rubriquesAutorisees = null, sourceRubrique = null }) {
   const problems = [];
   const stop = new Set(stopwords.map((w) => fold(w)));
@@ -88,23 +133,7 @@ export function checkDossier(d, { source, limits, stopwords, genericCategories, 
   if (!d.visuel.description?.trim()) problems.push('texte de la 2ᵉ image vide');
   if (graphemes(d.visuel.description) > limits.slideText) problems.push(`texte de la 2ᵉ image : ${graphemes(d.visuel.description)} caractères (${limits.slideText} max)`);
   if (EMOJI.test(d.visuel.description) || d.visuel.description.includes('#')) problems.push('texte de la 2ᵉ image : ni emoji ni hashtag');
-  // carrousel à 3 slides (03/12/2026) : trois faits courts, un angle qui apporte quelque chose
-  const ess = d.visuel.essentiel ?? [];
-  const carrousel3 = Array.isArray(d.visuel.essentiel); // dossier d’avant le 03/12 : 2 slides, rien à contrôler
-  if (carrousel3 && ess.length !== 3) problems.push(`« L’essentiel » : 3 faits attendus (${ess.length})`);
-  for (const [i, f] of ess.entries()) {
-    if (!f.gros?.trim() || graphemes(f.gros) > (limits.essentielGros ?? 16)) problems.push(`« L’essentiel » ${i + 1} : chiffre ou mot de ${limits.essentielGros ?? 16} caractères au plus`);
-    if (!f.texte?.trim() || graphemes(f.texte) > (limits.essentielTexte ?? 80)) problems.push(`« L’essentiel » ${i + 1} : ligne de ${limits.essentielTexte ?? 80} caractères au plus`);
-    if (EMOJI.test(`${f.gros}${f.texte}`)) problems.push(`« L’essentiel » ${i + 1} : pas d’emoji`);
-  }
-  if (carrousel3) {
-    const sujet = d.visuel.sujet ?? '';
-    const accroche = d.visuel.accroche ?? '';
-    if (!sujet.trim() || graphemes(sujet) > (limits.sujetSlides ?? 50)) problems.push(`sujet des slides 2 et 3 : ${limits.sujetSlides ?? 50} caractères au plus`);
-    if (!accroche.trim() || graphemes(accroche) > (limits.accroche ?? 130)) problems.push(`accroche de la 3ᵉ slide : ${limits.accroche ?? 130} caractères au plus`);
-    if (EMOJI.test(sujet + accroche)) problems.push('sujet et accroche : pas d’emoji');
-    if (/saviez[- ]vous|à découvrir|à ne pas manquer/i.test(accroche)) problems.push('accroche creuse interdite (« Le saviez-vous », « À découvrir », « À ne pas manquer »)');
-  }
+  problems.push(...problemesCarrousel(d.visuel, limits));
   if (!d.threads.sujet || graphemes(d.threads.sujet) > limits.threadsTopic || /[.&#]/.test(d.threads.sujet)) problems.push(`sujet Threads invalide : « ${d.threads.sujet} »`);
 
   // textes
@@ -149,13 +178,8 @@ export function checkDossier(d, { source, limits, stopwords, genericCategories, 
   }
 
   // anti-invention : chiffres et noms propres présents dans les données
-  const produced = [titre, d.visuel.description, d.visuel.texte_alternatif, ...(d.visuel.essentiel ?? []).flatMap((f) => [f.gros, f.texte]), d.visuel.sujet ?? '', d.visuel.accroche ?? '', ...Object.values(texts)];
-  for (const n of new Set(produced.flatMap(numbers))) if (!srcNumbers.has(n)) problems.push(`chiffre absent des données : ${n}`);
-  const allowed = [...knownNames, d.rubrique].map(fold);
-  for (const name of new Set(produced.flatMap(properNames))) {
-    const f = fold(name);
-    if (!src.includes(f) && !allowed.some((k) => k.includes(f))) problems.push(`nom propre absent des données : ${name}`);
-  }
+  const produced = [titre, d.visuel.description, d.visuel.texte_alternatif, ...champsCarrousel(d.visuel), ...Object.values(texts)];
+  problems.push(...inventions(produced, { src, srcNumbers, allowed: [...knownNames, d.rubrique].map(fold) }));
 
   // diversité : tournures reprises entre réseaux ou depuis les accroches récentes
   const nets = Object.keys(texts);

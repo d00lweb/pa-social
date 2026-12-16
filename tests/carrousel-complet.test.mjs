@@ -86,6 +86,12 @@ test('carrousel redemandé : le premier jet refusé et ses défauts partent avec
   assert.deepEqual(appels[0].payload.corrections, ['accroche de la 3ᵉ slide : 130 caractères au plus']);
   assert.match(appels[1].payload.corrections.join(' | '), /« L’essentiel » 2 : ligne de 80/);
   assert.equal(appels[0].payload.article.texte, texte);
+  // ton du dossier transmis : sur un drame, pas d'accroche légère
+  assert.equal(appels[0].payload.sensible, false);
+  assert.equal(appels[0].payload.ton, 'normal');
+  assert.equal((await completerCarrousel(article, { ...dossier, sensible: true, tags: { ton: 'drame' } }, { demander: async (q) => { appels.push(q); return { dossier: bon }; }, lire, log: () => {} })) !== null, true);
+  assert.deepEqual([appels.at(-1).payload.sensible, appels.at(-1).payload.ton], [true, 'drame']);
+  assert.match(appels.at(-1).system, /« drame » ou « penal »/);
 });
 
 test('carrousel redemandé : l’accroche seule ne tient jamais, 2 slides ; rédacteur injoignable ou tout refusé, null', async () => {

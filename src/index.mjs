@@ -502,12 +502,13 @@ async function execute({ history, queue, memory, controls, now, items: articles 
       }
       // Dossier gardé sans « L'essentiel » (longueurs non tenues) : le carrousel est redemandé seul avant
       // Instagram (16/12/2026). L'ancien carrousel (photo, puis aplat rouge) ne part plus ; à défaut, la photo seule.
-      if (channel.id === 'instagram' && item.dossier.source === 'ia' && !carrouselComplet(item.dossier) && process.env.ANTHROPIC_API_KEY) {
+      // deux demandes au plus par dossier (écriture comprise) : un post reporté ne repaie pas trois appels à chaque essai
+      if (channel.id === 'instagram' && item.dossier.source === 'ia' && !carrouselComplet(item.dossier) && (item.dossier.carrouselRedemande ?? 0) < 2 && process.env.ANTHROPIC_API_KEY) {
         const champs = await completerCarrousel(item.article, item.dossier, { memory });
-        if (champs) {
-          item.dossier = { ...item.dossier, visuel: { ...item.dossier.visuel, ...champs } };
-          for (const autre of queue) if (autre.guid === item.guid && autre !== item) autre.dossier = item.dossier;
-        } else console.log('   « L’essentiel » toujours impossible : la photo seule');
+        const { carrouselRedemande: n = 0, ...sans } = item.dossier;
+        item.dossier = champs ? { ...sans, visuel: { ...sans.visuel, ...champs } } : { ...item.dossier, carrouselRedemande: n + 1 };
+        if (!champs) console.log('   « L’essentiel » toujours impossible : la photo seule');
+        for (const autre of queue) if (autre.guid === item.guid && autre !== item) autre.dossier = item.dossier;
       }
       // dossier réécrit à l'instant : un sujet daté dont la date est passée ne part plus (14/12/2026)
       const limite = jourLimite(item, TZ);

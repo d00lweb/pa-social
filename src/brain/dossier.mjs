@@ -93,7 +93,8 @@ ${REGLES_CARROUSEL}
 - N'invente rien : chaque chiffre et chaque nom propre viennent de l'article, écrits comme dans l'article.
 - Les longueurs sont des maximums stricts, comptés en caractères, espaces compris, et tu as tendance à les dépasser : vise plus court, ${Math.round(ed.limits.sujetSlides * 0.85)} caractères pour \`sujet\`, ${Math.round(ed.limits.essentielTexte * 0.85)} pour chaque \`texte\` de \`essentiel\`, ${Math.round(ed.limits.accroche * 0.85)} pour \`accroche\`. Une ligne courte et claire vaut mieux qu'une ligne trop longue.
 - \`premier_jet\`, s'il est fourni, a été refusé pour les raisons données dans \`corrections\` : garde ce qui était bon, raccourcis ou corrige le reste.
-- Ne reprends pas la tournure des \`accroches_recentes\`.`;
+- Ne reprends pas la tournure des \`accroches_recentes\`.
+- Si \`sensible\` est vrai, ou si \`ton\` vaut « drame » ou « penal » : ton sobre et factuel, aucune formule légère, aucun trait d'humour.`;
 
 const typesetCarrousel = (c) => {
   const t = (s) => frenchTypography(String(s).replace(/'/g, '’'));
@@ -111,6 +112,8 @@ export async function completerCarrousel(article, dossier, { memory = {}, log = 
   const payload = {
     article: { titre: article.title, description: article.description, categories: cleanCategories(article.categories ?? []), date: frDate(article.date), texte: corps },
     rubrique: dossier.rubrique,
+    sensible: Boolean(dossier.sensible),
+    ton: dossier.tags?.ton ?? 'normal',
     titre_du_visuel: dossier.visuel?.titre ?? '',
     accroches_recentes: memory.angles3 ?? [],
     limites: { sujet: ed.limits.sujetSlides, essentiel_gros: ed.limits.essentielGros, essentiel_texte: ed.limits.essentielTexte, accroche: ed.limits.accroche },
@@ -272,7 +275,7 @@ export async function buildDossier(article, { memory, useCache = false, log = co
     if (champs) return reste.finaliser({ ...reste.d2, visuel: { ...reste.d2.visuel, ...champs } }, champs.accroche ? ', carrousel écrit à part' : ', carrousel écrit à part, 2 slides');
     if (deuxSlides) return deuxSlides.finaliser(deuxSlides.dossier, ', 2 slides');
     // Instagram le redemandera juste avant de publier (src/index.mjs)
-    return reste.finaliser(reste.d2, ', carrousel à redemander');
+    return reste.finaliser({ ...reste.d2, carrouselRedemande: 1 }, ', carrousel à redemander');
   }
   log('   IA : contrôles non satisfaits, règles de secours');
   return fallbackDossier(article);

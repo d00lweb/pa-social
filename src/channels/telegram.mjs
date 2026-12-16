@@ -71,6 +71,11 @@ export async function sendPhotos(buffers) {
   if (!c || !buffers.length) return null;
   const form = new FormData();
   form.append('chat_id', c.chat);
+  // un album exige au moins deux images : la photo seule part en simple photo
+  if (buffers.length === 1) {
+    form.append('photo', new Blob([buffers[0]], { type: 'image/jpeg' }), 'visuel-1.jpg');
+    return call('sendPhoto', form);
+  }
   form.append('media', JSON.stringify(buffers.map((_, i) => ({ type: 'photo', media: `attach://p${i}` }))));
   buffers.forEach((buffer, i) => form.append(`p${i}`, new Blob([buffer], { type: 'image/jpeg' }), `visuel-${i + 1}.jpg`));
   return call('sendMediaGroup', form);

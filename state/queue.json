@@ -3464,7 +3464,7 @@
           {
             "nom": "Emmanuel Macron",
             "handle": "emmanuelmacron",
-            "abonnes": 6995632,
+            "abonnes": 7014851,
             "preuve": 3,
             "role": "acteur",
             "echelon": "sujet",
@@ -3474,7 +3474,7 @@
           {
             "nom": "Préfecture de la Gironde",
             "handle": "prefet33",
-            "abonnes": 17444,
+            "abonnes": 17436,
             "preuve": 3,
             "role": "acteur",
             "echelon": "sujet",
@@ -3484,7 +3484,7 @@
           {
             "nom": "Région Nouvelle-Aquitaine",
             "handle": "region_nouvelle_aquitaine",
-            "abonnes": 34168,
+            "abonnes": 34373,
             "preuve": 3,
             "role": "acteur",
             "echelon": "sujet",
@@ -3494,7 +3494,7 @@
           {
             "nom": "Autorité de sûreté nucléaire et de radioprotection",
             "handle": "asnr_fr",
-            "abonnes": 8034,
+            "abonnes": 8035,
             "preuve": 3,
             "role": "tutelle",
             "echelon": "sujet",
@@ -3555,7 +3555,7 @@
           {
             "nom": "Région Nouvelle-Aquitaine",
             "handle": "region_nouvelle_aquitaine",
-            "abonnes": 34168,
+            "abonnes": 34373,
             "preuve": 3,
             "role": "acteur",
             "echelon": "sujet",
@@ -3564,7 +3564,7 @@
         ],
         "facebook": []
       },
-      "comptesV": 3
+      "comptesV": 4
     },
     "previewSent": false,
     "prevuInitialement": 1797681914436,
@@ -3573,269 +3573,6 @@
       "non": "textes du Reel refusés par les contrôles",
       "le": "2026-12-14T22:01:04.741Z"
     }
-  },
-  {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36607",
-    "channel": "facebook",
-    "dueAt": 1797523380000,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "Choisie pour deux réacteurs EPR2, la centrale du Blayais ne produira rien avant 2050",
-      "link": "https://passion-aquitaine.ouest-france.fr/blayais-epr2-reacteurs-nucleaires-gironde/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36607",
-      "pubDate": "Thu, 10 Dec 2026 06:50:32 +0000",
-      "date": 1796885432000,
-      "categories": [
-        "Actus",
-        "Économie",
-        "Gironde"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/homme-costume-centrale-blayais.jpg",
-      "description": "Retenue par Emmanuel Macron en Gironde, la centrale du Blayais attend encore ses autorisations pour une mise en service entre 2050 et 2060."
-    },
-    "dossier": {
-      "nature": "actu",
-      "sensible": false,
-      "rubrique": "Gironde",
-      "visuel": {
-        "titre": "Choisie pour deux réacteurs EPR2, la centrale du Blayais ne produira rien avant 2050",
-        "surlignage": "deux réacteurs EPR2",
-        "description": "Emmanuel Macron a retenu le site de Braud-et-Saint-Louis, mais aucune autorisation n’est délivrée. La mise en service est attendue entre 2050 et 2060, et la décision d’investir renvoyée à 2030.",
-        "texte_alternatif": "La centrale nucléaire du Blayais, à Braud-et-Saint-Louis en Gironde, retenue pour accueillir deux réacteurs EPR2 qui ne seront pas en service avant 2050.",
-        "essentiel": [
-          {
-            "gros": "12 000",
-            "texte": "personnes au pic du chantier des deux EPR2 du Blayais, selon EDF"
-          },
-          {
-            "gros": "2030",
-            "texte": "année de la décision finale d’investissement sur les EPR2 du Blayais"
-          },
-          {
-            "gros": "7 000",
-            "texte": "emplois supplémentaires possibles selon la préfecture de la Gironde"
-          }
-        ],
-        "sujet": "Deux EPR2 au Blayais, mais pas avant 2050",
-        "accroche": "Les quatre réacteurs actuels du Blayais fournissent près de la moitié de l’électricité consommée en Nouvelle-Aquitaine."
-      },
-      "entites": [
-        {
-          "nom": "Centrale du Blayais",
-          "role": "sujet",
-          "type": "lieu"
-        },
-        {
-          "nom": "EDF",
-          "role": "acteur",
-          "type": "organisation"
-        },
-        {
-          "nom": "Emmanuel Macron",
-          "role": "acteur",
-          "type": "personne"
-        },
-        {
-          "nom": "Braud-et-Saint-Louis",
-          "role": "sujet",
-          "type": "lieu"
-        },
-        {
-          "nom": "Préfecture de la Gironde",
-          "role": "acteur",
-          "type": "organisation"
-        },
-        {
-          "nom": "Communauté de communes de l'Estuaire",
-          "role": "acteur",
-          "type": "organisation"
-        },
-        {
-          "nom": "Région Nouvelle-Aquitaine",
-          "role": "acteur",
-          "type": "organisation"
-        },
-        {
-          "nom": "Alain Rousset",
-          "role": "acteur",
-          "type": "personne"
-        },
-        {
-          "nom": "Autorité de sûreté nucléaire et de radioprotection",
-          "role": "tutelle",
-          "type": "organisation"
-        },
-        {
-          "nom": "Sepanso",
-          "role": "acteur",
-          "type": "organisation"
-        }
-      ],
-      "domaines": [
-        "nucléaire",
-        "énergie"
-      ],
-      "tags": {
-        "ton": "normal",
-        "commune": true,
-        "tourisme": false
-      },
-      "comptes_theme": [],
-      "lieu": null,
-      "instagram": {
-        "texte": "Au Blayais, en Gironde, deux EPR2 choisis mais pas un kilowatt avant 2050 ⚛️\nÀ Braud-et-Saint-Louis, les nouveaux réacteurs n’ont encore aucune autorisation et la décision d’investir est renvoyée à 2030. EDF évoque jusqu’à 12 000 personnes au pic du chantier, la préfecture plus de 7 000 emplois : des ordres de grandeur, pas des embauches garanties.",
-        "hashtags": [
-          "#Gironde",
-          "#Nucléaire",
-          "#EPR2"
-        ]
-      },
-      "facebook": {
-        "texte": "Penly a déjà son décret pour ses EPR2, le Blayais attend toujours le sien : pas de courant avant 2050 ⏳"
-      },
-      "bluesky": {
-        "texte": "Habitants de Haute-Gironde, vous aurez votre mot à dire sur les deux EPR2 du Blayais : un débat public est prévu avant tout chantier. Au Bugey, il a fait modifier le projet d’EDF 🗳️",
-        "hashtag": "#Gironde"
-      },
-      "threads": {
-        "texte": "🌊 Un détail qu’on oublie : la tempête de 1999 avait en partie inondé la centrale du Blayais. Un mur pare-houle face au fleuve n’a été achevé qu’en septembre 2025. Alors que deux EPR2 y sont retenus pour 2050 au plus tôt, l’association Tchernoblaye insiste sur le risque d’inondation avec le changement climatique. Et trois des réacteurs actuels attendent le verdict du gendarme du nucléaire pour tourner dix ans de plus. Vous suivez ce dossier ?",
-        "sujet": "Gironde"
-      },
-      "x": {
-        "texte": "Au bord de l’estuaire, quatre réacteurs des années 1980 tournent encore ⚡ Deux EPR2 doivent les rejoindre au Blayais, en Gironde, mais sans aucune autorisation et pas avant 2050."
-      },
-      "source": "ia",
-      "promptVersion": 17,
-      "model": "claude-opus-5-5",
-      "usage": {
-        "input": 17171,
-        "output": 1620
-      },
-      "angles": {
-        "instagram": "lieu en tête",
-        "facebook": "effet de surprise",
-        "bluesky": "bénéfice pour le lecteur",
-        "threads": "détail méconnu",
-        "x": "image évocatrice"
-      },
-      "lieuSource": {
-        "precis": "Centrale du Blayais",
-        "ville": "Braud-et-Saint-Louis",
-        "departement": "Gironde"
-      },
-      "lieuNom": "Centrale du Blayais",
-      "commune": "Braud-et-Saint-Louis",
-      "comptes": {
-        "instagram": [
-          {
-            "nom": "Emmanuel Macron",
-            "handle": "emmanuelmacron",
-            "abonnes": 6995632,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "personne",
-            "inviter": 1
-          },
-          {
-            "nom": "Préfecture de la Gironde",
-            "handle": "prefet33",
-            "abonnes": 17444,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "organisation",
-            "inviter": 3
-          },
-          {
-            "nom": "Région Nouvelle-Aquitaine",
-            "handle": "region_nouvelle_aquitaine",
-            "abonnes": 34168,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "organisation",
-            "inviter": 2
-          },
-          {
-            "nom": "Autorité de sûreté nucléaire et de radioprotection",
-            "handle": "asnr_fr",
-            "abonnes": 8034,
-            "preuve": 3,
-            "role": "tutelle",
-            "echelon": "sujet",
-            "type": "organisation",
-            "inviter": 4
-          }
-        ],
-        "x": [
-          {
-            "nom": "Emmanuel Macron",
-            "handle": "EmmanuelMacron",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "personne"
-          },
-          {
-            "nom": "Préfecture de la Gironde",
-            "handle": "PrefAquitaine33",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "organisation"
-          },
-          {
-            "nom": "Région Nouvelle-Aquitaine",
-            "handle": "NvelleAquitaine",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "organisation"
-          }
-        ],
-        "bluesky": [
-          {
-            "nom": "Emmanuel Macron",
-            "handle": "presidentfrance.bsky.social",
-            "abonnes": 86,
-            "preuve": 1,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "personne"
-          },
-          {
-            "nom": "Région Nouvelle-Aquitaine",
-            "handle": "nouvelleaquitaine.bsky.social",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "organisation"
-          }
-        ],
-        "threads": [
-          {
-            "nom": "Région Nouvelle-Aquitaine",
-            "handle": "region_nouvelle_aquitaine",
-            "abonnes": 34168,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "organisation"
-          }
-        ],
-        "facebook": []
-      },
-      "comptesV": 3
-    },
-    "previewSent": false,
-    "prevuInitialement": 1797578794675,
-    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36562",

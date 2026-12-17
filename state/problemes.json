@@ -6,7 +6,7 @@
       "depuis": "2026-12-15T07:00:45.195Z",
       "annonceDes": "2026-12-15T07:00:45.195Z",
       "message": {
-        "text": "⚠️ <b>Budget du rédacteur dépassé</b> · 12,35 € sur 10,01 € ce mois-ci\nLe rédacteur continue d’écrire. Pour relever ou tenir le plafond, règle-le dans l’onglet Réseaux sociaux du dashboard."
+        "text": "⚠️ <b>Budget du rédacteur dépassé</b> · 12,67 € sur 10,01 € ce mois-ci\nLe rédacteur continue d’écrire. Pour relever ou tenir le plafond, règle-le dans l’onglet Réseaux sociaux du dashboard."
       },
       "rappel": true,
       "editable": false,
@@ -16,6 +16,22 @@
       "rappele": "2026-12-15T07:10:08.547Z",
       "messageId": 1702,
       "texteEnvoye": "⚠️ <b>Budget du rédacteur dépassé</b> · 10,23 € sur 10,01 € ce mois-ci\nLe rédacteur continue d’écrire. Pour relever ou tenir le plafond, règle-le dans l’onglet Réseaux sociaux du dashboard."
+    },
+    "ia": {
+      "type": "ia-indisponible",
+      "depuis": "2026-12-17T19:00:54.262Z",
+      "annonceDes": "2026-12-17T19:40:54.262Z",
+      "message": {
+        "text": "⚠️ <b>Plus de crédit sur la clé Claude</b> · publications en version de secours\nRecharge le crédit : les articles en attente repartiront tout seuls, avec leurs textes travaillés.",
+        "reply_markup": "{\"inline_keyboard\":[[{\"text\":\"Ouvrir la console Anthropic\",\"url\":\"https://console.anthropic.com/settings/billing\"}]]}"
+      },
+      "rappel": true,
+      "editable": false,
+      "finLe": null,
+      "donnees": null,
+      "envoye": null,
+      "rappele": null,
+      "messageId": null
     }
   },
   "attente": [],

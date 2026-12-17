@@ -14309,5 +14309,76 @@
       "reponse": "📍 L'histoire complète : https://passion-aquitaine.ouest-france.fr/blayais-epr2-reacteurs-nucleaires-gironde/",
       "sujet": null
     }
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36607",
+    "channel": "instagram",
+    "at": "2026-12-17T18:08:25.457Z",
+    "mediaId": "18245137930325095",
+    "titre": "Choisie pour deux réacteurs EPR2, la centrale du Blayais ne produira rien avant 2050",
+    "lien": "https://passion-aquitaine.ouest-france.fr/blayais-epr2-reacteurs-nucleaires-gironde/",
+    "lienPost": "https://www.instagram.com/p/DhDyVpHFvUb/",
+    "format": null,
+    "mention": true,
+    "tags": {
+      "poses": [
+        {
+          "handle": "emmanuelmacron",
+          "nom": "Emmanuel Macron",
+          "echelon": "sujet",
+          "role": "acteur",
+          "preuve": 3,
+          "abonnes": 7014851
+        },
+        {
+          "handle": "prefet33",
+          "nom": "Préfecture de la Gironde",
+          "echelon": "sujet",
+          "role": "acteur",
+          "preuve": 3,
+          "abonnes": 17436
+        },
+        {
+          "handle": "region_nouvelle_aquitaine",
+          "nom": "Région Nouvelle-Aquitaine",
+          "echelon": "sujet",
+          "role": "acteur",
+          "preuve": 3,
+          "abonnes": 34373
+        },
+        {
+          "handle": "asnr_fr",
+          "nom": "Autorité de sûreté nucléaire et de radioprotection",
+          "echelon": "sujet",
+          "role": "tutelle",
+          "preuve": 3,
+          "abonnes": 8035
+        }
+      ],
+      "refuses": [],
+      "incertains": []
+    },
+    "collaborateurs": [
+      "emmanuelmacron",
+      "region_nouvelle_aquitaine",
+      "prefet33",
+      "asnr_fr"
+    ],
+    "apercu": {
+      "texte": "Au Blayais, en Gironde, deux EPR2 choisis mais pas un kilowatt avant 2050 ⚛️\n⠀\nÀ Braud-et-Saint-Louis, les nouveaux réacteurs n’ont encore aucune autorisation et la décision d’investir est renvoyée à 2030. EDF évoque jusqu’à 12 000 personnes au pic du chantier, la préfecture plus de 7 000 emplois : des ordres de grandeur, pas des embauches garanties.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Gironde #Nucléaire #EPR2",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261210-71756814-1.jpg",
+      "mode": null,
+      "reponse": null,
+      "sujet": null
+    },
+    "invitations": {
+      "le": "2026-12-17T18:01:06.549Z",
+      "etats": {
+        "emmanuelmacron": "attente",
+        "region_nouvelle_aquitaine": "attente",
+        "prefet33": "attente",
+        "asnr_fr": "attente"
+      }
+    }
   }
 ]

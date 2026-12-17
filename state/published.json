@@ -14186,5 +14186,74 @@
       "reponse": "📖 L'article complet : https://passion-aquitaine.ouest-france.fr/ce-champignon-tueur-decime-les-crapauds-des-lacs-du-bearn/",
       "sujet": "Béarn"
     }
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36567",
+    "channel": "instagram",
+    "at": "2026-12-17T11:31:26.222Z",
+    "mediaId": "18134690005694359",
+    "titre": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande",
+    "lien": "https://passion-aquitaine.ouest-france.fr/naval-group-rampart-ruelle-angouleme/",
+    "lienPost": "https://www.instagram.com/p/DhDE5qBjRPb/",
+    "format": null,
+    "mention": true,
+    "tags": {
+      "poses": [
+        {
+          "handle": "navalgroup",
+          "nom": "Naval Group",
+          "echelon": "sujet",
+          "role": "sujet",
+          "preuve": 3,
+          "abonnes": 37240
+        },
+        {
+          "handle": "marinenationale",
+          "nom": "Marine nationale",
+          "echelon": "sujet",
+          "role": "acteur",
+          "preuve": 3,
+          "abonnes": 309322
+        },
+        {
+          "handle": "ville_ruelle_sur_touvre",
+          "nom": "Ruelle-sur-Touvre",
+          "echelon": "sujet",
+          "role": "theme",
+          "preuve": 3,
+          "abonnes": 979
+        },
+        {
+          "handle": "grandangouleme",
+          "nom": "Charente et Angoulême",
+          "echelon": "theme",
+          "role": "theme",
+          "preuve": 3,
+          "abonnes": null
+        }
+      ],
+      "refuses": [],
+      "incertains": []
+    },
+    "collaborateurs": [
+      "navalgroup",
+      "marinenationale",
+      "ville_ruelle_sur_touvre"
+    ],
+    "apercu": {
+      "texte": "Quatre modules de 20 roquettes chacun, et toujours aucun acheteur pour ce lanceur conçu en Charente\n⠀\nÀ Ruelle-sur-Touvre, près d’Angoulême, Naval Group veut produire en série Rampart, son arme anti-drones 🚀 testée en mer depuis le porte-hélicoptères Tonnerre. Le site de près de 1 000 salariés attend un premier contrat.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Angoulême #NavalGroup #Charente",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261208-e1d6701a-1.jpg",
+      "mode": null,
+      "reponse": null,
+      "sujet": null
+    },
+    "invitations": {
+      "le": "2026-12-17T11:20:57.157Z",
+      "etats": {
+        "navalgroup": "attente",
+        "marinenationale": "attente",
+        "ville_ruelle_sur_touvre": "attente"
+      }
+    }
   }
 ]

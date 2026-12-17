@@ -148,10 +148,6 @@
   ],
   "mentionsParReseau": {
     "instagram": [
-      "zoolapalmyre_officiel",
-      "bordeaux",
-      "girondetourisme",
-      "planetebordeaux",
       "vinsdebordeaux",
       "villeangouleme",
       "angoulemetourisme",
@@ -297,7 +293,11 @@
       "visitbordeaux",
       "girondetourisme",
       "parc_national_pyrenees",
-      "cen_nouvelleaquitaine"
+      "cen_nouvelleaquitaine",
+      "navalgroup",
+      "marinenationale",
+      "ville_ruelle_sur_touvre",
+      "grandangouleme"
     ],
     "x": [
       "MairieAngouleme",
@@ -404,7 +404,9 @@
       "PhilippeTabarot",
       "Conseil_Etat",
       "VINCIAutoroutes",
-      "Bordeaux"
+      "Bordeaux",
+      "navalgroup",
+      "MarineNationale"
     ],
     "threads": [
       "villedemerignac",
@@ -522,16 +524,26 @@
       "conseil-etat.fr",
       "conseil-etat.fr",
       "vinciautoroutes.bsky.social",
-      "villedebordeaux.bsky.social"
+      "villedebordeaux.bsky.social",
+      "naval-group.com",
+      "marinenationale.bsky.social"
     ]
   },
   "dernieresMentions": {
     "instagram": [
-      "parc_national_pyrenees",
-      "cen_nouvelleaquitaine"
+      "navalgroup",
+      "marinenationale",
+      "ville_ruelle_sur_touvre",
+      "grandangouleme"
     ],
-    "x": [],
-    "bluesky": [],
+    "x": [
+      "navalgroup",
+      "MarineNationale"
+    ],
+    "bluesky": [
+      "naval-group.com",
+      "marinenationale.bsky.social"
+    ],
     "threads": [],
     "facebook": []
   },
@@ -563,7 +575,7 @@
       "invitation": "2026-12-05T10:24:36.651Z"
     },
     "grandangouleme": {
-      "tag": "2026-12-05T10:24:36.651Z"
+      "tag": "2026-12-17T11:31:26.223Z"
     },
     "zoolapalmyre_officiel": {
       "tag": "2026-12-06T17:10:32.497Z"
@@ -857,6 +869,18 @@
     "meteofrance": {
       "tag": "2026-12-17T07:33:21.715Z",
       "invitation": "2026-12-17T07:33:21.715Z"
+    },
+    "navalgroup": {
+      "tag": "2026-12-17T11:31:26.223Z",
+      "invitation": "2026-12-17T11:31:26.223Z"
+    },
+    "marinenationale": {
+      "tag": "2026-12-17T11:31:26.223Z",
+      "invitation": "2026-12-17T11:31:26.223Z"
+    },
+    "ville_ruelle_sur_touvre": {
+      "tag": "2026-12-17T11:31:26.223Z",
+      "invitation": "2026-12-17T11:31:26.223Z"
     }
   },
   "reels": {

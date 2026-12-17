@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-17T15:00:38.441Z",
+  "genereLe": "2026-12-17T15:20:48.143Z",
   "jour": "2026-12-17",
   "reseaux": {
     "instagram": {
@@ -33,7 +33,7 @@
       },
       "formats": null,
       "aujourdhui": 2,
-      "semaine": 21,
+      "semaine": 20,
       "total": 146,
       "dernier": "2026-12-17T11:31:26.222Z",
       "lienDernier": "https://www.instagram.com/p/DhDE5qBjRPb/"
@@ -69,7 +69,7 @@
         "reply"
       ],
       "aujourdhui": 2,
-      "semaine": 24,
+      "semaine": 23,
       "total": 160,
       "dernier": "2026-12-17T12:04:49.478Z",
       "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4ugtfpvwr2p"
@@ -105,7 +105,7 @@
       },
       "formats": null,
       "aujourdhui": 2,
-      "semaine": 20,
+      "semaine": 19,
       "total": 144,
       "dernier": "2026-12-17T12:25:27.360Z",
       "lienDernier": "https://www.facebook.com/1720946116697936/posts/1830985485693998"
@@ -783,19 +783,19 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 1109,
+    "releves": 1113,
     "parReseau": {
       "instagram": {
-        "posts": 125,
-        "interactionsMoyennes": 10.9
+        "posts": 126,
+        "interactionsMoyennes": 10.8
       },
       "bluesky": {
-        "posts": 136,
+        "posts": 137,
         "interactionsMoyennes": 0.1
       },
       "facebook": {
-        "posts": 124,
-        "interactionsMoyennes": 20.7
+        "posts": 125,
+        "interactionsMoyennes": 21.8
       },
       "threads": {
         "posts": 133,
@@ -906,7 +906,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-17T14:00:51.075Z"
+    "derniere": "2026-12-17T15:20:48.143Z"
   },
   "abonnes": {
     "instagram": {
@@ -945,12 +945,12 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-17T15:00:43.183Z",
-    "posts": 161,
+    "genereLe": "2026-12-17T15:21:06.025Z",
+    "posts": 162,
     "parReseau": {
       "facebook": {
         "posts": 34,
-        "moyenne": 108.5
+        "moyenne": 109.9
       },
       "threads": {
         "posts": 48,
@@ -958,10 +958,10 @@
       },
       "instagram": {
         "posts": 31,
-        "moyenne": 6.9
+        "moyenne": 7
       },
       "bluesky": {
-        "posts": 48,
+        "posts": 49,
         "moyenne": 0.1
       }
     },
@@ -975,7 +975,7 @@
         "moyenne": 3
       },
       "card": {
-        "posts": 17,
+        "posts": 18,
         "moyenne": 0.1
       },
       "reply": {
@@ -993,8 +993,8 @@
         "moyenne": 44.9
       },
       "après-midi": {
-        "posts": 55,
-        "moyenne": 17.5
+        "posts": 56,
+        "moyenne": 18
       },
       "soir": {
         "posts": 26,
@@ -1043,7 +1043,7 @@
         },
         "hors créneau": {
           "posts": 7,
-          "moyenne": 3.7
+          "moyenne": 4
         }
       },
       "facebook": {
@@ -1053,7 +1053,7 @@
         },
         "hors créneau": {
           "posts": 7,
-          "moyenne": 152
+          "moyenne": 158.7
         },
         "16 h 20 – 17 h": {
           "posts": 1,
@@ -1086,12 +1086,12 @@
           "moyenne": 0
         },
         "15 h 30 – 16 h": {
-          "posts": 3,
+          "posts": 4,
           "moyenne": 0
         }
       }
     },
-    "interactionsTotal": 4994,
+    "interactionsTotal": 5043,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -1116,24 +1116,24 @@
       "creneauReseau": "8 h – 9 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36759",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36747",
       "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4rwjoqssk2p",
-      "publieLe": "2026-12-16T12:07:44.441Z",
-      "format": "reply",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4sad4ukwp2m",
+      "publieLe": "2026-12-16T15:03:01.456Z",
+      "format": "card",
       "jalon": 1,
-      "releveLe": "2026-12-17T12:21:09.337Z",
+      "releveLe": "2026-12-17T15:20:48.143Z",
       "likes": 0,
-      "commentairesBruts": 1,
+      "commentairesBruts": 0,
       "partages": 0,
       "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Péage Paris-Bordeaux, le ministre juge « délirants » les 19 € de plus réclamés par Vinci",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4rwjoqssk2p",
-      "mention": true,
+      "titre": "Sans acheter un hectare, ce Néerlandais veut faire repousser la forêt basque grâce aux éleveurs",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4sad4ukwp2m",
+      "mention": false,
       "creneau": "après-midi",
-      "creneauReseau": "12 h – 13 h 30"
+      "creneauReseau": "15 h 30 – 16 h"
     },
     "mentions": {
       "avec": {
@@ -1141,7 +1141,7 @@
         "moyenne": 7.9
       },
       "sans": {
-        "posts": 103,
+        "posts": 104,
         "moyenne": 44.1
       }
     },
@@ -1188,7 +1188,7 @@
       "x": null
     },
     "engagement": {
-      "facebook": 0.25,
+      "facebook": 0.26,
       "threads": 1.9,
       "instagram": 0.07
     },

@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-18T18:21:01.896Z",
+  "genereLe": "2026-12-18T19:01:26.095Z",
   "jour": "2026-12-18",
   "reseaux": {
     "instagram": {
@@ -764,7 +764,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 1139,
+    "releves": 1140,
     "parReseau": {
       "instagram": {
         "posts": 128,
@@ -887,7 +887,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-18T17:21:05.869Z"
+    "derniere": "2026-12-18T19:01:26.095Z"
   },
   "abonnes": {
     "instagram": {
@@ -926,8 +926,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-18T18:29:24.085Z",
-    "posts": 179,
+    "genereLe": "2026-12-18T19:01:33.354Z",
+    "posts": 180,
     "parReseau": {
       "facebook": {
         "posts": 39,
@@ -942,7 +942,7 @@
         "moyenne": 7.5
       },
       "bluesky": {
-        "posts": 52,
+        "posts": 53,
         "moyenne": 0.1
       }
     },
@@ -960,7 +960,7 @@
         "moyenne": 0.1
       },
       "reply": {
-        "posts": 15,
+        "posts": 16,
         "moyenne": 0.1
       },
       "image": {
@@ -978,8 +978,8 @@
         "moyenne": 20.1
       },
       "soir": {
-        "posts": 31,
-        "moyenne": 15.4
+        "posts": 32,
+        "moyenne": 14.9
       }
     },
     "parCreneauReseau": {
@@ -1059,7 +1059,7 @@
           "moyenne": 0.1
         },
         "18 h – 19 h 30": {
-          "posts": 12,
+          "posts": 13,
           "moyenne": 0.1
         },
         "8 h – 9 h 30": {
@@ -1097,29 +1097,29 @@
       "creneauReseau": "8 h – 9 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36635",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
       "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4ugtfpvwr2p",
-      "publieLe": "2026-12-17T12:04:49.478Z",
-      "format": "card",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4v47iwtei2v",
+      "publieLe": "2026-12-17T18:27:24.377Z",
+      "format": "reply",
       "jalon": 1,
-      "releveLe": "2026-12-18T12:21:01.954Z",
+      "releveLe": "2026-12-18T19:01:26.095Z",
       "likes": 0,
-      "commentairesBruts": 0,
+      "commentairesBruts": 1,
       "partages": 0,
       "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Ce champignon tueur décime les crapauds des lacs du Béarn",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4ugtfpvwr2p",
-      "mention": false,
-      "creneau": "après-midi",
-      "creneauReseau": "12 h – 13 h 30"
+      "titre": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4v47iwtei2v",
+      "mention": true,
+      "creneau": "soir",
+      "creneauReseau": "18 h – 19 h 30"
     },
     "mentions": {
       "avec": {
-        "posts": 65,
-        "moyenne": 7.9
+        "posts": 66,
+        "moyenne": 7.8
       },
       "sans": {
         "posts": 114,

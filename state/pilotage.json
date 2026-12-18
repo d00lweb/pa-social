@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-18T18:01:13.756Z",
+  "genereLe": "2026-12-18T18:21:01.896Z",
   "jour": "2026-12-18",
   "reseaux": {
     "instagram": {
@@ -32,11 +32,11 @@
         "end": 7
       },
       "formats": null,
-      "aujourdhui": 2,
+      "aujourdhui": 3,
       "semaine": 23,
-      "total": 150,
-      "dernier": "2026-12-18T12:30:02.248Z",
-      "lienDernier": "https://www.instagram.com/p/DhFwZFBj6G2/"
+      "total": 151,
+      "dernier": "2026-12-18T18:29:20.171Z",
+      "lienDernier": "https://www.instagram.com/p/DhGZhvcjzUr/"
     },
     "bluesky": {
       "actif": true,
@@ -184,7 +184,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36786",
       "titre": "Près de 10 millions d’euros, Oléron fait plier Airbnb et Booking",
       "lien": "https://passion-aquitaine.ouest-france.fr/oleron-taxe-sejour-airbnb-booking-leboncoin/",
-      "at": "2026-12-18T17:09:22.471Z",
+      "at": "2026-12-18T18:29:20.171Z",
       "reseaux": {
         "threads": {
           "texte": "Booking, Airbnb, Leboncoin, l’île d’Oléron a fait condamner les trois géants de la location pour près de 10 millions d’euros d’amendes 💶",
@@ -209,6 +209,14 @@
           "reponse": "🔎 Pour tout savoir : https://passion-aquitaine.ouest-france.fr/oleron-taxe-sejour-airbnb-booking-leboncoin/",
           "sujet": null,
           "publieLe": "2026-12-18T17:09:22.471Z"
+        },
+        "instagram": {
+          "texte": "Booking, Airbnb, Leboncoin, l’île d’Oléron a fait condamner les trois géants de la location pour près de 10 millions d’euros d’amendes 💶\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Oleron #Economie #NouvelleAquitaine",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261218-e8d58c80-1.jpg",
+          "mode": null,
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-12-18T18:29:20.171Z"
         }
       }
     },
@@ -391,6 +399,16 @@
   ],
   "publications": [
     {
+      "channel": "instagram",
+      "at": "2026-12-18T18:29:20.171Z",
+      "titre": "Près de 10 millions d’euros, Oléron fait plier Airbnb et Booking",
+      "lien": "https://passion-aquitaine.ouest-france.fr/oleron-taxe-sejour-airbnb-booking-leboncoin/",
+      "lienPost": "https://www.instagram.com/p/DhGZhvcjzUr/",
+      "format": null,
+      "texte": "Booking, Airbnb, Leboncoin, l’île d’Oléron a fait condamner les trois géants de la location pour près de 10 millions d’euros d’amendes 💶\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Oleron #Economie #NouvelleAquitaine",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261218-e8d58c80-1.jpg"
+    },
+    {
       "channel": "bluesky",
       "at": "2026-12-18T17:09:22.471Z",
       "titre": "Près de 10 millions d’euros, Oléron fait plier Airbnb et Booking",
@@ -479,28 +497,9 @@
       "format": "reponse",
       "texte": "Près de Saintes, ils avaient McFly et Carlito sous les yeux. Dans leur « Traque 2 », chaque heure de cavale ajoutait 1 000 € à la cagnotte 💶",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261217-8f6ed310-th.jpg"
-    },
-    {
-      "channel": "instagram",
-      "at": "2026-12-17T21:24:02.612Z",
-      "titre": "Singes volés à Lescar et La Palmyre, quatre restent introuvables",
-      "lien": "https://passion-aquitaine.ouest-france.fr/singes-voles-lescar-palmyre-tamarins-ouistitis/",
-      "lienPost": "https://www.instagram.com/p/DhEIuF2CVKs/",
-      "format": null,
-      "texte": "Serrés les uns contre les autres, onze petits singes volés reprennent leurs repères à Lescar 📍\n⠀\nÀ l’Exotic Park, près de Pau, ces ouistitis et tamarins avaient déjà été sauvés d’une cave. Deux manquent encore, comme deux bébés tamarins dérobés au zoo de La Palmyre. Une offre suspecte de petit singe peut être signalée à la gendarmerie ou à l’OFB.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Bearn #Tamarin #ProtectionAnimale",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261206-aa6107df-1.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "instagram",
-      "dueAt": "2026-12-18T18:29:05.521Z",
-      "prochainPassage": "2026-12-18T19:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Près de 10 millions d’euros, Oléron fait plier Airbnb et Booking"
-    },
     {
       "channel": "facebook",
       "dueAt": "2026-12-18T19:23:09.069Z",
@@ -765,11 +764,11 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 1137,
+    "releves": 1139,
     "parReseau": {
       "instagram": {
-        "posts": 127,
-        "interactionsMoyennes": 10.9
+        "posts": 128,
+        "interactionsMoyennes": 11
       },
       "bluesky": {
         "posts": 140,
@@ -927,8 +926,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-18T18:01:19.523Z",
-    "posts": 178,
+    "genereLe": "2026-12-18T18:29:24.085Z",
+    "posts": 179,
     "parReseau": {
       "facebook": {
         "posts": 39,
@@ -939,8 +938,8 @@
         "moyenne": 20.9
       },
       "instagram": {
-        "posts": 35,
-        "moyenne": 7.4
+        "posts": 36,
+        "moyenne": 7.5
       },
       "bluesky": {
         "posts": 52,
@@ -979,8 +978,8 @@
         "moyenne": 20.1
       },
       "soir": {
-        "posts": 30,
-        "moyenne": 15.5
+        "posts": 31,
+        "moyenne": 15.4
       }
     },
     "parCreneauReseau": {
@@ -1020,8 +1019,8 @@
           "moyenne": 6.6
         },
         "18 h – 19 h 30": {
-          "posts": 7,
-          "moyenne": 5.6
+          "posts": 8,
+          "moyenne": 6.4
         },
         "hors créneau": {
           "posts": 7,
@@ -1073,7 +1072,7 @@
         }
       }
     },
-    "interactionsTotal": 5463,
+    "interactionsTotal": 5475,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -1119,8 +1118,8 @@
     },
     "mentions": {
       "avec": {
-        "posts": 64,
-        "moyenne": 7.8
+        "posts": 65,
+        "moyenne": 7.9
       },
       "sans": {
         "posts": 114,
@@ -1130,7 +1129,7 @@
     "publies": {
       "threads": 54,
       "x": 7,
-      "instagram": 41,
+      "instagram": 42,
       "facebook": 43,
       "bluesky": 55
     },
@@ -1176,7 +1175,7 @@
     },
     "conseils": [
       "Threads : le créneau 13 h – 14 h 30 fait 4,2 fois mieux que 10 h – 11 h 30 (43.8 contre 10.5 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Instagram : le créneau 12 h – 13 h 30 fait 1,8 fois mieux que 18 h – 19 h 30 (10.1 contre 5.6 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Instagram : le créneau 12 h – 13 h 30 fait 1,6 fois mieux que 18 h – 19 h 30 (10.1 contre 6.4 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Facebook : le créneau 8 h – 9 h 30 fait 20,7 fois mieux que 20 h – 21 h 30 (161.1 contre 7.8 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Le format « reponse » fait 209 fois mieux que « image » (20.9 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
     ]

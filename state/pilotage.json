@@ -1,6 +1,6 @@
 {
-  "genereLe": "2026-12-18T22:20:50.983Z",
-  "jour": "2026-12-18",
+  "genereLe": "2026-12-18T23:00:58.677Z",
+  "jour": "2026-12-19",
   "reseaux": {
     "instagram": {
       "actif": true,
@@ -32,7 +32,7 @@
         "end": 7
       },
       "formats": null,
-      "aujourdhui": 4,
+      "aujourdhui": 0,
       "semaine": 24,
       "total": 152,
       "dernier": "2026-12-18T21:28:24.031Z",
@@ -68,7 +68,7 @@
         "image",
         "reply"
       ],
-      "aujourdhui": 2,
+      "aujourdhui": 0,
       "semaine": 23,
       "total": 163,
       "dernier": "2026-12-18T17:09:22.471Z",
@@ -78,7 +78,7 @@
       "actif": true,
       "pause": false,
       "manuel": false,
-      "maxParJour": 4,
+      "maxParJour": 3,
       "creneaux": [
         [
           "08:00",
@@ -87,10 +87,6 @@
         [
           "12:30",
           "13:20"
-        ],
-        [
-          "16:20",
-          "17:00"
         ],
         [
           "20:00",
@@ -104,7 +100,7 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 4,
+      "aujourdhui": 0,
       "semaine": 23,
       "total": 150,
       "dernier": "2026-12-18T19:24:53.093Z",
@@ -138,7 +134,7 @@
       "formats": [
         "reponse"
       ],
-      "aujourdhui": 2,
+      "aujourdhui": 0,
       "semaine": 23,
       "total": 159,
       "dernier": "2026-12-18T13:30:48.297Z",
@@ -555,15 +551,6 @@
       "titre": "Après les incendies en Gironde, cet oiseau rare renaît des cendres"
     },
     {
-      "channel": "facebook",
-      "dueAt": "2026-12-19T15:26:19.210Z",
-      "prochainPassage": "2026-12-19T16:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-16T07:03:02.619Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Fermes sans repreneur en Corrèze : deux candidats pour un cédant"
-    },
-    {
       "channel": "instagram",
       "dueAt": "2026-12-19T18:29:19.181Z",
       "prochainPassage": "2026-12-19T19:00:00.000Z",
@@ -574,12 +561,12 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-19T20:24:52.751Z",
-      "prochainPassage": "2026-12-19T21:00:00.000Z",
+      "dueAt": "2026-12-19T19:12:59.374Z",
+      "prochainPassage": "2026-12-19T19:20:00.000Z",
       "nature": "actu",
-      "prevuInitialement": "2026-12-13T08:23:22.970Z",
+      "prevuInitialement": "2026-12-16T07:03:02.619Z",
       "raison": "un autre post occupait déjà ce créneau",
-      "titre": "À Rochefort, la LPO protège les oiseaux dans une fonderie à canon"
+      "titre": "Fermes sans repreneur en Corrèze : deux candidats pour un cédant"
     },
     {
       "channel": "instagram",
@@ -592,12 +579,12 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-20T07:13:14.609Z",
+      "dueAt": "2026-12-20T07:05:17.630Z",
       "prochainPassage": "2026-12-20T07:20:00.000Z",
       "nature": "actu",
-      "prevuInitialement": "2026-12-20T20:10:12.094Z",
+      "prevuInitialement": "2026-12-13T08:23:22.970Z",
       "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Ce champignon tueur décime les crapauds des lacs du Béarn"
+      "titre": "À Rochefort, la LPO protège les oiseaux dans une fonderie à canon"
     },
     {
       "channel": "instagram",
@@ -619,21 +606,12 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-20T12:23:00.000Z",
-      "prochainPassage": "2026-12-20T13:00:00.000Z",
-      "nature": "evergreen",
-      "prevuInitialement": "2026-12-22T08:09:56.607Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Ces séismes de midi dans les Deux-Sèvres sont des tirs de mine"
-    },
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-20T16:03:00.000Z",
-      "prochainPassage": "2026-12-20T16:20:00.000Z",
+      "dueAt": "2026-12-20T12:03:01.540Z",
+      "prochainPassage": "2026-12-20T12:20:00.000Z",
       "nature": "actu",
-      "prevuInitialement": "2026-12-19T08:06:19.360Z",
+      "prevuInitialement": "2026-12-20T20:10:12.094Z",
       "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers"
+      "titre": "Ce champignon tueur décime les crapauds des lacs du Béarn"
     },
     {
       "channel": "instagram",
@@ -646,12 +624,12 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-20T20:26:25.241Z",
+      "dueAt": "2026-12-20T20:24:21.279Z",
       "prochainPassage": "2026-12-20T21:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-12T19:11:33.288Z",
+      "nature": "evergreen",
+      "prevuInitialement": "2026-12-22T08:09:56.607Z",
       "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Près de 1000 logements menacés pour finir la Sagrada Família, les riverains résistent"
+      "titre": "Ces séismes de midi dans les Deux-Sèvres sont des tirs de mine"
     },
     {
       "channel": "instagram",
@@ -659,6 +637,15 @@
       "prochainPassage": "2026-12-20T22:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-20T11:29:30.337Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-21T07:06:06.575Z",
+      "prochainPassage": "2026-12-21T07:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-19T08:06:19.360Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers"
     },
@@ -672,15 +659,6 @@
       "titre": "Près de 1000 logements menacés pour finir la Sagrada Família, les riverains résistent"
     },
     {
-      "channel": "facebook",
-      "dueAt": "2026-12-21T08:12:36.091Z",
-      "prochainPassage": "2026-12-21T08:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-18T20:05:12.280Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine"
-    },
-    {
       "channel": "instagram",
       "dueAt": "2026-12-21T11:27:46.437Z",
       "prochainPassage": "2026-12-21T12:00:00.000Z",
@@ -691,21 +669,12 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-21T12:23:00.000Z",
-      "prochainPassage": "2026-12-21T13:00:00.000Z",
+      "dueAt": "2026-12-21T12:07:28.889Z",
+      "prochainPassage": "2026-12-21T12:20:00.000Z",
       "nature": "actu",
-      "prevuInitialement": "2026-12-16T20:03:25.545Z",
+      "prevuInitialement": "2026-12-12T19:11:33.288Z",
       "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Poitiers va climatiser ses écoles dès l’été, sans hausse d’impôts"
-    },
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-21T16:03:00.000Z",
-      "prochainPassage": "2026-12-21T16:20:00.000Z",
-      "nature": "evergreen",
-      "prevuInitialement": "2026-12-12T07:34:46.566Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais"
+      "titre": "Près de 1000 logements menacés pour finir la Sagrada Família, les riverains résistent"
     },
     {
       "channel": "instagram",
@@ -718,12 +687,12 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-21T20:14:42.622Z",
+      "dueAt": "2026-12-21T20:13:57.315Z",
       "prochainPassage": "2026-12-21T20:20:00.000Z",
       "nature": "actu",
-      "prevuInitialement": "2026-12-20T07:24:37.538Z",
+      "prevuInitialement": "2026-12-18T20:05:12.280Z",
       "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux"
+      "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine"
     },
     {
       "channel": "instagram",
@@ -740,6 +709,33 @@
       "prochainPassage": "2026-12-22T08:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-21T12:13:45.470Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-22T08:13:13.974Z",
+      "prochainPassage": "2026-12-22T08:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-16T20:03:25.545Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Poitiers va climatiser ses écoles dès l’été, sans hausse d’impôts"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-22T12:04:07.266Z",
+      "prochainPassage": "2026-12-22T12:20:00.000Z",
+      "nature": "evergreen",
+      "prevuInitialement": "2026-12-12T07:34:46.566Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-22T20:24:06.313Z",
+      "prochainPassage": "2026-12-22T21:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-20T07:24:37.538Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux"
     }
@@ -773,7 +769,7 @@
   ],
   "jetons": {
     "v": 2,
-    "verifieLe": "2026-12-17T23:00:48.698Z",
+    "verifieLe": "2026-12-18T23:00:58.677Z",
     "meta": {
       "expireLe": null,
       "restant": null,
@@ -797,7 +793,7 @@
     },
     "threads": {
       "expireLe": "2027-02-14T16:04:34.000Z",
-      "restant": 59,
+      "restant": 58,
       "renouvellement": "automatique",
       "valide": true,
       "type": "USER",
@@ -869,46 +865,46 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-18T21:21:17.834Z"
+    "derniere": "2026-12-18T23:00:58.677Z"
   },
   "abonnes": {
     "instagram": {
-      "debut": 10142,
-      "fin": 10144,
-      "gain": 2,
+      "debut": 10140,
+      "fin": 10145,
+      "gain": 5,
       "pct": 0,
-      "depuis": "2026-12-11",
-      "au": "2026-12-18"
+      "depuis": "2026-12-12",
+      "au": "2026-12-19"
     },
     "facebook": {
-      "debut": 42564,
-      "fin": 42665,
-      "gain": 101,
-      "pct": 0.2,
-      "depuis": "2026-12-11",
-      "au": "2026-12-18"
+      "debut": 42581,
+      "fin": 42717,
+      "gain": 136,
+      "pct": 0.3,
+      "depuis": "2026-12-12",
+      "au": "2026-12-19"
     },
     "bluesky": {
       "debut": 19,
       "fin": 19,
       "gain": 0,
       "pct": 0,
-      "depuis": "2026-12-11",
-      "au": "2026-12-18"
+      "depuis": "2026-12-12",
+      "au": "2026-12-19"
     },
     "threads": {
       "debut": 1185,
-      "fin": 1190,
-      "gain": 5,
-      "pct": 0.4,
-      "depuis": "2026-12-11",
-      "au": "2026-12-18"
+      "fin": 1192,
+      "gain": 7,
+      "pct": 0.6,
+      "depuis": "2026-12-12",
+      "au": "2026-12-19"
     },
     "x": null
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-18T22:21:01.636Z",
+    "genereLe": "2026-12-18T23:01:07.269Z",
     "posts": 182,
     "parReseau": {
       "facebook": {
@@ -1121,19 +1117,19 @@
     "abonnes": {
       "instagram": {
         "debut": 10127,
-        "fin": 10144,
-        "gain": 17,
+        "fin": 10145,
+        "gain": 18,
         "pct": 0.2,
         "depuis": "2026-12-01",
-        "au": "2026-12-18"
+        "au": "2026-12-19"
       },
       "facebook": {
         "debut": 42542,
-        "fin": 42665,
-        "gain": 123,
-        "pct": 0.3,
+        "fin": 42717,
+        "gain": 175,
+        "pct": 0.4,
         "depuis": "2026-12-01",
-        "au": "2026-12-18"
+        "au": "2026-12-19"
       },
       "bluesky": {
         "debut": 16,
@@ -1141,21 +1137,21 @@
         "gain": 3,
         "pct": 18.8,
         "depuis": "2026-12-01",
-        "au": "2026-12-18"
+        "au": "2026-12-19"
       },
       "threads": {
         "debut": 1179,
-        "fin": 1190,
-        "gain": 11,
-        "pct": 0.9,
+        "fin": 1192,
+        "gain": 13,
+        "pct": 1.1,
         "depuis": "2026-12-01",
-        "au": "2026-12-18"
+        "au": "2026-12-19"
       },
       "x": null
     },
     "engagement": {
       "facebook": 0.24,
-      "threads": 1.76,
+      "threads": 1.75,
       "instagram": 0.07
     },
     "conseils": [
@@ -1171,13 +1167,13 @@
       "entree": 0,
       "sortie": 0,
       "cout": 0,
-      "cle": "2026-12-18"
+      "cle": "2026-12-19"
     },
     "semaine": {
-      "appels": 111,
-      "entree": 1038301,
-      "sortie": 97701,
-      "cout": 5.894316
+      "appels": 101,
+      "entree": 930721,
+      "sortie": 88010,
+      "cout": 5.282902
     },
     "mois": {
       "appels": 233,
@@ -1186,17 +1182,13 @@
       "cout": 13.918488,
       "cle": "2026-12"
     },
-    "projection": 23.97,
+    "projection": 22.71,
     "moyenneAppel": 0.0597,
     "parModele": {
       "claude-opus-5-5": 145,
       "claude-sonnet-5-5": 88
     },
     "serie": [
-      [
-        "2026-12-05",
-        0.3036
-      ],
       [
         "2026-12-06",
         0.7429
@@ -1247,6 +1239,10 @@
       ],
       [
         "2026-12-18",
+        0
+      ],
+      [
+        "2026-12-19",
         0
       ]
     ],

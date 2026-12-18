@@ -14552,5 +14552,86 @@
       "reponse": "📖 L'article complet : https://passion-aquitaine.ouest-france.fr/banc-arguin-toulinguet-sable-bassin-arcachon/",
       "sujet": null
     }
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36661",
+    "channel": "instagram",
+    "at": "2026-12-18T12:30:02.248Z",
+    "mediaId": "18182383522456179",
+    "titre": "Sur le bassin d’Arcachon, le banc d’Arguin s’efface mais un autre îlot a déjà quadruplé en 6 mois",
+    "lien": "https://passion-aquitaine.ouest-france.fr/banc-arguin-toulinguet-sable-bassin-arcachon/",
+    "lienPost": "https://www.instagram.com/p/DhFwZFBj6G2/",
+    "format": null,
+    "mention": true,
+    "tags": {
+      "poses": [
+        {
+          "handle": "sepansoaquitaine",
+          "nom": "Sepanso",
+          "echelon": "sujet",
+          "role": "source",
+          "preuve": 3,
+          "abonnes": 1123
+        },
+        {
+          "handle": "universitedebordeaux",
+          "nom": "Université de Bordeaux",
+          "echelon": "sujet",
+          "role": "source",
+          "preuve": 3,
+          "abonnes": 37522
+        },
+        {
+          "handle": "prefet33",
+          "nom": "Préfecture de la Gironde",
+          "echelon": "sujet",
+          "role": "tutelle",
+          "preuve": 3,
+          "abonnes": 17432
+        },
+        {
+          "handle": "observatoire_cote_aquitaine",
+          "nom": "Observatoire de la côte de Nouvelle-Aquitaine",
+          "echelon": "theme",
+          "role": "theme",
+          "preuve": 3,
+          "abonnes": null
+        },
+        {
+          "handle": "bassindarcachon",
+          "nom": "Bassin d'Arcachon (marque du SIBA)",
+          "echelon": "theme",
+          "role": "theme",
+          "preuve": 3,
+          "abonnes": null
+        }
+      ],
+      "refuses": [],
+      "incertains": []
+    },
+    "collaborateurs": [
+      "universitedebordeaux",
+      "sepansoaquitaine",
+      "prefet33",
+      "observatoire_cote_aquitaine",
+      "bassindarcachon"
+    ],
+    "apercu": {
+      "texte": "Un nid d’huîtrier pie sur un îlot interdit au débarquement : le Toulinguet est peut-être le futur refuge du Bassin.\n⠀\nPendant que le banc d’Arguin perd 11 % de sa surface, son voisin face au Cap Ferret passe de 1,11 à 4,54 hectares 🐦 La réserve est le seul site de reproduction de l’huîtrier pie en Aquitaine, d’après la Sepanso.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#BassinDArcachon #BancDArguin #Littoral",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261212-82ff827a-1.jpg",
+      "mode": null,
+      "reponse": null,
+      "sujet": null
+    },
+    "invitations": {
+      "le": "2026-12-18T12:21:01.954Z",
+      "etats": {
+        "universitedebordeaux": "attente",
+        "sepansoaquitaine": "attente",
+        "prefet33": "attente",
+        "observatoire_cote_aquitaine": "attente",
+        "bassindarcachon": "attente"
+      }
+    }
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-18T06:20:48.707Z",
+  "genereLe": "2026-12-18T07:01:06.569Z",
   "jour": "2026-12-18",
   "reseaux": {
     "instagram": {
@@ -68,11 +68,11 @@
         "image",
         "reply"
       ],
-      "aujourdhui": 0,
-      "semaine": 24,
-      "total": 161,
-      "dernier": "2026-12-17T18:27:24.377Z",
-      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4v47iwtei2v"
+      "aujourdhui": 1,
+      "semaine": 25,
+      "total": 162,
+      "dernier": "2026-12-18T07:03:09.268Z",
+      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4wggvducy2x"
     },
     "facebook": {
       "actif": true,
@@ -104,11 +104,11 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 0,
-      "semaine": 21,
-      "total": 146,
-      "dernier": "2026-12-17T20:26:48.455Z",
-      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1831465412312672"
+      "aujourdhui": 1,
+      "semaine": 22,
+      "total": 147,
+      "dernier": "2026-12-18T07:10:03.548Z",
+      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1831922708933609"
     },
     "threads": {
       "actif": true,
@@ -184,7 +184,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36781",
       "titre": "Ces pêcheurs parlent à McFly et Carlito sans savoir qu’ils ratent des milliers d’euros",
       "lien": "https://passion-aquitaine.ouest-france.fr/mcfly-carlito-traque-pont-oleron/",
-      "at": "2026-12-18T06:31:15.083Z",
+      "at": "2026-12-18T07:10:03.548Z",
       "reseaux": {
         "threads": {
           "texte": "Près de Saintes, ils avaient McFly et Carlito sous les yeux. Dans leur « Traque 2 », chaque heure de cavale ajoutait 1 000 € à la cagnotte 💶",
@@ -193,6 +193,22 @@
           "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/mcfly-carlito-traque-pont-oleron/",
           "sujet": "Saintonge",
           "publieLe": "2026-12-18T06:31:15.083Z"
+        },
+        "bluesky": {
+          "texte": "Près de Saintes, ils avaient McFly et Carlito sous les yeux. Dans leur « Traque 2 », chaque heure de cavale ajoutait 1 000 € à la cagnotte 💶 #Saintonge",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261217-8f6ed310-bsky.jpg",
+          "mode": "card",
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-12-18T07:03:09.268Z"
+        },
+        "facebook": {
+          "texte": "Dans leur « Traque 2 », chaque heure de cavale ajoutait 1 000 € à la cagnotte 💶\nL’article en commentaire 👇🏻",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261217-8f6ed310-fb.jpg?v=63ab80bd",
+          "mode": "photo",
+          "reponse": "📍 L'histoire complète : https://passion-aquitaine.ouest-france.fr/mcfly-carlito-traque-pont-oleron/",
+          "sujet": null,
+          "publieLe": "2026-12-18T07:10:03.548Z"
         }
       }
     },
@@ -375,6 +391,26 @@
   ],
   "publications": [
     {
+      "channel": "facebook",
+      "at": "2026-12-18T07:10:03.548Z",
+      "titre": "Ces pêcheurs parlent à McFly et Carlito sans savoir qu’ils ratent des milliers d’euros",
+      "lien": "https://passion-aquitaine.ouest-france.fr/mcfly-carlito-traque-pont-oleron/",
+      "lienPost": "https://www.facebook.com/1720946116697936/posts/1831922708933609",
+      "format": "photo",
+      "texte": "Dans leur « Traque 2 », chaque heure de cavale ajoutait 1 000 € à la cagnotte 💶\nL’article en commentaire 👇🏻",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261217-8f6ed310-fb.jpg?v=63ab80bd"
+    },
+    {
+      "channel": "bluesky",
+      "at": "2026-12-18T07:03:09.268Z",
+      "titre": "Ces pêcheurs parlent à McFly et Carlito sans savoir qu’ils ratent des milliers d’euros",
+      "lien": "https://passion-aquitaine.ouest-france.fr/mcfly-carlito-traque-pont-oleron/",
+      "lienPost": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4wggvducy2x",
+      "format": "card",
+      "texte": "Près de Saintes, ils avaient McFly et Carlito sous les yeux. Dans leur « Traque 2 », chaque heure de cavale ajoutait 1 000 € à la cagnotte 💶 #Saintonge",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261217-8f6ed310-bsky.jpg"
+    },
+    {
       "channel": "threads",
       "at": "2026-12-18T06:31:15.083Z",
       "titre": "Ces pêcheurs parlent à McFly et Carlito sans savoir qu’ils ratent des milliers d’euros",
@@ -453,47 +489,9 @@
       "format": "card",
       "texte": "Ne pas se baigner dans les lacs du cœur du Parc national, c’est aussi protéger les crapauds du #Béarn : un champignon invisible y tue jusqu’à 80 % des jeunes alytes, et se transporte d’un lac à l’autre 🦠",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261212-f04f631d-bsky.jpg"
-    },
-    {
-      "channel": "instagram",
-      "at": "2026-12-17T11:31:26.222Z",
-      "titre": "Naval Group fabrique une arme anti-drones à Angoulême que personne ne commande",
-      "lien": "https://passion-aquitaine.ouest-france.fr/naval-group-rampart-ruelle-angouleme/",
-      "lienPost": "https://www.instagram.com/p/DhDE5qBjRPb/",
-      "format": null,
-      "texte": "Quatre modules de 20 roquettes chacun, et toujours aucun acheteur pour ce lanceur conçu en Charente\n⠀\nÀ Ruelle-sur-Touvre, près d’Angoulême, Naval Group veut produire en série Rampart, son arme anti-drones 🚀 testée en mer depuis le porte-hélicoptères Tonnerre. Le site de près de 1 000 salariés attend un premier contrat.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Angoulême #NavalGroup #Charente",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261208-e1d6701a-1.jpg"
-    },
-    {
-      "channel": "threads",
-      "at": "2026-12-17T10:26:38.088Z",
-      "titre": "Ce champignon tueur décime les crapauds des lacs du Béarn",
-      "lien": "https://passion-aquitaine.ouest-france.fr/ce-champignon-tueur-decime-les-crapauds-des-lacs-du-bearn/",
-      "lienPost": "https://www.threads.com/@lovaquitaine/post/DhC9ODmFYvF",
-      "format": "reponse",
-      "texte": "🔬 Pour comprendre pourquoi certains crapauds survivent, un chercheur londonien va plonger 60 alytes béarnais 20 à 30 minutes dans un bac d’eau stérile, puis les relâcher dans leur lac. Le but : savoir si des bactéries de leur peau les protègent du champignon qui décime leurs petits depuis 2006. Une piste qui pourrait servir ailleurs dans le monde. Vous connaissiez ce petit crapaud des Pyrénées ?",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261212-f04f631d-th.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "bluesky",
-      "dueAt": "2026-12-18T07:03:07.669Z",
-      "prochainPassage": "2026-12-18T07:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Ces pêcheurs parlent à McFly et Carlito sans savoir qu’ils ratent des milliers d’euros"
-    },
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-18T07:08:12.143Z",
-      "prochainPassage": "2026-12-18T07:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Ces pêcheurs parlent à McFly et Carlito sans savoir qu’ils ratent des milliers d’euros"
-    },
     {
       "channel": "instagram",
       "dueAt": "2026-12-18T07:25:56.052Z",
@@ -749,7 +747,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 1120,
+    "releves": 1121,
     "parReseau": {
       "instagram": {
         "posts": 126,
@@ -872,7 +870,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-18T06:00:49.338Z"
+    "derniere": "2026-12-18T07:01:06.569Z"
   },
   "abonnes": {
     "instagram": {
@@ -911,16 +909,16 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-18T06:31:18.442Z",
-    "posts": 168,
+    "genereLe": "2026-12-18T07:10:07.280Z",
+    "posts": 169,
     "parReseau": {
       "facebook": {
         "posts": 36,
         "moyenne": 104.1
       },
       "threads": {
-        "posts": 49,
-        "moyenne": 22.2
+        "posts": 50,
+        "moyenne": 21.7
       },
       "instagram": {
         "posts": 33,
@@ -933,8 +931,8 @@
     },
     "parFormat": {
       "reponse": {
-        "posts": 49,
-        "moyenne": 22.2
+        "posts": 50,
+        "moyenne": 21.7
       },
       "reel": {
         "posts": 2,
@@ -955,8 +953,8 @@
     },
     "parCreneau": {
       "matin": {
-        "posts": 80,
-        "moyenne": 44.9
+        "posts": 81,
+        "moyenne": 44.4
       },
       "après-midi": {
         "posts": 58,
@@ -978,8 +976,8 @@
           "moyenne": 29
         },
         "7 h – 8 h 30": {
-          "posts": 15,
-          "moyenne": 21.3
+          "posts": 16,
+          "moyenne": 20
         },
         "10 h – 11 h 30": {
           "posts": 16,
@@ -1082,24 +1080,24 @@
       "creneauReseau": "8 h – 9 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36711",
-      "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4sllw6m2r24",
-      "publieLe": "2026-12-16T18:24:47.626Z",
-      "format": "image",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36661",
+      "channel": "threads",
+      "mediaId": "18215877139367938",
+      "publieLe": "2026-12-17T06:35:39.631Z",
+      "format": "reponse",
       "jalon": 1,
-      "releveLe": "2026-12-17T19:00:51.711Z",
+      "releveLe": "2026-12-18T07:01:06.569Z",
       "likes": 0,
-      "commentairesBruts": 0,
+      "commentairesBruts": 1,
       "partages": 0,
-      "vues": null,
+      "vues": 1686,
       "commentaires": 0,
       "v": 2,
-      "titre": "Pariès cache une cacahuète des Landes dans ses truffes de Noël",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4sllw6m2r24",
+      "titre": "Sur le bassin d’Arcachon, le banc d’Arguin s’efface mais un autre îlot a déjà quadruplé en 6 mois",
+      "lien": "https://www.threads.com/@lovaquitaine/post/DhCisMlkfvg",
       "mention": false,
-      "creneau": "soir",
-      "creneauReseau": "18 h – 19 h 30"
+      "creneau": "matin",
+      "creneauReseau": "7 h – 8 h 30"
     },
     "mentions": {
       "avec": {
@@ -1107,16 +1105,16 @@
         "moyenne": 7.9
       },
       "sans": {
-        "posts": 108,
-        "moyenne": 42.5
+        "posts": 109,
+        "moyenne": 42.2
       }
     },
     "publies": {
       "threads": 53,
       "x": 7,
       "instagram": 39,
-      "facebook": 40,
-      "bluesky": 53
+      "facebook": 41,
+      "bluesky": 54
     },
     "abonnes": {
       "instagram": {
@@ -1155,14 +1153,14 @@
     },
     "engagement": {
       "facebook": 0.24,
-      "threads": 1.87,
+      "threads": 1.82,
       "instagram": 0.07
     },
     "conseils": [
       "Threads : le créneau 13 h – 14 h 30 fait 3,9 fois mieux que 10 h – 11 h 30 (43.8 contre 11.2 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Instagram : le créneau 12 h – 13 h 30 fait 2,3 fois mieux que 7 h 20 – 8 h 30 (10.2 contre 4.5 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Facebook : le créneau 8 h – 9 h 30 fait 20,8 fois mieux que 20 h – 21 h 30 (162.2 contre 7.8 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Le format « reponse » fait 222 fois mieux que « image » (22.2 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
+      "Le format « reponse » fait 217 fois mieux que « image » (21.7 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
     ]
   },
   "couts": {

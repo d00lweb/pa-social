@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-19T17:00:47.964Z",
+  "genereLe": "2026-12-19T17:20:44.866Z",
   "jour": "2026-12-19",
   "reseaux": {
     "instagram": {
@@ -709,7 +709,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 1161,
+    "releves": 1162,
     "parReseau": {
       "instagram": {
         "posts": 130,
@@ -871,8 +871,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-19T17:11:17.306Z",
-    "posts": 190,
+    "genereLe": "2026-12-19T17:20:53.504Z",
+    "posts": 191,
     "parReseau": {
       "facebook": {
         "posts": 43,
@@ -887,7 +887,7 @@
         "moyenne": 7.3
       },
       "bluesky": {
-        "posts": 54,
+        "posts": 55,
         "moyenne": 0.1
       }
     },
@@ -905,7 +905,7 @@
         "moyenne": 0.1
       },
       "reply": {
-        "posts": 16,
+        "posts": 17,
         "moyenne": 0.1
       },
       "image": {
@@ -923,8 +923,8 @@
         "moyenne": 28.5
       },
       "soir": {
-        "posts": 34,
-        "moyenne": 14.1
+        "posts": 35,
+        "moyenne": 13.7
       }
     },
     "parCreneauReseau": {
@@ -1004,7 +1004,7 @@
           "moyenne": 0.1
         },
         "18 h – 19 h 30": {
-          "posts": 13,
+          "posts": 14,
           "moyenne": 0.1
         },
         "8 h – 9 h 30": {
@@ -1042,27 +1042,24 @@
       "creneauReseau": "8 h – 9 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36781",
-      "channel": "facebook",
-      "mediaId": "227437307428711_1831922708933609",
-      "publieLe": "2026-12-18T07:10:03.548Z",
-      "format": null,
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36786",
+      "channel": "bluesky",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4xicva4342n",
+      "publieLe": "2026-12-18T17:09:22.471Z",
+      "format": "reply",
       "jalon": 1,
-      "releveLe": "2026-12-19T07:21:01.933Z",
+      "releveLe": "2026-12-19T17:20:44.866Z",
       "likes": 0,
       "commentairesBruts": 1,
       "partages": 0,
-      "vues": 10476,
-      "reactions": 0,
-      "portee": 0,
-      "clics": 172,
+      "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Ces pêcheurs parlent à McFly et Carlito sans savoir qu’ils ratent des milliers d’euros",
-      "lien": "https://www.facebook.com/1720946116697936/posts/1831922708933609",
+      "titre": "Près de 10 millions d’euros, Oléron fait plier Airbnb et Booking",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4xicva4342n",
       "mention": false,
-      "creneau": "matin",
-      "creneauReseau": "8 h – 9 h 30"
+      "creneau": "soir",
+      "creneauReseau": "18 h – 19 h 30"
     },
     "mentions": {
       "avec": {
@@ -1070,8 +1067,8 @@
         "moyenne": 7.7
       },
       "sans": {
-        "posts": 122,
-        "moyenne": 47.9
+        "posts": 123,
+        "moyenne": 47.5
       }
     },
     "publies": {

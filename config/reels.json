@@ -1,6 +1,7 @@
 {
   "_aide": "Reels Instagram (14/12/2026, test de trois semaines décidé par la rédaction). Un article d'au moins 3 photos créditées sort en Reel à la place de son carrousel, un par jour au plus ; tout le reste part en carrousel, comme avant. La vidéo est fabriquée à part (workflow « Reels ») et déposée sur le site : si elle n'est pas prête ou si Meta la refuse, le carrousel part à sa place. « actif: false » coupe tout : plus aucun Reel, plus aucune vidéo fabriquée.",
-  "actif": true,
+  "_arret": "Coupés le 19/12/2026 par la rédaction : les Reels montés depuis les photos touchaient moins de comptes que les carrousels. Une autre façon de faire de la vidéo est à trouver.",
+  "actif": false,
   "effort": "medium",
   "appelsParJour": 4,
   "parJour": 1,

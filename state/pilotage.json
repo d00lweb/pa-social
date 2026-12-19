@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-19T07:00:50.900Z",
+  "genereLe": "2026-12-19T07:21:01.933Z",
   "jour": "2026-12-19",
   "reseaux": {
     "instagram": {
@@ -32,11 +32,11 @@
         "end": 7
       },
       "formats": null,
-      "aujourdhui": 0,
-      "semaine": 24,
-      "total": 152,
-      "dernier": "2026-12-18T21:28:24.031Z",
-      "lienDernier": "https://www.instagram.com/p/DhGuBExj-nN/"
+      "aujourdhui": 1,
+      "semaine": 25,
+      "total": 153,
+      "dernier": "2026-12-19T07:27:06.829Z",
+      "lienDernier": "https://www.instagram.com/reel/DhHydftBT2J/"
     },
     "bluesky": {
       "actif": true,
@@ -100,11 +100,11 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 0,
+      "aujourdhui": 1,
       "semaine": 23,
-      "total": 150,
-      "dernier": "2026-12-18T19:24:53.093Z",
-      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1832581955534351"
+      "total": 151,
+      "dernier": "2026-12-19T07:32:55.348Z",
+      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1833160925476454"
     },
     "threads": {
       "actif": true,
@@ -176,6 +176,78 @@
     }
   },
   "articles": [
+    {
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36571",
+      "titre": "Le plus grand hibou d’Europe élève ses petits au milieu des engins de chantier",
+      "lien": "https://passion-aquitaine.ouest-france.fr/hibou-grand-duc-carrieres-engins-chantier/",
+      "at": "2026-12-19T07:32:55.348Z",
+      "reseaux": {
+        "threads": {
+          "texte": "Imaginez une corniche de roche fraîchement taillée, le grondement des tombereaux en contrebas, et là-haut, un hibou d’1,70 mètre d’envergure qui veille sur ses petits. Le grand-duc a fait des carrières de Nouvelle-Aquitaine son terrain de nidification, au point qu’un programme régional en accompagne désormais 58 🪶\n@ofbiodiversite",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261209-9d781fd1-th.jpg",
+          "mode": "reponse",
+          "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/hibou-grand-duc-carrieres-engins-chantier/",
+          "sujet": "Vouneuil-sur-Vienne",
+          "publieLe": "2026-12-10T12:07:07.043Z"
+        },
+        "bluesky": {
+          "texte": "Dans la #Vienne, des carriers ont extrait la pierre meulière pendant mille ans. Résultat : 🪨 près de 6 000 mares, et le seul endroit au monde où l’écrevisse à pieds blancs vit en mare.\n@ofbiodiversite.bsky.social\n➡️ Lire l’article",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261209-9d781fd1-bsky.jpg",
+          "mode": "image",
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-12-11T08:29:16.822Z"
+        },
+        "facebook": {
+          "texte": "Près de 6 000 mares nées d’une carrière se visitent librement au Pinail, dans la Vienne 🐸\nL’article en commentaire 👇🏻",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261209-9d781fd1-fb.jpg?v=9249052d",
+          "mode": "photo",
+          "reponse": "🔎 Pour tout savoir : https://passion-aquitaine.ouest-france.fr/hibou-grand-duc-carrieres-engins-chantier/",
+          "sujet": null,
+          "publieLe": "2026-12-19T07:32:55.348Z"
+        }
+      }
+    },
+    {
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36550",
+      "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois",
+      "lien": "https://passion-aquitaine.ouest-france.fr/chien-chasse-chute-carriere-haute-vienne/",
+      "at": "2026-12-19T07:27:06.829Z",
+      "reseaux": {
+        "threads": {
+          "texte": "Deux chiens tombés dans des carrières de la même commune en moins d’un mois. À Compreignac, les pompiers du Sdis 87 ont remonté dimanche un bruno du Jura, après une labrador en novembre 🧗 Les deux ont retrouvé leur maître en bonne santé. Et la chasse dure jusqu’au 28 février. Faut-il mieux signaler ces carrières noyées ?",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261208-7a8a5876-th.jpg",
+          "mode": "reponse",
+          "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/chien-chasse-chute-carriere-haute-vienne/",
+          "sujet": "Compreignac",
+          "publieLe": "2026-12-10T06:13:27.558Z"
+        },
+        "bluesky": {
+          "texte": "Un chien de #chasse immobile sur une corniche de paroi, l’eau en contrebas 🪢 En #HauteVienne, à #Compreignac, cordes et plongeurs ont été déployés pour le remonter, indemne, une heure après sa chute.\n➡️ Lire l’article",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261208-7a8a5876-bsky.jpg",
+          "mode": "image",
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-12-10T07:03:56.657Z"
+        },
+        "facebook": {
+          "texte": "Avant ce bruno du Jura, une labrador était déjà tombée dans une carrière de Compreignac 🐶\nL’article en commentaire 👇🏻",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261208-7a8a5876-fb.jpg?v=b6055faf",
+          "mode": "photo",
+          "reponse": "🔎 Pour tout savoir : https://passion-aquitaine.ouest-france.fr/chien-chasse-chute-carriere-haute-vienne/",
+          "sujet": null,
+          "publieLe": "2026-12-17T20:26:48.455Z"
+        },
+        "instagram": {
+          "texte": "Un bruno du Jura sur un palier, au-dessus de l’eau, après une chute d’une trentaine de mètres.\n⠀\nÀ Compreignac, en Haute-Vienne, les pompiers des milieux périlleux et des plongeurs l’ont remonté indemne. Bon à savoir pour les chasseurs : la saison court jusqu’au 28 février, et les carrières restent des pièges pour les chiens 🐕\n⠀\n➡️ Article complet : lien en bio\n⠀\n#HauteVienne #ChienDeChasse #Pompiers",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261208-7a8a5876-1.jpg",
+          "mode": null,
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-12-19T07:27:06.829Z"
+        }
+      }
+    },
     {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36724",
       "titre": "Golfe de Gascogne, les dauphins tués ne volaient pas le poisson",
@@ -327,81 +399,29 @@
           "publieLe": "2026-12-18T07:26:16.146Z"
         }
       }
-    },
-    {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36517",
-      "titre": "Singes volés à Lescar et La Palmyre, quatre restent introuvables",
-      "lien": "https://passion-aquitaine.ouest-france.fr/singes-voles-lescar-palmyre-tamarins-ouistitis/",
-      "at": "2026-12-17T21:24:02.612Z",
-      "reseaux": {
-        "threads": {
-          "texte": "ℹ️ Lescar, près de Pau : à l’Exotic Park, onze petits singes réapprennent la confiance. Fin octobre, des voleurs avaient emporté treize ouistitis et tamarins, déjà sauvés autrefois d’une cave. Trois personnes ont été mises en examen et restent présumées innocentes. Deux ouistitis manquent toujours, et à La Palmyre, deux bébés tamarins volés cet été n’ont jamais reparu. Le directeur soupçonne une commande passée à l’avance.",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261206-aa6107df-th.jpg",
-          "mode": "reponse",
-          "reponse": "🔎 Pour tout savoir : https://passion-aquitaine.ouest-france.fr/singes-voles-lescar-palmyre-tamarins-ouistitis/",
-          "sujet": "Lescar",
-          "publieLe": "2026-12-08T06:33:47.077Z"
-        },
-        "bluesky": {
-          "texte": "Treize singes volés en une nuit à #Lescar, en #Béarn, et onze retrouvés près de Tarbes. Deux ouistitis manquent encore, tout comme deux bébés tamarins enlevés au #zoo de La Palmyre 📰",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261206-aa6107df-bsky.jpg",
-          "mode": "reply",
-          "reponse": "📍 L'histoire complète : https://passion-aquitaine.ouest-france.fr/singes-voles-lescar-palmyre-tamarins-ouistitis/",
-          "sujet": null,
-          "publieLe": "2026-12-08T08:06:31.365Z"
-        },
-        "facebook": {
-          "texte": "Deux bébés tamarins du zoo de La Palmyre, pas encore sevrés, n’ont jamais été retrouvés 🗞️\nL’article en commentaire 👇🏻",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261206-aa6107df-fb.jpg",
-          "mode": "photo",
-          "reponse": "📍 L'histoire complète : https://passion-aquitaine.ouest-france.fr/singes-voles-lescar-palmyre-tamarins-ouistitis/?at_medium=social&at_campaign=fb-photo",
-          "sujet": null,
-          "publieLe": "2026-12-13T19:14:18.408Z"
-        },
-        "instagram": {
-          "texte": "Serrés les uns contre les autres, onze petits singes volés reprennent leurs repères à Lescar 📍\n⠀\nÀ l’Exotic Park, près de Pau, ces ouistitis et tamarins avaient déjà été sauvés d’une cave. Deux manquent encore, comme deux bébés tamarins dérobés au zoo de La Palmyre. Une offre suspecte de petit singe peut être signalée à la gendarmerie ou à l’OFB.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Bearn #Tamarin #ProtectionAnimale",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261206-aa6107df-1.jpg",
-          "mode": null,
-          "reponse": null,
-          "sujet": null,
-          "publieLe": "2026-12-17T21:24:02.612Z"
-        }
-      }
-    },
-    {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36550",
-      "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois",
-      "lien": "https://passion-aquitaine.ouest-france.fr/chien-chasse-chute-carriere-haute-vienne/",
-      "at": "2026-12-17T20:26:48.455Z",
-      "reseaux": {
-        "threads": {
-          "texte": "Deux chiens tombés dans des carrières de la même commune en moins d’un mois. À Compreignac, les pompiers du Sdis 87 ont remonté dimanche un bruno du Jura, après une labrador en novembre 🧗 Les deux ont retrouvé leur maître en bonne santé. Et la chasse dure jusqu’au 28 février. Faut-il mieux signaler ces carrières noyées ?",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261208-7a8a5876-th.jpg",
-          "mode": "reponse",
-          "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/chien-chasse-chute-carriere-haute-vienne/",
-          "sujet": "Compreignac",
-          "publieLe": "2026-12-10T06:13:27.558Z"
-        },
-        "bluesky": {
-          "texte": "Un chien de #chasse immobile sur une corniche de paroi, l’eau en contrebas 🪢 En #HauteVienne, à #Compreignac, cordes et plongeurs ont été déployés pour le remonter, indemne, une heure après sa chute.\n➡️ Lire l’article",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261208-7a8a5876-bsky.jpg",
-          "mode": "image",
-          "reponse": null,
-          "sujet": null,
-          "publieLe": "2026-12-10T07:03:56.657Z"
-        },
-        "facebook": {
-          "texte": "Avant ce bruno du Jura, une labrador était déjà tombée dans une carrière de Compreignac 🐶\nL’article en commentaire 👇🏻",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261208-7a8a5876-fb.jpg?v=b6055faf",
-          "mode": "photo",
-          "reponse": "🔎 Pour tout savoir : https://passion-aquitaine.ouest-france.fr/chien-chasse-chute-carriere-haute-vienne/",
-          "sujet": null,
-          "publieLe": "2026-12-17T20:26:48.455Z"
-        }
-      }
     }
   ],
   "publications": [
+    {
+      "channel": "facebook",
+      "at": "2026-12-19T07:32:55.348Z",
+      "titre": "Le plus grand hibou d’Europe élève ses petits au milieu des engins de chantier",
+      "lien": "https://passion-aquitaine.ouest-france.fr/hibou-grand-duc-carrieres-engins-chantier/",
+      "lienPost": "https://www.facebook.com/1720946116697936/posts/1833160925476454",
+      "format": "photo",
+      "texte": "Près de 6 000 mares nées d’une carrière se visitent librement au Pinail, dans la Vienne 🐸\nL’article en commentaire 👇🏻",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261209-9d781fd1-fb.jpg?v=9249052d"
+    },
+    {
+      "channel": "instagram",
+      "at": "2026-12-19T07:27:06.829Z",
+      "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois",
+      "lien": "https://passion-aquitaine.ouest-france.fr/chien-chasse-chute-carriere-haute-vienne/",
+      "lienPost": "https://www.instagram.com/reel/DhHydftBT2J/",
+      "format": "reel",
+      "texte": "Un bruno du Jura sur un palier, au-dessus de l’eau, après une chute d’une trentaine de mètres.\n⠀\nÀ Compreignac, en Haute-Vienne, les pompiers des milieux périlleux et des plongeurs l’ont remonté indemne. Bon à savoir pour les chasseurs : la saison court jusqu’au 28 février, et les carrières restent des pièges pour les chiens 🐕\n⠀\n➡️ Article complet : lien en bio\n⠀\n#HauteVienne #ChienDeChasse #Pompiers",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261208-7a8a5876-1.jpg"
+    },
     {
       "channel": "threads",
       "at": "2026-12-19T06:11:46.879Z",
@@ -481,47 +501,9 @@
       "format": null,
       "texte": "Un nid d’huîtrier pie sur un îlot interdit au débarquement : le Toulinguet est peut-être le futur refuge du Bassin.\n⠀\nPendant que le banc d’Arguin perd 11 % de sa surface, son voisin face au Cap Ferret passe de 1,11 à 4,54 hectares 🐦 La réserve est le seul site de reproduction de l’huîtrier pie en Aquitaine, d’après la Sepanso.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#BassinDArcachon #BancDArguin #Littoral",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261212-82ff827a-1.jpg"
-    },
-    {
-      "channel": "facebook",
-      "at": "2026-12-18T12:16:34.777Z",
-      "titre": "Sur le bassin d’Arcachon, le banc d’Arguin s’efface mais un autre îlot a déjà quadruplé en 6 mois",
-      "lien": "https://passion-aquitaine.ouest-france.fr/banc-arguin-toulinguet-sable-bassin-arcachon/",
-      "lienPost": "https://www.facebook.com/1720946116697936/posts/1832173228908557",
-      "format": "photo",
-      "texte": "Face au Cap Ferret, un petit îlot de sable a quadruplé pendant que le banc d’Arguin fondait 🏝️\nL’article en commentaire 👇🏻",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261212-82ff827a-fb.jpg?v=329d9b6c"
-    },
-    {
-      "channel": "instagram",
-      "at": "2026-12-18T07:26:16.146Z",
-      "titre": "Ces pêcheurs parlent à McFly et Carlito sans savoir qu’ils ratent des milliers d’euros",
-      "lien": "https://passion-aquitaine.ouest-france.fr/mcfly-carlito-traque-pont-oleron/",
-      "lienPost": "https://www.instagram.com/p/DhFNpG7DKKg/",
-      "format": null,
-      "texte": "Près de Saintes, ils avaient McFly et Carlito sous les yeux. Dans leur « Traque 2 », chaque heure de cavale ajoutait 1 000 € à la cagnotte 💶\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Saintonge #Economie #NouvelleAquitaine",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261217-8f6ed310-1.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "instagram",
-      "dueAt": "2026-12-19T07:26:00.796Z",
-      "prochainPassage": "2026-12-19T08:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-14T17:24:24.762Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois"
-    },
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-19T07:31:06.070Z",
-      "prochainPassage": "2026-12-19T08:00:00.000Z",
-      "nature": "evergreen",
-      "prevuInitialement": "2026-12-15T19:23:56.977Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Le plus grand hibou d’Europe élève ses petits au milieu des engins de chantier"
-    },
     {
       "channel": "bluesky",
       "dueAt": "2026-12-19T08:04:26.375Z",
@@ -741,7 +723,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 1145,
+    "releves": 1148,
     "parReseau": {
       "instagram": {
         "posts": 128,
@@ -752,7 +734,7 @@
         "interactionsMoyennes": 0.1
       },
       "facebook": {
-        "posts": 127,
+        "posts": 128,
         "interactionsMoyennes": 21.6
       },
       "threads": {
@@ -813,9 +795,9 @@
     },
     "facebook": {
       "publications": 5,
-      "vues": 261669,
+      "vues": 266052,
       "invisible": false,
-      "depuis": "2026-12-16T20:29:22.082Z"
+      "depuis": "2026-12-17T07:26:47.963Z"
     },
     "alertes": {
       "threads": "2026-11-S3",
@@ -903,12 +885,12 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-19T07:00:59.513Z",
-    "posts": 183,
+    "genereLe": "2026-12-19T07:33:03.099Z",
+    "posts": 185,
     "parReseau": {
       "facebook": {
-        "posts": 40,
-        "moyenne": 102.9
+        "posts": 41,
+        "moyenne": 100.4
       },
       "threads": {
         "posts": 53,
@@ -919,7 +901,7 @@
         "moyenne": 7.4
       },
       "bluesky": {
-        "posts": 53,
+        "posts": 54,
         "moyenne": 0.1
       }
     },
@@ -933,7 +915,7 @@
         "moyenne": 5.5
       },
       "card": {
-        "posts": 20,
+        "posts": 21,
         "moyenne": 0.1
       },
       "reply": {
@@ -947,8 +929,8 @@
     },
     "parCreneau": {
       "matin": {
-        "posts": 87,
-        "moyenne": 43.2
+        "posts": 89,
+        "moyenne": 42.2
       },
       "après-midi": {
         "posts": 62,
@@ -1005,13 +987,13 @@
         }
       },
       "facebook": {
-        "8 h – 9 h 30": {
-          "posts": 16,
-          "moyenne": 161.1
-        },
         "hors créneau": {
           "posts": 7,
           "moyenne": 158.7
+        },
+        "8 h – 9 h 30": {
+          "posts": 17,
+          "moyenne": 151.8
         },
         "12 h 30 – 13 h 20": {
           "posts": 5,
@@ -1040,7 +1022,7 @@
           "moyenne": 0.1
         },
         "8 h – 9 h 30": {
-          "posts": 17,
+          "posts": 18,
           "moyenne": 0
         },
         "15 h 30 – 16 h": {
@@ -1049,7 +1031,7 @@
         }
       }
     },
-    "interactionsTotal": 5478,
+    "interactionsTotal": 5481,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -1075,23 +1057,26 @@
     },
     "moinsBon": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36781",
-      "channel": "threads",
-      "mediaId": "18464948146192603",
-      "publieLe": "2026-12-18T06:31:15.083Z",
-      "format": "reponse",
+      "channel": "facebook",
+      "mediaId": "227437307428711_1831922708933609",
+      "publieLe": "2026-12-18T07:10:03.548Z",
+      "format": null,
       "jalon": 1,
-      "releveLe": "2026-12-19T07:00:50.900Z",
+      "releveLe": "2026-12-19T07:21:01.933Z",
       "likes": 0,
       "commentairesBruts": 1,
       "partages": 0,
-      "vues": 4688,
+      "vues": 10476,
+      "reactions": 0,
+      "portee": 0,
+      "clics": 172,
       "commentaires": 0,
       "v": 2,
       "titre": "Ces pêcheurs parlent à McFly et Carlito sans savoir qu’ils ratent des milliers d’euros",
-      "lien": "https://www.threads.com/@lovaquitaine/post/DhFG4WXloso",
+      "lien": "https://www.facebook.com/1720946116697936/posts/1831922708933609",
       "mention": false,
       "creneau": "matin",
-      "creneauReseau": "7 h – 8 h 30"
+      "creneauReseau": "8 h – 9 h 30"
     },
     "mentions": {
       "avec": {
@@ -1099,15 +1084,15 @@
         "moyenne": 7.7
       },
       "sans": {
-        "posts": 116,
-        "moyenne": 42.8
+        "posts": 118,
+        "moyenne": 42.1
       }
     },
     "publies": {
       "threads": 55,
       "x": 7,
-      "instagram": 43,
-      "facebook": 44,
+      "instagram": 44,
+      "facebook": 45,
       "bluesky": 55
     },
     "abonnes": {
@@ -1153,7 +1138,7 @@
     "conseils": [
       "Threads : le créneau 13 h – 14 h 30 fait 4,2 fois mieux que 10 h – 11 h 30 (43.8 contre 10.5 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Instagram : le créneau 12 h – 13 h 30 fait 1,6 fois mieux que 21 h 30 – 22 h 30 (10.1 contre 6.3 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Facebook : le créneau 8 h – 9 h 30 fait 23,3 fois mieux que 20 h – 21 h 30 (161.1 contre 6.9 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Facebook : le créneau 8 h – 9 h 30 fait 22 fois mieux que 20 h – 21 h 30 (151.8 contre 6.9 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Le format « reponse » fait 205 fois mieux que « image » (20.5 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
     ]
   },

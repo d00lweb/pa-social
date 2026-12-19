@@ -1,5 +1,5 @@
 {
-  "angleIndex": 2,
+  "angleIndex": 3,
   "recent": {
     "instagram": [
       "À Nay, dans le Béarn, chaque sonnaille Daban sort de l’atelier avec sa propre voix 🔔\nL’ultime étape s’appelle la mise à son : l’artisan ouvre la cloche, ajuste",
@@ -148,11 +148,6 @@
   ],
   "mentionsParReseau": {
     "instagram": [
-      "lifeatvantage",
-      "villesaintandredecubzac",
-      "eau_grandsudouest",
-      "zoolapalmyre_officiel",
-      "ofbiodiversite",
       "commune.montaut",
       "qualitelandes",
       "foiegrasperigord",
@@ -297,7 +292,12 @@
       "chasseurssachantchasser",
       "sapeurs_pompiers_de_france",
       "zoolapalmyre_officiel",
-      "ofbiodiversite"
+      "ofbiodiversite",
+      "ofbiodiversite",
+      "laviennetourisme",
+      "reserves_naturelles_de_france",
+      "lpo_officiel",
+      "cen_nouvelleaquitaine"
     ],
     "x": [
       "MairieAngouleme",
@@ -411,7 +411,8 @@
       "PrefAquitaine33",
       "NvelleAquitaine",
       "BxMetro",
-      "Bordeaux"
+      "Bordeaux",
+      "OFBiodiversite"
     ],
     "threads": [
       "villedemerignac",
@@ -479,7 +480,8 @@
       "villedebordeaux",
       "region_nouvelle_aquitaine",
       "bordeauxmetropole",
-      "villedebordeaux"
+      "villedebordeaux",
+      "ofbiodiversite"
     ],
     "bluesky": [
       "villedebordeaux.bsky.social",
@@ -538,14 +540,27 @@
       "presidentfrance.bsky.social",
       "nouvelleaquitaine.bsky.social",
       "bordeauxmetropole.bsky.social",
-      "villedebordeaux.bsky.social"
+      "villedebordeaux.bsky.social",
+      "ofbiodiversite.bsky.social"
     ]
   },
   "dernieresMentions": {
-    "instagram": [],
-    "x": [],
-    "bluesky": [],
-    "threads": [],
+    "instagram": [
+      "ofbiodiversite",
+      "laviennetourisme",
+      "reserves_naturelles_de_france",
+      "lpo_officiel",
+      "cen_nouvelleaquitaine"
+    ],
+    "x": [
+      "OFBiodiversite"
+    ],
+    "bluesky": [
+      "ofbiodiversite.bsky.social"
+    ],
+    "threads": [
+      "ofbiodiversite"
+    ],
     "facebook": []
   },
   "angles3": [
@@ -906,10 +921,19 @@
     "bassindarcachon": {
       "tag": "2026-12-18T12:30:02.249Z",
       "invitation": "2026-12-18T12:30:02.249Z"
+    },
+    "sdis87": {
+      "tag": "2026-12-19T07:27:06.829Z"
+    },
+    "chasseurssachantchasser": {
+      "tag": "2026-12-19T07:27:06.829Z"
+    },
+    "sapeurs_pompiers_de_france": {
+      "tag": "2026-12-19T07:27:06.829Z"
     }
   },
   "reels": {
     "jour": "2026-12-19",
-    "appels": 0
+    "appels": 1
   }
 }

@@ -642,7 +642,10 @@
     },
     "previewSent": false,
     "prevuInitialement": 1797183235568,
-    "raison": "un autre post occupait déjà ce créneau"
+    "raison": "un autre post occupait déjà ce créneau",
+    "reel": {
+      "essais": 1
+    }
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36536",
@@ -1266,249 +1269,6 @@
     "raison": "un autre post occupait déjà ce créneau"
   },
   {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36550",
-    "channel": "instagram",
-    "dueAt": 1797665160796,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "Tombé de 30 mètres en Haute-Vienne, il est le deuxième chien miraculé en un mois",
-      "link": "https://passion-aquitaine.ouest-france.fr/chien-chasse-chute-carriere-haute-vienne/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36550",
-      "pubDate": "Tue, 08 Dec 2026 06:52:41 +0000",
-      "date": 1796712761000,
-      "categories": [
-        "Actus",
-        "Animaux",
-        "Haute-Vienne",
-        "Nature"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/pompiers-chien-secouru-compreignac.jpg",
-      "description": "Un chien de chasse a chuté d’une trentaine de mètres dans une carrière noyée de Haute-Vienne. Le deuxième en un mois à Compreignac, après une labrador."
-    },
-    "dossier": {
-      "nature": "actu",
-      "sensible": false,
-      "rubrique": "Haute-Vienne",
-      "visuel": {
-        "titre": "Tombé de 30 mètres, il est le deuxième chien miraculé en un mois",
-        "surlignage": "30 mètres",
-        "description": "Un bruno du Jura a chuté dans une carrière noyée de Compreignac en pleine partie de chasse. Les pompiers du Sdis 87 l’ont remonté indemne, moins d’un mois après une labrador.",
-        "texte_alternatif": "Des pompiers spécialisés remontent un chien de chasse tombé dans une carrière noyée à Compreignac, en Haute-Vienne.",
-        "essentiel": [
-          {
-            "gros": "Indemne",
-            "texte": "le bruno du Jura remonté sans blessure par les pompiers à Compreignac"
-          },
-          {
-            "gros": "10 novembre",
-            "texte": "une labrador déjà secourue dans une carrière de Compreignac"
-          },
-          {
-            "gros": "28 février",
-            "texte": "fin de la saison de chasse en Haute-Vienne, chiens courants dans les bois"
-          }
-        ],
-        "sujet": "Un chien de chasse sauvé d’une carrière noyée",
-        "accroche": "À Rochechouart, une beagle était tombée là où un astéroïde a frappé il y a environ 200 millions d’années."
-      },
-      "entites": [
-        {
-          "nom": "Sdis 87",
-          "role": "acteur",
-          "type": "organisation"
-        },
-        {
-          "nom": "Compreignac",
-          "role": "sujet",
-          "type": "lieu"
-        },
-        {
-          "nom": "Rochechouart",
-          "role": "sujet",
-          "type": "lieu"
-        },
-        {
-          "nom": "Fédération nationale des chasseurs",
-          "role": "source",
-          "type": "organisation"
-        }
-      ],
-      "domaines": [
-        "chasse",
-        "chien",
-        "secours"
-      ],
-      "tags": {
-        "ton": "normal",
-        "commune": true,
-        "tourisme": false
-      },
-      "comptes_theme": [
-        "sapeurs_pompiers_de_france"
-      ],
-      "lieu": {
-        "id": "228169691058500",
-        "nom": "Haute-Vienne",
-        "niveau": "departement"
-      },
-      "instagram": {
-        "texte": "Un bruno du Jura sur un palier, au-dessus de l’eau, après une chute d’une trentaine de mètres.\nÀ Compreignac, en Haute-Vienne, les pompiers des milieux périlleux et des plongeurs l’ont remonté indemne. Bon à savoir pour les chasseurs : la saison court jusqu’au 28 février, et les carrières restent des pièges pour les chiens 🐕",
-        "hashtags": [
-          "#HauteVienne",
-          "#ChienDeChasse",
-          "#Pompiers"
-        ]
-      },
-      "facebook": {
-        "texte": "Avant ce bruno du Jura, une labrador était déjà tombée dans une carrière de Compreignac 🐶"
-      },
-      "bluesky": {
-        "texte": "Un chien de chasse immobile sur une corniche de paroi, l’eau en contrebas 🪢 En Haute-Vienne, à Compreignac, cordes et plongeurs ont été déployés pour le remonter, indemne, une heure après sa chute.",
-        "hashtag": "#HauteVienne"
-      },
-      "threads": {
-        "texte": "Deux chiens tombés dans des carrières de la même commune en moins d’un mois. À Compreignac, les pompiers du Sdis 87 ont remonté dimanche un bruno du Jura, après une labrador en novembre 🧗 Les deux ont retrouvé leur maître en bonne santé. Et la chasse dure jusqu’au 28 février. Faut-il mieux signaler ces carrières noyées ?",
-        "sujet": "Haute-Vienne"
-      },
-      "x": {
-        "texte": "Une trentaine de mètres de chute dans une carrière noyée, et pas une blessure : un bruno du Jura a été remonté par les pompiers à Compreignac, deuxième chien sauvé en un mois 🐕"
-      },
-      "source": "ia",
-      "promptVersion": 17,
-      "model": "claude-opus-5-5",
-      "usage": {
-        "input": 17310,
-        "output": 1293
-      },
-      "angles": {
-        "instagram": "bénéfice pour le lecteur",
-        "facebook": "détail méconnu",
-        "bluesky": "image évocatrice",
-        "threads": "question intrigante",
-        "x": "chiffre ou fait marquant en tête"
-      },
-      "lieuSource": {
-        "precis": "Carrière de Compreignac",
-        "ville": "Compreignac",
-        "departement": "Haute-Vienne"
-      },
-      "lieuNom": "Carrière de Compreignac",
-      "commune": "Compreignac",
-      "comptes": {
-        "instagram": [
-          {
-            "nom": "Sdis 87",
-            "handle": "sdis87",
-            "abonnes": 12195,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "organisation",
-            "inviter": 1
-          },
-          {
-            "nom": "Fédération nationale des chasseurs",
-            "handle": "chasseurssachantchasser",
-            "abonnes": 38644,
-            "preuve": 3,
-            "role": "source",
-            "echelon": "sujet",
-            "type": "organisation",
-            "inviter": 2
-          },
-          {
-            "handle": "sapeurs_pompiers_de_france",
-            "nom": "Sapeurs-pompiers de France",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "theme",
-            "echelon": "theme",
-            "thematique": true,
-            "theme": "meteo-incendies-et-foret",
-            "nonInvite": true
-          }
-        ],
-        "x": [],
-        "bluesky": [],
-        "threads": [],
-        "facebook": []
-      },
-      "comptesV": 4
-    },
-    "previewSent": false,
-    "prevuInitialement": 1797269064762,
-    "raison": "un autre post occupait déjà ce créneau",
-    "reel": {
-      "plan": {
-        "v": 1,
-        "lieu": "Haute-Vienne",
-        "titre": "Tombé de 30 mètres, il est le deuxième chien miraculé en un mois",
-        "surlignage": "30 mètres",
-        "sujet": "Un chien de chasse sauvé d’une carrière noyée",
-        "infos": [
-          {
-            "gros": "Indemne",
-            "texte": "le bruno du Jura hissé par les pompiers à Compreignac"
-          },
-          {
-            "gros": "10 novembre",
-            "texte": "une labrador déjà secourue dans la même commune"
-          },
-          {
-            "gros": "28 février",
-            "texte": "fin de la saison de chasse en Haute-Vienne"
-          }
-        ],
-        "photos": [
-          {
-            "src": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/pompiers-chien-secouru-compreignac.jpg",
-            "credit": "© BONNET Mickaël / SDIS 87",
-            "centre": 0.377,
-            "boite": [
-              0.179,
-              0,
-              0.576,
-              0.851
-            ]
-          },
-          {
-            "src": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/pompiers-chien-harnache-compreignac.jpg",
-            "credit": "© BONNET Mickaël / SDIS 87",
-            "centre": 0.502,
-            "boite": [
-              0.388,
-              0.059,
-              0.617,
-              0.622
-            ]
-          },
-          {
-            "src": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/sauveteur-cordes-bois-compreignac.jpg",
-            "credit": "© BONNET Mickaël / SDIS 87",
-            "centre": 0.603,
-            "boite": [
-              0.573,
-              0.3,
-              0.633,
-              0.394
-            ]
-          }
-        ],
-        "miniature": {
-          "photo": 0,
-          "accroche": "Sauvé du vide, sans blessure",
-          "surlignage": "sans blessure",
-          "suite": "Le deuxième chien secouru à Compreignac"
-        },
-        "ambiance": "entrainant"
-      },
-      "empreinte": "9f73331d50d9",
-      "base": "20261208-7a8a5876",
-      "le": "2026-12-14T23:01:21.340Z"
-    }
-  },
-  {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36571",
     "channel": "instagram",
     "dueAt": 1797678339955,
@@ -1645,7 +1405,7 @@
           {
             "nom": "Office français de la biodiversité",
             "handle": "ofbiodiversite",
-            "abonnes": 52671,
+            "abonnes": 53189,
             "preuve": 3,
             "role": "acteur",
             "echelon": "sujet",
@@ -1675,8 +1435,8 @@
             "inviter": 3
           },
           {
-            "handle": "cen_nouvelleaquitaine",
-            "nom": "CEN Nouvelle-Aquitaine",
+            "handle": "lpo_officiel",
+            "nom": "LPO (siège à Rochefort)",
             "abonnes": null,
             "preuve": 3,
             "role": "theme",
@@ -1686,8 +1446,8 @@
             "inviter": 4
           },
           {
-            "handle": "lpo_officiel",
-            "nom": "LPO (siège à Rochefort)",
+            "handle": "cen_nouvelleaquitaine",
+            "nom": "CEN Nouvelle-Aquitaine",
             "abonnes": null,
             "preuve": 3,
             "role": "theme",
@@ -1712,7 +1472,7 @@
           {
             "nom": "Office français de la biodiversité",
             "handle": "ofbiodiversite.bsky.social",
-            "abonnes": 2584,
+            "abonnes": 2591,
             "preuve": 3,
             "role": "acteur",
             "echelon": "sujet",
@@ -1723,7 +1483,7 @@
           {
             "nom": "Office français de la biodiversité",
             "handle": "ofbiodiversite",
-            "abonnes": 52671,
+            "abonnes": 53189,
             "preuve": 3,
             "role": "acteur",
             "echelon": "sujet",
@@ -1732,7 +1492,7 @@
         ],
         "facebook": []
       },
-      "comptesV": 3
+      "comptesV": 4
     },
     "previewSent": false,
     "prevuInitialement": 1797441045123,
@@ -1741,236 +1501,6 @@
       "non": "2 photo(s) créditée(s), il en faut 3",
       "le": "2026-12-15T07:34:18.436Z"
     }
-  },
-  {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36571",
-    "channel": "facebook",
-    "dueAt": 1797665466070,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "Le plus grand hibou d’Europe élève ses petits au milieu des engins de chantier",
-      "link": "https://passion-aquitaine.ouest-france.fr/hibou-grand-duc-carrieres-engins-chantier/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36571",
-      "pubDate": "Wed, 09 Dec 2026 05:15:35 +0000",
-      "date": 1796793335000,
-      "categories": [
-        "Actus",
-        "Animaux",
-        "Nature",
-        "Vienne"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/grand-duc-carriere.jpg",
-      "description": "En Nouvelle-Aquitaine, le grand-duc, plus grand hibou d’Europe, élève ses petits dans les carrières, parmi les engins de chantier."
-    },
-    "dossier": {
-      "nature": "evergreen",
-      "sensible": false,
-      "rubrique": "Vienne",
-      "visuel": {
-        "titre": "Le plus grand hibou d’Europe élève ses petits au milieu des engins de chantier",
-        "surlignage": "engins de chantier",
-        "description": "Le grand-duc niche sur les fronts de taille des carrières de Nouvelle-Aquitaine, malgré les tirs de mines. Faucon pèlerin et guêpier d’Europe s’y reproduisent aussi.",
-        "texte_alternatif": "Le grand-duc d’Europe, plus grand hibou du continent, niche sur les parois des carrières en activité de Nouvelle-Aquitaine, parmi les engins de chantier."
-      },
-      "entites": [
-        {
-          "nom": "Réserve naturelle nationale du Pinail",
-          "role": "sujet",
-          "type": "lieu"
-        },
-        {
-          "nom": "LPO",
-          "role": "acteur",
-          "type": "organisation"
-        },
-        {
-          "nom": "UNICEM Nouvelle-Aquitaine",
-          "role": "acteur",
-          "type": "organisation"
-        },
-        {
-          "nom": "GEREPI",
-          "role": "acteur",
-          "type": "organisation"
-        },
-        {
-          "nom": "Nature Environnement 17",
-          "role": "source",
-          "type": "organisation"
-        },
-        {
-          "nom": "Office français de la biodiversité",
-          "role": "acteur",
-          "type": "organisation"
-        },
-        {
-          "nom": "Vouneuil-sur-Vienne",
-          "role": "sujet",
-          "type": "lieu"
-        },
-        {
-          "nom": "Lacs bleus de Guizengeard",
-          "role": "sujet",
-          "type": "lieu"
-        }
-      ],
-      "domaines": [
-        "ornithologie",
-        "biodiversité"
-      ],
-      "tags": {
-        "ton": "normal",
-        "commune": true,
-        "tourisme": true
-      },
-      "comptes_theme": [
-        "lpo_officiel",
-        "reserves_naturelles_de_france",
-        "laviennetourisme",
-        "cen_nouvelleaquitaine"
-      ],
-      "lieu": null,
-      "instagram": {
-        "texte": "🦉 Pelleteuses, tombereaux, tirs de mines… et un grand-duc qui couve tranquillement sur la paroi.\nLe plus grand hibou d’Europe a adopté les carrières de Nouvelle-Aquitaine, avec le faucon pèlerin et le guêpier. Dans la Vienne, le Pinail, ancienne carrière aux 6 000 mares, se visite librement toute l’année, de préférence de mars à septembre.",
-        "hashtags": [
-          "#Vienne",
-          "#GrandDuc",
-          "#Biodiversite"
-        ]
-      },
-      "facebook": {
-        "texte": "Près de 6 000 mares nées d’une carrière se visitent librement au Pinail, dans la Vienne 🐸"
-      },
-      "bluesky": {
-        "texte": "Dans la Vienne, des carriers ont extrait la pierre meulière pendant mille ans. Résultat : 🪨 près de 6 000 mares, et le seul endroit au monde où l’écrevisse à pieds blancs vit en mare.",
-        "hashtag": "#Vienne"
-      },
-      "threads": {
-        "texte": "Imaginez une corniche de roche fraîchement taillée, le grondement des tombereaux en contrebas, et là-haut, un hibou d’1,70 mètre d’envergure qui veille sur ses petits. Le grand-duc a fait des carrières de Nouvelle-Aquitaine son terrain de nidification, au point qu’un programme régional en accompagne désormais 58 🪶",
-        "sujet": "Nature"
-      },
-      "x": {
-        "texte": "🦅 Que fait le plus grand hibou d’Europe au milieu des pelleteuses ? Il y élève ses petits, malgré les tirs de mines, dans les carrières de Nouvelle-Aquitaine."
-      },
-      "source": "ia",
-      "promptVersion": 17,
-      "model": "claude-opus-5-5",
-      "usage": {
-        "input": 17414,
-        "output": 1502
-      },
-      "angles": {
-        "instagram": "effet de surprise",
-        "facebook": "bénéfice pour le lecteur",
-        "bluesky": "détail méconnu",
-        "threads": "image évocatrice",
-        "x": "question intrigante"
-      },
-      "lieuSource": {
-        "precis": "Réserve naturelle nationale du Pinail",
-        "ville": "Vouneuil-sur-Vienne",
-        "departement": "Vienne"
-      },
-      "lieuNom": "Réserve naturelle nationale du Pinail",
-      "commune": "Vouneuil-sur-Vienne",
-      "comptes": {
-        "instagram": [
-          {
-            "nom": "Office français de la biodiversité",
-            "handle": "ofbiodiversite",
-            "abonnes": 52671,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "organisation",
-            "inviter": 1
-          },
-          {
-            "nom": "La Vienne, à vous de jouer",
-            "handle": "laviennetourisme",
-            "abonnes": 8333,
-            "preuve": 3,
-            "role": "territoire",
-            "echelon": "territoire",
-            "thematique": true,
-            "tourisme": true,
-            "inviter": 2
-          },
-          {
-            "handle": "reserves_naturelles_de_france",
-            "nom": "Réserves naturelles de France",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "theme",
-            "echelon": "theme",
-            "thematique": true,
-            "theme": "oiseaux-et-biodiversite",
-            "inviter": 3
-          },
-          {
-            "handle": "cen_nouvelleaquitaine",
-            "nom": "CEN Nouvelle-Aquitaine",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "theme",
-            "echelon": "theme",
-            "thematique": true,
-            "theme": "oiseaux-et-biodiversite",
-            "inviter": 4
-          },
-          {
-            "handle": "lpo_officiel",
-            "nom": "LPO (siège à Rochefort)",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "theme",
-            "echelon": "theme",
-            "thematique": true,
-            "theme": "oiseaux-et-biodiversite",
-            "inviter": 5
-          }
-        ],
-        "x": [
-          {
-            "nom": "Office français de la biodiversité",
-            "handle": "OFBiodiversite",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "organisation"
-          }
-        ],
-        "bluesky": [
-          {
-            "nom": "Office français de la biodiversité",
-            "handle": "ofbiodiversite.bsky.social",
-            "abonnes": 2584,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "organisation"
-          }
-        ],
-        "threads": [
-          {
-            "nom": "Office français de la biodiversité",
-            "handle": "ofbiodiversite",
-            "abonnes": 52671,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "organisation"
-          }
-        ],
-        "facebook": []
-      },
-      "comptesV": 3
-    },
-    "previewSent": false,
-    "prevuInitialement": 1797362636977,
-    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36558",

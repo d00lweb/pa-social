@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-19T16:21:14.396Z",
+  "genereLe": "2026-12-19T17:00:47.964Z",
   "jour": "2026-12-19",
   "reseaux": {
     "instagram": {
@@ -68,11 +68,11 @@
         "image",
         "reply"
       ],
-      "aujourdhui": 1,
-      "semaine": 21,
-      "total": 164,
-      "dernier": "2026-12-19T08:04:27.980Z",
-      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4z2dh5s4224"
+      "aujourdhui": 2,
+      "semaine": 22,
+      "total": 165,
+      "dernier": "2026-12-19T17:11:06.069Z",
+      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4zyuvrji42n"
     },
     "facebook": {
       "actif": true,
@@ -184,7 +184,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36698",
       "titre": "Poitiers-Montmorillon, des rails neufs gondolés par la sécheresse",
       "lien": "https://passion-aquitaine.ouest-france.fr/poitiers-montmorillon-rails-secheresse-argile/",
-      "at": "2026-12-19T16:06:00.847Z",
+      "at": "2026-12-19T17:11:06.069Z",
       "reseaux": {
         "threads": {
           "texte": "Posés il y a moins d’un an, les rails de la ligne Poitiers-Montmorillon ont gondolé sur 24 km à cause de la sécheresse.",
@@ -201,6 +201,14 @@
           "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/poitiers-montmorillon-rails-secheresse-argile/",
           "sujet": null,
           "publieLe": "2026-12-19T16:06:00.847Z"
+        },
+        "bluesky": {
+          "texte": "Posés il y a moins d’un an, les rails de la ligne Poitiers-Montmorillon ont gondolé sur 24 km à cause de la sécheresse. #Poitiers",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261219-7ccc22fd-bsky.jpg",
+          "mode": "card",
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-12-19T17:11:06.069Z"
         }
       }
     },
@@ -399,6 +407,16 @@
   ],
   "publications": [
     {
+      "channel": "bluesky",
+      "at": "2026-12-19T17:11:06.069Z",
+      "titre": "Poitiers-Montmorillon, des rails neufs gondolés par la sécheresse",
+      "lien": "https://passion-aquitaine.ouest-france.fr/poitiers-montmorillon-rails-secheresse-argile/",
+      "lienPost": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4zyuvrji42n",
+      "format": "card",
+      "texte": "Posés il y a moins d’un an, les rails de la ligne Poitiers-Montmorillon ont gondolé sur 24 km à cause de la sécheresse. #Poitiers",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261219-7ccc22fd-bsky.jpg"
+    },
+    {
       "channel": "facebook",
       "at": "2026-12-19T16:06:00.847Z",
       "titre": "Poitiers-Montmorillon, des rails neufs gondolés par la sécheresse",
@@ -487,28 +505,9 @@
       "format": null,
       "texte": "Les dauphins tués dans les filets du golfe de Gascogne avaient mangé sardines et anchois, pas le poisson des pêcheurs 🐬\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Landes #Nature #NouvelleAquitaine",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261218-98ca63ca-1.jpg"
-    },
-    {
-      "channel": "facebook",
-      "at": "2026-12-18T19:24:53.093Z",
-      "titre": "Golfe de Gascogne, les dauphins tués ne volaient pas le poisson",
-      "lien": "https://passion-aquitaine.ouest-france.fr/dauphins-filets-rechauffement-golfe-gascogne/",
-      "lienPost": "https://www.facebook.com/1720946116697936/posts/1832581955534351",
-      "format": "photo",
-      "texte": "Les dauphins tués dans les filets du golfe de Gascogne avaient mangé sardines et anchois, pas le poisson des pêcheurs 🐬\nL’article en commentaire 👇🏻",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261218-98ca63ca-fb.jpg?v=2152324f"
     }
   ],
   "file": [
-    {
-      "channel": "bluesky",
-      "dueAt": "2026-12-19T17:11:03.997Z",
-      "prochainPassage": "2026-12-19T17:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Poitiers-Montmorillon, des rails neufs gondolés par la sécheresse"
-    },
     {
       "channel": "instagram",
       "dueAt": "2026-12-19T18:26:40.382Z",
@@ -872,7 +871,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-19T16:21:23.195Z",
+    "genereLe": "2026-12-19T17:11:17.306Z",
     "posts": 190,
     "parReseau": {
       "facebook": {
@@ -1080,7 +1079,7 @@
       "x": 7,
       "instagram": 45,
       "facebook": 47,
-      "bluesky": 56
+      "bluesky": 57
     },
     "abonnes": {
       "instagram": {

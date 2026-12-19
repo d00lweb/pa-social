@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-19T12:21:10.507Z",
+  "genereLe": "2026-12-19T13:00:48.890Z",
   "jour": "2026-12-19",
   "reseaux": {
     "instagram": {
@@ -69,7 +69,7 @@
         "reply"
       ],
       "aujourdhui": 1,
-      "semaine": 22,
+      "semaine": 21,
       "total": 164,
       "dernier": "2026-12-19T08:04:27.980Z",
       "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4z2dh5s4224"
@@ -78,7 +78,7 @@
       "actif": true,
       "pause": false,
       "manuel": false,
-      "maxParJour": 3,
+      "maxParJour": 4,
       "creneaux": [
         [
           "08:00",
@@ -87,6 +87,10 @@
         [
           "12:30",
           "13:20"
+        ],
+        [
+          "16:20",
+          "17:00"
         ],
         [
           "20:00",
@@ -513,18 +517,45 @@
   ],
   "file": [
     {
-      "channel": "instagram",
-      "dueAt": "2026-12-19T18:29:19.181Z",
-      "prochainPassage": "2026-12-19T19:00:00.000Z",
+      "channel": "threads",
+      "dueAt": "2026-12-19T13:26:57.705Z",
+      "prochainPassage": "2026-12-19T14:00:00.000Z",
       "nature": "actu",
-      "prevuInitialement": "2026-12-18T18:04:37.211Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Après les incendies en Gironde, cet oiseau rare renaît des cendres"
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Poitiers-Montmorillon, des rails neufs gondolés par la sécheresse"
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-19T19:12:59.374Z",
-      "prochainPassage": "2026-12-19T19:20:00.000Z",
+      "dueAt": "2026-12-19T16:03:00.000Z",
+      "prochainPassage": "2026-12-19T16:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Poitiers-Montmorillon, des rails neufs gondolés par la sécheresse"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-19T17:11:03.997Z",
+      "prochainPassage": "2026-12-19T17:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Poitiers-Montmorillon, des rails neufs gondolés par la sécheresse"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-19T18:26:40.382Z",
+      "prochainPassage": "2026-12-19T19:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Poitiers-Montmorillon, des rails neufs gondolés par la sécheresse"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-19T20:23:58.812Z",
+      "prochainPassage": "2026-12-19T21:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-16T07:03:02.619Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -532,8 +563,17 @@
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-19T21:10:40.777Z",
-      "prochainPassage": "2026-12-19T21:20:00.000Z",
+      "dueAt": "2026-12-19T21:28:54.727Z",
+      "prochainPassage": "2026-12-19T22:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-18T18:04:37.211Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Après les incendies en Gironde, cet oiseau rare renaît des cendres"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-20T06:29:04.831Z",
+      "prochainPassage": "2026-12-20T07:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-17T11:33:06.112Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -549,24 +589,6 @@
       "titre": "À Rochefort, la LPO protège les oiseaux dans une fonderie à canon"
     },
     {
-      "channel": "instagram",
-      "dueAt": "2026-12-20T07:26:56.349Z",
-      "prochainPassage": "2026-12-20T08:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-14T11:06:34.687Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "À Rochefort, la LPO protège les oiseaux dans une fonderie à canon"
-    },
-    {
-      "channel": "instagram",
-      "dueAt": "2026-12-20T11:08:32.044Z",
-      "prochainPassage": "2026-12-20T11:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-21T18:03:47.528Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Ce champignon tueur décime les crapauds des lacs du Béarn"
-    },
-    {
       "channel": "facebook",
       "dueAt": "2026-12-20T12:03:01.540Z",
       "prochainPassage": "2026-12-20T12:20:00.000Z",
@@ -577,17 +599,17 @@
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-20T17:31:09.112Z",
-      "prochainPassage": "2026-12-20T18:00:00.000Z",
-      "nature": "evergreen",
-      "prevuInitialement": "2026-12-23T11:10:34.499Z",
+      "dueAt": "2026-12-20T12:25:33.485Z",
+      "prochainPassage": "2026-12-20T13:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-14T11:06:34.687Z",
       "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Ces séismes de midi dans les Deux-Sèvres sont des tirs de mine"
+      "titre": "À Rochefort, la LPO protège les oiseaux dans une fonderie à canon"
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-20T20:24:21.279Z",
-      "prochainPassage": "2026-12-20T21:00:00.000Z",
+      "dueAt": "2026-12-20T15:27:55.740Z",
+      "prochainPassage": "2026-12-20T16:00:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": "2026-12-22T08:09:56.607Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -595,17 +617,17 @@
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-20T21:29:26.984Z",
-      "prochainPassage": "2026-12-20T22:00:00.000Z",
+      "dueAt": "2026-12-20T18:28:10.271Z",
+      "prochainPassage": "2026-12-20T19:00:00.000Z",
       "nature": "actu",
-      "prevuInitialement": "2026-12-20T11:29:30.337Z",
+      "prevuInitialement": "2026-12-21T18:03:47.528Z",
       "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers"
+      "titre": "Ce champignon tueur décime les crapauds des lacs du Béarn"
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-21T07:06:06.575Z",
-      "prochainPassage": "2026-12-21T07:20:00.000Z",
+      "dueAt": "2026-12-20T19:33:14.743Z",
+      "prochainPassage": "2026-12-20T20:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-19T08:06:19.360Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -613,26 +635,26 @@
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-21T07:12:07.527Z",
-      "prochainPassage": "2026-12-21T07:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-13T17:33:55.568Z",
+      "dueAt": "2026-12-20T21:29:22.560Z",
+      "prochainPassage": "2026-12-20T22:00:00.000Z",
+      "nature": "evergreen",
+      "prevuInitialement": "2026-12-23T11:10:34.499Z",
       "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Près de 1000 logements menacés pour finir la Sagrada Família, les riverains résistent"
+      "titre": "Ces séismes de midi dans les Deux-Sèvres sont des tirs de mine"
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-21T11:27:46.437Z",
-      "prochainPassage": "2026-12-21T12:00:00.000Z",
+      "dueAt": "2026-12-21T07:06:29.687Z",
+      "prochainPassage": "2026-12-21T07:20:00.000Z",
       "nature": "actu",
-      "prevuInitialement": "2026-12-19T17:13:02.968Z",
+      "prevuInitialement": "2026-12-20T11:29:30.337Z",
       "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine"
+      "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers"
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-21T12:07:28.889Z",
-      "prochainPassage": "2026-12-21T12:20:00.000Z",
+      "dueAt": "2026-12-21T08:26:44.673Z",
+      "prochainPassage": "2026-12-21T09:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-12T19:11:33.288Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -640,78 +662,96 @@
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-21T18:12:27.743Z",
-      "prochainPassage": "2026-12-21T18:20:00.000Z",
+      "dueAt": "2026-12-21T11:11:10.908Z",
+      "prochainPassage": "2026-12-21T11:20:00.000Z",
       "nature": "actu",
-      "prevuInitialement": "2026-12-17T17:11:23.560Z",
+      "prevuInitialement": "2026-12-13T17:33:55.568Z",
       "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Poitiers va climatiser ses écoles dès l’été, sans hausse d’impôts"
+      "titre": "Près de 1000 logements menacés pour finir la Sagrada Família, les riverains résistent"
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-21T20:13:57.315Z",
-      "prochainPassage": "2026-12-21T20:20:00.000Z",
+      "dueAt": "2026-12-21T12:23:00.000Z",
+      "prochainPassage": "2026-12-21T13:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-18T20:05:12.280Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine"
     },
     {
-      "channel": "instagram",
-      "dueAt": "2026-12-21T21:12:08.758Z",
-      "prochainPassage": "2026-12-21T21:20:00.000Z",
-      "nature": "evergreen",
-      "prevuInitialement": "2026-12-13T11:31:03.894Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais"
-    },
-    {
-      "channel": "instagram",
-      "dueAt": "2026-12-22T07:25:01.811Z",
-      "prochainPassage": "2026-12-22T08:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-21T12:13:45.470Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux"
-    },
-    {
       "channel": "facebook",
-      "dueAt": "2026-12-22T08:13:13.974Z",
-      "prochainPassage": "2026-12-22T08:20:00.000Z",
+      "dueAt": "2026-12-21T16:03:00.000Z",
+      "prochainPassage": "2026-12-21T16:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-16T20:03:25.545Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Poitiers va climatiser ses écoles dès l’été, sans hausse d’impôts"
     },
     {
+      "channel": "instagram",
+      "dueAt": "2026-12-21T18:08:55.454Z",
+      "prochainPassage": "2026-12-21T18:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-19T17:13:02.968Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine"
+    },
+    {
       "channel": "facebook",
-      "dueAt": "2026-12-22T12:04:07.266Z",
-      "prochainPassage": "2026-12-22T12:20:00.000Z",
+      "dueAt": "2026-12-21T20:23:14.077Z",
+      "prochainPassage": "2026-12-21T21:00:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": "2026-12-12T07:34:46.566Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais"
     },
     {
+      "channel": "instagram",
+      "dueAt": "2026-12-21T21:23:36.940Z",
+      "prochainPassage": "2026-12-21T22:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-17T17:11:23.560Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Poitiers va climatiser ses écoles dès l’été, sans hausse d’impôts"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-22T06:29:56.108Z",
+      "prochainPassage": "2026-12-22T07:00:00.000Z",
+      "nature": "evergreen",
+      "prevuInitialement": "2026-12-13T11:31:03.894Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais"
+    },
+    {
       "channel": "facebook",
-      "dueAt": "2026-12-22T20:24:06.313Z",
-      "prochainPassage": "2026-12-22T21:00:00.000Z",
+      "dueAt": "2026-12-22T07:09:34.906Z",
+      "prochainPassage": "2026-12-22T07:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-20T07:24:37.538Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-22T12:13:04.909Z",
+      "prochainPassage": "2026-12-22T12:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-21T12:13:45.470Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux"
     }
   ],
   "alertes": [],
   "mesures": {
-    "releves": 1157,
+    "releves": 1159,
     "parReseau": {
       "instagram": {
         "posts": 130,
         "interactionsMoyennes": 10.9
       },
       "bluesky": {
-        "posts": 142,
+        "posts": 143,
         "interactionsMoyennes": 0.1
       },
       "facebook": {
@@ -866,8 +906,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-19T12:21:20.440Z",
-    "posts": 187,
+    "genereLe": "2026-12-19T13:00:58.212Z",
+    "posts": 188,
     "parReseau": {
       "facebook": {
         "posts": 42,
@@ -878,7 +918,7 @@
         "moyenne": 20.5
       },
       "instagram": {
-        "posts": 38,
+        "posts": 39,
         "moyenne": 7.3
       },
       "bluesky": {
@@ -914,8 +954,8 @@
         "moyenne": 44.5
       },
       "après-midi": {
-        "posts": 63,
-        "moyenne": 29.5
+        "posts": 64,
+        "moyenne": 29.2
       },
       "soir": {
         "posts": 34,
@@ -947,8 +987,8 @@
       },
       "instagram": {
         "12 h – 13 h 30": {
-          "posts": 14,
-          "moyenne": 10.1
+          "posts": 15,
+          "moyenne": 10
         },
         "18 h – 19 h 30": {
           "posts": 8,
@@ -1012,7 +1052,7 @@
         }
       }
     },
-    "interactionsTotal": 6345,
+    "interactionsTotal": 6353,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -1061,7 +1101,7 @@
     },
     "mentions": {
       "avec": {
-        "posts": 67,
+        "posts": 68,
         "moyenne": 7.7
       },
       "sans": {
@@ -1118,7 +1158,7 @@
     },
     "conseils": [
       "Threads : le créneau 13 h – 14 h 30 fait 4,1 fois mieux que 10 h – 11 h 30 (43.8 contre 10.6 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Instagram : le créneau 12 h – 13 h 30 fait 1,6 fois mieux que 7 h 20 – 8 h 30 (10.1 contre 6.2 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Instagram : le créneau 12 h – 13 h 30 fait 1,6 fois mieux que 7 h 20 – 8 h 30 (10 contre 6.2 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Facebook : le créneau 8 h – 9 h 30 fait 22 fois mieux que 20 h – 21 h 30 (151.8 contre 6.9 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Le format « reponse » fait 205 fois mieux que « image » (20.5 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
     ]

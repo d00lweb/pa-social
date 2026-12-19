@@ -644,7 +644,7 @@
     "prevuInitialement": 1797183235568,
     "raison": "un autre post occupait déjà ce créneau",
     "reel": {
-      "essais": 1
+      "essais": 2
     }
   },
   {
@@ -4621,87 +4621,5 @@
     "previewSent": false,
     "prevuInitialement": 1797926996607,
     "raison": "un autre post occupait déjà ce créneau"
-  },
-  {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36724",
-    "channel": "bluesky",
-    "dueAt": 1797667466375,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "Golfe de Gascogne, les dauphins tués ne volaient pas le poisson",
-      "link": "https://passion-aquitaine.ouest-france.fr/dauphins-filets-rechauffement-golfe-gascogne/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36724",
-      "pubDate": "Fri, 18 Dec 2026 06:30:54 +0000",
-      "date": 1797575454000,
-      "categories": [
-        "Actus",
-        "Landes"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/dauphins-sardines.jpg",
-      "description": "Les dauphins tués dans les filets du golfe de Gascogne avaient mangé sardines et anchois, pas le poisson des pêcheurs."
-    },
-    "dossier": {
-      "nature": "actu",
-      "sensible": false,
-      "rubrique": "Landes",
-      "entites": [],
-      "tags": {
-        "ton": "normal",
-        "commune": false,
-        "tourisme": false
-      },
-      "comptes_theme": [],
-      "lieu": null,
-      "visuel": {
-        "titre": "Golfe de Gascogne, les dauphins tués ne volaient pas le poisson",
-        "surlignage": "Gascogne",
-        "description": "Les dauphins tués dans les filets du golfe de Gascogne avaient mangé sardines et anchois, pas le poisson des pêcheurs.",
-        "texte_alternatif": "Landes : Golfe de Gascogne, les dauphins tués ne volaient pas le poisson",
-        "sujet": "",
-        "essentiel": [],
-        "accroche": ""
-      },
-      "instagram": {
-        "texte": "Les dauphins tués dans les filets du golfe de Gascogne avaient mangé sardines et anchois, pas le poisson des pêcheurs 🐬",
-        "hashtags": [
-          "#Landes",
-          "#Nature",
-          "#NouvelleAquitaine"
-        ]
-      },
-      "facebook": {
-        "texte": "Les dauphins tués dans les filets du golfe de Gascogne avaient mangé sardines et anchois, pas le poisson des pêcheurs 🐬"
-      },
-      "bluesky": {
-        "texte": "Les dauphins tués dans les filets du golfe de Gascogne avaient mangé sardines et anchois, pas le poisson des pêcheurs 🐬",
-        "hashtag": "#Landes"
-      },
-      "threads": {
-        "texte": "Les dauphins tués dans les filets du golfe de Gascogne avaient mangé sardines et anchois, pas le poisson des pêcheurs 🐬",
-        "sujet": "Nature"
-      },
-      "x": {
-        "texte": "Les dauphins tués dans les filets du golfe de Gascogne avaient mangé sardines et anchois, pas le poisson des pêcheurs 🐬"
-      },
-      "source": "regles",
-      "raison": "ia-indisponible",
-      "lieuSource": {
-        "precis": "",
-        "ville": "",
-        "departement": ""
-      },
-      "lieuNom": "Landes",
-      "commune": null,
-      "comptes": {
-        "instagram": [],
-        "x": [],
-        "bluesky": [],
-        "threads": [],
-        "facebook": []
-      },
-      "comptesV": 4
-    },
-    "previewSent": false
   }
 ]

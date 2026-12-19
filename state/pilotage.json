@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-19T15:53:17.303Z",
+  "genereLe": "2026-12-19T16:00:42.685Z",
   "jour": "2026-12-19",
   "reseaux": {
     "instagram": {
@@ -104,11 +104,11 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 2,
-      "semaine": 23,
-      "total": 152,
-      "dernier": "2026-12-19T12:10:34.566Z",
-      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1833384648787415"
+      "aujourdhui": 3,
+      "semaine": 24,
+      "total": 153,
+      "dernier": "2026-12-19T16:06:00.847Z",
+      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1833618858763994"
     },
     "threads": {
       "actif": true,
@@ -184,7 +184,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36698",
       "titre": "Poitiers-Montmorillon, des rails neufs gondolés par la sécheresse",
       "lien": "https://passion-aquitaine.ouest-france.fr/poitiers-montmorillon-rails-secheresse-argile/",
-      "at": "2026-12-19T13:30:25.584Z",
+      "at": "2026-12-19T16:06:00.847Z",
       "reseaux": {
         "threads": {
           "texte": "Posés il y a moins d’un an, les rails de la ligne Poitiers-Montmorillon ont gondolé sur 24 km à cause de la sécheresse.",
@@ -193,6 +193,14 @@
           "reponse": "👉 Tous les détails : https://passion-aquitaine.ouest-france.fr/poitiers-montmorillon-rails-secheresse-argile/",
           "sujet": "Poitiers",
           "publieLe": "2026-12-19T13:30:25.584Z"
+        },
+        "facebook": {
+          "texte": "Posés il y a moins d’un an, les rails de la ligne Poitiers-Montmorillon ont gondolé sur 24 km à cause de la sécheresse.\nL’article en commentaire 👇🏻",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261219-7ccc22fd-fb.jpg?v=7974093e",
+          "mode": "photo",
+          "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/poitiers-montmorillon-rails-secheresse-argile/",
+          "sujet": null,
+          "publieLe": "2026-12-19T16:06:00.847Z"
         }
       }
     },
@@ -391,6 +399,16 @@
   ],
   "publications": [
     {
+      "channel": "facebook",
+      "at": "2026-12-19T16:06:00.847Z",
+      "titre": "Poitiers-Montmorillon, des rails neufs gondolés par la sécheresse",
+      "lien": "https://passion-aquitaine.ouest-france.fr/poitiers-montmorillon-rails-secheresse-argile/",
+      "lienPost": "https://www.facebook.com/1720946116697936/posts/1833618858763994",
+      "format": "photo",
+      "texte": "Posés il y a moins d’un an, les rails de la ligne Poitiers-Montmorillon ont gondolé sur 24 km à cause de la sécheresse.\nL’article en commentaire 👇🏻",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261219-7ccc22fd-fb.jpg?v=7974093e"
+    },
+    {
       "channel": "threads",
       "at": "2026-12-19T13:30:25.584Z",
       "titre": "Poitiers-Montmorillon, des rails neufs gondolés par la sécheresse",
@@ -479,28 +497,9 @@
       "format": "photo",
       "texte": "Les dauphins tués dans les filets du golfe de Gascogne avaient mangé sardines et anchois, pas le poisson des pêcheurs 🐬\nL’article en commentaire 👇🏻",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261218-98ca63ca-fb.jpg?v=2152324f"
-    },
-    {
-      "channel": "instagram",
-      "at": "2026-12-18T18:29:20.171Z",
-      "titre": "Près de 10 millions d’euros, Oléron fait plier Airbnb et Booking",
-      "lien": "https://passion-aquitaine.ouest-france.fr/oleron-taxe-sejour-airbnb-booking-leboncoin/",
-      "lienPost": "https://www.instagram.com/p/DhGZhvcjzUr/",
-      "format": null,
-      "texte": "Booking, Airbnb, Leboncoin, l’île d’Oléron a fait condamner les trois géants de la location pour près de 10 millions d’euros d’amendes 💶\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Oleron #Economie #NouvelleAquitaine",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261218-e8d58c80-1.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-19T16:03:00.000Z",
-      "prochainPassage": "2026-12-19T16:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Poitiers-Montmorillon, des rails neufs gondolés par la sécheresse"
-    },
     {
       "channel": "bluesky",
       "dueAt": "2026-12-19T17:11:03.997Z",
@@ -873,7 +872,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-19T15:53:24.201Z",
+    "genereLe": "2026-12-19T16:06:05.172Z",
     "posts": 190,
     "parReseau": {
       "facebook": {
@@ -1080,7 +1079,7 @@
       "threads": 56,
       "x": 7,
       "instagram": 45,
-      "facebook": 46,
+      "facebook": 47,
       "bluesky": 56
     },
     "abonnes": {

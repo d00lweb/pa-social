@@ -15049,5 +15049,66 @@
       "reponse": "📍 L'histoire complète : https://passion-aquitaine.ouest-france.fr/correze-agriculteurs-successeur-reprise-fermes/",
       "sujet": null
     }
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36522",
+    "channel": "instagram",
+    "at": "2026-12-19T21:29:37.335Z",
+    "mediaId": "18028805672930027",
+    "titre": "Après les incendies en Gironde, cet oiseau rare renaît des cendres",
+    "lien": "https://passion-aquitaine.ouest-france.fr/megafeu-saumos-courlis-cendre-landiras-oiseaux/",
+    "lienPost": "https://www.instagram.com/p/DhJS8RLGJ7j/",
+    "format": null,
+    "mention": true,
+    "tags": {
+      "poses": [
+        {
+          "handle": "pnr_landes_de_gascogne",
+          "nom": "Parc naturel régional des Landes de Gascogne",
+          "echelon": "sujet",
+          "role": "acteur",
+          "preuve": 3,
+          "abonnes": 4631
+        },
+        {
+          "handle": "departementgironde",
+          "nom": "Département de la Gironde",
+          "echelon": "sujet",
+          "role": "acteur",
+          "preuve": 3,
+          "abonnes": 29740
+        },
+        {
+          "handle": "lpo.aquitaine",
+          "nom": "LPO Aquitaine",
+          "echelon": "theme",
+          "role": "theme",
+          "preuve": 3,
+          "abonnes": null
+        }
+      ],
+      "refuses": [],
+      "incertains": []
+    },
+    "collaborateurs": [
+      "departementgironde",
+      "pnr_landes_de_gascogne",
+      "lpo.aquitaine"
+    ],
+    "apercu": {
+      "texte": "Absent depuis des décennies, le courlis cendré 🐦 réapparaît sur les pins brûlés de Landiras.\n⠀\nTrois oiseaux repérés par la LPO à Saint-Magne et Belin-Béliet, une espèce classée vulnérable. En 1949 déjà, le feu avait rendu aux courlis leur lande, dans les Landes de Gascogne.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Gironde #CourlisCendre #Biodiversite",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261210-3e659872-1.jpg",
+      "mode": null,
+      "reponse": null,
+      "sujet": null
+    },
+    "invitations": {
+      "le": "2026-12-19T21:20:46.215Z",
+      "etats": {
+        "departementgironde": "attente",
+        "pnr_landes_de_gascogne": "attente",
+        "lpo.aquitaine": "attente"
+      }
+    }
   }
 ]

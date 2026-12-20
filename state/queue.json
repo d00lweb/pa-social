@@ -960,7 +960,7 @@
           {
             "nom": "Rochefort",
             "handle": "villederochefort",
-            "abonnes": 7743,
+            "abonnes": 7856,
             "preuve": 3,
             "role": "sujet",
             "echelon": "sujet",
@@ -970,7 +970,7 @@
           {
             "nom": "Rochefort Océan",
             "handle": "rochefortagglo",
-            "abonnes": 2374,
+            "abonnes": 2424,
             "preuve": 3,
             "role": "source",
             "echelon": "sujet",
@@ -980,12 +980,12 @@
           {
             "nom": "Corderie royale",
             "handle": "lacorderieroyale_cim",
-            "abonnes": 3169,
+            "abonnes": 3173,
             "preuve": 3,
             "role": "theme",
             "echelon": "sujet",
             "type": "lieu",
-            "inviter": 4
+            "inviter": 5
           },
           {
             "nom": "Rochefort Tourisme",
@@ -996,6 +996,17 @@
             "echelon": "commune",
             "thematique": true,
             "nature": "tourisme",
+            "inviter": 4
+          },
+          {
+            "nom": "Infiniment Charentes",
+            "handle": "infinimentcharentes",
+            "abonnes": 27684,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true,
+            "tourisme": true,
             "inviter": 3
           },
           {
@@ -1006,8 +1017,7 @@
             "role": "theme",
             "echelon": "theme",
             "thematique": true,
-            "theme": "la-rochelle",
-            "inviter": 5
+            "theme": "la-rochelle"
           },
           {
             "handle": "fondationdupatrimoine",
@@ -1018,16 +1028,6 @@
             "echelon": "theme",
             "thematique": true,
             "theme": "patrimoine-et-archeologie"
-          },
-          {
-            "handle": "lpo_officiel",
-            "nom": "LPO (siège à Rochefort)",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "theme",
-            "echelon": "theme",
-            "thematique": true,
-            "theme": "oiseaux-et-biodiversite"
           }
         ],
         "x": [],
@@ -1035,7 +1035,7 @@
         "threads": [],
         "facebook": []
       },
-      "comptesV": 3
+      "comptesV": 4
     },
     "previewSent": false,
     "prevuInitialement": 1797246394687,
@@ -1044,230 +1044,6 @@
       "non": "2 photo(s) créditée(s), il en faut 3",
       "le": "2026-12-17T18:08:25.475Z"
     }
-  },
-  {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36511",
-    "channel": "facebook",
-    "dueAt": 1797750317630,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "À Rochefort, la LPO protège les oiseaux dans une fonderie à canon",
-      "link": "https://passion-aquitaine.ouest-france.fr/rochefort-fonderie-canons-lpo-monument-historique/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36511",
-      "pubDate": "Tue, 08 Dec 2026 06:30:44 +0000",
-      "date": 1796711444000,
-      "categories": [
-        "Actus",
-        "Animaux",
-        "Charente-Maritime",
-        "Nature"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/fonderies-rochefort-lpo.jpg",
-      "description": "À Rochefort, la fonderie où Louis XIV faisait couler ses canons abrite le siège national de la LPO et est aujou’d’hui monument historique."
-    },
-    "dossier": {
-      "nature": "actu",
-      "sensible": false,
-      "rubrique": "Rochefort",
-      "visuel": {
-        "titre": "La LPO protège les oiseaux dans une fonderie à canon",
-        "surlignage": "fonderie à canon",
-        "description": "Construite en 1668 pour couler l’artillerie des vaisseaux de Louis XIV, l’ancienne fonderie de l’arsenal abrite le siège national de la LPO. Elle vient d’être inscrite aux monuments historiques.",
-        "texte_alternatif": "L’ancienne fonderie royale de l’arsenal de Rochefort, rue du Docteur-Pujos, où la Ligue pour la protection des oiseaux a installé son siège national, désormais monument historique.",
-        "essentiel": [
-          {
-            "gros": "1668",
-            "texte": "année où sort de terre la fonderie de l’arsenal de Rochefort"
-          },
-          {
-            "gros": "20 octobre 2026",
-            "texte": "arrêté inscrivant l’ancienne fonderie au titre des monuments historiques"
-          },
-          {
-            "gros": "2009",
-            "texte": "inauguration du siège national de la LPO dans l’ancienne friche"
-          }
-        ],
-        "sujet": "Une fonderie royale devenue siège de la LPO",
-        "accroche": "Née en 1912 pour sauver les macareux des Sept-Îles, la LPO attendait depuis 2009 que son siège soit protégé."
-      },
-      "entites": [
-        {
-          "nom": "LPO",
-          "role": "sujet",
-          "type": "organisation"
-        },
-        {
-          "nom": "Rochefort",
-          "role": "sujet",
-          "type": "lieu"
-        },
-        {
-          "nom": "Rochefort Océan",
-          "role": "source",
-          "type": "organisation"
-        },
-        {
-          "nom": "Corderie royale",
-          "role": "theme",
-          "type": "lieu"
-        },
-        {
-          "nom": "Hermione",
-          "role": "theme",
-          "type": "lieu"
-        },
-        {
-          "nom": "Fort Boyard",
-          "role": "theme",
-          "type": "lieu"
-        }
-      ],
-      "domaines": [
-        "ornithologie",
-        "patrimoine"
-      ],
-      "tags": {
-        "ton": "normal",
-        "commune": true,
-        "tourisme": true
-      },
-      "comptes_theme": [
-        "lpo_officiel",
-        "rochefortocean",
-        "lacorderieroyale_cim",
-        "fondationdupatrimoine"
-      ],
-      "lieu": null,
-      "instagram": {
-        "texte": "🐦 Des canons pour les vaisseaux de Louis XIV, puis des défenseurs des oiseaux : même adresse à Rochefort.\nL’ancienne fonderie de l’arsenal, bâtie en 1668, abrite le siège national de la LPO et devient monument historique. Ses abords forment un refuge LPO ouvert au public lors des Journées du patrimoine.",
-        "hashtags": [
-          "#Rochefort",
-          "#LPO",
-          "#Patrimoine"
-        ]
-      },
-      "facebook": {
-        "texte": "Rue du Docteur-Pujos à Rochefort, les visiteurs des Journées du patrimoine découvrent un refuge LPO 🕊️"
-      },
-      "bluesky": {
-        "texte": "À Rochefort, sous les oiseaux peints de la façade du siège de la LPO, 🪶 des fondeurs coulaient jadis l’artillerie des vaisseaux du roi. Le bâtiment de 1668 vient d’entrer aux monuments historiques.",
-        "hashtag": "#Rochefort"
-      },
-      "threads": {
-        "texte": "Imaginez les fours, les fosses de métal en fusion, les canons qui partent armer la flotte du Roi-Soleil. Aujourd’hui, dans ces mêmes murs de Rochefort, des naturalistes veillent sur les macareux et les hirondelles. La LPO a racheté la friche, l’a restaurée, et l’ancienne fonderie est désormais monument historique 🕊️",
-        "sujet": "Rochefort"
-      },
-      "x": {
-        "texte": "💣 Que fabriquait-on dans le siège national de la LPO ? Des canons pour Louis XIV. La fonderie de l’arsenal de Rochefort, bâtie en 1668, est désormais monument historique."
-      },
-      "source": "ia",
-      "promptVersion": 17,
-      "model": "claude-opus-5-5",
-      "usage": {
-        "input": 17368,
-        "output": 1383
-      },
-      "angles": {
-        "instagram": "effet de surprise",
-        "facebook": "bénéfice pour le lecteur",
-        "bluesky": "détail méconnu",
-        "threads": "image évocatrice",
-        "x": "question intrigante"
-      },
-      "lieuSource": {
-        "precis": "Ancienne fonderie de l'arsenal de Rochefort",
-        "ville": "Rochefort",
-        "departement": "Charente-Maritime"
-      },
-      "lieuNom": "Ancienne fonderie de l'arsenal de Rochefort",
-      "commune": "Rochefort",
-      "comptes": {
-        "instagram": [
-          {
-            "nom": "Rochefort",
-            "handle": "villederochefort",
-            "abonnes": 7743,
-            "preuve": 3,
-            "role": "sujet",
-            "echelon": "sujet",
-            "type": "lieu",
-            "inviter": 1
-          },
-          {
-            "nom": "Rochefort Océan",
-            "handle": "rochefortagglo",
-            "abonnes": 2374,
-            "preuve": 3,
-            "role": "source",
-            "echelon": "sujet",
-            "type": "organisation",
-            "inviter": 2
-          },
-          {
-            "nom": "Corderie royale",
-            "handle": "lacorderieroyale_cim",
-            "abonnes": 3169,
-            "preuve": 3,
-            "role": "theme",
-            "echelon": "sujet",
-            "type": "lieu",
-            "inviter": 4
-          },
-          {
-            "nom": "Rochefort Tourisme",
-            "handle": "rocheforttourisme",
-            "abonnes": 2096,
-            "preuve": 2,
-            "role": "commune",
-            "echelon": "commune",
-            "thematique": true,
-            "nature": "tourisme",
-            "inviter": 3
-          },
-          {
-            "handle": "rochefortocean",
-            "nom": "Rochefort Océan",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "theme",
-            "echelon": "theme",
-            "thematique": true,
-            "theme": "la-rochelle",
-            "inviter": 5
-          },
-          {
-            "handle": "fondationdupatrimoine",
-            "nom": "Fondation du patrimoine",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "theme",
-            "echelon": "theme",
-            "thematique": true,
-            "theme": "patrimoine-et-archeologie"
-          },
-          {
-            "handle": "lpo_officiel",
-            "nom": "LPO (siège à Rochefort)",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "theme",
-            "echelon": "theme",
-            "thematique": true,
-            "theme": "oiseaux-et-biodiversite"
-          }
-        ],
-        "x": [],
-        "bluesky": [],
-        "threads": [],
-        "facebook": []
-      },
-      "comptesV": 3
-    },
-    "previewSent": false,
-    "prevuInitialement": 1797150202970,
-    "raison": "un autre post occupait déjà ce créneau"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36591",
@@ -3742,59 +3518,152 @@
     "dossier": {
       "nature": "actu",
       "sensible": false,
+      "perime": "",
       "rubrique": "Béarn",
-      "entites": [],
+      "visuel": {
+        "titre": "Près de Pau, ces riverains flairent les usines comme des parfumeurs",
+        "surlignage": "parfumeurs",
+        "description": "Autour des usines de Lacq, l’odeur la plus signalée par les riverains évoque le pain et le biscuit. Un observatoire de « nez » formés traque les odeurs industrielles depuis dix ans.",
+        "texte_alternatif": "Des riverains du bassin de Lacq, dans le Béarn, formés comme des parfumeurs pour reconnaître et signaler les odeurs des usines.",
+        "essentiel": [
+          {
+            "gros": "1 241",
+            "texte": "signalements d’odeurs reçus par Atmo en 2025 autour du bassin de Lacq"
+          },
+          {
+            "gros": "15 %",
+            "texte": "des alertes des riverains non formés évoquent le pain et le biscuit"
+          },
+          {
+            "gros": "32 heures",
+            "texte": "de formation gratuite pour devenir un nez de l’observatoire de Lacq"
+          }
+        ],
+        "sujet": "Les nez qui traquent les odeurs des usines de Lacq",
+        "accroche": "L’acétylpyrazine, molécule qui donne l’odeur de croûte de pain, domine désormais devant les notes soufrées."
+      },
+      "entites": [
+        {
+          "nom": "Observatoire des odeurs du bassin de Lacq",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Atmo Nouvelle-Aquitaine",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "SignalAir",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Lacq",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Mourenx",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Caremag",
+          "role": "acteur",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "pollution",
+        "environnement"
+      ],
       "tags": {
         "ton": "normal",
-        "commune": false,
+        "commune": true,
         "tourisme": false
       },
       "comptes_theme": [],
       "lieu": null,
-      "visuel": {
-        "titre": "Près de Pau, ces riverains flairent les usines comme des parfumeurs",
-        "surlignage": "Pau",
-        "description": "Au pied des usines de Lacq, l’odeur que les riverains signalent le plus évoque le pain. Un paradoxe révélé par des habitants - parfumeurs.",
-        "texte_alternatif": "Béarn : Près de Pau, ces riverains flairent les usines comme des parfumeurs",
-        "sujet": "",
-        "essentiel": [],
-        "accroche": ""
-      },
       "instagram": {
-        "texte": "Au pied des usines de Lacq, l’odeur que les riverains signalent le plus évoque le pain. Un paradoxe révélé par des habitants - parfumeurs 🏞️",
+        "texte": "Lacq, ses cheminées… et une odeur de pain que les riverains signalent avant le soufre 🥖\nDans le Béarn, des habitants formés comme des parfumeurs identifient les odeurs des usines et les signalent en temps réel. Leur observatoire fête ses dix ans, et leurs alertes ont déjà mené les industriels jusqu’à des fuites.",
         "hashtags": [
-          "#Bearn",
-          "#Nature",
-          "#NouvelleAquitaine"
+          "#Béarn",
+          "#Lacq",
+          "#QualitéDeLAir"
         ]
       },
       "facebook": {
-        "texte": "Au pied des usines de Lacq, l’odeur que les riverains signalent le plus évoque le pain 🏞️"
+        "texte": "Autour des usines de Lacq, l’odeur la plus signalée n’est ni le gaz ni l’œuf pourri, mais le pain 🥐"
       },
       "bluesky": {
-        "texte": "Au pied des usines de Lacq, l’odeur que les riverains signalent le plus évoque le pain. Un paradoxe révélé par des habitants - parfumeurs 🏞️",
-        "hashtag": "#Bearn"
+        "texte": "Habitant du Béarn, vous pouvez devenir un « nez » : 32 heures de formation gratuite pour nommer précisément une odeur d’usine et aider à remonter jusqu’à une fuite autour de Lacq 👃",
+        "hashtag": "#Béarn"
       },
       "threads": {
-        "texte": "Au pied des usines de Lacq, l’odeur que les riverains signalent le plus évoque le pain. Un paradoxe révélé par des habitants - parfumeurs 🏞️",
+        "texte": "🧪 Le THT, référent des notes soufrées chez les nez de Lacq, n’est autre que l’odorant ajouté au gaz de ville pour repérer les fuites. Et pour la première fois, ces notes reculent derrière la famille « pyrogénée », celle de l’odeur de croûte de pain. Dix ans que ces riverains béarnais s’entraînent avec des languettes, comme en parfumerie. Vous sauriez reconnaître une odeur d’usine ?",
         "sujet": "Béarn"
       },
       "x": {
-        "texte": "Au pied des usines de Lacq, l’odeur que les riverains signalent le plus évoque le pain 🏞️"
+        "texte": "Des languettes de papier qui passent de main en main, comme chez un parfumeur 👃 Sauf qu’à Lacq, ces riverains apprennent à reconnaître les odeurs des usines, et leurs alertes ont déjà permis de trouver des fuites."
       },
-      "source": "regles",
+      "source": "ia",
+      "promptVersion": 19,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 16999,
+        "output": 1371
+      },
+      "angles": {
+        "instagram": "lieu en tête",
+        "facebook": "effet de surprise",
+        "bluesky": "bénéfice pour le lecteur",
+        "threads": "détail méconnu",
+        "x": "image évocatrice"
+      },
       "lieuSource": {
-        "precis": "",
-        "ville": "",
-        "departement": "Béarn"
+        "precis": "Bassin de Lacq",
+        "ville": "Lacq",
+        "departement": "Pyrénées-Atlantiques"
       },
-      "lieuNom": "Béarn",
-      "commune": null,
+      "lieuNom": "Bassin de Lacq",
+      "commune": "Lacq",
       "comptes": {
-        "instagram": [],
+        "instagram": [
+          {
+            "nom": "Atmo Nouvelle-Aquitaine",
+            "handle": "atmonouvelleaquitaine",
+            "abonnes": 894,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          }
+        ],
         "x": [],
-        "bluesky": [],
-        "threads": [],
+        "bluesky": [
+          {
+            "nom": "Atmo Nouvelle-Aquitaine",
+            "handle": "atmona.bsky.social",
+            "abonnes": 105,
+            "preuve": 1,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Atmo Nouvelle-Aquitaine",
+            "handle": "atmonouvelleaquitaine",
+            "abonnes": 894,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
         "facebook": []
       },
       "comptesV": 4
@@ -3824,59 +3693,152 @@
     "dossier": {
       "nature": "actu",
       "sensible": false,
+      "perime": "",
       "rubrique": "Béarn",
-      "entites": [],
+      "visuel": {
+        "titre": "Près de Pau, ces riverains flairent les usines comme des parfumeurs",
+        "surlignage": "parfumeurs",
+        "description": "Autour des usines de Lacq, l’odeur la plus signalée par les riverains évoque le pain et le biscuit. Un observatoire de « nez » formés traque les odeurs industrielles depuis dix ans.",
+        "texte_alternatif": "Des riverains du bassin de Lacq, dans le Béarn, formés comme des parfumeurs pour reconnaître et signaler les odeurs des usines.",
+        "essentiel": [
+          {
+            "gros": "1 241",
+            "texte": "signalements d’odeurs reçus par Atmo en 2025 autour du bassin de Lacq"
+          },
+          {
+            "gros": "15 %",
+            "texte": "des alertes des riverains non formés évoquent le pain et le biscuit"
+          },
+          {
+            "gros": "32 heures",
+            "texte": "de formation gratuite pour devenir un nez de l’observatoire de Lacq"
+          }
+        ],
+        "sujet": "Les nez qui traquent les odeurs des usines de Lacq",
+        "accroche": "L’acétylpyrazine, molécule qui donne l’odeur de croûte de pain, domine désormais devant les notes soufrées."
+      },
+      "entites": [
+        {
+          "nom": "Observatoire des odeurs du bassin de Lacq",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Atmo Nouvelle-Aquitaine",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "SignalAir",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Lacq",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Mourenx",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Caremag",
+          "role": "acteur",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "pollution",
+        "environnement"
+      ],
       "tags": {
         "ton": "normal",
-        "commune": false,
+        "commune": true,
         "tourisme": false
       },
       "comptes_theme": [],
       "lieu": null,
-      "visuel": {
-        "titre": "Près de Pau, ces riverains flairent les usines comme des parfumeurs",
-        "surlignage": "Pau",
-        "description": "Au pied des usines de Lacq, l’odeur que les riverains signalent le plus évoque le pain. Un paradoxe révélé par des habitants - parfumeurs.",
-        "texte_alternatif": "Béarn : Près de Pau, ces riverains flairent les usines comme des parfumeurs",
-        "sujet": "",
-        "essentiel": [],
-        "accroche": ""
-      },
       "instagram": {
-        "texte": "Au pied des usines de Lacq, l’odeur que les riverains signalent le plus évoque le pain. Un paradoxe révélé par des habitants - parfumeurs 🏞️",
+        "texte": "Lacq, ses cheminées… et une odeur de pain que les riverains signalent avant le soufre 🥖\nDans le Béarn, des habitants formés comme des parfumeurs identifient les odeurs des usines et les signalent en temps réel. Leur observatoire fête ses dix ans, et leurs alertes ont déjà mené les industriels jusqu’à des fuites.",
         "hashtags": [
-          "#Bearn",
-          "#Nature",
-          "#NouvelleAquitaine"
+          "#Béarn",
+          "#Lacq",
+          "#QualitéDeLAir"
         ]
       },
       "facebook": {
-        "texte": "Au pied des usines de Lacq, l’odeur que les riverains signalent le plus évoque le pain 🏞️"
+        "texte": "Autour des usines de Lacq, l’odeur la plus signalée n’est ni le gaz ni l’œuf pourri, mais le pain 🥐"
       },
       "bluesky": {
-        "texte": "Au pied des usines de Lacq, l’odeur que les riverains signalent le plus évoque le pain. Un paradoxe révélé par des habitants - parfumeurs 🏞️",
-        "hashtag": "#Bearn"
+        "texte": "Habitant du Béarn, vous pouvez devenir un « nez » : 32 heures de formation gratuite pour nommer précisément une odeur d’usine et aider à remonter jusqu’à une fuite autour de Lacq 👃",
+        "hashtag": "#Béarn"
       },
       "threads": {
-        "texte": "Au pied des usines de Lacq, l’odeur que les riverains signalent le plus évoque le pain. Un paradoxe révélé par des habitants - parfumeurs 🏞️",
+        "texte": "🧪 Le THT, référent des notes soufrées chez les nez de Lacq, n’est autre que l’odorant ajouté au gaz de ville pour repérer les fuites. Et pour la première fois, ces notes reculent derrière la famille « pyrogénée », celle de l’odeur de croûte de pain. Dix ans que ces riverains béarnais s’entraînent avec des languettes, comme en parfumerie. Vous sauriez reconnaître une odeur d’usine ?",
         "sujet": "Béarn"
       },
       "x": {
-        "texte": "Au pied des usines de Lacq, l’odeur que les riverains signalent le plus évoque le pain 🏞️"
+        "texte": "Des languettes de papier qui passent de main en main, comme chez un parfumeur 👃 Sauf qu’à Lacq, ces riverains apprennent à reconnaître les odeurs des usines, et leurs alertes ont déjà permis de trouver des fuites."
       },
-      "source": "regles",
+      "source": "ia",
+      "promptVersion": 19,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 16999,
+        "output": 1371
+      },
+      "angles": {
+        "instagram": "lieu en tête",
+        "facebook": "effet de surprise",
+        "bluesky": "bénéfice pour le lecteur",
+        "threads": "détail méconnu",
+        "x": "image évocatrice"
+      },
       "lieuSource": {
-        "precis": "",
-        "ville": "",
-        "departement": "Béarn"
+        "precis": "Bassin de Lacq",
+        "ville": "Lacq",
+        "departement": "Pyrénées-Atlantiques"
       },
-      "lieuNom": "Béarn",
-      "commune": null,
+      "lieuNom": "Bassin de Lacq",
+      "commune": "Lacq",
       "comptes": {
-        "instagram": [],
+        "instagram": [
+          {
+            "nom": "Atmo Nouvelle-Aquitaine",
+            "handle": "atmonouvelleaquitaine",
+            "abonnes": 894,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          }
+        ],
         "x": [],
-        "bluesky": [],
-        "threads": [],
+        "bluesky": [
+          {
+            "nom": "Atmo Nouvelle-Aquitaine",
+            "handle": "atmona.bsky.social",
+            "abonnes": 105,
+            "preuve": 1,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Atmo Nouvelle-Aquitaine",
+            "handle": "atmonouvelleaquitaine",
+            "abonnes": 894,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
         "facebook": []
       },
       "comptesV": 4
@@ -3906,141 +3868,152 @@
     "dossier": {
       "nature": "actu",
       "sensible": false,
+      "perime": "",
       "rubrique": "Béarn",
-      "entites": [],
-      "tags": {
-        "ton": "normal",
-        "commune": false,
-        "tourisme": false
-      },
-      "comptes_theme": [],
-      "lieu": null,
       "visuel": {
         "titre": "Près de Pau, ces riverains flairent les usines comme des parfumeurs",
-        "surlignage": "Pau",
-        "description": "Au pied des usines de Lacq, l’odeur que les riverains signalent le plus évoque le pain. Un paradoxe révélé par des habitants - parfumeurs.",
-        "texte_alternatif": "Béarn : Près de Pau, ces riverains flairent les usines comme des parfumeurs",
-        "sujet": "",
-        "essentiel": [],
-        "accroche": ""
+        "surlignage": "parfumeurs",
+        "description": "Autour des usines de Lacq, l’odeur la plus signalée par les riverains évoque le pain et le biscuit. Un observatoire de « nez » formés traque les odeurs industrielles depuis dix ans.",
+        "texte_alternatif": "Des riverains du bassin de Lacq, dans le Béarn, formés comme des parfumeurs pour reconnaître et signaler les odeurs des usines.",
+        "essentiel": [
+          {
+            "gros": "1 241",
+            "texte": "signalements d’odeurs reçus par Atmo en 2025 autour du bassin de Lacq"
+          },
+          {
+            "gros": "15 %",
+            "texte": "des alertes des riverains non formés évoquent le pain et le biscuit"
+          },
+          {
+            "gros": "32 heures",
+            "texte": "de formation gratuite pour devenir un nez de l’observatoire de Lacq"
+          }
+        ],
+        "sujet": "Les nez qui traquent les odeurs des usines de Lacq",
+        "accroche": "L’acétylpyrazine, molécule qui donne l’odeur de croûte de pain, domine désormais devant les notes soufrées."
       },
-      "instagram": {
-        "texte": "Au pied des usines de Lacq, l’odeur que les riverains signalent le plus évoque le pain. Un paradoxe révélé par des habitants - parfumeurs 🏞️",
-        "hashtags": [
-          "#Bearn",
-          "#Nature",
-          "#NouvelleAquitaine"
-        ]
-      },
-      "facebook": {
-        "texte": "Au pied des usines de Lacq, l’odeur que les riverains signalent le plus évoque le pain 🏞️"
-      },
-      "bluesky": {
-        "texte": "Au pied des usines de Lacq, l’odeur que les riverains signalent le plus évoque le pain. Un paradoxe révélé par des habitants - parfumeurs 🏞️",
-        "hashtag": "#Bearn"
-      },
-      "threads": {
-        "texte": "Au pied des usines de Lacq, l’odeur que les riverains signalent le plus évoque le pain. Un paradoxe révélé par des habitants - parfumeurs 🏞️",
-        "sujet": "Béarn"
-      },
-      "x": {
-        "texte": "Au pied des usines de Lacq, l’odeur que les riverains signalent le plus évoque le pain 🏞️"
-      },
-      "source": "regles",
-      "lieuSource": {
-        "precis": "",
-        "ville": "",
-        "departement": "Béarn"
-      },
-      "lieuNom": "Béarn",
-      "commune": null,
-      "comptes": {
-        "instagram": [],
-        "x": [],
-        "bluesky": [],
-        "threads": [],
-        "facebook": []
-      },
-      "comptesV": 4
-    },
-    "previewSent": false
-  },
-  {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36755",
-    "channel": "threads",
-    "dueAt": 1797750800483,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "Près de Pau, ces riverains flairent les usines comme des parfumeurs",
-      "link": "https://passion-aquitaine.ouest-france.fr/lacq-odeur-pain-riverains-usines/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36755",
-      "pubDate": "Sun, 20 Dec 2026 06:30:37 +0000",
-      "date": 1797748237000,
-      "categories": [
-        "Actus",
-        "Béarn",
-        "Pyrénées-Atlantiques"
+      "entites": [
+        {
+          "nom": "Observatoire des odeurs du bassin de Lacq",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Atmo Nouvelle-Aquitaine",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "SignalAir",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Lacq",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Mourenx",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Caremag",
+          "role": "acteur",
+          "type": "organisation"
+        }
       ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/usines-lacq.jpg",
-      "description": "Au pied des usines de Lacq, l’odeur que les riverains signalent le plus évoque le pain. Un paradoxe révélé par des habitants - parfumeurs."
-    },
-    "dossier": {
-      "nature": "actu",
-      "sensible": false,
-      "rubrique": "Béarn",
-      "entites": [],
+      "domaines": [
+        "pollution",
+        "environnement"
+      ],
       "tags": {
         "ton": "normal",
-        "commune": false,
+        "commune": true,
         "tourisme": false
       },
       "comptes_theme": [],
       "lieu": null,
-      "visuel": {
-        "titre": "Près de Pau, ces riverains flairent les usines comme des parfumeurs",
-        "surlignage": "Pau",
-        "description": "Au pied des usines de Lacq, l’odeur que les riverains signalent le plus évoque le pain. Un paradoxe révélé par des habitants - parfumeurs.",
-        "texte_alternatif": "Béarn : Près de Pau, ces riverains flairent les usines comme des parfumeurs",
-        "sujet": "",
-        "essentiel": [],
-        "accroche": ""
-      },
       "instagram": {
-        "texte": "Au pied des usines de Lacq, l’odeur que les riverains signalent le plus évoque le pain. Un paradoxe révélé par des habitants - parfumeurs 🏞️",
+        "texte": "Lacq, ses cheminées… et une odeur de pain que les riverains signalent avant le soufre 🥖\nDans le Béarn, des habitants formés comme des parfumeurs identifient les odeurs des usines et les signalent en temps réel. Leur observatoire fête ses dix ans, et leurs alertes ont déjà mené les industriels jusqu’à des fuites.",
         "hashtags": [
-          "#Bearn",
-          "#Nature",
-          "#NouvelleAquitaine"
+          "#Béarn",
+          "#Lacq",
+          "#QualitéDeLAir"
         ]
       },
       "facebook": {
-        "texte": "Au pied des usines de Lacq, l’odeur que les riverains signalent le plus évoque le pain 🏞️"
+        "texte": "Autour des usines de Lacq, l’odeur la plus signalée n’est ni le gaz ni l’œuf pourri, mais le pain 🥐"
       },
       "bluesky": {
-        "texte": "Au pied des usines de Lacq, l’odeur que les riverains signalent le plus évoque le pain. Un paradoxe révélé par des habitants - parfumeurs 🏞️",
-        "hashtag": "#Bearn"
+        "texte": "Habitant du Béarn, vous pouvez devenir un « nez » : 32 heures de formation gratuite pour nommer précisément une odeur d’usine et aider à remonter jusqu’à une fuite autour de Lacq 👃",
+        "hashtag": "#Béarn"
       },
       "threads": {
-        "texte": "Au pied des usines de Lacq, l’odeur que les riverains signalent le plus évoque le pain. Un paradoxe révélé par des habitants - parfumeurs 🏞️",
+        "texte": "🧪 Le THT, référent des notes soufrées chez les nez de Lacq, n’est autre que l’odorant ajouté au gaz de ville pour repérer les fuites. Et pour la première fois, ces notes reculent derrière la famille « pyrogénée », celle de l’odeur de croûte de pain. Dix ans que ces riverains béarnais s’entraînent avec des languettes, comme en parfumerie. Vous sauriez reconnaître une odeur d’usine ?",
         "sujet": "Béarn"
       },
       "x": {
-        "texte": "Au pied des usines de Lacq, l’odeur que les riverains signalent le plus évoque le pain 🏞️"
+        "texte": "Des languettes de papier qui passent de main en main, comme chez un parfumeur 👃 Sauf qu’à Lacq, ces riverains apprennent à reconnaître les odeurs des usines, et leurs alertes ont déjà permis de trouver des fuites."
       },
-      "source": "regles",
+      "source": "ia",
+      "promptVersion": 19,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 16999,
+        "output": 1371
+      },
+      "angles": {
+        "instagram": "lieu en tête",
+        "facebook": "effet de surprise",
+        "bluesky": "bénéfice pour le lecteur",
+        "threads": "détail méconnu",
+        "x": "image évocatrice"
+      },
       "lieuSource": {
-        "precis": "",
-        "ville": "",
-        "departement": "Béarn"
+        "precis": "Bassin de Lacq",
+        "ville": "Lacq",
+        "departement": "Pyrénées-Atlantiques"
       },
-      "lieuNom": "Béarn",
-      "commune": null,
+      "lieuNom": "Bassin de Lacq",
+      "commune": "Lacq",
       "comptes": {
-        "instagram": [],
+        "instagram": [
+          {
+            "nom": "Atmo Nouvelle-Aquitaine",
+            "handle": "atmonouvelleaquitaine",
+            "abonnes": 894,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          }
+        ],
         "x": [],
-        "bluesky": [],
-        "threads": [],
+        "bluesky": [
+          {
+            "nom": "Atmo Nouvelle-Aquitaine",
+            "handle": "atmona.bsky.social",
+            "abonnes": 105,
+            "preuve": 1,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Atmo Nouvelle-Aquitaine",
+            "handle": "atmonouvelleaquitaine",
+            "abonnes": 894,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
         "facebook": []
       },
       "comptesV": 4

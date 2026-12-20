@@ -368,6 +368,10 @@ export async function decrireEnseignes(pseudos, nom, outils) {
 export async function identifier(entite, { contexte = '', liens = { sites: [], instagram: [] }, image = null, enseignes = [], outils, log = () => {} }) {
   const table = depuisTable(entite.nom) ?? {};
   const fiche = await outils.fiche(entite.nom, contexte);
+  if (fiche?.politique) {
+    log(`   « ${entite.nom} » : élu ou parti selon Wikidata, jamais tagué`);
+    return { instagram: [], x: [], threads: [], bluesky: [], facebook: [], site: null };
+  }
   // le site officiel : celui de la fiche, sinon le lien de l'article dont l'adresse épelle le nom
   const site = fiche?.site ?? siteCite(entite.nom, liens.sites);
   const scan = site ? await outils.site(site) : VIDE;

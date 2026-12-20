@@ -15110,5 +15110,84 @@
         "lpo.aquitaine": "attente"
       }
     }
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36558",
+    "channel": "instagram",
+    "at": "2026-12-20T06:29:32.103Z",
+    "mediaId": "18114488813317545",
+    "titre": "Fermes sans repreneur en Corrèze : deux candidats pour un cédant",
+    "lien": "https://passion-aquitaine.ouest-france.fr/correze-agriculteurs-successeur-reprise-fermes/",
+    "lienPost": "https://www.instagram.com/p/DhKQu90Cc-j/",
+    "format": null,
+    "mention": true,
+    "tags": {
+      "poses": [
+        {
+          "handle": "ville2tulle",
+          "nom": "Tulle",
+          "echelon": "sujet",
+          "role": "acteur",
+          "preuve": 3,
+          "abonnes": 5498
+        },
+        {
+          "handle": "chambre_agriculture_correze",
+          "nom": "Chambre d’agriculture de la Corrèze",
+          "echelon": "sujet",
+          "role": "source",
+          "preuve": 3,
+          "abonnes": 805
+        },
+        {
+          "handle": "jeunes.agriculteurs.nat",
+          "nom": "Jeunes Agriculteurs",
+          "echelon": "theme",
+          "role": "theme",
+          "preuve": 3,
+          "abonnes": null
+        },
+        {
+          "handle": "terredeliens",
+          "nom": "Terre de Liens",
+          "echelon": "theme",
+          "role": "theme",
+          "preuve": 3,
+          "abonnes": null
+        },
+        {
+          "handle": "safer_nouvelleaquitaine",
+          "nom": "Safer Nouvelle-Aquitaine",
+          "echelon": "theme",
+          "role": "theme",
+          "preuve": 3,
+          "abonnes": null
+        }
+      ],
+      "refuses": [],
+      "incertains": []
+    },
+    "collaborateurs": [
+      "ville2tulle",
+      "chambre_agriculture_correze",
+      "terredeliens",
+      "safer_nouvelleaquitaine"
+    ],
+    "apercu": {
+      "texte": "263 candidats pour 126 cédants : et si les fermes corréziennes manquaient surtout de vendeurs ?\n⠀\nEn Corrèze, la moitié des agriculteurs de plus de 50 ans n’a pas de successeur. Bon à savoir pour transmettre : le Point accueil transmission reçoit gratuitement, et la démarche se prépare quatre ans avant le départ 🚜\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Correze #Agriculture #TransmissionAgricole",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261209-efce31e9-1.jpg",
+      "mode": null,
+      "reponse": null,
+      "sujet": null
+    },
+    "invitations": {
+      "le": "2026-12-20T06:21:05.893Z",
+      "etats": {
+        "ville2tulle": "attente",
+        "chambre_agriculture_correze": "attente",
+        "terredeliens": "attente",
+        "safer_nouvelleaquitaine": "attente"
+      }
+    }
   }
 ]

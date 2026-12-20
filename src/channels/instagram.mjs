@@ -345,7 +345,7 @@ export async function publish(pkg, { channel }) {
   // trace des tags (03/12/2026) : qui, pourquoi (échelon, rôle, preuve), et ce que Meta a accepté
   const detail = (h) => {
     const c = comptes.find((x) => x.handle === h) ?? {};
-    return { handle: h, nom: c.nom ?? '', echelon: c.echelon ?? null, role: c.role ?? null, preuve: c.preuve ?? null, abonnes: c.abonnes ?? null };
+    return { handle: h, nom: c.nom ?? '', echelon: c.echelon ?? null, role: c.role ?? null, preuve: c.preuve ?? null, abonnes: c.abonnes ?? null, ...(c.recherche ? { recherche: true } : {}) };
   };
   const traceDe = (t) => ({ poses: t.poses.map(detail), refuses: t.refuses.map((r) => ({ ...detail(r.handle), raison: r.raison })), incertains: (t.incertains ?? []).map((r) => ({ ...detail(r.handle), raison: r.raison })) });
   const children = [];

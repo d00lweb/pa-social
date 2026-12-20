@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import {
-  idRecherche, cheminRecherche, lireRecherche, validerRecherche, verifierRecherche, avecRecherche, planAvecRecherche, ditUnElu, porteLeNom,
+  idRecherche, cheminRecherche, lireRecherche, validerRecherche, verifierRecherche, avecRecherche, planAvecRecherche, ditUnElu, porteLeNom, nommeUnElu,
 } from '../src/brain/recherche-tags.mjs';
 import { controler } from '../scripts/tags-valider.mjs';
 
@@ -206,14 +206,110 @@ test('validateur strict : champs permis seulement, nom de fichier, comptes que l
   assert.equal(controler('pas du json', nom).ok, false);
 });
 
-test('preuve par instagram.com seulement : le compte doit porter le nom cherché', async () => {
+test('le compte doit porter le nom cherché : tous les mots sur instagram.com, un ailleurs, rien pour l’article', async () => {
   const ig = (pseudo, nom) => ({ pseudo, nom, page: `https://www.instagram.com/${pseudo}/` });
   assert.equal(porteLeNom(ig('maison_paries', 'Maison Pariès'), { handle: 'maison_paries', nom: 'Maison Pariès' }), true);
   assert.equal(porteLeNom(ig('maison_paries', 'Maison Pariès'), { handle: 'maison_paries', nom: '🍫 Chocolatier depuis 1895' }), true, 'tous les mots dans le pseudo');
   assert.equal(porteLeNom(ig('landesatlantiquesud', 'Office de tourisme Landes Atlantique Sud'), { handle: 'landesatlantiquesud', nom: 'Office du tourisme Landes Atlantique Sud' }), true);
   assert.equal(porteLeNom(ig('paries', 'Maison Pariès'), { handle: 'paries', nom: 'Paris Bistrot' }), false, 'un pseudo bien écrit tenu par un autre');
-  assert.equal(porteLeNom({ pseudo: 'x', nom: 'Maison Pariès', page: 'https://www.paries.fr/' }, { handle: 'x', nom: 'Autre' }), true, 'lu sur le site de l’entité : déjà prouvé');
+  assert.equal(porteLeNom({ pseudo: 'x', nom: 'Maison Pariès', page: 'https://www.paries.fr/' }, { handle: 'x', nom: 'Autre' }), false, 'lu sur une autre page : un mot propre au moins');
+  assert.equal(porteLeNom({ pseudo: 'paries_bayonne', nom: 'Maison Pariès', page: 'https://www.paries.fr/' }, { handle: 'paries_bayonne', nom: 'Pariès Bayonne' }), true);
+  assert.equal(porteLeNom({ pseudo: 'x', nom: 'Maison Pariès', page: 'https://pa.fr/article/' }, { handle: 'x', nom: 'Autre' }, { lienArticle: 'https://pa.fr/article/' }), true, 'cité par l’article : prouvé');
+  assert.equal(porteLeNom(ig('margaux', 'Château Margaux'), { handle: 'margaux', nom: 'Margaux Dupont' }), false, 'un seul mot ne suffit plus sur instagram.com');
   const { gardes, ecartes } = await verifierRecherche({ comptes: [{ ...compte('paries', 'principal'), nom: 'Maison Pariès', page: 'https://www.instagram.com/paries/' }] }, { decrire: meta({ paries: { nom: 'Paris Bistrot' } }).decrire });
   assert.equal(gardes.length, 0);
   assert.match(ecartes[0].raison, /ne porte pas le nom/);
+});
+
+test('élus : président de Région ou de Département, maire en nom affiché, partis ; entité « élu » du dossier', async () => {
+  for (const [nom, description] of [
+    ['Alain Rousset', 'Président de la Région Nouvelle-Aquitaine'], ['X', 'Présidente du Conseil départemental des Landes'],
+    ['Maire 🇫🇷', ''], ['X', 'Maire 🇫🇷'], ['X', 'Maire. Engagé pour Talence'], ['Y', 'Vice-président de Bordeaux Métropole'], ['W', 'La France insoumise'],
+    ['V', 'Député de la 2e circonscription de la Gironde'], ['Rassemblement National', ''], ['RN Gironde', ''], ['Renaissance Gironde', ''], ['Les Jeunes Républicains 33', ''],
+    ['X', 'Élue municipale'], ['X', 'Adjointe à la culture, Ville de Bordeaux'], ['X', 'Maire adjoint de Pessac'], ['X', '1er adjoint à Pau'],
+    ['X', 'Président de Région Nouvelle-Aquitaine'], ['X', 'Président de la Nouvelle-Aquitaine'], ['X', 'Secrétaire d’État chargée de la mer'],
+    ['X', 'Conseiller général'], ['X', 'VP de la Région'], ['Président Pau Béarn Pyrénées', ''], ['X', 'Eurodéputée'],
+  ]) assert.equal(ditUnElu({ nom, description }), true, `${nom} | ${description}`);
+  // le compte d'une institution reste, même quand sa biographie nomme son président ou son maire ; homonymes gardés
+  for (const [nom, description] of [
+    ['Élysée', 'Présidence de la République'], ['Club', 'Président du conseil d’administration : Jean'], ['Asso', 'Reconquête de la biodiversité'],
+    ['Mairie de Pau', 'Le maire et son équipe à votre écoute'], ['Ville de Pau', 'Compte officiel. Le maire de Pau et son équipe.'],
+    ['Mairie de Talence', 'Maire : Emmanuel Sallaberry'], ['Région Nouvelle-Aquitaine', 'Président de la Région : Alain Rousset'],
+    ['Bordeaux Métropole', 'Présidente de Bordeaux Métropole : Christine Bost'], ['Département de la Gironde', 'Le Président du Département et les élus'],
+    ['Rétro Club 2CV', 'Organisateur du Rassemblement national des 2CV'], ['Mémoire de l’exil', 'les républicains espagnols de la Retirada'],
+    ['IEN Bordeaux Sud', 'Circonscription de l’Éducation nationale'], ['CMJ Mérignac', 'Le Président du conseil municipal des jeunes'],
+    ['Le Sénateur', 'Restaurant à Bordeaux'], ['Brasserie Le Ministre', 'Brasserie à Pau'], ['Café du Maire', 'Bar à Bayonne'],
+    ['Emmaüs Lescar', 'Président de la communauté Emmaüs'], ['Candidate Miss Aquitaine', 'Candidate à Miss Aquitaine 2027'], ['Renaissance Coiffure', 'Salon à Pau'],
+  ]) assert.equal(ditUnElu({ nom, description }), false, `${nom} | ${description}`);
+  assert.equal(nommeUnElu({ pseudo: 'lyceebayrou', nom: 'Lycée Bayrou' }, { nom: 'Lycée François Bayrou' }, [{ nom: 'François Bayrou', type: 'elu' }]), false, 'le lycée n’est pas l’élu');
+  assert.equal(nommeUnElu({ pseudo: 'francoisbayrou', nom: 'François Bayrou' }, { nom: 'François Bayrou' }, [{ nom: 'François Bayrou', type: 'elu' }]), true);
+  const entites = [{ nom: 'Alain Rousset', type: 'elu', role: 'acteur' }, { nom: 'Région Nouvelle-Aquitaine', type: 'organisation', role: 'tutelle' }];
+  assert.equal(nommeUnElu({ pseudo: 'alainrousset', nom: 'Alain Rousset' }, { nom: 'Alain Rousset', description: 'Compte personnel' }, entites), true);
+  assert.equal(nommeUnElu({ pseudo: 'nouvelleaquitaine', nom: 'Région Nouvelle-Aquitaine' }, { nom: 'Région Nouvelle-Aquitaine' }, entites), false, 'l’institution reste');
+  const recherche = { comptes: [compte('alainrousset', 'principal', { type: 'personne', nom: 'Alain Rousset' }), compte('nouvelleaquitaine', 'acteur', { nom: 'Région Nouvelle-Aquitaine' })] };
+  const r = await avecRecherche([], recherche, { decrire: meta({ alainrousset: { nom: 'Alain Rousset' }, nouvelleaquitaine: { nom: 'Région Nouvelle-Aquitaine' } }).decrire, tags: NORMAL, entites, maintenant: MAINTENANT });
+  assert.deepEqual(r.map((c) => c.handle), ['nouvelleaquitaine'], 'l’élu typé « personne » par la recherche est écarté');
+});
+
+test('cible : reconnue par les mots de l’entité ; cible sans compte reconnu, aucune invitation de la recherche', async () => {
+  const sncf = compte('sncf_voyageurs', 'principal', { nom: 'SNCF Voyageurs' });
+  const r = await avecRecherche([], { comptes: [sncf, compte('fnaut', 'acteur', { nom: 'FNAUT' })] },
+    { decrire: meta({ sncf_voyageurs: { nom: 'SNCF Voyageurs' }, fnaut: { nom: 'FNAUT' } }).decrire, tags: NORMAL, entites: [{ nom: 'SNCF', role: 'cible' }], maintenant: MAINTENANT });
+  const s = r.find((c) => c.handle === 'sncf_voyageurs');
+  assert.equal(s.role, 'cible');
+  assert.ok(!s.inviter, 'jamais invitée');
+  assert.ok(r.find((c) => c.handle === 'fnaut').inviter, 'la cible est reconnue : les autres restent invitables');
+  // la cible n'a pas de compte reconnu : la recherche tague, n'invite pas
+  const r2 = await avecRecherche([], { comptes: [compte('voyageurs_ter', 'principal', { nom: 'TER Nouvelle-Aquitaine' })] },
+    { decrire: meta({ voyageurs_ter: { nom: 'TER Nouvelle-Aquitaine' } }).decrire, tags: NORMAL, entites: [{ nom: 'SNCF', role: 'cible' }], maintenant: MAINTENANT });
+  assert.deepEqual(r2.map((c) => c.handle), ['voyageurs_ter']);
+  assert.ok(!r2[0].inviter, 'aucune invitation');
+  // la cible déjà trouvée par le moteur (même nom d'entité) : les invitations reprennent
+  const plan = [{ handle: 'sncf', nom: 'SNCF', nomFixe: 'SNCF', role: 'cible', echelon: 'sujet', abonnes: 100000 }];
+  const r3 = await avecRecherche(plan, { comptes: [compte('fnaut', 'principal', { nom: 'FNAUT' })] },
+    { decrire: meta({ fnaut: { nom: 'FNAUT' } }).decrire, tags: NORMAL, entites: [{ nom: 'SNCF', role: 'cible' }], maintenant: MAINTENANT });
+  assert.equal(r3.find((c) => c.handle === 'fnaut').inviter, 1);
+  assert.ok(!r3.find((c) => c.handle === 'sncf').inviter);
+});
+
+test('compte étranger ou bio dans une autre langue : écarté, même trouvé par la recherche', async () => {
+  const { gardes, ecartes } = await verifierRecherche({ comptes: [compte('zoo_quebec', 'principal', { nom: 'Zoo Québec' })] },
+    { decrire: meta({ zoo_quebec: { nom: 'Zoo Québec', description: 'The best zoo in Québec, Canada' } }).decrire });
+  assert.equal(gardes.length, 0);
+  assert.match(ecartes[0].raison, /autre pays/);
+  // une école de surf qui parle anglais, une livraison en Belgique : gardées
+  const r2 = await verifierRecherche({ comptes: [compte('surfschool', 'principal', { nom: 'Surf School' }), compte('livraison', 'acteur', { nom: 'Livraison' })] },
+    { decrire: meta({ surfschool: { nom: 'Surf School', description: 'Surf school since 1994 🇫🇷🇬🇧🇪🇸' }, livraison: { nom: 'Livraison', description: 'Livraison France, Belgique et Suisse' } }).decrire });
+  assert.equal(r2.gardes.length, 2);
+});
+
+test('cible bornée : « Bordeaux » n’est pas l’université ; « Mairie de Bordeaux » est « Ville de Bordeaux » ; nom trop court : aucune invitation', async () => {
+  const d = meta({ univbordeaux: { nom: 'Université de Bordeaux' }, bordeaux: { nom: 'Ville de Bordeaux' }, assoriverains: { nom: 'Riverains' } }).decrire;
+  const r = await avecRecherche([], { comptes: [compte('univbordeaux', 'principal', { nom: 'Université de Bordeaux' }), compte('bordeaux', 'acteur', { nom: 'Ville de Bordeaux' })] },
+    { decrire: d, tags: NORMAL, entites: [{ nom: 'Bordeaux', role: 'cible' }], maintenant: MAINTENANT });
+  assert.equal(r.find((c) => c.handle === 'univbordeaux').role, 'sujet');
+  assert.equal(r.find((c) => c.handle === 'bordeaux').role, 'cible');
+  const r2 = await avecRecherche([], { comptes: [compte('assoriverains', 'principal', { nom: 'Riverains' }), compte('bordeaux', 'acteur', { nom: 'Ville de Bordeaux' })] },
+    { decrire: d, tags: NORMAL, entites: [{ nom: 'Mairie de Bordeaux', role: 'cible' }], maintenant: MAINTENANT });
+  assert.equal(r2.find((c) => c.handle === 'bordeaux').role, 'cible');
+  assert.equal(r2.find((c) => c.handle === 'assoriverains').inviter, 1, 'la cible est reconnue : les autres restent invitables');
+  const r3 = await avecRecherche([], { comptes: [compte('assoriverains', 'principal', { nom: 'Riverains' })] },
+    { decrire: d, tags: NORMAL, entites: [{ nom: 'RN', role: 'cible' }], maintenant: MAINTENANT });
+  assert.ok(!r3[0].inviter, 'cible au nom trop court, sans compte : aucune invitation');
+});
+
+test('sigle : « Ligue pour la protection des oiseaux » est @lpo_france, même lu sur instagram.com', () => {
+  const ig = (pseudo, nom) => ({ pseudo, nom, page: `https://www.instagram.com/${pseudo}/` });
+  assert.equal(porteLeNom(ig('lpo_france', 'Ligue pour la protection des oiseaux'), { handle: 'lpo_france', nom: 'LPO France' }), true);
+  assert.equal(porteLeNom(ig('cnrs', 'Centre national de la recherche scientifique'), { handle: 'cnrs', nom: 'CNRS' }), true);
+  assert.equal(porteLeNom(ig('zoo', 'Zoo de La Palmyre'), { handle: 'zoo', nom: 'Zoo' }), false);
+});
+
+test('lecture : page sur une adresse privée, nom qui cache un lien ou un pseudo → compte écarté ; raison facultative', () => {
+  const lire = (c) => validerRecherche(fichier([c]), GUID, { maintenant: MAINTENANT })?.comptes.length;
+  assert.equal(lire(compte('a')), 1);
+  for (const page of ['https://127.0.0.1/', 'https://localhost/x', 'https://intranet/', 'https://box.lan/', 'https://[::1]/']) assert.equal(lire(compte('a', 'acteur', { page })), 0, page);
+  for (const nom of ['voir https://x.fr', 'Abc @autre', 'www.abc.fr']) assert.equal(lire(compte('a', 'acteur', { nom })), 0, nom);
+  const { raison: _r, ...sansRaison } = compte('a');
+  assert.equal(lire(sansRaison), 1, 'la raison reste dans le suivi privé du dashboard');
 });

@@ -35,6 +35,11 @@ export const autrePays = (claims) => {
   return pays.length > 0 && !pays.includes(FRANCE);
 };
 
+// Élu ou parti (20/12/2026, @emmanuelmacron tagué et invité le 17/12) : membre d'un parti (P102), métier
+// « personnalité politique » (P106 = Q82955) ou parti politique (P31 = Q7278). Règle de Rem : jamais un élu.
+const ids = (claims, p) => (claims?.[p] ?? []).map((c) => c?.mainsnak?.datavalue?.value?.id).filter(Boolean);
+export const politique = (claims) => ids(claims, 'P102').length > 0 || ids(claims, 'P106').includes('Q82955') || ids(claims, 'P31').includes('Q7278');
+
 // « Ville de Bordeaux » tombe sur un cargo, « Bordeaux » sur la ville et ses comptes :
 // on interroge donc aussi le nom débarrassé de son préfixe administratif.
 const PREFIXE = /^(?:ville|mairie|commune|conseil départemental|conseil departemental|département|departement|office de tourisme)\s+(?:de\s+|des\s+|du\s+|d[’']\s*)?/i;
@@ -72,6 +77,7 @@ export async function fiche(nom, contexte = '', { partiel = false } = {}) {
         // tombait sur Gallica, et nous aurions tagué la BnF à la place du Département
         const trouvee = await ficheBrute(variante, contexte, partiel);
         if (!trouvee) continue;
+        if (trouvee.politique) { resultat = trouvee; break; }
         // on garde la première fiche qui porte vraiment des comptes
         if (renseignee(trouvee)) { resultat = trouvee; break; }
         resultat ??= trouvee;
@@ -131,6 +137,10 @@ async function ficheBrute(nom, contexte = '', partiel = false) {
       if (mots.size && autrePays(claims) && ![...motsDistinctifs(top.description)].some((m) => !duNom.has(m) && mots.has(m))) {
         console.log(`   Wikidata « ${nom} » : fiche ${top.id} écartée (autre pays, l'article n'en parle pas)`);
         continue;
+      }
+      if (politique(claims)) {
+        console.log(`   Wikidata « ${nom} » : fiche ${top.id}, élu ou parti, jamais tagué`);
+        return { id: top.id, label: top.label ?? nom, description: top.description ?? '', politique: true };
       }
       const candidat = {
         id: top.id,

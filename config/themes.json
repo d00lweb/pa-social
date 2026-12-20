@@ -288,37 +288,64 @@
         {
           "handle": "pnr_landes_de_gascogne",
           "nom": "PNR Landes de Gascogne",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde",
+            "Landes"
+          ]
         },
         {
           "handle": "pnr_perigordlimousin",
           "nom": "PNR Périgord-Limousin",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Dordogne",
+            "Haute-Vienne"
+          ]
         },
         {
           "handle": "pnrmillevaches",
           "nom": "PNR de Millevaches",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Haute-Vienne",
+            "Corrèze",
+            "Creuse"
+          ]
         },
         {
           "handle": "parc_naturel_regional_medoc",
           "nom": "PNR Médoc",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "parcmaraispoitevin",
           "nom": "PNR Marais poitevin",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Deux-Sèvres",
+            "Charente-Maritime",
+            "Vendée"
+          ]
         },
         {
           "handle": "museumdebordeaux",
           "nom": "Muséum de Bordeaux",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "jardin_botanique_de_bordeaux",
           "nom": "Jardin botanique de Bordeaux",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "reserves_naturelles_de_france",
@@ -367,7 +394,10 @@
         {
           "handle": "citedelocean",
           "nom": "Cité de l'Océan (Biarritz)",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "waterfamily_",
@@ -377,12 +407,19 @@
         {
           "handle": "pharedecordouan",
           "nom": "Phare de Cordouan",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde",
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "portatlantiquelarochelle",
           "nom": "Port Atlantique La Rochelle",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "conservatoiredulittoral",
@@ -472,17 +509,27 @@
         {
           "handle": "eptbcharente",
           "nom": "EPTB Charente",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Charente",
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "federationpeche33",
           "nom": "Fédération de pêche de la Gironde",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "federationdepeche24",
           "nom": "Fédération de pêche de la Dordogne",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Dordogne"
+          ]
         },
         {
           "handle": "atmonouvelleaquitaine",
@@ -572,22 +619,34 @@
         {
           "handle": "hossegorofficiel",
           "nom": "Hossegor (office de tourisme)",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Landes"
+          ]
         },
         {
           "handle": "angletcotebasque",
           "nom": "Anglet Tourisme",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "iloveanglet",
           "nom": "Anglet Tourisme",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "medocatlantique",
           "nom": "Médoc Atlantique (Lacanau)",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "villedelacanau",
@@ -654,97 +713,154 @@
         {
           "handle": "ubbrugby",
           "nom": "Union Bordeaux Bègles",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "staderochelais",
           "nom": "Stade Rochelais",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "sectionpaloisebearnpyrenees",
           "nom": "Section Paloise",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "avironrugbypro",
           "nom": "Aviron Bayonnais",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "bopb_officiel",
           "nom": "Biarritz Olympique",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "cabriverugbyofficiel",
           "nom": "CA Brive",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Corrèze"
+          ]
         },
         {
           "handle": "agen_rugby",
           "nom": "SU Agen",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Lot-et-Garonne"
+          ]
         },
         {
           "handle": "stademontoisrugby",
           "nom": "Stade Montois",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Landes"
+          ]
         },
         {
           "handle": "usdaxrugby",
           "nom": "US Dax",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Landes"
+          ]
         },
         {
           "handle": "saxv_charente_rugby",
           "nom": "Soyaux Angoulême XV",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Charente"
+          ]
         },
         {
           "handle": "leslionnesdustadebordelais",
           "nom": "Stade Bordelais (Lionnes)",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "sarlatrugby",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Dordogne"
+          ]
         },
         {
           "handle": "usbrugby24",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Dordogne"
+          ]
         },
         {
           "handle": "usmarmande",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Lot-et-Garonne"
+          ]
         },
         {
           "handle": "stadelangonnaisrugby",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "ual_rugby",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "sjlo_pb",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "stadehendayaisrugby",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "cognacrugby.charente",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Charente"
+          ]
         }
       ],
       "motsCles": [
@@ -768,57 +884,91 @@
         {
           "handle": "vinsdebordeaux",
           "nom": "Vins de Bordeaux (CIVB)",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "laciteduvin",
           "nom": "La Cité du Vin",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "ugcbwines",
           "nom": "Union des Grands Crus de Bordeaux",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "vinssaintemilion",
           "nom": "Vins de Saint-Émilion",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "crus_bourgeois_du_medoc",
           "nom": "Crus Bourgeois du Médoc",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "sauternes_barsac",
           "nom": "Sauternes et Barsac",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "pessacleognan",
           "nom": "Pessac-Léognan",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "lesvinsdegraves",
           "nom": "Vins de Graves",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "planetebordeaux",
           "nom": "Planète Bordeaux",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "bordeauxfetelevin",
           "nom": "Bordeaux Fête le Vin",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "vinsbergeracduras",
           "nom": "Vins de Bergerac et Duras",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Dordogne",
+            "Lot-et-Garonne"
+          ]
         },
         {
           "handle": "vignoblesdusudouest",
@@ -833,12 +983,18 @@
         {
           "handle": "marathondumedoc",
           "nom": "Marathon du Médoc",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "isvv_bordeaux",
           "nom": "ISVV (Institut de la vigne et du vin)",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "vigneronsindependants",
@@ -848,57 +1004,90 @@
         {
           "handle": "vinblaye",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "cotesdebourg",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "vinsdefronsac",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "vins_entredeuxmers",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "sweetbordeauxofficiel",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "vigneronsdujurancon",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "vigneronsdebuzet",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Lot-et-Garonne"
+          ]
         },
         {
           "handle": "vigneronsbuzet",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Lot-et-Garonne"
+          ]
         },
         {
           "handle": "cave_irouleguy",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "mysaintemilion",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "girondetourisme",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "vinexposium",
@@ -927,22 +1116,38 @@
         {
           "handle": "cognac_official",
           "nom": "Interprofession du cognac (BNIC)",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Charente",
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "destinationcognac",
           "nom": "Destination Cognac (office de tourisme)",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Charente",
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "lafeteducognac",
           "nom": "Fête du Cognac",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Charente",
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "cognacbluespassions",
           "nom": "Cognac Blues Passions",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Charente",
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "villedecognac",
@@ -952,42 +1157,74 @@
         {
           "handle": "grandcognac",
           "nom": "Grand Cognac",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Charente",
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "infinimentcharentes",
           "nom": "Charentes Tourisme",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Charente",
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "hennessy",
           "nom": "Hennessy",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Charente",
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "destinationhennessy",
           "nom": "Hennessy",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Charente",
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "remymartin",
           "nom": "Rémy Martin",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Charente",
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "courvoisier",
           "nom": "Courvoisier",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Charente",
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "camuscognac",
           "nom": "Camus",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Charente",
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "delamaincognac",
           "nom": "Delamain",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Charente",
+            "Charente-Maritime"
+          ]
         }
       ],
       "motsCles": [
@@ -1303,17 +1540,26 @@
         {
           "handle": "bordeauxpatrimoinemondial",
           "nom": "Bordeaux Patrimoine Mondial",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "museevesunna",
           "nom": "Vesunna (Périgueux)",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Dordogne"
+          ]
         },
         {
           "handle": "maaperigord",
           "nom": "Musée d'art et d'archéologie du Périgord",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Dordogne"
+          ]
         },
         {
           "handle": "cassinomagus_officiel",
@@ -1334,12 +1580,18 @@
         {
           "handle": "museedangouleme",
           "nom": "Musée d'Angoulême",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Charente"
+          ]
         },
         {
           "handle": "museesaintecroix.poitiers",
           "nom": "Musée Sainte-Croix (Poitiers)",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Vienne"
+          ]
         },
         {
           "handle": "abbayesaintsavin",
@@ -1365,12 +1617,18 @@
         {
           "handle": "lacorderieroyale_cim",
           "nom": "Corderie Royale (Rochefort)",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "hermione_lafayette",
           "nom": "L'Hermione",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "citetapisserieaubusson",
@@ -1432,7 +1690,10 @@
         {
           "handle": "centredelamemoireoradour",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Haute-Vienne"
+          ]
         }
       ],
       "motsCles": [
@@ -1587,72 +1848,114 @@
         {
           "handle": "chateaumonbazillac",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Dordogne"
+          ]
         },
         {
           "handle": "chateau.de.losse",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Dordogne"
+          ]
         },
         {
           "handle": "chateaudebridoire",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Dordogne"
+          ]
         },
         {
           "handle": "marqueyssac",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Dordogne"
+          ]
         },
         {
           "handle": "chateaudefenelon",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Dordogne"
+          ]
         },
         {
           "handle": "chateaumichelmontaigne",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Dordogne"
+          ]
         },
         {
           "handle": "chateaudepuymartinsarlat",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Dordogne"
+          ]
         },
         {
           "handle": "chateau_de_vayres",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "chateautoulouselautrec_malrome",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "chateaudurtubie",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "chateau_rochechouart",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Haute-Vienne"
+          ]
         },
         {
           "handle": "chateaudeturenne",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Corrèze"
+          ]
         },
         {
           "handle": "toursdemerle",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Corrèze"
+          ]
         },
         {
           "handle": "chateaudepurnon",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Vienne"
+          ]
         }
       ],
       "motsCles": [
@@ -1690,52 +1993,82 @@
         {
           "handle": "infotbm",
           "nom": "TBM (Bordeaux Métropole)",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "txiktxakpaysbasque",
           "nom": "Txik Txak (Pays basque)",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "yelo_larochelle",
           "nom": "Yélo (La Rochelle)",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "tcl_limoges",
           "nom": "TCL (Limoges)",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Haute-Vienne"
+          ]
         },
         {
           "handle": "vitalis_poitiers",
           "nom": "Vitalis (Poitiers)",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Vienne"
+          ]
         },
         {
           "handle": "idelis64",
           "nom": "Idelis (Pau)",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "bordeaux.aeroport",
           "nom": "Aéroport de Bordeaux",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "aeroportbordeaux",
           "nom": "Aéroport de Bordeaux",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "aeroportdebiarritz",
           "nom": "Aéroport de Biarritz",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "aeroportpaupyrenees",
           "nom": "Aéroport de Pau",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "sncfvoyageurs",
@@ -1815,42 +2148,72 @@
         {
           "handle": "universitedebordeaux",
           "nom": "Université de Bordeaux",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "bordeauxneurocampus",
           "nom": "Bordeaux Neurocampus",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "ihu.liryc",
           "nom": "IHU Liryc",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "bordeauxinp",
           "nom": "Bordeaux INP",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "univpau_uppa",
           "nom": "Université de Pau (UPPA)",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Pyrénées-Atlantiques",
+            "Landes"
+          ]
         },
         {
           "handle": "univlarochelle",
           "nom": "Universités de La Rochelle, Limoges, Poitiers",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "univ_limoges",
           "nom": "Universités de La Rochelle, Limoges, Poitiers",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Haute-Vienne",
+            "Corrèze",
+            "Creuse"
+          ]
         },
         {
           "handle": "univpoitiers",
           "nom": "Universités de La Rochelle, Limoges, Poitiers",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Vienne",
+            "Deux-Sèvres",
+            "Charente",
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "museehydravions",
@@ -1941,12 +2304,18 @@
         {
           "handle": "chudelimoges",
           "nom": "CHU de Limoges",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Haute-Vienne"
+          ]
         },
         {
           "handle": "chu_de_poitiers",
           "nom": "CHU de Poitiers",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Vienne"
+          ]
         },
         {
           "handle": "institut_bergonie",
@@ -1959,7 +2328,10 @@
         {
           "handle": "hopitaldepau",
           "nom": "Centre hospitalier de Pau",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "efs_officiel",
@@ -3738,7 +4110,11 @@
         {
           "handle": "npyski",
           "nom": "N'PY",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Pyrénées-Atlantiques",
+            "Hautes-Pyrénées"
+          ]
         },
         {
           "handle": "lapierrestmartin",
@@ -3779,7 +4155,10 @@
         {
           "handle": "gtvo.fr",
           "nom": "Grand Trail de la Vallée d'Ossau",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "terraaventura_lespoiz",
@@ -3799,22 +4178,34 @@
         {
           "handle": "gourette_officiel",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "artouste_officiel",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "valleedossaupyrenees",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "pyrenees_bearnaises_tourisme",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "picdumidi",
@@ -3824,7 +4215,10 @@
         {
           "handle": "perigord_grand_trail",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Dordogne"
+          ]
         },
         {
           "handle": "pyrenex_officiel",
@@ -3883,22 +4277,42 @@
         {
           "handle": "velocitebordeauxmetropole",
           "nom": "Vélo-Cité Bordeaux",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "tourdulimousinorganisation",
           "nom": "Tour du Limousin",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Haute-Vienne",
+            "Corrèze",
+            "Creuse"
+          ]
         },
         {
           "handle": "tpc_nouvelleaquitaine",
           "nom": "Tour Poitou-Charentes",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Vienne",
+            "Deux-Sèvres",
+            "Charente",
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "tourpoitoucharentes",
           "nom": "Tour Poitou-Charentes",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Vienne",
+            "Deux-Sèvres",
+            "Charente",
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "maiavelofrance",
@@ -3937,12 +4351,18 @@
         {
           "handle": "girondehabitat",
           "nom": "Gironde Habitat",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "aquitanis",
           "nom": "Aquitanis",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "domofrance_",
@@ -3952,7 +4372,10 @@
         {
           "handle": "xlhabitat",
           "nom": "XL Habitat (Landes)",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Landes"
+          ]
         },
         {
           "handle": "habitatsudatlantic",
@@ -3966,17 +4389,26 @@
         {
           "handle": "bordeauxeuratlantique",
           "nom": "Bordeaux Euratlantique",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "lafabbordeauxmetropole",
           "nom": "La Fab (Bordeaux Métropole)",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "cauegironde",
           "nom": "CAUE de la Gironde",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "crous_bordeauxaquitaine",
@@ -4078,32 +4510,50 @@
         {
           "handle": "medefgironde",
           "nom": "Medef Gironde",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "frenchtechbdx",
           "nom": "French Tech Bordeaux",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "investinbordeaux",
           "nom": "Invest in Bordeaux",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "ccipaubearn",
           "nom": "CCI Pau Béarn",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "ccideslandes",
           "nom": "CCI des Landes",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Landes"
+          ]
         },
         {
           "handle": "missionlocalebordeaux",
           "nom": "Mission locale Bordeaux",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "kedgebs",
@@ -4113,7 +4563,10 @@
         {
           "handle": "estia_officiel",
           "nom": "ESTIA",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "afpa_formation",
@@ -4255,7 +4708,10 @@
         {
           "handle": "prefet33",
           "nom": "Préfecture de la Gironde et de région",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "proteccivilefr",
@@ -4284,62 +4740,98 @@
         {
           "handle": "festivalgarorock",
           "nom": "Garorock (Marmande)",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Lot-et-Garonne"
+          ]
         },
         {
           "handle": "francofolieslarochelle",
           "nom": "Francofolies",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "musicalarue",
           "nom": "Musicalarue",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Landes"
+          ]
         },
         {
           "handle": "festivalodp",
           "nom": "ODP Talence",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "stereoparc",
           "nom": "Stereoparc (Rochefort)",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "nuitsatypiques",
           "nom": "Les Nuits Atypiques",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "freemusicfestival",
           "nom": "Free Music",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "musiquesmetisses",
           "nom": "Musiques Métisses (Angoulême)",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Charente"
+          ]
         },
         {
           "handle": "ffangouleme",
           "nom": "Film francophone d'Angoulême",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Charente"
+          ]
         },
         {
           "handle": "fipadoc",
           "nom": "FIPADOC (Biarritz)",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "fbal.biarritz",
           "nom": "Biarritz Amérique latine",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "circuitdesremparts",
           "nom": "Circuit des Remparts (Angoulême)",
-          "inviter": true
+          "inviter": true,
+          "lieux": [
+            "Charente"
+          ]
         },
         {
           "handle": "alca_naquitaine",
@@ -4363,17 +4855,26 @@
         {
           "handle": "girondins",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "paufootballclub",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "chamoisniortaisfc",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Deux-Sèvres"
+          ]
         },
         {
           "handle": "liguefootballna",
@@ -4388,52 +4889,82 @@
         {
           "handle": "limogescsp",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Haute-Vienne"
+          ]
         },
         {
           "handle": "ebplo",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Pyrénées-Atlantiques"
+          ]
         },
         {
           "handle": "pb86officiel",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Vienne"
+          ]
         },
         {
           "handle": "staderochelaisbasket",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "bordeauxmetropolebasket",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "boulazacbasketofficiel",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Dordogne"
+          ]
         },
         {
           "handle": "gbbhandball",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "bergerac_handball",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Dordogne"
+          ]
         },
         {
           "handle": "stadepoitevinvolleybeach",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Vienne"
+          ]
         },
         {
           "handle": "creps_bordeaux",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Gironde"
+          ]
         }
       ],
       "motsCles": [
@@ -4467,37 +4998,61 @@
         {
           "handle": "girondetourisme",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Gironde"
+          ]
         },
         {
           "handle": "dordogneperigordtourisme",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Dordogne"
+          ]
         },
         {
           "handle": "infinimentcharentes",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Charente",
+            "Charente-Maritime"
+          ]
         },
         {
           "handle": "laviennetourisme",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Vienne"
+          ]
         },
         {
           "handle": "visitlimousin",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Haute-Vienne",
+            "Corrèze",
+            "Creuse"
+          ]
         },
         {
           "handle": "tourismecorreze",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Corrèze"
+          ]
         },
         {
           "handle": "tourismelotetgaronne",
           "nom": "",
-          "inviter": false
+          "inviter": false,
+          "lieux": [
+            "Lot-et-Garonne"
+          ]
         },
         {
           "handle": "terraaventura_lespoiz",

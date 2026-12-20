@@ -107,7 +107,9 @@ export function aChercher(entite, commune = null) {
 async function comptesDesSujets(entites, { max, texte, liens, image, commune, enseignes, outils, log }) {
   // Un nom d'un seul mot — « Belem », « Hermione » — ne permet aucune devinette : @lebelem est un
   // café bar. Il reste exploitable par la seule voie sûre, la fiche départagée par le contexte.
-  const exploitables = entites.map((e) => aChercher(e, commune));
+  // jamais un élu ni un parti (règle de Rem, 03/12/2026) : on tague l'institution, jamais la personne
+  for (const e of entites.filter((x) => x.type === 'elu')) log(`   « ${e.nom} » : élu ou parti, jamais tagué`);
+  const exploitables = entites.filter((e) => e.type !== 'elu').map((e) => aChercher(e, commune));
   const retenues = choisir(exploitables.map((e) => ({ ...e, entite: e.nom, handle: e.nom })), { max });
   const appris = (e) => [...new Set([...comptesEnseignes(enseignes, e.nomFixe), ...comptesEnseignes(enseignes, e.nom)])];
   const resultats = await enParallele(retenues, 3, (entite) => identifier(entite, { contexte: texte ?? '', liens, image, enseignes: appris(entite), outils, log })
@@ -331,7 +333,7 @@ export const COLLABORATEURS_MAX = 5;
 const RANG_INVITATION = { sujet: 0, acteur: 1, source: 2, tutelle: 3, commune: 4, territoire: 4, theme: 5 };
 const JOUR = 86400e3;
 export const TAGS_DEFAUT = { ton: 'normal', commune: false, tourisme: false };
-const PERSONNES = ['artiste', 'personne'];
+const PERSONNES = ['artiste', 'personne', 'elu'];
 
 // Choix de Rem depuis le dashboard (config/tags-choix.json, 03/12/2026) : « Ne plus taguer » et « Remettre ».
 // Ils priment sur le moteur et sur /jamais. Fichier absent ou abîmé : aucun choix, rien ne casse.
@@ -529,7 +531,9 @@ export function comptesProposes(texte, { table = lireThemes(), max = 60 } = {}) 
 // ordre ; un compte ancré dans un lieu ne sert que si l'article s'y passe ; jamais une collectivité ici.
 export function comptesDesThemes(handles = [], { ancrage = '', table = lireThemes() } = {}) {
   const lieu = fold(ancrage);
-  const ici = (lieux) => !lieux?.length || lieux.some((l) => lieu.includes(fold(l)));
+  // en mot entier, trait d'union compris : « Vienne » n'est pas « Haute-Vienne » (20/12/2026)
+  const dans = (l) => new RegExp(`(^|[^\\p{L}\\p{N}-])${fold(l).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|[^\\p{L}\\p{N}-])`, 'u').test(lieu);
+  const ici = (lieux) => !lieux?.length || lieux.some(dans);
   const sortie = [];
   for (const h of handles.map((x) => String(x ?? '').toLowerCase().replace(/^@/, ''))) {
     if (!/^[a-z0-9._]{1,30}$/.test(h) || COLLECTIVITE.test(h) || sortie.some((x) => x.handle === h)) continue;

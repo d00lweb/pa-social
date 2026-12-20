@@ -24,7 +24,7 @@ export const DossierSchema = z.object({
   entites: z.array(z.object({
     nom: z.string(),
     role: z.enum(['sujet', 'acteur', 'cible', 'source', 'tutelle', 'theme']),
-    type: z.enum(['evenement', 'artiste', 'personne', 'lieu', 'organisation']),
+    type: z.enum(['evenement', 'artiste', 'personne', 'elu', 'lieu', 'organisation']),
   })),
   // domaines dont relève l'article, en un mot chacun : ils servent à chercher les organisations
   // françaises de référence du sujet, jamais à écrire les textes. « matrimoine » relève du

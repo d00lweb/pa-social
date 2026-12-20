@@ -73,49 +73,83 @@ export function lireRecherche(guid, { lire = (f) => readFileSync(fromRoot(f), 'u
   return validerRecherche(j, guid, { maintenant, log });
 }
 
+// Lieux d'ici : départements, pays et communes de la région (partis locaux, comptes d'ailleurs)
+const REGION = 'nouvelle[- ]aquitaine|aquitaine|gironde|landes|dordogne|perigord|lot[- ]et[- ]garonne|pyrenees[- ]atlantiques|pyrenees|bearn|pays[- ]basque'
+  + '|euskadi|charente[- ]maritime|charente|haute[- ]vienne|vienne|poitou|deux[- ]sevres|limousin|correze|creuse|sud[- ]ouest|medoc|bassin d.arcachon';
+const COMMUNES = 'bordeaux|merignac|pessac|talence|begles|villenave|gradignan|cenon|lormont|floirac|eysines|le bouscat|blanquefort|saint[- ]medard|le haillan'
+  + '|leognan|cestas|canejan|creon|libourne|blaye|langon|bazas|lesparre|soulac|hourtin|carcans|lacanau|andernos|lege|cap[- ]ferret|gujan|la teste|biganos'
+  + '|arcachon|saint[- ]emilion|pau|lescar|billere|jurancon|oloron|orthez|nay|salies|bayonne|biarritz|anglet|boucau|bidart|guethary|saint[- ]jean[- ]de[- ]luz'
+  + '|ciboure|hendaye|urrugne|espelette|cambo|ustaritz|mauleon|dax|mont[- ]de[- ]marsan|hossegor|seignosse|capbreton|labenne|ondres|tarnos|soustons|tyrosse'
+  + '|moliets|messanges|vieux[- ]boucau|mimizan|biscarrosse|parentis|sanguinet|saint[- ]sever|hagetmau|aire[- ]sur[- ]l.adour|agen|marmande|villeneuve[- ]sur[- ]lot'
+  + '|nerac|fumel|tonneins|perigueux|bergerac|sarlat|nontron|riberac|terrasson|brive|tulle|ussel|gueret|aubusson|limoges|saint[- ]junien|bellac|saint[- ]yrieix'
+  + '|la rochelle|royan|rochefort|saintes|cognac|jarnac|ile[- ]d.oleron|oleron|ile[- ]de[- ]re|chatelaillon|fouras|marennes|jonzac|angouleme|niort|parthenay'
+  + '|bressuire|thouars|melle|poitiers|chatellerault|montmorillon|loudun|futuroscope';
+const DEPTS = '16|17|19|23|24|33|40|47|64|79|86|87';
+
 // Élu ou parti : jamais tagué (règle de la rédaction, 03/12/2026). Le compte d'une institution (ville, Région,
 // Département, Métropole…) reste, même si sa biographie nomme son président ou son maire.
-const INSTITUTION = /^(l[ae] |l['’])?(ville|mairie|commune|region|departement|metropole|agglomeration|agglo|communaute (de communes|d['’]agglo\w*|urbaine)|conseil (departemental|regional)|prefecture|ministere|office (de|du) tourisme)([^a-z]|$)|(^|[^a-z])(l[ae] |l['’])?(metropole|departement|region)$/;
+const INSTITUTION = /^(l[ae] |l['’])?(ville|mairie|commune|region|departement|metropole|agglomeration|agglo|communaute (de communes|d['’]agglo\w*|urbaine)|conseil (departemental|regional)|prefecture|ministere|office (de|du) tourisme)([^a-z]|$)/;
+const INSTITUTION_FIN = new RegExp(`^(${REGION}|${COMMUNES})[\\s\\-–—|·:,]*(l[ae] |l['’])?(metropole|departement|region|agglo)$`);
+// « Brasserie Le Ministre », « Le Petit Sénateur », « Café du Maire » : une enseigne (majuscule après l'article, sans nom
+// propre ni territoire après), pas une fonction ; « du député Jean Dupont », « la députée de la Gironde » restent des élus
+const ENSEIGNE = /(^|[^A-Za-z])(Le|La|Du|Au|Chez|Bar|Cafe|Brasserie|Restaurant|Bistrot|Cave|Hotel|le|la|du|au|chez)( [A-Z][a-z]+)? (Maire|Ministre|Senat(eur|rice)|Deputee?)(?! (de|du|des|d['’])([^A-Za-z]|$)| [A-Z])(?=[^A-Za-z]|$)/g;
+const MAIRE_NOM = /([A-Z][a-z]+) Maire(?! (de|du|des|d['’])([^A-Za-z]|$))(?=[^A-Za-z]|$)/g;
+const plie = (s) => fold(String(s ?? '').normalize('NFD').replace(/\p{Diacritic}/gu, '').replace(ENSEIGNE, '$1enseigne').replace(MAIRE_NOM, '$1 enseigne'));
 // fonctions en plusieurs mots : lues dans le nom et dans la biographie
-const LONGUES = 'maire (de|du|des|d[\'’]|adjointe?|honoraire|delegue\\w*)|adjointe? (au|a la|aux|a l[\'’]) ?[a-z]+|(1er|1ere|premier|premiere) adjointe?'
+const LONGUES = 'maire( [a-z]+)? (de|du|des|d[\'’])|maire (adjointe?|honoraire|delegue\\w*|depuis)|adjointe? (au|a la|aux|a l[\'’]) ?[a-z]+|(1er|1ere|premier|premiere) adjointe?'
   + '|deputee? (de|du|des|d[\'’])|senat(eur|rice) (de|du|des|d[\'’])|ministre (de|du|des|d[\'’]|delegue\\w*|charge\\w*)|eurodeputee?'
-  + '|secretaire d[\'’ ]etat|depute europeen|deputee europeenne'
-  + '|conseill(er|ere) (municipal|municipale|departemental|departementale|regional|regionale|communautaire|metropolitain|metropolitaine|general|generale|territorial|territoriale)'
-  + '|elue? (municipale?|regionale?|departementale?|locale?|communautaire|au conseil|au departement|a la (mairie|region)'
-  + '|a (?![0-9]|(deux|trois|quatre|cinq|six|plusieurs|nouveau) |l[\'’]unanimite|la majorite)[a-z]+)'
+  + '|secretaire d[\'’ ]etat|depute europeen|deputee europeenne|tete de liste'
+  + '|conseill(er|ere) (municipal|municipale|departemental|departementale|regional|regionale|communautaire|metropolitain|metropolitaine|general|generale|territorial|territoriale'
+  + '|(de |du |de la )?(region|departement|metropole))'
+  + '|elue? (municipale?|regionale?|departementale?|metropolitaine?|locale?|communautaire|au conseil|au departement|a la (mairie|region|metropole)|(de la |du )?(metropole|region|departement)'
+  + '|a (?![0-9]|(deux|trois|quatre|cinq|six|plusieurs|nouveau) |l[\'’](unanimite|ag|assemblee)|la (majorite|tete))[a-z]+)'
   + '|candidate? (a l[\'’]election (municipale|legislative|presidentielle|regionale|departementale|europeenne|senatoriale|cantonale)|a la (mairie|presidence|deputation)'
   + '|aux (elections|municipales|legislatives|regionales|departementales|europeennes|senatoriales|cantonales)|(a|aux) l[ae]s? (elections|municipales|legislatives|regionales|departementales|europeennes|presidentielle))'
-  + '|parti politique|parti presidentiel|mouvement politique|(vice[- ]presidente?|vp) (de la |du |de )?(region|departement|conseil|metropole|agglo)'
-  + '|presidente? (de la republique|de (la )?region|du conseil (departemental|regional|general)|du departement|de ([a-z-]+ )?metropole|de l[\'’]agglo\\w*|de la communaute (de communes|d[\'’]agglo\\w*|urbaine)|de la nouvelle[- ]aquitaine)'
-  + '|france insoumise|parti socialiste|parti communiste|europe ecologie|mouvement democrate|republique en marche|parti animaliste';
+  + '|(vice[- ]presidente?|vp) (de la |du |de )?(region|departement|conseil|metropole|agglo)'
+  + '|presidente? (de la republique|de (la )?region|du conseil (departemental|regional|general)|du departement|de ([a-z-]+ )?metropole|de l[\'’]agglo\\w*|de la communaute (de communes|d[\'’]agglo\\w*|urbaine)|(de la )?nouvelle[- ]aquitaine)';
 const ELU_LONG = new RegExp(`(^|[^a-z])(${LONGUES})([^a-z]|$)`);
-// dans la biographie, un tiers n'est pas le compte : « en présence du maire de Mimizan », « Brasserie Le Ministre »
+// dans la biographie, un tiers n'est pas le compte : « en présence du maire de Mimizan »
 const ELU_LONG_BIO = new RegExp(`(^|[^a-z])(?<!(^|[^a-z])(du|au|aux|des) )(${LONGUES})([^a-z]|$)`);
-// dans la biographie seulement : les mots seuls (« Député », « Maire. », « Maire 🇫🇷 »)
-const ELU_BIO = /(^|[^a-z])(?<!(^|[^a-z])(le|la|du|au|chez) )(deputee?|eurodeputee?|senateur|senatrice|ministre|maire(?= *($|[.,;:!|/•·—–-]|[^a-z0-9 ])))([^a-z]|$)/;
-// dans le nom : une fonction en tête (« Maire », « Président Pau Béarn »), après un séparateur (« X | Député de la Gironde »)
-// ou en fin (« X Eurodéputé », pas « Le Sénateur »)
-const ELU_NOM = /^(maire|deputee?|eurodeputee?|senateur|senatrice|ministre|presidente?(?! (du |de la |de l['’]|des )?(miss|comite|club|asso\w*|amicale)))([^a-z]|$)/;
-const ELU_APRES = /[|,·•—–\-/:(]\s*(maire|deputee?|eurodeputee?|senat(eur|rice)|ministre)([^a-z]|$)/;
-const ELU_FIN = /(^|[^a-z])(?<!(^|[^a-z])(le|la|du|au|chez) )(deputee?|eurodeputee?|senat(eur|rice))$/;
-// « Compte personnel du maire » : l'élu, même sous le nom de la ville
-const PERSO = /compte (personnel|perso|prive)/;
-const FONCTION = /(^|[^a-z])(maire|adjointe?|deputee?|senat(eur|rice)|ministre|presidente?|elue?|conseill(er|ere))([^a-z]|$)/;
-// Partis : sûrs (« RN Gironde », « LR », « Parti animaliste Gironde ») ; ambigus seulement avec un lieu (« Renaissance
-// Gironde » oui, « Renaissance des Halles de Pau » non) ; leurs fédérations et groupes d'élus, dans le nom et la biographie
-const PARTIS = 'les jeunes republicains|jeunes republicains|rassemblement national|la france insoumise|france insoumise|les republicains'
-  + '|parti socialiste|parti communiste|parti animaliste|parti radical|europe ecologie|les ecologistes|mouvement democrate'
-  + '|la republique en marche|republique en marche|lutte ouvriere|debout la france|place publique|nouveau parti anticapitaliste'
-  + '|modem|udi|eelv|pcf|lfi|lrem|npa|dlf|rn|lr|ps';
-const LIEUX = '\\d{2,3}|gironde|landes|dordogne|lot|correze|creuse|charente|vienne|haute|deux|pyrenees|pays|bearn|bordeaux|pau|bayonne|limoges|poitiers|nouvelle|aquitaine';
-const PARTI_NOM = new RegExp(`^((${PARTIS})( (${LIEUX}|francais|les verts|de|du|des|en)([^a-z]|$)|$)|(renaissance|horizons|reconquete|en marche) (${LIEUX})([^a-z]|$))`);
-const PARTI_GROUPE = new RegExp(`(^|[^a-z])(federation|elus|elues|groupe( des elus)?|jeunes|section|delegation|union departementale) (du |de la |des |de l['’]|d['’])?(${PARTIS})([^a-z]|$)`);
+// dans la biographie seulement : les mots seuls (« Député », « Maire. », « Maire 🇫🇷 », « du député Jean Dupont »)
+const ELU_BIO = /(^|[^a-z])(deputee?|eurodeputee?|senateur|senatrice|ministre|maire(?= *($|[.,;:!|/•·—–-]|[^a-z0-9 ])))([^a-z]|$)/;
+// dans le nom : une fonction en tête (« Maire », « Président Pau Béarn »), après un séparateur ou un symbole
+// (« X | Député de la Gironde », « X 🇫🇷 Député »), ou en fin (« X Eurodéputé », « X Maire »)
+const ELU_NOM = /^(maire|deputee?|eurodeputee?|senateur|senatrice|ministre|presidente?(?!$| (du |de la |de l['’]|des )?(miss|comite|club|asso\w*|amicale)))([^a-z]|$)/;
+const ELU_APRES = /[^a-z0-9\s'’]\s*(maire|deputee?|eurodeputee?|senat(eur|rice)|ministre|elue?|conseill(er|ere) (municipale?|regionale?|departementale?|region|departement|metropole))([^a-z]|$)/;
+const ELU_FIN = /(^|[^a-z])(deputee?|eurodeputee?|senat(eur|rice))$/;
+// « Compte officiel du député », « Compte personnel du maire » : l'élu, même sous le nom de la ville
+const FONCTION = 'maire|adjointe?|deputee?|eurodeputee?|senat(eur|rice)|ministre|elue?|conseill(er|ere) (municipale?|regionale?|departementale?)'
+  + '|presidente? (de la region|du departement|du conseil|de ([a-z-]+ )?metropole)';
+// Partis : sûrs (« RN Gironde », « RN33 », « Les Républicains Arcachon ») ; au nom courant (« Renaissance », « Horizons »,
+// « Place publique ») seulement suivis d'un lieu ; leurs fédérations, groupes d'élus et comptes officiels
+const LONGS = 'jeunes republicains|rassemblement national|france insoumise|republicains|parti socialiste|parti communiste|parti animaliste|parti radical'
+  + '|europe ecologie|ecologistes|mouvement democrate|republique en marche|lutte ouvriere|debout la france|nouveau parti anticapitaliste';
+const SIGLES = 'modem|udi|eelv|pcf|lfi|lrem|npa|dlf|rn|lr|ps';
+const AMBIGUS = 'renaissance|horizons|reconquete|en marche|place publique';
+const PARTIS = `${LONGS}|${SIGLES}`;
+const LIEU = new RegExp(`^((de la|du|de|d['’]|en|des) ?)?(${DEPTS}|${REGION}|${COMMUNES}|lot|francais|les verts)([^a-z0-9]|$)`);
+const LIEU_STRICT = new RegExp(`^(${DEPTS}|${REGION}|${COMMUNES}|lot)([^a-z0-9]|$)`);
+const suite = (n, re) => { const m = re.exec(n); return m ? n.slice(m[0].length).replace(/^[\s\-–—|·:,/]+/, '') : null; };
+const P_LONG = new RegExp(`^((le|la|les|l['’]) ?)?(${LONGS})(?=[^a-z0-9]|$)`);
+const P_SIGLE = new RegExp(`^(${SIGLES}) ?(${DEPTS})?(?=[^a-z0-9]|$)`);
+const P_AMBIGU = new RegExp(`^(${AMBIGUS})(?=[^a-z0-9]|$)`);
+const POLITIQUE = /(^|[^a-z])(parti|mouvement|militante?s?|adherente?s?|elue?s?|elections?|federation|delegation|circonscription|campagne|deputee?s?|majorite|politique|republique)([^a-z]|$)/;
+function unParti(nom, bio = '') {
+  const l = suite(nom, P_LONG) ?? suite(nom, P_SIGLE);
+  if (l !== null) return l === '' || LIEU.test(l); // « Rassemblement national des 2CV », « RN 10 Landes » (la route) : gardés
+  const a = suite(nom, P_AMBIGU);
+  return a !== null && LIEU_STRICT.test(a) && (!bio.trim() || POLITIQUE.test(bio));
+}
+const PARTI_COMPTE = new RegExp(`(^|[^a-z])((federation|elus|elues|groupe( des elus)?|jeunes|section|delegation|union departementale) (du |de la |des |de l['’]|d['’])?(${PARTIS})`
+  + `|(compte|page|profil)( (officiel|officielle|personnel|personnelle|perso|prive|privee))? (du |de la |de l['’]|d['’]|des )(${FONCTION}|parti|mouvement|${PARTIS})`
+  + `|(parti|mouvement) (politique|presidentiel|${AMBIGUS})`
+  + `|france insoumise|parti socialiste|parti communiste|europe ecologie|mouvement democrate|republique en marche|parti animaliste)([^a-z]|$)`);
 export function ditUnElu(compte) {
-  const nom = fold(compte?.nom ?? '').replace(/^[^a-z0-9]+/, '').trim(), bio = fold(compte?.description ?? '');
-  if ([ELU_NOM, PARTI_NOM, PARTI_GROUPE, ELU_LONG, ELU_APRES, ELU_FIN].some((r) => r.test(nom))) return true;
-  if (PERSO.test(bio) && FONCTION.test(bio)) return true;
-  if (INSTITUTION.test(nom)) return false;
-  return ELU_LONG_BIO.test(bio) || ELU_BIO.test(bio) || PARTI_GROUPE.test(bio);
+  const brut = plie(compte?.nom).replace(/^[^a-z0-9]+/, ''), nom = brut.replace(/[^a-z0-9]+$/, ''), bio = plie(compte?.description);
+  if (/^reconquete ?!/.test(brut) || ELU_NOM.test(nom) || unParti(nom, bio) || [PARTI_COMPTE, ELU_LONG, ELU_APRES, ELU_FIN].some((r) => r.test(nom))) return true;
+  if (PARTI_COMPTE.test(bio)) return true;
+  if (INSTITUTION.test(nom) || INSTITUTION_FIN.test(nom)) return false;
+  return ELU_LONG_BIO.test(bio) || ELU_BIO.test(bio);
 }
 
 const motsDe = (...textes) => new Set(fold(textes.join(' ')).split(/[^a-z0-9]+/).filter(Boolean));
@@ -123,45 +157,55 @@ const colle = (t) => fold(t).replace(/[^a-z0-9]+/g, '');
 // tous les mots du nom de l'entité dans le nom du compte (IA ou Meta), ou collés dans son pseudo
 const couvre = (mots, c) => mots.length > 0 && (mots.every((w) => motsDe(c?.nom, c?.meta?.nom).has(w))
   || (mots.length >= 2 && mots.every((w) => colle(c?.pseudo ?? c?.handle ?? '').includes(w))));
+// Lieux, commerces et structures : un compte qui en nomme un n'est pas une personne (« Lycée François Bayrou »)
+const STRUCTURES = ['lycee', 'college', 'ecole', 'universite', 'institut', 'stade', 'salle', 'centre', 'espace', 'musee', 'gymnase', 'piscine',
+  'mediatheque', 'bibliotheque', 'rue', 'avenue', 'place', 'boulevard', 'allee', 'quai', 'pont', 'parc', 'jardin', 'fondation', 'association',
+  'asso', 'club', 'amicale', 'boulangerie', 'patisserie', 'restaurant', 'cafe', 'hotel', 'librairie', 'cinema', 'theatre', 'festival', 'prix', 'trophee',
+  'domaine', 'chateau', 'atelier', 'maison', 'ferme', 'cave', 'caves', 'vignoble', 'vignobles', 'gite', 'auberge', 'bistrot', 'brasserie', 'epicerie',
+  'boutique', 'salon', 'garage', 'studio', 'agence', 'tourisme', 'office', 'camping', 'golf', 'haras', 'moulin', 'galerie', 'editions'];
 // La cible d'une critique. Mots d'institution (« Mairie de », « Région ») et de groupe (« Groupe VINCI ») mis à part.
 const INSTITUTIONNELS = new Set([...CIVIQUES, 'region', 'regional', 'regionale', 'departementale', 'municipal', 'municipale', 'prefecture']);
+const INSTIT_NOMS = new Set(['ville', 'mairie', 'commune', 'departement', 'region', 'metropole', 'agglomeration', 'agglo', 'communaute', 'conseil', 'prefecture']);
 const AUTOUR = new Set([...INSTITUTIONNELS, 'groupe', 'group', 'societe', 'compagnie', 'entreprise', 'holding']);
 const sansCiviques = (mots) => (mots.some((w) => !AUTOUR.has(w)) ? mots.filter((w) => !AUTOUR.has(w)) : mots);
 const PETITS_MOTS = new Set(['de', 'du', 'des', 'le', 'la', 'les', 'en', 'et', 'aux', 'au']);
 const jetonsNom = (n) => fold(n).split(/[^a-z0-9]+/).filter((w) => w.length > 1 && !AUTOUR.has(w) && !PETITS_MOTS.has(w));
 const DEBUT_INSTIT = /^(ville|mairie|commune|agglo|metropole|departement|region|conseil)(de|du|des|d)?/;
 const FIN_INSTIT = /(ville|mairie|departement|region|metropole|officiel|officielle|fr)$/;
+// une marque (« Vinci » de « Vinci Autoroutes ») ; pas un mot de structure (« Université de Bordeaux »)
+const PAS_MARQUE = new Set([...STRUCTURES, 'hopital', 'chu', 'collectif', 'syndicat', 'federation', 'union', 'reseau', 'ligue', 'comite', 'zoo']);
+const debutDe = (c) => [c?.nom, c?.meta?.nom].filter(Boolean).map((n) => jetonsNom(n)[0])
+  .concat(colle(fold(c?.pseudo ?? c?.handle ?? '').split(/[._]+/)[0] ?? '').replace(/^groupe?/, ''));
 const couvreCible = (tous, c) => {
   const mots = sansCiviques(tous);
   const noms = [c?.nom, c?.meta?.nom].filter(Boolean);
-  const pseudo = fold(c?.pseudo ?? c?.handle ?? '');
-  if (tous.some((w) => INSTITUTIONNELS.has(w))) {
+  if (tous.some((w) => INSTIT_NOMS.has(w))) {
     // « Mairie de Pau » : un compte de l'institution (« Ville de Pau », @villedepau, « Région Nouvelle-Aquitaine Tourisme »),
-    // pas tout ce qui porte Pau (@paufc)
-    const p = colle(pseudo);
+    // pas tout ce qui porte Pau (@paufc, « Pau FC Officiel », « Fédération départementale des chasseurs »)
+    const p = colle(c?.pseudo ?? c?.handle ?? '');
+    const reste = p.replace(DEBUT_INSTIT, '');
     return noms.some((n) => {
       const j = jetonsNom(n);
-      return mots.every((w) => j.includes(w)) && (j.length === mots.length || fold(n).split(/[^a-z0-9]+/).some((w) => INSTITUTIONNELS.has(w)));
-    }) || p.replace(DEBUT_INSTIT, '').replace(FIN_INSTIT, '') === mots.join('') || (DEBUT_INSTIT.test(p) && mots.every((w) => p.includes(w)));
+      return mots.every((w) => j.includes(w)) && (j.length === mots.length || fold(n).split(/[^a-z0-9]+/).some((w) => INSTIT_NOMS.has(w)));
+    }) || reste.replace(FIN_INSTIT, '') === mots.join('') || (reste !== p && reste.startsWith(mots[0]) && mots.every((w) => p.includes(w)));
   }
-  if (mots.length > 1) return couvre(mots, c);
-  // « SNCF » : le nom ou le pseudo s'ouvre sur ce mot (« SNCF Voyageurs », « Groupe VINCI », @sncf_voyageurs)
-  // « Université de Bordeaux » n'est pas « Bordeaux », @agenceeau… n'est pas « Agen »
-  return noms.some((n) => jetonsNom(n)[0] === mots[0]) || colle(pseudo.split(/[._]+/)[0] ?? '').replace(/^groupe?/, '') === mots[0];
+  // « SNCF » : le nom ou le pseudo s'ouvre sur ce mot (« SNCF Voyageurs », « Groupe VINCI », @sncf_voyageurs) ;
+  // « Vinci Autoroutes » : aussi les comptes de la marque (« Groupe VINCI »)
+  if (mots.length > 1) return couvre(mots, c) || (mots[0].length >= 4 && !PAS_MARQUE.has(mots[0]) && debutDe(c).includes(mots[0]));
+  return debutDe(c).includes(mots[0]);
 };
 // Une entité que le rédacteur a typée « élu » : son compte n'est jamais tagué, quel que soit le type donné par la recherche.
 // Le compte porte son nom (« P. Hurmic », « Alain Rousset Nouvelle-Aquitaine ») ; épargné s'il nomme une structure
-// (« Lycée François Bayrou », « Boulangerie Marie Martin »).
-const STRUCTURES = ['lycee', 'college', 'ecole', 'universite', 'institut', 'stade', 'salle', 'centre', 'espace', 'musee', 'gymnase', 'piscine',
-  'mediatheque', 'bibliotheque', 'rue', 'avenue', 'place', 'boulevard', 'allee', 'quai', 'pont', 'parc', 'jardin', 'fondation', 'association',
-  'asso', 'club', 'amicale', 'boulangerie', 'patisserie', 'restaurant', 'cafe', 'hotel', 'librairie', 'cinema', 'theatre', 'festival', 'prix', 'trophee'];
+// (« Lycée François Bayrou », « Domaine Jean Dupont », « Boulangerie Marie Martin »).
 export function nommeUnElu(c, m, entites = []) {
   return entites.filter((e) => e?.type === 'elu').some((e) => {
     const mots = motsCles(e.nom);
     if (!mots.length || INSTITUTION.test(fold(e.nom).trim())) return false;
     const parNom = [c?.nom, m?.nom].some((n) => {
       const ws = fold(n ?? '').split(/[^a-z0-9]+/).filter(Boolean);
-      const porte = mots.every((w, i) => ws.includes(w) || (i < mots.length - 1 && ws.includes(w[0])));
+      // un prénom en initiale : « P. Hurmic » (pas « L'Atelier », « d'hôtes »)
+      const initiale = (w) => new RegExp(`(^|[^a-z])${w[0]}\\.`).test(fold(n ?? ''));
+      const porte = mots.every((w, i) => ws.includes(w) || (i < mots.length - 1 && initiale(w)));
       return porte && !ws.some((w) => STRUCTURES.includes(w)) && (mots.length > 1 || ws.filter((w) => w.length > 2).length <= 3);
     });
     const p = colle(c?.pseudo ?? m?.handle ?? '');
@@ -177,13 +221,7 @@ export function nommeUnElu(c, m, entites = []) {
 // Un compte d'ailleurs : la biographie nomme un autre pays et rien d'ici (« Québec, Canada »). Les drapeaux d'une école de
 // surf qui parle anglais et espagnol, une livraison « France, Belgique et Suisse », « Saveurs du Maroc · Mérignac » : gardés.
 const AILLEURS = /(^|[^a-z])(quebec|canada|suisse|switzerland|belgique|belgium|luxembourg|maroc|tunisie|algerie|senegal|espana|italia|italie|portugal|brasil|bresil|usa|united states|london|new york|montreal|geneve|bruxelles)([^a-z]|$)/;
-const ICI = new RegExp('(^|[^a-z])(france|francais|francaise|aquitaine|gironde|landes|dordogne|perigord|lot[- ]et[- ]garonne|pyrenees|bearn|pays basque|euskadi|charente|vienne|poitou|deux[- ]sevres|limousin|correze|creuse|sud[- ]ouest'
-  + '|bordeaux|merignac|pessac|talence|begles|villenave|gradignan|cenon|lormont|floirac|eysines|bouscat|bruges|blanquefort|saint[- ]medard|haillan|leognan|cestas|canejan|libourne|blaye|langon|bazas|lesparre|soulac|hourtin|carcans|lacanau|andernos|lege|cap[- ]ferret|gujan|la teste|biganos|arcachon|medoc|saint[- ]emilion'
-  + '|pau|lescar|billere|jurancon|oloron|orthez|nay|salies|bayonne|biarritz|anglet|boucau|bidart|guethary|saint[- ]jean[- ]de[- ]luz|ciboure|hendaye|urrugne|espelette|cambo|ustaritz|mauleon'
-  + '|dax|mont[- ]de[- ]marsan|hossegor|seignosse|capbreton|labenne|ondres|tarnos|soustons|tyrosse|moliets|messanges|vieux[- ]boucau|mimizan|biscarrosse|parentis|sanguinet|saint[- ]sever|hagetmau|aire[- ]sur[- ]l.adour'
-  + '|agen|marmande|villeneuve[- ]sur[- ]lot|nerac|fumel|tonneins|perigueux|bergerac|sarlat|nontron|riberac|terrasson|brive|tulle|ussel|gueret|aubusson|limoges|saint[- ]junien|bellac|saint[- ]yrieix'
-  + '|la rochelle|royan|rochefort|saintes|cognac|jarnac|oleron|ile de re|chatelaillon|fouras|marennes|jonzac|angouleme|niort|parthenay|bressuire|thouars|melle|poitiers|chatellerault|montmorillon|loudun|futuroscope)([^a-z]|$)'
-  + '|(^|[^0-9])(16|17|19|23|24|33|40|47|64|79|86|87)[0-9]{3}([^0-9]|$)');
+const ICI = new RegExp(`(^|[^a-z])(france|francais|francaise|${REGION}|${COMMUNES})([^a-z]|$)`);
 export const dAilleurs = (m) => { const t = fold(`${m?.nom ?? ''} ${m?.description ?? ''}`); return AILLEURS.test(t) && !ICI.test(t); };
 
 // Le compte lu chez Meta doit porter le nom cherché. Pseudo lu seulement sur instagram.com (la preuve la plus faible) :

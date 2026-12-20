@@ -361,3 +361,40 @@ test('troisième relecture : fonction dans le nom affiché, partis ambigus, tier
     { decrire: meta({ zooquebec: { nom: 'Zoo Québec', description: 'Québec, Canada' } }).decrire, lienArticle: lien });
   assert.equal(r2.gardes.length, 1, 'cité par l’article : gardé');
 });
+
+test('quatrième relecture : « du député » reste un élu, une enseigne n’en est pas un ; partis et cibles mieux bornés', async () => {
+  for (const [nom, description] of [
+    ['Jean Dupont', 'Compte officiel du député Jean Dupont'], ['Sophie Mette', 'Page officielle de la députée Sophie Mette'],
+    ['Marie Dupont | Conseillère Région', 'Conseillère régionale de Nouvelle-Aquitaine'], ['Renaissance', 'Compte officiel du parti Renaissance'],
+    ['Pierre Hurmic', 'Maire écologiste de Bordeaux'], ['Jean Dupont', 'Maire depuis 2014'], ['Rassemblement National Mérignac', ''],
+    ['Rassemblement National - Gironde', ''], ['Le Rassemblement National', ''], ['Les Républicains Arcachon', ''], ['Reconquête!', ''],
+    ['RN33', 'Compte officiel du Rassemblement National en Gironde'], ['Jean Dupont 🇫🇷 Député 🇫🇷', ''], ['X', 'Président Nouvelle-Aquitaine'],
+    ['Marie Dupont, élue Métropole', 'Élue métropolitaine'], ['Renaissance Gironde', 'Le parti du président'], ['Horizons 33', ''],
+  ]) assert.equal(ditUnElu({ nom, description }), true, `${nom} | ${description}`);
+  for (const [nom, description] of [
+    ['Place Publique', 'Bar à cocktails · Bordeaux'], ['Le Petit Sénateur', 'Bar à vins'], ['Marie Martin', 'Compte perso · Conseillère en immobilier à Arcachon'],
+    ['Henri Maire', 'Henri Maire, vins du Jura'], ['Horizons Pyrénées', 'Agence de voyages et randonnées'], ['Renaissance Bordeaux', 'Friperie vintage'],
+    ['Rassemblement national des 2CV', 'Rassemblement de voitures anciennes'], ['RN 10 Landes', 'Infos trafic de la route'], ['Président', 'Fromages'],
+    ['Confrérie du Jambon', 'Élu à la tête de la confrérie'], ['Bordeaux Métropole', 'Présidente de Bordeaux Métropole : Christine Bost'],
+  ]) assert.equal(ditUnElu({ nom, description }), false, `${nom} | ${description}`);
+  const elu = (nom) => [{ nom, type: 'elu' }];
+  assert.equal(nommeUnElu({ pseudo: 'domainedupont', nom: 'Domaine Jean Dupont' }, { nom: 'Domaine Jean Dupont' }, elu('Jean Dupont')), false);
+  assert.equal(nommeUnElu({ pseudo: 'latelier_causse', nom: 'L’Atelier Causse' }, { nom: 'L’Atelier Causse' }, elu('Lionel Causse')), false);
+  assert.equal(nommeUnElu({ pseudo: 'royannetourisme', nom: 'Royan Tourisme' }, { nom: 'Royan Tourisme' }, elu('Anne Roy')), false);
+  const cas = async (cible, comptes) => {
+    const metaDe = Object.fromEntries(comptes.map((c) => [c.pseudo, { nom: c.nom }]));
+    const r = await avecRecherche([], { comptes }, { decrire: meta(metaDe).decrire, tags: NORMAL, entites: [{ nom: cible, role: 'cible' }], maintenant: MAINTENANT });
+    return Object.fromEntries(r.map((c) => [c.handle, c.role]));
+  };
+  const pau = await cas('Mairie de Pau', [compte('riverains', 'principal', { nom: 'Riverains' }), compte('villedepau', 'acteur', { nom: 'Ville de Pau' }),
+    compte('paufc', 'acteur', { nom: 'Pau FC Officiel' }), compte('conseillerimmo_pau', 'acteur', { nom: 'Conseiller immo Pau' })]);
+  assert.deepEqual([pau.villedepau, pau.paufc, pau.conseillerimmo_pau], ['cible', 'acteur', 'acteur']);
+  const dep = await cas('Département de la Gironde', [compte('riverains', 'principal', { nom: 'Riverains' }), compte('gironde', 'acteur', { nom: 'Gironde - Le Département' }),
+    compte('fdc33', 'acteur', { nom: 'Fédération départementale des chasseurs de la Gironde' })]);
+  assert.deepEqual([dep.gironde, dep.fdc33], ['cible', 'acteur']);
+  const vinci = await cas('Vinci Autoroutes', [compte('riverains', 'principal', { nom: 'Riverains' }), compte('groupevinci', 'acteur', { nom: 'Groupe VINCI' })]);
+  assert.equal(vinci.groupevinci, 'cible', 'la marque du groupe ciblé');
+  const r = await verifierRecherche({ comptes: [compte('bruges', 'principal', { nom: 'Bruges' }), compte('bologna', 'acteur', { nom: 'Bologna' })] },
+    { decrire: meta({ bruges: { nom: 'Visit Bruges', description: 'Bruges, Belgium' }, bologna: { nom: 'Bologna', description: 'Bologna 40121, Italia' } }).decrire });
+  assert.equal(r.gardes.length, 0, 'Bruges en Belgique, un code postal italien : d’ailleurs');
+});

@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-20T12:01:06.699Z",
+  "genereLe": "2026-12-20T12:20:38.309Z",
   "jour": "2026-12-20",
   "reseaux": {
     "instagram": {
@@ -28,11 +28,11 @@
         "end": 7
       },
       "formats": null,
-      "aujourdhui": 1,
-      "semaine": 27,
-      "total": 157,
-      "dernier": "2026-12-20T06:29:32.103Z",
-      "lienDernier": "https://www.instagram.com/p/DhKQu90Cc-j/"
+      "aujourdhui": 2,
+      "semaine": 28,
+      "total": 158,
+      "dernier": "2026-12-20T12:26:44.150Z",
+      "lienDernier": "https://www.instagram.com/p/DhK5nNCHTxH/"
     },
     "bluesky": {
       "actif": true,
@@ -176,7 +176,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36755",
       "titre": "Près de Pau, ces riverains flairent les usines comme des parfumeurs",
       "lien": "https://passion-aquitaine.ouest-france.fr/lacq-odeur-pain-riverains-usines/",
-      "at": "2026-12-20T12:10:59.555Z",
+      "at": "2026-12-20T12:26:44.150Z",
       "reseaux": {
         "threads": {
           "texte": "🧪 Le THT, référent des notes soufrées chez les nez de Lacq, n’est autre que l’odorant ajouté au gaz de ville pour repérer les fuites. Et pour la première fois, ces notes reculent derrière la famille « pyrogénée », celle de l’odeur de croûte de pain. Dix ans que ces riverains béarnais s’entraînent avec des languettes, comme en parfumerie. Vous sauriez reconnaître une odeur d’usine ?\n@atmonouvelleaquitaine",
@@ -201,6 +201,14 @@
           "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/lacq-odeur-pain-riverains-usines/",
           "sujet": null,
           "publieLe": "2026-12-20T12:10:59.555Z"
+        },
+        "instagram": {
+          "texte": "Lacq, ses cheminées… et une odeur de pain que les riverains signalent avant le soufre 🥖\n⠀\nDans le Béarn, des habitants formés comme des parfumeurs identifient les odeurs des usines et les signalent en temps réel. Leur observatoire fête ses dix ans, et leurs alertes ont déjà mené les industriels jusqu’à des fuites.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Béarn #Lacq #QualitéDeLAir",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261220-396b6cee-1.jpg",
+          "mode": null,
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-12-20T12:26:44.150Z"
         }
       }
     },
@@ -399,6 +407,16 @@
   ],
   "publications": [
     {
+      "channel": "instagram",
+      "at": "2026-12-20T12:26:44.150Z",
+      "titre": "Près de Pau, ces riverains flairent les usines comme des parfumeurs",
+      "lien": "https://passion-aquitaine.ouest-france.fr/lacq-odeur-pain-riverains-usines/",
+      "lienPost": "https://www.instagram.com/p/DhK5nNCHTxH/",
+      "format": null,
+      "texte": "Lacq, ses cheminées… et une odeur de pain que les riverains signalent avant le soufre 🥖\n⠀\nDans le Béarn, des habitants formés comme des parfumeurs identifient les odeurs des usines et les signalent en temps réel. Leur observatoire fête ses dix ans, et leurs alertes ont déjà mené les industriels jusqu’à des fuites.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Béarn #Lacq #QualitéDeLAir",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261220-396b6cee-1.jpg"
+    },
+    {
       "channel": "facebook",
       "at": "2026-12-20T12:10:59.555Z",
       "titre": "Près de Pau, ces riverains flairent les usines comme des parfumeurs",
@@ -487,28 +505,9 @@
       "format": "card",
       "texte": "Posés il y a moins d’un an, les rails de la ligne Poitiers-Montmorillon ont gondolé sur 24 km à cause de la sécheresse. #Poitiers",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261219-7ccc22fd-bsky.jpg"
-    },
-    {
-      "channel": "facebook",
-      "at": "2026-12-19T16:06:00.847Z",
-      "titre": "Poitiers-Montmorillon, des rails neufs gondolés par la sécheresse",
-      "lien": "https://passion-aquitaine.ouest-france.fr/poitiers-montmorillon-rails-secheresse-argile/",
-      "lienPost": "https://www.facebook.com/1720946116697936/posts/1833618858763994",
-      "format": "photo",
-      "texte": "Posés il y a moins d’un an, les rails de la ligne Poitiers-Montmorillon ont gondolé sur 24 km à cause de la sécheresse.\nL’article en commentaire 👇🏻",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261219-7ccc22fd-fb.jpg?v=7974093e"
     }
   ],
   "file": [
-    {
-      "channel": "instagram",
-      "dueAt": "2026-12-20T12:26:06.386Z",
-      "prochainPassage": "2026-12-20T13:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Près de Pau, ces riverains flairent les usines comme des parfumeurs"
-    },
     {
       "channel": "instagram",
       "dueAt": "2026-12-20T17:03:12.093Z",
@@ -666,7 +665,7 @@
   "alertes": [],
   "triInstagram": [],
   "mesures": {
-    "releves": 1174,
+    "releves": 1175,
     "parReseau": {
       "instagram": {
         "posts": 130,
@@ -738,9 +737,9 @@
     },
     "facebook": {
       "publications": 5,
-      "vues": 173229,
+      "vues": 253068,
       "invisible": false,
-      "depuis": "2026-12-18T07:10:03.548Z"
+      "depuis": "2026-12-18T12:16:34.777Z"
     },
     "alertes": {
       "threads": "2026-11-S3",
@@ -828,12 +827,12 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-20T12:11:04.520Z",
-    "posts": 199,
+    "genereLe": "2026-12-20T12:26:49.532Z",
+    "posts": 200,
     "parReseau": {
       "facebook": {
-        "posts": 45,
-        "moyenne": 114.8
+        "posts": 46,
+        "moyenne": 122.7
       },
       "threads": {
         "posts": 55,
@@ -876,8 +875,8 @@
         "moyenne": 44.6
       },
       "après-midi": {
-        "posts": 67,
-        "moyenne": 28.1
+        "posts": 68,
+        "moyenne": 34.8
       },
       "soir": {
         "posts": 38,
@@ -930,6 +929,10 @@
         }
       },
       "facebook": {
+        "12 h 30 – 13 h 20": {
+          "posts": 7,
+          "moyenne": 195.1
+        },
         "hors créneau": {
           "posts": 7,
           "moyenne": 193.7
@@ -937,10 +940,6 @@
         "8 h – 9 h 30": {
           "posts": 18,
           "moyenne": 152.9
-        },
-        "12 h 30 – 13 h 20": {
-          "posts": 6,
-          "moyenne": 148
         },
         "16 h 20 – 17 h": {
           "posts": 4,
@@ -974,7 +973,7 @@
         }
       }
     },
-    "interactionsTotal": 6566,
+    "interactionsTotal": 7044,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -1024,14 +1023,14 @@
         "moyenne": 7.6
       },
       "sans": {
-        "posts": 129,
-        "moyenne": 46.8
+        "posts": 130,
+        "moyenne": 50.1
       }
     },
     "publies": {
       "threads": 57,
       "x": 7,
-      "instagram": 48,
+      "instagram": 49,
       "facebook": 50,
       "bluesky": 58
     },
@@ -1071,14 +1070,14 @@
       "x": null
     },
     "engagement": {
-      "facebook": 0.27,
+      "facebook": 0.29,
       "threads": 1.67,
       "instagram": 0.07
     },
     "conseils": [
       "Threads : le créneau 13 h – 14 h 30 fait 3,8 fois mieux que 10 h – 11 h 30 (40.4 contre 10.6 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Instagram : le créneau 12 h – 13 h 30 fait 1,8 fois mieux que 21 h 30 – 22 h 30 (9.6 contre 5.3 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Facebook : le créneau 8 h – 9 h 30 fait 22,8 fois mieux que 20 h – 21 h 30 (152.9 contre 6.7 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Facebook : le créneau 12 h 30 – 13 h 20 fait 29,1 fois mieux que 20 h – 21 h 30 (195.1 contre 6.7 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Le format « reponse » fait 199 fois mieux que « image » (19.9 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
     ]
   },

@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-20T18:21:08.055Z",
+  "genereLe": "2026-12-20T19:00:45.026Z",
   "jour": "2026-12-20",
   "reseaux": {
     "instagram": {
@@ -29,7 +29,7 @@
       },
       "formats": null,
       "aujourdhui": 3,
-      "semaine": 28,
+      "semaine": 27,
       "total": 159,
       "dernier": "2026-12-20T17:03:53.523Z",
       "lienDernier": "https://www.instagram.com/p/DhLZVAVnp0U/"
@@ -667,11 +667,11 @@
   "alertes": [],
   "triInstagram": [],
   "mesures": {
-    "releves": 1182,
+    "releves": 1184,
     "parReseau": {
       "instagram": {
-        "posts": 131,
-        "interactionsMoyennes": 10.8
+        "posts": 132,
+        "interactionsMoyennes": 10.7
       },
       "bluesky": {
         "posts": 146,
@@ -829,8 +829,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-20T18:28:17.753Z",
-    "posts": 203,
+    "genereLe": "2026-12-20T19:00:51.965Z",
+    "posts": 204,
     "parReseau": {
       "facebook": {
         "posts": 47,
@@ -841,8 +841,8 @@
         "moyenne": 19.6
       },
       "instagram": {
-        "posts": 43,
-        "moyenne": 7
+        "posts": 44,
+        "moyenne": 6.8
       },
       "bluesky": {
         "posts": 57,
@@ -881,8 +881,8 @@
         "moyenne": 35.9
       },
       "soir": {
-        "posts": 39,
-        "moyenne": 12.6
+        "posts": 40,
+        "moyenne": 12.3
       }
     },
     "parCreneauReseau": {
@@ -913,13 +913,13 @@
           "posts": 16,
           "moyenne": 9.6
         },
-        "18 h – 19 h 30": {
-          "posts": 9,
-          "moyenne": 6.3
-        },
         "7 h 20 – 8 h 30": {
           "posts": 7,
           "moyenne": 5.9
+        },
+        "18 h – 19 h 30": {
+          "posts": 10,
+          "moyenne": 5.7
         },
         "21 h 30 – 22 h 30": {
           "posts": 4,
@@ -1001,20 +1001,23 @@
     },
     "moinsBon": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36698",
-      "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4zyuvrji42n",
-      "publieLe": "2026-12-19T17:11:06.069Z",
-      "format": "card",
+      "channel": "instagram",
+      "mediaId": "17914469889670974",
+      "publieLe": "2026-12-19T18:26:56.911Z",
       "jalon": 1,
-      "releveLe": "2026-12-20T17:20:44.912Z",
+      "releveLe": "2026-12-20T19:00:45.026Z",
       "likes": 0,
       "commentairesBruts": 0,
-      "partages": 0,
-      "vues": null,
+      "partages": null,
+      "vues": 589,
+      "portee": 411,
+      "enregistrements": 0,
+      "envois": 1,
       "commentaires": 0,
       "v": 2,
       "titre": "Poitiers-Montmorillon, des rails neufs gondolés par la sécheresse",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4zyuvrji42n",
+      "lien": "https://www.instagram.com/p/DhI-DOJiU6M/",
+      "format": null,
       "mention": false,
       "creneau": "soir",
       "creneauReseau": "18 h – 19 h 30"
@@ -1025,8 +1028,8 @@
         "moyenne": 7.6
       },
       "sans": {
-        "posts": 133,
-        "moyenne": 50.1
+        "posts": 134,
+        "moyenne": 49.7
       }
     },
     "publies": {

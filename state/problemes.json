@@ -6,7 +6,7 @@
       "depuis": "2026-12-15T07:00:45.195Z",
       "annonceDes": "2026-12-15T07:00:45.195Z",
       "message": {
-        "text": "⚠️ <b>Budget du rédacteur dépassé</b> · 12,67 € sur 10,01 € ce mois-ci\nLe rédacteur continue d’écrire. Pour relever ou tenir le plafond, règle-le dans l’onglet Réseaux sociaux du dashboard."
+        "text": "⚠️ <b>Budget du rédacteur dépassé</b> · 12,85 € sur 10,01 € ce mois-ci\nLe rédacteur continue d’écrire. Pour relever ou tenir le plafond, règle-le dans l’onglet Réseaux sociaux du dashboard."
       },
       "rappel": true,
       "editable": false,
@@ -18,32 +18,7 @@
       "texteEnvoye": "⚠️ <b>Budget du rédacteur dépassé</b> · 10,23 € sur 10,01 € ce mois-ci\nLe rédacteur continue d’écrire. Pour relever ou tenir le plafond, règle-le dans l’onglet Réseaux sociaux du dashboard."
     }
   },
-  "attente": [
-    {
-      "cle": "ia",
-      "type": "ia-indisponible",
-      "message": {
-        "text": "✅ <b>Réglé</b> · Le rédacteur IA répond de nouveau : les textes sont de nouveau travaillés."
-      },
-      "ancien": {
-        "type": "ia-indisponible",
-        "depuis": "2026-12-17T19:00:54.262Z",
-        "annonceDes": "2026-12-17T19:40:54.262Z",
-        "message": {
-          "text": "⚠️ <b>Plus de crédit sur la clé Claude</b> · publications en version de secours\nRecharge le crédit : les articles en attente repartiront tout seuls, avec leurs textes travaillés.",
-          "reply_markup": "{\"inline_keyboard\":[[{\"text\":\"Ouvrir la console Anthropic\",\"url\":\"https://console.anthropic.com/settings/billing\"}]]}"
-        },
-        "rappel": true,
-        "editable": false,
-        "finLe": null,
-        "donnees": null,
-        "envoye": "2026-12-17T20:01:30.978Z",
-        "rappele": "2026-12-17T20:01:30.978Z",
-        "messageId": 1705,
-        "texteEnvoye": "⚠️ <b>Plus de crédit sur la clé Claude</b> · publications en version de secours\nRecharge le crédit : les articles en attente repartiront tout seuls, avec leurs textes travaillés."
-      }
-    }
-  ],
+  "attente": [],
   "envoyes": {
     "kit-x:https://passion-aquitaine.ouest-france.fr/?p=36291": "2026-11-23T09:22:31.321Z",
     "story:https://passion-aquitaine.ouest-france.fr/?p=36276": "2026-11-23T12:08:39.788Z",

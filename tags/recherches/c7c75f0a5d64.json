@@ -1,0 +1,51 @@
+{
+  "v": 1,
+  "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
+  "lien": "https://passion-aquitaine.ouest-france.fr/voiles-vignobles-2027-bordeaux-grands-voiliers/",
+  "faitLe": "2026-12-20T14:11:12.258Z",
+  "origine": "dashboard",
+  "comptes": [
+    {
+      "pseudo": "bordeauxfetelevin",
+      "nom": "Bordeaux Fête le Vin",
+      "role": "principal",
+      "type": "evenement",
+      "page": "https://www.bordeaux-fete-le-vin.com/"
+    },
+    {
+      "pseudo": "tallshipsraces",
+      "nom": "Sail Training International – The Tall Ships Races",
+      "role": "acteur",
+      "type": "evenement",
+      "page": "https://www.instagram.com/tallshipsraces/"
+    },
+    {
+      "pseudo": "troismatsbelem",
+      "nom": "Trois-mâts Belem (Fondation Belem)",
+      "role": "acteur",
+      "type": "lieu",
+      "page": "https://www.instagram.com/troismatsbelem/"
+    },
+    {
+      "pseudo": "bordeauxmetropole",
+      "nom": "Bordeaux Métropole",
+      "role": "acteur",
+      "type": "organisation",
+      "page": "https://www.bordeaux-metropole.fr/"
+    },
+    {
+      "pseudo": "statsraad_lehmkuhl",
+      "nom": "Statsraad Lehmkuhl",
+      "role": "acteur",
+      "type": "lieu",
+      "page": "https://www.instagram.com/statsraad_lehmkuhl/"
+    },
+    {
+      "pseudo": "visitbordeaux",
+      "nom": "Office de tourisme et des congrès de Bordeaux Métropole",
+      "role": "satellite",
+      "type": "tourisme",
+      "page": "https://www.bordeaux-tourisme.com/"
+    }
+  ]
+}

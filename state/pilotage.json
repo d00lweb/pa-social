@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-20T17:00:52.237Z",
+  "genereLe": "2026-12-20T17:20:44.912Z",
   "jour": "2026-12-20",
   "reseaux": {
     "instagram": {
@@ -700,7 +700,7 @@
   "alertes": [],
   "triInstagram": [],
   "mesures": {
-    "releves": 1180,
+    "releves": 1181,
     "parReseau": {
       "instagram": {
         "posts": 131,
@@ -862,8 +862,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-20T17:03:59.316Z",
-    "posts": 202,
+    "genereLe": "2026-12-20T17:20:51.064Z",
+    "posts": 203,
     "parReseau": {
       "facebook": {
         "posts": 47,
@@ -878,7 +878,7 @@
         "moyenne": 7
       },
       "bluesky": {
-        "posts": 56,
+        "posts": 57,
         "moyenne": 0.1
       }
     },
@@ -892,7 +892,7 @@
         "moyenne": 5
       },
       "card": {
-        "posts": 21,
+        "posts": 22,
         "moyenne": 0.1
       },
       "reply": {
@@ -914,8 +914,8 @@
         "moyenne": 35.9
       },
       "soir": {
-        "posts": 38,
-        "moyenne": 12.9
+        "posts": 39,
+        "moyenne": 12.6
       }
     },
     "parCreneauReseau": {
@@ -995,7 +995,7 @@
           "moyenne": 0.1
         },
         "18 h – 19 h 30": {
-          "posts": 14,
+          "posts": 15,
           "moyenne": 0.1
         },
         "8 h – 9 h 30": {
@@ -1033,24 +1033,24 @@
       "creneauReseau": "8 h – 9 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36724",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36698",
       "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4z2dh5s4224",
-      "publieLe": "2026-12-19T08:04:27.980Z",
-      "format": "image",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4zyuvrji42n",
+      "publieLe": "2026-12-19T17:11:06.069Z",
+      "format": "card",
       "jalon": 1,
-      "releveLe": "2026-12-20T08:20:36.815Z",
+      "releveLe": "2026-12-20T17:20:44.912Z",
       "likes": 0,
       "commentairesBruts": 0,
       "partages": 0,
       "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Golfe de Gascogne, les dauphins tués ne volaient pas le poisson",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4z2dh5s4224",
+      "titre": "Poitiers-Montmorillon, des rails neufs gondolés par la sécheresse",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4zyuvrji42n",
       "mention": false,
-      "creneau": "matin",
-      "creneauReseau": "8 h – 9 h 30"
+      "creneau": "soir",
+      "creneauReseau": "18 h – 19 h 30"
     },
     "mentions": {
       "avec": {
@@ -1058,8 +1058,8 @@
         "moyenne": 7.6
       },
       "sans": {
-        "posts": 132,
-        "moyenne": 50.5
+        "posts": 133,
+        "moyenne": 50.1
       }
     },
     "publies": {

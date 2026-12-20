@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-20T12:20:38.309Z",
+  "genereLe": "2026-12-20T13:00:39.425Z",
   "jour": "2026-12-20",
   "reseaux": {
     "instagram": {
@@ -29,7 +29,7 @@
       },
       "formats": null,
       "aujourdhui": 2,
-      "semaine": 28,
+      "semaine": 27,
       "total": 158,
       "dernier": "2026-12-20T12:26:44.150Z",
       "lienDernier": "https://www.instagram.com/p/DhK5nNCHTxH/"
@@ -65,7 +65,7 @@
         "reply"
       ],
       "aujourdhui": 1,
-      "semaine": 22,
+      "semaine": 21,
       "total": 166,
       "dernier": "2026-12-20T08:04:08.783Z",
       "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n53krsc2c42p"
@@ -665,14 +665,14 @@
   "alertes": [],
   "triInstagram": [],
   "mesures": {
-    "releves": 1175,
+    "releves": 1177,
     "parReseau": {
       "instagram": {
-        "posts": 130,
-        "interactionsMoyennes": 10.9
+        "posts": 131,
+        "interactionsMoyennes": 10.8
       },
       "bluesky": {
-        "posts": 144,
+        "posts": 145,
         "interactionsMoyennes": 0.1
       },
       "facebook": {
@@ -827,7 +827,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-20T12:26:49.532Z",
+    "genereLe": "2026-12-20T13:00:48.042Z",
     "posts": 200,
     "parReseau": {
       "facebook": {
@@ -1083,29 +1083,29 @@
   },
   "couts": {
     "jour": {
-      "appels": 10,
-      "entree": 109728,
-      "sortie": 8563,
-      "cout": 0.58965,
+      "appels": 12,
+      "entree": 109787,
+      "sortie": 11283,
+      "cout": 0.739482,
       "cle": "2026-12-20"
     },
     "semaine": {
-      "appels": 100,
-      "entree": 899902,
-      "sortie": 84551,
-      "cout": 5.0763419999999995
+      "appels": 102,
+      "entree": 899961,
+      "sortie": 87271,
+      "cout": 5.226173999999999
     },
     "mois": {
-      "appels": 245,
-      "entree": 2534167,
-      "sortie": 237270,
-      "cout": 14.517906,
+      "appels": 247,
+      "entree": 2534226,
+      "sortie": 239990,
+      "cout": 14.667738,
       "cle": "2026-12"
     },
-    "projection": 22.5,
-    "moyenneAppel": 0.0593,
+    "projection": 22.73,
+    "moyenneAppel": 0.0594,
     "parModele": {
-      "claude-opus-5-5": 151,
+      "claude-opus-5-5": 153,
       "claude-sonnet-5-5": 94
     },
     "serie": [
@@ -1163,7 +1163,7 @@
       ],
       [
         "2026-12-20",
-        0.5897
+        0.7395
       ]
     ],
     "depuis": "2026-09-23"

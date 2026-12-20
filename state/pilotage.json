@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-20T08:01:04.540Z",
+  "genereLe": "2026-12-20T08:20:36.815Z",
   "jour": "2026-12-20",
   "reseaux": {
     "instagram": {
@@ -666,7 +666,7 @@
   ],
   "alertes": [],
   "mesures": {
-    "releves": 1170,
+    "releves": 1171,
     "parReseau": {
       "instagram": {
         "posts": 130,
@@ -789,7 +789,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-20T07:01:26.822Z"
+    "derniere": "2026-12-20T08:20:36.815Z"
   },
   "abonnes": {
     "instagram": {
@@ -828,8 +828,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-20T08:04:16.289Z",
-    "posts": 197,
+    "genereLe": "2026-12-20T08:20:44.375Z",
+    "posts": 198,
     "parReseau": {
       "facebook": {
         "posts": 45,
@@ -844,7 +844,7 @@
         "moyenne": 7.1
       },
       "bluesky": {
-        "posts": 55,
+        "posts": 56,
         "moyenne": 0.1
       }
     },
@@ -866,14 +866,14 @@
         "moyenne": 0.1
       },
       "image": {
-        "posts": 17,
+        "posts": 18,
         "moyenne": 0
       }
     },
     "parCreneau": {
       "matin": {
-        "posts": 93,
-        "moyenne": 43.4
+        "posts": 94,
+        "moyenne": 42.9
       },
       "après-midi": {
         "posts": 66,
@@ -965,7 +965,7 @@
           "moyenne": 0.1
         },
         "8 h – 9 h 30": {
-          "posts": 18,
+          "posts": 19,
           "moyenne": 0
         },
         "15 h 30 – 16 h": {
@@ -999,24 +999,24 @@
       "creneauReseau": "8 h – 9 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36786",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36724",
       "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4xicva4342n",
-      "publieLe": "2026-12-18T17:09:22.471Z",
-      "format": "reply",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n4z2dh5s4224",
+      "publieLe": "2026-12-19T08:04:27.980Z",
+      "format": "image",
       "jalon": 1,
-      "releveLe": "2026-12-19T17:20:44.866Z",
+      "releveLe": "2026-12-20T08:20:36.815Z",
       "likes": 0,
-      "commentairesBruts": 1,
+      "commentairesBruts": 0,
       "partages": 0,
       "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Près de 10 millions d’euros, Oléron fait plier Airbnb et Booking",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4xicva4342n",
+      "titre": "Golfe de Gascogne, les dauphins tués ne volaient pas le poisson",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n4z2dh5s4224",
       "mention": false,
-      "creneau": "soir",
-      "creneauReseau": "18 h – 19 h 30"
+      "creneau": "matin",
+      "creneauReseau": "8 h – 9 h 30"
     },
     "mentions": {
       "avec": {
@@ -1024,8 +1024,8 @@
         "moyenne": 7.7
       },
       "sans": {
-        "posts": 128,
-        "moyenne": 45.9
+        "posts": 129,
+        "moyenne": 45.6
       }
     },
     "publies": {

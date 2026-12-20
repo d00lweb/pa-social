@@ -1,0 +1,51 @@
+{
+  "v": 1,
+  "guid": "https://passion-aquitaine.ouest-france.fr/?p=36511",
+  "lien": "https://passion-aquitaine.ouest-france.fr/rochefort-fonderie-canons-lpo-monument-historique/",
+  "faitLe": "2026-12-20T14:05:03.538Z",
+  "origine": "dashboard",
+  "comptes": [
+    {
+      "pseudo": "lpo_officiel",
+      "nom": "Ligue pour la protection des oiseaux (LPO)",
+      "role": "principal",
+      "type": "association",
+      "page": "https://www.lpo.fr/"
+    },
+    {
+      "pseudo": "rochefortagglo",
+      "nom": "Communauté d'agglomération Rochefort Océan",
+      "role": "acteur",
+      "type": "organisation",
+      "page": "https://www.instagram.com/rochefortagglo/"
+    },
+    {
+      "pseudo": "lacorderieroyale_cim",
+      "nom": "La Corderie Royale – Centre International de la Mer",
+      "role": "acteur",
+      "type": "lieu",
+      "page": "https://www.corderie-royale.com/"
+    },
+    {
+      "pseudo": "hermione_lafayette",
+      "nom": "Frégate L'Hermione",
+      "role": "acteur",
+      "type": "lieu",
+      "page": "https://www.instagram.com/hermione_lafayette/"
+    },
+    {
+      "pseudo": "villederochefort",
+      "nom": "Ville de Rochefort",
+      "role": "satellite",
+      "type": "commune",
+      "page": "https://www.ville-rochefort.fr/"
+    },
+    {
+      "pseudo": "rochefortocean",
+      "nom": "Rochefort Océan Tourisme",
+      "role": "satellite",
+      "type": "tourisme",
+      "page": "https://www.rochefort-ocean.com/"
+    }
+  ]
+}

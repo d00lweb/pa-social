@@ -1,0 +1,44 @@
+{
+  "v": 1,
+  "guid": "https://passion-aquitaine.ouest-france.fr/?p=36795",
+  "lien": "https://passion-aquitaine.ouest-france.fr/proprietaires-chinois-chateaux-bordelais-vente/",
+  "faitLe": "2026-12-20T17:11:33.778Z",
+  "origine": "dashboard",
+  "comptes": [
+    {
+      "pseudo": "chateauloudenne",
+      "nom": "Château Loudenne",
+      "role": "principal",
+      "type": "lieu",
+      "page": "https://chateau-loudenne.com/en"
+    },
+    {
+      "pseudo": "chateau_bellerive",
+      "nom": "Château Bellerive",
+      "role": "acteur",
+      "type": "lieu",
+      "page": "https://www.instagram.com/chateau_bellerive/"
+    },
+    {
+      "pseudo": "chateau_de_la_riviere",
+      "nom": "Château de La Rivière",
+      "role": "acteur",
+      "type": "lieu",
+      "page": "https://www.instagram.com/chateau_de_la_riviere/"
+    },
+    {
+      "pseudo": "medocvignoble",
+      "nom": "Office de tourisme Médoc-Vignoble",
+      "role": "satellite",
+      "type": "tourisme",
+      "page": "https://www.medocvignoble.com/en/activite/comptoir-gourmand-de-lile-de-patiras/"
+    },
+    {
+      "pseudo": "refuge_de_patiras",
+      "nom": "Refuge de l'île de Patiras",
+      "role": "satellite",
+      "type": "lieu",
+      "page": "https://www.medocvignoble.com/en/activite/comptoir-gourmand-de-lile-de-patiras/"
+    }
+  ]
+}

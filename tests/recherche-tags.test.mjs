@@ -313,3 +313,51 @@ test('lecture : page sur une adresse privée, nom qui cache un lien ou un pseudo
   const { raison: _r, ...sansRaison } = compte('a');
   assert.equal(lire(sansRaison), 1, 'la raison reste dans le suivi privé du dashboard');
 });
+
+test('troisième relecture : fonction dans le nom affiché, partis ambigus, tiers cités, élu du dossier, cible bornée, comptes d’ici', async () => {
+  for (const [nom, description] of [
+    ['Thomas Cazenave | Député de la Gironde', 'Renaissance'], ['Nathalie Delattre - Sénatrice de la Gironde', ''], ['Jean Dupont, Ministre des Sports', ''],
+    ['Jean Dupont Eurodéputé', ''], ['🇫🇷 Député Jean Dupont', ''], ['LR Gironde', ''], ['La République en Marche Gironde', ''], ['Parti animaliste Gironde', ''],
+    ['Fédération RN de la Gironde', ''], ['Élus RN Nouvelle-Aquitaine', ''], ['X', 'Groupe des élus Rassemblement National au Conseil régional'],
+    ['Ville de Talence', 'Compte personnel du maire'], ['Horizons Gironde', ''], ['Jean Dupont', 'Élu à Mérignac'],
+  ]) assert.equal(ditUnElu({ nom, description }), true, `${nom} | ${description}`);
+  for (const [nom, description] of [
+    ['Brasserie Le Ministre', 'Brasserie Le Ministre · Pau'], ['Le Sénateur', 'Restaurant Le Sénateur, Bordeaux'],
+    ['Boulangerie Dupin', '🏆 Élu à 3 reprises meilleur croissant de Gironde'], ['Léa Martin', 'Miss Landes · Candidate à l’élection Miss Aquitaine'],
+    ['📍 Ville de Pau', 'Compte officiel. Maire : François Bayrou'], ['Gironde - Le Département', 'Jean-Luc Gleyze, président du Département'],
+    ['Comité des fêtes de Mimizan', 'En présence du maire de Mimizan'], ['Présidente Miss Aquitaine', ''],
+    ['Renaissance des Halles de Pau', 'Association'], ['Horizons des Landes', ''], ['Renaissance', 'Association de sauvegarde du patrimoine'],
+  ]) assert.equal(ditUnElu({ nom, description }), false, `${nom} | ${description}`);
+  // l'élu du dossier : son nom avec un lieu, son initiale, son nom seul ; pas une boulangerie qui porte le même nom
+  const elu = (nom) => [{ nom, type: 'elu' }];
+  assert.equal(nommeUnElu({ pseudo: 'p.hurmic', nom: 'Pierre Hurmic Bordeaux' }, { nom: 'Pierre Hurmic Bordeaux' }, elu('Pierre Hurmic')), true);
+  assert.equal(nommeUnElu({ pseudo: 'pierrehurmic', nom: 'Pierre Hurmic' }, { nom: 'Pierre Hurmic' }, elu('Hurmic')), true);
+  assert.equal(nommeUnElu({ pseudo: 'pierrehurmic_bordeaux', nom: 'P. Hurmic' }, { nom: 'P. Hurmic' }, elu('Pierre Hurmic')), true);
+  assert.equal(nommeUnElu({ pseudo: 'nouvelleaquitaine', nom: 'Région Nouvelle-Aquitaine' }, { nom: 'Région Nouvelle-Aquitaine' }, elu('Région Nouvelle-Aquitaine')), false, 'institution typée élu');
+  assert.equal(nommeUnElu({ pseudo: 'boulangeriemariemartin', nom: 'Boulangerie Marie Martin' }, { nom: 'Boulangerie Marie Martin' }, elu('Marie Martin')), false);
+  // la cible : « Groupe VINCI » est Vinci ; « Pau FC » et l'Agence de l'eau ne sont pas la mairie
+  const cas = async (cible, comptes) => {
+    const metaDe = Object.fromEntries(comptes.map((c) => [c.pseudo, { nom: c.nom }]));
+    const r = await avecRecherche([], { comptes }, { decrire: meta(metaDe).decrire, tags: NORMAL, entites: [{ nom: cible, role: 'cible' }], maintenant: MAINTENANT });
+    return Object.fromEntries(r.map((c) => [c.handle, c.role]));
+  };
+  const vinci = await cas('Vinci', [compte('riverains', 'principal', { nom: 'Riverains de l’A63' }), compte('groupevinci', 'acteur', { nom: 'Groupe VINCI' })]);
+  assert.equal(vinci.groupevinci, 'cible');
+  const pau = await cas('Mairie de Pau', [compte('riverains', 'principal', { nom: 'Riverains palois' }), compte('villedepau', 'acteur', { nom: 'Ville de Pau' }),
+    compte('paufc', 'acteur', { nom: 'Pau FC' })]);
+  assert.deepEqual([pau.villedepau, pau.paufc], ['cible', 'acteur']);
+  const agen = await cas('Mairie d’Agen', [compte('riverains', 'principal', { nom: 'Collectif agenais' }), compte('villedagen', 'acteur', { nom: 'Ville d’Agen' }),
+    compte('agenceeauadourgaronne', 'acteur', { nom: 'Agence de l’eau Adour-Garonne' })]);
+  assert.deepEqual([agen.villedagen, agen.agenceeauadourgaronne], ['cible', 'acteur']);
+  const region = await cas('Région Nouvelle-Aquitaine', [compte('riverains', 'principal', { nom: 'Collectif' }),
+    compte('regionnouvelleaquitainetourisme', 'acteur', { nom: 'Région Nouvelle-Aquitaine Tourisme' })]);
+  assert.equal(region.regionnouvelleaquitainetourisme, 'cible');
+  // un compte d'ici qui parle d'ailleurs reste ; un compte d'ailleurs cité par l'article aussi
+  const r = await verifierRecherche({ comptes: [compte('saveursdumaroc', 'principal', { nom: 'Saveurs du Maroc' }), compte('surf', 'acteur', { nom: 'Seignosse Surf' })] },
+    { decrire: meta({ saveursdumaroc: { nom: 'Saveurs du Maroc', description: 'Épicerie fine · Mérignac' }, surf: { nom: 'Seignosse Surf', description: 'Surf trips to Portugal & Morocco' } }).decrire });
+  assert.equal(r.gardes.length, 2);
+  const lien = 'https://passion-aquitaine.ouest-france.fr/x/';
+  const r2 = await verifierRecherche({ comptes: [compte('zooquebec', 'principal', { nom: 'Zoo Québec', page: lien })] },
+    { decrire: meta({ zooquebec: { nom: 'Zoo Québec', description: 'Québec, Canada' } }).decrire, lienArticle: lien });
+  assert.equal(r2.gardes.length, 1, 'cité par l’article : gardé');
+});

@@ -75,27 +75,47 @@ export function lireRecherche(guid, { lire = (f) => readFileSync(fromRoot(f), 'u
 
 // Élu ou parti : jamais tagué (règle de la rédaction, 03/12/2026). Le compte d'une institution (ville, Région,
 // Département, Métropole…) reste, même si sa biographie nomme son président ou son maire.
-const INSTITUTION = /^(l[ae] |l['’])?(ville|mairie|commune|region|departement|metropole|agglomeration|agglo|communaute (de communes|d['’]agglo\w*|urbaine)|conseil (departemental|regional)|prefecture|ministere|office (de|du) tourisme)([^a-z]|$)|(^|[^a-z])metropole$/;
+const INSTITUTION = /^(l[ae] |l['’])?(ville|mairie|commune|region|departement|metropole|agglomeration|agglo|communaute (de communes|d['’]agglo\w*|urbaine)|conseil (departemental|regional)|prefecture|ministere|office (de|du) tourisme)([^a-z]|$)|(^|[^a-z])(l[ae] |l['’])?(metropole|departement|region)$/;
 // fonctions en plusieurs mots : lues dans le nom et dans la biographie
 const LONGUES = 'maire (de|du|des|d[\'’]|adjointe?|honoraire|delegue\\w*)|adjointe? (au|a la|aux|a l[\'’]) ?[a-z]+|(1er|1ere|premier|premiere) adjointe?'
+  + '|deputee? (de|du|des|d[\'’])|senat(eur|rice) (de|du|des|d[\'’])|ministre (de|du|des|d[\'’]|delegue\\w*|charge\\w*)|eurodeputee?'
   + '|secretaire d[\'’ ]etat|depute europeen|deputee europeenne'
   + '|conseill(er|ere) (municipal|municipale|departemental|departementale|regional|regionale|communautaire|metropolitain|metropolitaine|general|generale|territorial|territoriale)'
-  + '|elue? (municipale?|regionale?|departementale?|locale?|communautaire|a|au conseil)'
-  + '|candidate? (a|aux) (l[\'’]election|la mairie|la presidence|l[ae]s? (elections|municipales|legislatives|regionales|departementales|europeennes|presidentielle))'
-  + '|parti politique|(vice[- ]presidente?|vp) (de la |du |de )?(region|departement|conseil|metropole|agglo)'
+  + '|elue? (municipale?|regionale?|departementale?|locale?|communautaire|au conseil|au departement|a la (mairie|region)'
+  + '|a (?![0-9]|(deux|trois|quatre|cinq|six|plusieurs|nouveau) |l[\'’]unanimite|la majorite)[a-z]+)'
+  + '|candidate? (a l[\'’]election (municipale|legislative|presidentielle|regionale|departementale|europeenne|senatoriale|cantonale)|a la (mairie|presidence|deputation)'
+  + '|aux (elections|municipales|legislatives|regionales|departementales|europeennes|senatoriales|cantonales)|(a|aux) l[ae]s? (elections|municipales|legislatives|regionales|departementales|europeennes|presidentielle))'
+  + '|parti politique|parti presidentiel|mouvement politique|(vice[- ]presidente?|vp) (de la |du |de )?(region|departement|conseil|metropole|agglo)'
   + '|presidente? (de la republique|de (la )?region|du conseil (departemental|regional|general)|du departement|de ([a-z-]+ )?metropole|de l[\'’]agglo\\w*|de la communaute (de communes|d[\'’]agglo\\w*|urbaine)|de la nouvelle[- ]aquitaine)'
-  + '|france insoumise|parti socialiste|parti communiste|europe ecologie|mouvement democrate';
+  + '|france insoumise|parti socialiste|parti communiste|europe ecologie|mouvement democrate|republique en marche|parti animaliste';
 const ELU_LONG = new RegExp(`(^|[^a-z])(${LONGUES})([^a-z]|$)`);
+// dans la biographie, un tiers n'est pas le compte : « en présence du maire de Mimizan », « Brasserie Le Ministre »
+const ELU_LONG_BIO = new RegExp(`(^|[^a-z])(?<!(^|[^a-z])(du|au|aux|des) )(${LONGUES})([^a-z]|$)`);
 // dans la biographie seulement : les mots seuls (« Député », « Maire. », « Maire 🇫🇷 »)
-const ELU_BIO = /(^|[^a-z])(depute|deputee|eurodepute|eurodeputee|senateur|senatrice|ministre|maire(?= *($|[.,;:!|/•·—–-]|[^a-z0-9 ])))([^a-z]|$)/;
-// dans le nom : une fonction en tête (« Maire », « Président Pau Béarn »), ou un parti et sa fédération (« RN Gironde »)
-const ELU_NOM = /^(maire|depute|deputee|senateur|senatrice|ministre|presidente?)([^a-z]|$)/;
-const PARTI_NOM = /^(les jeunes republicains|jeunes republicains|rassemblement national|la france insoumise|france insoumise|les republicains|parti socialiste|parti communiste|europe ecologie|les ecologistes|mouvement democrate|renaissance|horizons|reconquete|modem|udi|eelv|pcf|lfi|rn|ps)( (\d{2,3}|gironde|landes|dordogne|lot|correze|creuse|charente|vienne|haute|deux|pyrenees|pays|bearn|bordeaux|pau|bayonne|limoges|poitiers|nouvelle|aquitaine|francais|les verts|de|du|des|en)([^a-z]|$)|$)/;
+const ELU_BIO = /(^|[^a-z])(?<!(^|[^a-z])(le|la|du|au|chez) )(deputee?|eurodeputee?|senateur|senatrice|ministre|maire(?= *($|[.,;:!|/•·—–-]|[^a-z0-9 ])))([^a-z]|$)/;
+// dans le nom : une fonction en tête (« Maire », « Président Pau Béarn »), après un séparateur (« X | Député de la Gironde »)
+// ou en fin (« X Eurodéputé », pas « Le Sénateur »)
+const ELU_NOM = /^(maire|deputee?|eurodeputee?|senateur|senatrice|ministre|presidente?(?! (du |de la |de l['’]|des )?(miss|comite|club|asso\w*|amicale)))([^a-z]|$)/;
+const ELU_APRES = /[|,·•—–\-/:(]\s*(maire|deputee?|eurodeputee?|senat(eur|rice)|ministre)([^a-z]|$)/;
+const ELU_FIN = /(^|[^a-z])(?<!(^|[^a-z])(le|la|du|au|chez) )(deputee?|eurodeputee?|senat(eur|rice))$/;
+// « Compte personnel du maire » : l'élu, même sous le nom de la ville
+const PERSO = /compte (personnel|perso|prive)/;
+const FONCTION = /(^|[^a-z])(maire|adjointe?|deputee?|senat(eur|rice)|ministre|presidente?|elue?|conseill(er|ere))([^a-z]|$)/;
+// Partis : sûrs (« RN Gironde », « LR », « Parti animaliste Gironde ») ; ambigus seulement avec un lieu (« Renaissance
+// Gironde » oui, « Renaissance des Halles de Pau » non) ; leurs fédérations et groupes d'élus, dans le nom et la biographie
+const PARTIS = 'les jeunes republicains|jeunes republicains|rassemblement national|la france insoumise|france insoumise|les republicains'
+  + '|parti socialiste|parti communiste|parti animaliste|parti radical|europe ecologie|les ecologistes|mouvement democrate'
+  + '|la republique en marche|republique en marche|lutte ouvriere|debout la france|place publique|nouveau parti anticapitaliste'
+  + '|modem|udi|eelv|pcf|lfi|lrem|npa|dlf|rn|lr|ps';
+const LIEUX = '\\d{2,3}|gironde|landes|dordogne|lot|correze|creuse|charente|vienne|haute|deux|pyrenees|pays|bearn|bordeaux|pau|bayonne|limoges|poitiers|nouvelle|aquitaine';
+const PARTI_NOM = new RegExp(`^((${PARTIS})( (${LIEUX}|francais|les verts|de|du|des|en)([^a-z]|$)|$)|(renaissance|horizons|reconquete|en marche) (${LIEUX})([^a-z]|$))`);
+const PARTI_GROUPE = new RegExp(`(^|[^a-z])(federation|elus|elues|groupe( des elus)?|jeunes|section|delegation|union departementale) (du |de la |des |de l['’]|d['’])?(${PARTIS})([^a-z]|$)`);
 export function ditUnElu(compte) {
-  const nom = fold(compte?.nom ?? '').trim(), bio = fold(compte?.description ?? '');
-  if (ELU_NOM.test(nom) || PARTI_NOM.test(nom) || ELU_LONG.test(nom)) return true;
+  const nom = fold(compte?.nom ?? '').replace(/^[^a-z0-9]+/, '').trim(), bio = fold(compte?.description ?? '');
+  if ([ELU_NOM, PARTI_NOM, PARTI_GROUPE, ELU_LONG, ELU_APRES, ELU_FIN].some((r) => r.test(nom))) return true;
+  if (PERSO.test(bio) && FONCTION.test(bio)) return true;
   if (INSTITUTION.test(nom)) return false;
-  return ELU_LONG.test(bio) || ELU_BIO.test(bio);
+  return ELU_LONG_BIO.test(bio) || ELU_BIO.test(bio) || PARTI_GROUPE.test(bio);
 }
 
 const motsDe = (...textes) => new Set(fold(textes.join(' ')).split(/[^a-z0-9]+/).filter(Boolean));
@@ -103,37 +123,67 @@ const colle = (t) => fold(t).replace(/[^a-z0-9]+/g, '');
 // tous les mots du nom de l'entité dans le nom du compte (IA ou Meta), ou collés dans son pseudo
 const couvre = (mots, c) => mots.length > 0 && (mots.every((w) => motsDe(c?.nom, c?.meta?.nom).has(w))
   || (mots.length >= 2 && mots.every((w) => colle(c?.pseudo ?? c?.handle ?? '').includes(w))));
-// La cible d'une critique : un seul mot (« SNCF ») doit ouvrir le nom ou le pseudo (« SNCF Voyageurs », @sncf_voyageurs),
-// pas seulement y figurer (« Université de Bordeaux » n'est pas « Bordeaux »)
-// « Mairie de Bordeaux » et « Ville de Bordeaux » : les mots d'institution ne comptent pas
-const sansCiviques = (mots) => (mots.some((w) => !CIVIQUES.has(w)) ? mots.filter((w) => !CIVIQUES.has(w)) : mots);
+// La cible d'une critique. Mots d'institution (« Mairie de », « Région ») et de groupe (« Groupe VINCI ») mis à part.
+const INSTITUTIONNELS = new Set([...CIVIQUES, 'region', 'regional', 'regionale', 'departementale', 'municipal', 'municipale', 'prefecture']);
+const AUTOUR = new Set([...INSTITUTIONNELS, 'groupe', 'group', 'societe', 'compagnie', 'entreprise', 'holding']);
+const sansCiviques = (mots) => (mots.some((w) => !AUTOUR.has(w)) ? mots.filter((w) => !AUTOUR.has(w)) : mots);
+const PETITS_MOTS = new Set(['de', 'du', 'des', 'le', 'la', 'les', 'en', 'et', 'aux', 'au']);
+const jetonsNom = (n) => fold(n).split(/[^a-z0-9]+/).filter((w) => w.length > 1 && !AUTOUR.has(w) && !PETITS_MOTS.has(w));
+const DEBUT_INSTIT = /^(ville|mairie|commune|agglo|metropole|departement|region|conseil)(de|du|des|d)?/;
+const FIN_INSTIT = /(ville|mairie|departement|region|metropole|officiel|officielle|fr)$/;
 const couvreCible = (tous, c) => {
   const mots = sansCiviques(tous);
-  return mots.length === 1
-    ? [c?.nom, c?.meta?.nom].some((n) => sansCiviques(motsCles(n ?? ''))[0] === mots[0]) || colle(c?.pseudo ?? c?.handle ?? '').startsWith(mots[0])
-    : couvre(mots, c);
+  const noms = [c?.nom, c?.meta?.nom].filter(Boolean);
+  const pseudo = fold(c?.pseudo ?? c?.handle ?? '');
+  if (tous.some((w) => INSTITUTIONNELS.has(w))) {
+    // « Mairie de Pau » : un compte de l'institution (« Ville de Pau », @villedepau, « Région Nouvelle-Aquitaine Tourisme »),
+    // pas tout ce qui porte Pau (@paufc)
+    const p = colle(pseudo);
+    return noms.some((n) => {
+      const j = jetonsNom(n);
+      return mots.every((w) => j.includes(w)) && (j.length === mots.length || fold(n).split(/[^a-z0-9]+/).some((w) => INSTITUTIONNELS.has(w)));
+    }) || p.replace(DEBUT_INSTIT, '').replace(FIN_INSTIT, '') === mots.join('') || (DEBUT_INSTIT.test(p) && mots.every((w) => p.includes(w)));
+  }
+  if (mots.length > 1) return couvre(mots, c);
+  // « SNCF » : le nom ou le pseudo s'ouvre sur ce mot (« SNCF Voyageurs », « Groupe VINCI », @sncf_voyageurs)
+  // « Université de Bordeaux » n'est pas « Bordeaux », @agenceeau… n'est pas « Agen »
+  return noms.some((n) => jetonsNom(n)[0] === mots[0]) || colle(pseudo.split(/[._]+/)[0] ?? '').replace(/^groupe?/, '') === mots[0];
 };
 // Une entité que le rédacteur a typée « élu » : son compte n'est jamais tagué, quel que soit le type donné par la recherche.
-// Le compte porte son nom, et rien d'autre qu'une fonction (« Lycée François Bayrou » n'est pas François Bayrou).
-const FONCTIONS = new Set([...CIVIQUES, 'maire', 'depute', 'deputee', 'senateur', 'senatrice', 'ministre', 'president', 'presidente', 'vice', 'region', 'conseiller', 'conseillere', 'adjoint', 'adjointe', 'elu', 'elue']);
+// Le compte porte son nom (« P. Hurmic », « Alain Rousset Nouvelle-Aquitaine ») ; épargné s'il nomme une structure
+// (« Lycée François Bayrou », « Boulangerie Marie Martin »).
+const STRUCTURES = ['lycee', 'college', 'ecole', 'universite', 'institut', 'stade', 'salle', 'centre', 'espace', 'musee', 'gymnase', 'piscine',
+  'mediatheque', 'bibliotheque', 'rue', 'avenue', 'place', 'boulevard', 'allee', 'quai', 'pont', 'parc', 'jardin', 'fondation', 'association',
+  'asso', 'club', 'amicale', 'boulangerie', 'patisserie', 'restaurant', 'cafe', 'hotel', 'librairie', 'cinema', 'theatre', 'festival', 'prix', 'trophee'];
 export function nommeUnElu(c, m, entites = []) {
   return entites.filter((e) => e?.type === 'elu').some((e) => {
     const mots = motsCles(e.nom);
-    if (!mots.length) return false;
+    if (!mots.length || INSTITUTION.test(fold(e.nom).trim())) return false;
     const parNom = [c?.nom, m?.nom].some((n) => {
-      const ws = motsCles(n ?? '');
-      return mots.every((w) => ws.includes(w)) && ws.every((w) => mots.includes(w) || FONCTIONS.has(w));
+      const ws = fold(n ?? '').split(/[^a-z0-9]+/).filter(Boolean);
+      const porte = mots.every((w, i) => ws.includes(w) || (i < mots.length - 1 && ws.includes(w[0])));
+      return porte && !ws.some((w) => STRUCTURES.includes(w)) && (mots.length > 1 || ws.filter((w) => w.length > 2).length <= 3);
     });
-    let reste = colle(c?.pseudo ?? '');
+    const p = colle(c?.pseudo ?? m?.handle ?? '');
+    let reste = p;
     for (const w of mots) reste = reste.replace(w, '');
-    return parNom || (mots.length >= 2 && mots.every((w) => colle(c?.pseudo ?? '').includes(w)) && reste.replace(/officiel|off|\d+/g, '').length <= 4);
+    reste = reste.replace(/officiel|off|\d+/g, '');
+    const parPseudo = mots.every((w) => p.includes(w))
+      && (mots.length > 1 ? !STRUCTURES.some((s) => reste.includes(s)) : reste.length <= 2);
+    return parNom || parPseudo;
   });
 }
 
 // Un compte d'ailleurs : la biographie nomme un autre pays et rien d'ici (« Québec, Canada »). Les drapeaux d'une école de
-// surf qui parle anglais et espagnol, une livraison « France, Belgique et Suisse » : gardés.
+// surf qui parle anglais et espagnol, une livraison « France, Belgique et Suisse », « Saveurs du Maroc · Mérignac » : gardés.
 const AILLEURS = /(^|[^a-z])(quebec|canada|suisse|switzerland|belgique|belgium|luxembourg|maroc|tunisie|algerie|senegal|espana|italia|italie|portugal|brasil|bresil|usa|united states|london|new york|montreal|geneve|bruxelles)([^a-z]|$)/;
-const ICI = /(^|[^a-z])(france|francais|francaise|aquitaine|gironde|landes|dordogne|perigord|lot[- ]et[- ]garonne|pyrenees|bearn|pays basque|euskadi|charente|vienne|poitou|deux[- ]sevres|limousin|correze|creuse|bordeaux|pau|bayonne|biarritz|anglet|arcachon|la rochelle|royan|cognac|limoges|poitiers|angouleme|agen|niort|perigueux|mont[- ]de[- ]marsan|dax|hossegor|lacanau|saint[- ]emilion|medoc|bergerac|sarlat)([^a-z]|$)/;
+const ICI = new RegExp('(^|[^a-z])(france|francais|francaise|aquitaine|gironde|landes|dordogne|perigord|lot[- ]et[- ]garonne|pyrenees|bearn|pays basque|euskadi|charente|vienne|poitou|deux[- ]sevres|limousin|correze|creuse|sud[- ]ouest'
+  + '|bordeaux|merignac|pessac|talence|begles|villenave|gradignan|cenon|lormont|floirac|eysines|bouscat|bruges|blanquefort|saint[- ]medard|haillan|leognan|cestas|canejan|libourne|blaye|langon|bazas|lesparre|soulac|hourtin|carcans|lacanau|andernos|lege|cap[- ]ferret|gujan|la teste|biganos|arcachon|medoc|saint[- ]emilion'
+  + '|pau|lescar|billere|jurancon|oloron|orthez|nay|salies|bayonne|biarritz|anglet|boucau|bidart|guethary|saint[- ]jean[- ]de[- ]luz|ciboure|hendaye|urrugne|espelette|cambo|ustaritz|mauleon'
+  + '|dax|mont[- ]de[- ]marsan|hossegor|seignosse|capbreton|labenne|ondres|tarnos|soustons|tyrosse|moliets|messanges|vieux[- ]boucau|mimizan|biscarrosse|parentis|sanguinet|saint[- ]sever|hagetmau|aire[- ]sur[- ]l.adour'
+  + '|agen|marmande|villeneuve[- ]sur[- ]lot|nerac|fumel|tonneins|perigueux|bergerac|sarlat|nontron|riberac|terrasson|brive|tulle|ussel|gueret|aubusson|limoges|saint[- ]junien|bellac|saint[- ]yrieix'
+  + '|la rochelle|royan|rochefort|saintes|cognac|jarnac|oleron|ile de re|chatelaillon|fouras|marennes|jonzac|angouleme|niort|parthenay|bressuire|thouars|melle|poitiers|chatellerault|montmorillon|loudun|futuroscope)([^a-z]|$)'
+  + '|(^|[^0-9])(16|17|19|23|24|33|40|47|64|79|86|87)[0-9]{3}([^0-9]|$)');
 export const dAilleurs = (m) => { const t = fold(`${m?.nom ?? ''} ${m?.description ?? ''}`); return AILLEURS.test(t) && !ICI.test(t); };
 
 // Le compte lu chez Meta doit porter le nom cherché. Pseudo lu seulement sur instagram.com (la preuve la plus faible) :
@@ -154,9 +204,9 @@ export function porteLeNom(c, m, { lienArticle = null } = {}) {
   return surInstagram(c?.page) ? mots.every(porte) : mots.some(porte);
 }
 
-// Vérification chez Meta, compte par compte. Écarté : inconnu ou personnel, Meta injoignable, adulte, étranger ou
-// biographie dans une autre langue, élu (bio ou entité « élu » du dossier), suspect, sans le nom cherché, moins de
-// 100 abonnés (sauf le compte du sujet).
+// Vérification chez Meta, compte par compte. Écarté : inconnu ou personnel, Meta injoignable, adulte, pseudo d'un domaine
+// étranger, compte d'un autre pays (sauf cité par l'article), élu ou parti (nom, bio ou entité « élu » du dossier), suspect,
+// sans le nom cherché, moins de 100 abonnés (sauf le compte du sujet).
 export async function verifierRecherche(recherche, { decrire, entites = [], lienArticle = null, log = () => {} } = {}) {
   const gardes = [];
   const ecartes = [];
@@ -175,7 +225,7 @@ export async function verifierRecherche(recherche, { decrire, entites = [], lien
     // jamais : contenu adulte, pseudo sur un domaine étranger ; puis un compte d'un autre pays
     const jugement = retenir({ ...m, handle: c.pseudo }, { preuve: PREUVE.DECLAREE });
     if (!jugement.garde) return ecarter(jugement.motif);
-    if (dAilleurs(m)) return ecarter('compte d’un autre pays');
+    if (!(lienArticle && c.page === lienArticle) && dAilleurs(m)) return ecarter('compte d’un autre pays');
     if (ditUnElu(m) || nommeUnElu(c, m, entites)) return ecarter('élu ou parti');
     if (suspect(m)) return ecarter('compte suspect (fan, parodie, actualités, ou presque sans abonnés)');
     if (!porteLeNom(c, m, { lienArticle })) return ecarter(`« ${m.nom} » ne porte pas le nom « ${c.nom} »`);

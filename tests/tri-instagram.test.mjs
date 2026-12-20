@@ -73,6 +73,23 @@ test('filet : pas avant 20 h de silence', () => {
   assert.equal(items[0].status, 'reserve');
 });
 
+test('combler : rien de prévu depuis 5 h, le meilleur noté 2 ou plus part ; une note 1 attend le silence de 20 h', () => {
+  const reglage = { ...REGLAGE, comblerHeures: 5, comblerNoteMin: 2 };
+  const il6h = [{ channel: 'instagram', at: new Date(NOW - 6 * H).toISOString() }];
+  const a = [post(2), post(3)];
+  trier(a, il6h, reglage);
+  assert.deepEqual(a.map((q) => q.status), ['reserve', 'pending']);
+  assert.match(a[1].raison, /créneau vide/);
+  const b = [post(1)];
+  trier(b, il6h, reglage);
+  assert.equal(b[0].status, 'reserve');
+  trier(b, [{ channel: 'instagram', at: new Date(NOW - 21 * H).toISOString() }], reglage);
+  assert.equal(b[0].status, 'pending');
+  const c = [post(3)];
+  trier(c, [{ channel: 'instagram', at: new Date(NOW - 4 * H).toISOString() }], reglage);
+  assert.equal(c[0].status, 'reserve');
+});
+
 test('réserve trop vieille ou sujet daté passé : écarté d’Instagram', () => {
   const vieux = post(3, { age: 80 });
   const date = post(3, { age: 30, dossier: { source: 'ia', perime: '2026-12-19', instagram_potentiel: { note: 3, raison: '' } } });
@@ -101,4 +118,6 @@ test('réglage livré : tri actif, seuil 4', () => {
   assert.equal(r.actif, true);
   assert.equal(r.seuil, 4);
   assert.ok(r.filetHeures >= 12 && r.filetHeures <= 30);
+  assert.ok(r.comblerHeures >= 4 && r.comblerHeures < r.filetHeures);
+  assert.equal(r.comblerNoteMin, 2);
 });

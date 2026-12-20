@@ -1,6 +1,8 @@
 {
   "actif": true,
   "seuil": 4,
+  "comblerHeures": 5,
+  "comblerNoteMin": 2,
   "filetHeures": 20,
   "reserveJours": 3
 }

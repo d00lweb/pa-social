@@ -1,5 +1,5 @@
-// Tri des sujets Instagram (20/12/2026) : seuls les sujets à fort potentiel partent. Les autres
-// attendent en réserve et comblent un silence ; trop vieux, ils sont écartés d'Instagram seulement.
+// Tri des sujets Instagram (20/12/2026) : les sujets à fort potentiel partent. Les autres attendent
+// en réserve et comblent un créneau vide ; trop vieux, ils sont écartés d'Instagram seulement.
 import { dayKey, jourLimite } from './scheduler.mjs';
 
 const HEURE = 3600e3;
@@ -42,14 +42,20 @@ export function trierInstagram({ items, historique = [], now, timeZone, reglage,
     if (limite && aujourdhui > limite) noter(q, 'ecarte', `potentiel Instagram ${noteDe(q)}/5 : sa date est passée`);
     else if (now - (q.article?.date ?? now) > reglage.reserveJours * JOUR) noter(q, 'ecarte', `potentiel Instagram ${noteDe(q)}/5 : resté en réserve`);
   }
-  // filet : rien de prévu et pas de post depuis filetHeures → le meilleur de la réserve part
+  // rien de prévu : après comblerHeures, le meilleur de la réserve noté comblerNoteMin ou plus comble
+  // le créneau ; après filetHeures sans post, le meilleur part, quelle que soit sa note
   const dernier = Math.max(0, ...historique.filter((e) => e.channel === channel && e.at).map((e) => Date.parse(e.at)));
   const prevu = ig.some((q) => ['pending', 'awaiting'].includes(q.status));
-  if (!prevu && now - dernier >= reglage.filetHeures * HEURE) {
-    const meilleur = ig.filter((q) => q.status === 'reserve')
+  const ecoule = now - dernier;
+  const silence = ecoule >= reglage.filetHeures * HEURE;
+  const combler = ecoule >= (reglage.comblerHeures ?? Infinity) * HEURE;
+  if (!prevu && (silence || combler)) {
+    const noteMin = silence ? 1 : (reglage.comblerNoteMin ?? 1);
+    const meilleur = ig.filter((q) => q.status === 'reserve' && noteDe(q) >= noteMin)
       .sort((a, b) => noteDe(b) - noteDe(a) || (b.article?.date ?? 0) - (a.article?.date ?? 0))[0];
     if (meilleur) {
-      noter(meilleur, 'pending', `aucun post Instagram depuis ${Math.floor((now - dernier) / HEURE)} h : le meilleur sujet en réserve part`);
+      const pourquoi = silence ? `aucun post Instagram depuis ${Math.floor(ecoule / HEURE)} h` : 'créneau vide à combler';
+      noter(meilleur, 'pending', `${pourquoi} : le meilleur sujet en réserve part (${noteDe(meilleur)}/5)`);
       meilleur.tri = 'filet';
       meilleur.nouveau = true; // l'heure est à recalculer : pas d'« heure recalculée » à montrer
     }

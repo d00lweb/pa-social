@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-20T13:21:03.389Z",
+  "genereLe": "2026-12-20T14:01:12.375Z",
   "jour": "2026-12-20",
   "reseaux": {
     "instagram": {
@@ -665,7 +665,7 @@
   "alertes": [],
   "triInstagram": [],
   "mesures": {
-    "releves": 1178,
+    "releves": 1179,
     "parReseau": {
       "instagram": {
         "posts": 131,
@@ -827,16 +827,16 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-20T13:21:08.209Z",
-    "posts": 200,
+    "genereLe": "2026-12-20T14:01:18.944Z",
+    "posts": 201,
     "parReseau": {
       "facebook": {
         "posts": 46,
         "moyenne": 122.7
       },
       "threads": {
-        "posts": 55,
-        "moyenne": 19.9
+        "posts": 56,
+        "moyenne": 19.6
       },
       "instagram": {
         "posts": 43,
@@ -849,8 +849,8 @@
     },
     "parFormat": {
       "reponse": {
-        "posts": 55,
-        "moyenne": 19.9
+        "posts": 56,
+        "moyenne": 19.6
       },
       "reel": {
         "posts": 3,
@@ -875,8 +875,8 @@
         "moyenne": 44.6
       },
       "après-midi": {
-        "posts": 68,
-        "moyenne": 34.8
+        "posts": 69,
+        "moyenne": 34.3
       },
       "soir": {
         "posts": 38,
@@ -886,8 +886,8 @@
     "parCreneauReseau": {
       "threads": {
         "13 h – 14 h 30": {
-          "posts": 12,
-          "moyenne": 40.4
+          "posts": 13,
+          "moyenne": 37.4
         },
         "16 h – 17 h": {
           "posts": 3,
@@ -973,7 +973,7 @@
         }
       }
     },
-    "interactionsTotal": 7044,
+    "interactionsTotal": 7045,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -1023,8 +1023,8 @@
         "moyenne": 7.6
       },
       "sans": {
-        "posts": 130,
-        "moyenne": 50.1
+        "posts": 131,
+        "moyenne": 49.7
       }
     },
     "publies": {
@@ -1071,41 +1071,41 @@
     },
     "engagement": {
       "facebook": 0.29,
-      "threads": 1.67,
+      "threads": 1.64,
       "instagram": 0.07
     },
     "conseils": [
-      "Threads : le créneau 13 h – 14 h 30 fait 3,8 fois mieux que 10 h – 11 h 30 (40.4 contre 10.6 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Threads : le créneau 13 h – 14 h 30 fait 3,5 fois mieux que 10 h – 11 h 30 (37.4 contre 10.6 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Instagram : le créneau 12 h – 13 h 30 fait 1,8 fois mieux que 21 h 30 – 22 h 30 (9.6 contre 5.3 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Facebook : le créneau 12 h 30 – 13 h 20 fait 29,1 fois mieux que 20 h – 21 h 30 (195.1 contre 6.7 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Le format « reponse » fait 199 fois mieux que « image » (19.9 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
+      "Le format « reponse » fait 196 fois mieux que « image » (19.6 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
     ]
   },
   "couts": {
     "jour": {
-      "appels": 13,
-      "entree": 109791,
-      "sortie": 12675,
-      "cout": 0.858873,
+      "appels": 14,
+      "entree": 109795,
+      "sortie": 14028,
+      "cout": 0.977484,
       "cle": "2026-12-20"
     },
     "semaine": {
-      "appels": 103,
-      "entree": 899965,
-      "sortie": 88663,
-      "cout": 5.345565
+      "appels": 104,
+      "entree": 899969,
+      "sortie": 90016,
+      "cout": 5.464176
     },
     "mois": {
-      "appels": 248,
-      "entree": 2534230,
-      "sortie": 241382,
-      "cout": 14.787129,
+      "appels": 249,
+      "entree": 2534234,
+      "sortie": 242735,
+      "cout": 14.90574,
       "cle": "2026-12"
     },
-    "projection": 22.92,
-    "moyenneAppel": 0.0596,
+    "projection": 23.1,
+    "moyenneAppel": 0.0599,
     "parModele": {
-      "claude-opus-5-5": 154,
+      "claude-opus-5-5": 155,
       "claude-sonnet-5-5": 94
     },
     "serie": [
@@ -1163,7 +1163,7 @@
       ],
       [
         "2026-12-20",
-        0.8589
+        0.9775
       ]
     ],
     "depuis": "2026-09-23"

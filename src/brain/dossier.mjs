@@ -243,7 +243,7 @@ export async function buildDossier(article, { memory, useCache = false, log = co
       };
       await mkdir(CACHE, { recursive: true });
       await writeFile(cacheFile, JSON.stringify(final, null, 2));
-      log(`   IA : dossier validé (essai ${attempt}${note}, ${result.usage.input_tokens} + ${result.usage.output_tokens} tokens)`);
+      log(`   IA : dossier validé (essai ${attempt}${note}, ${result.usage.input_tokens} + ${result.usage.cache_read_input_tokens ?? 0} lus en cache + ${result.usage.output_tokens} tokens)`);
       return final;
     };
 

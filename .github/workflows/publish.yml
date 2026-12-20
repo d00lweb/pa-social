@@ -98,6 +98,8 @@ jobs:
         run: |
           git fetch -q origin main
           git checkout -q origin/main -- state/
+          # comptes Instagram cherchés par la rédaction (tags/recherches) : les plus récents, absents sans dommage
+          git checkout -q origin/main -- tags/ 2>/dev/null || true
           rm -rf /tmp/etat-base && cp -a state /tmp/etat-base
           echo "État repris : $(git log -1 --format='%h %ad' --date=format:'%d/%m %H:%M' origin/main -- state/)"
 

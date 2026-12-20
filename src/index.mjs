@@ -8,7 +8,9 @@ import { trierInstagram } from './core/tri-instagram.mjs';
 import { NETWORKS, NAMES, shortId, parseCommand, defaultControls, isPaused, needsValidation, targets, applyDecision, annulerListe } from './core/control.mjs';
 import { fetchItems, lireFlux, matchArticle } from './sources/rss.mjs';
 import { buildDossier, rubriqueJustifiee, avantCarrousel3, carrouselComplet, completerCarrousel } from './brain/dossier.mjs';
-import { resoudreComptes, noterDates, jugementTags, appliquerRepos } from './brain/comptes.mjs';
+import { resoudreComptes, noterDates, jugementTags, appliquerRepos, exclusDe, lireChoixTags } from './brain/comptes.mjs';
+import { planAvecRecherche, lireRecherche } from './brain/recherche-tags.mjs';
+import { decrireInstagram } from './sources/instagram-public.mjs';
 import { lireEnseignes, enregistrerEnseignes, enseigner, exclure, oublier, texteEnseignes } from './brain/enseignes.mjs';
 import { resoudreLieu, lieuNomme } from './brain/lieux.mjs';
 import { recolterLieux } from './measure/recolte.mjs';
@@ -117,6 +119,17 @@ async function dryRun(items) {
     } catch (err) {
       failed++;
       console.error(err instanceof GuardError ? err.message : err.stack);
+    }
+  }
+  // tags Instagram de la file : ce qu'y change la recherche de la rédaction (lecture chez Meta seulement)
+  for (const q of queue.filter((x) => x.channel === 'instagram' && x.dossier?.comptes?.instagram && lireRecherche(x.guid)).slice(0, 5)) {
+    try {
+      console.log(`Tags Instagram de « ${q.article?.title ?? q.guid} », avec la recherche de la rédaction :`);
+      const ig = await planAvecRecherche(q.dossier, { guid: q.guid, article: q.article, memory, decrire: decrireInstagram, exclus: async () => exclusDe(await lireEnseignes(), lireChoixTags()), log: console.log });
+      console.log(`   avant : ${q.dossier.comptes.instagram.map((c) => `@${c.handle}`).join(' ') || 'aucun'}`);
+      console.log(`   après : ${ig.map((c) => `@${c.handle}${c.inviter ? ` (invité ${c.inviter})` : ''}`).join(' ') || 'aucun'}`);
+    } catch (err) {
+      console.error(`   Tags non calculés : ${err.message}`);
     }
   }
   if (failed) process.exitCode = 1;
@@ -529,9 +542,13 @@ async function execute({ history, queue, memory, controls, now, items: articles 
       // plan refait : les autres réseaux du même article le reprennent tel quel
       for (const autre of queue) if (autre.guid === item.guid && autre !== item && autre.dossier) Object.assign(autre.dossier, { comptes: item.dossier.comptes, comptesV: item.dossier.comptesV, lieu: item.dossier.lieu });
       const impl = CHANNELS[channel.id];
+      // Instagram : comptes de la recherche de la rédaction (tags/recherches), vérifiés chez Meta maintenant ; sans recherche, le plan tel quel
+      const planIg = channel.id === 'instagram' ? await planAvecRecherche(item.dossier, {
+        guid: item.guid, article: item.article, memory, decrire: decrireInstagram, exclus: async () => exclusDe(await lireEnseignes(), lireChoixTags()), log: console.log,
+      }) : null;
       // Instagram : le repos des collectivités et des comptes du thème se revérifie à la publication
       const dossierPub = channel.id === 'instagram' && item.dossier.comptes?.instagram
-        ? { ...item.dossier, comptes: { ...item.dossier.comptes, instagram: appliquerRepos(item.dossier.comptes.instagram, memory?.tagsDates ?? {}, Date.now()) } }
+        ? { ...item.dossier, comptes: { ...item.dossier.comptes, instagram: appliquerRepos(planIg ?? item.dossier.comptes.instagram, memory?.tagsDates ?? {}, Date.now()) } }
         : item.dossier;
       // Instagram : le Reel de ce post, si sa vidéo est en ligne et qu'aucun Reel n'est sorti aujourd'hui ; sinon le carrousel
       let reel = null;

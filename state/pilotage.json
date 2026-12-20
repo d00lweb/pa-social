@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-20T20:01:08.132Z",
+  "genereLe": "2026-12-20T20:20:46.059Z",
   "jour": "2026-12-20",
   "reseaux": {
     "instagram": {
@@ -96,11 +96,11 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 2,
-      "semaine": 25,
-      "total": 156,
-      "dernier": "2026-12-20T12:10:59.555Z",
-      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1834573685335178"
+      "aujourdhui": 3,
+      "semaine": 26,
+      "total": 157,
+      "dernier": "2026-12-20T20:31:20.697Z",
+      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1835029708622909"
     },
     "threads": {
       "actif": true,
@@ -176,7 +176,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36795",
       "titre": "Achetés au prix fort par des Chinois, ces châteaux bordelais pourraient se revendre à perte",
       "lien": "https://passion-aquitaine.ouest-france.fr/proprietaires-chinois-chateaux-bordelais-vente/",
-      "at": "2026-12-20T18:28:06.436Z",
+      "at": "2026-12-20T20:31:20.697Z",
       "reseaux": {
         "bluesky": {
           "texte": "Racheté par le géant chinois Moutai, le château Loudenne a été mis en vente par le tribunal de commerce de #Bordeaux 🏰 Repris par un couple de Médocains, il emmène désormais des visiteurs déguster au pied du phare de l’île de Patiras.\n➡️ Lire l’article",
@@ -185,6 +185,14 @@
           "reponse": null,
           "sujet": null,
           "publieLe": "2026-12-20T18:28:06.436Z"
+        },
+        "facebook": {
+          "texte": "L’hectare de bordeaux rouge a perdu presque la moitié de sa valeur en quatre ans 💶\nL’article en commentaire 👇🏻",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261220-abd0236a-fb.jpg?v=e27e0d9c",
+          "mode": "photo",
+          "reponse": "📍 L'histoire complète : https://passion-aquitaine.ouest-france.fr/proprietaires-chinois-chateaux-bordelais-vente/",
+          "sujet": null,
+          "publieLe": "2026-12-20T20:31:20.697Z"
         }
       }
     },
@@ -391,6 +399,16 @@
   ],
   "publications": [
     {
+      "channel": "facebook",
+      "at": "2026-12-20T20:31:20.697Z",
+      "titre": "Achetés au prix fort par des Chinois, ces châteaux bordelais pourraient se revendre à perte",
+      "lien": "https://passion-aquitaine.ouest-france.fr/proprietaires-chinois-chateaux-bordelais-vente/",
+      "lienPost": "https://www.facebook.com/1720946116697936/posts/1835029708622909",
+      "format": "photo",
+      "texte": "L’hectare de bordeaux rouge a perdu presque la moitié de sa valeur en quatre ans 💶\nL’article en commentaire 👇🏻",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261220-abd0236a-fb.jpg?v=e27e0d9c"
+    },
+    {
       "channel": "bluesky",
       "at": "2026-12-20T18:28:06.436Z",
       "titre": "Achetés au prix fort par des Chinois, ces châteaux bordelais pourraient se revendre à perte",
@@ -479,28 +497,9 @@
       "format": null,
       "texte": "Absent depuis des décennies, le courlis cendré 🐦 réapparaît sur les pins brûlés de Landiras.\n⠀\nTrois oiseaux repérés par la LPO à Saint-Magne et Belin-Béliet, une espèce classée vulnérable. En 1949 déjà, le feu avait rendu aux courlis leur lande, dans les Landes de Gascogne.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Gironde #CourlisCendre #Biodiversite",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261210-3e659872-1.jpg"
-    },
-    {
-      "channel": "facebook",
-      "at": "2026-12-19T20:26:06.217Z",
-      "titre": "Fermes sans repreneur en Corrèze : deux candidats pour un cédant",
-      "lien": "https://passion-aquitaine.ouest-france.fr/correze-agriculteurs-successeur-reprise-fermes/",
-      "lienPost": "https://www.facebook.com/1720946116697936/posts/1833858445406702",
-      "format": "photo",
-      "texte": "Il y a pourtant deux fois plus de candidats que de cédants.\nL’article en commentaire 👇🏻",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261209-efce31e9-fb.jpg?v=cb8203af"
     }
   ],
   "file": [
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-20T20:28:09.139Z",
-      "prochainPassage": "2026-12-20T21:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Achetés au prix fort par des Chinois, ces châteaux bordelais pourraient se revendre à perte"
-    },
     {
       "channel": "threads",
       "dueAt": "2026-12-21T06:33:13.610Z",
@@ -829,7 +828,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-20T20:01:14.596Z",
+    "genereLe": "2026-12-20T20:31:27.438Z",
     "posts": 204,
     "parReseau": {
       "facebook": {
@@ -1036,7 +1035,7 @@
       "threads": 57,
       "x": 7,
       "instagram": 50,
-      "facebook": 50,
+      "facebook": 51,
       "bluesky": 59
     },
     "abonnes": {

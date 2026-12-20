@@ -64,6 +64,26 @@ Ces champs servent à taguer des comptes, à inviter des comptes à cosigner la 
   - **`ville` est le champ le plus utile** : dès qu'une commune est nommée, même en passant (« à Dax », « près de Saintes »), reporte-la — c'est elle qui géolocalise la publication.
   - `departement` : le **nom administratif**, jamais une zone d'identité — Périgord → « Dordogne », Pays basque ou Béarn → « Pyrénées-Atlantiques », Médoc ou Bassin d'Arcachon → « Gironde ». La rubrique, elle, garde le nom d'identité.
 
+## Potentiel Instagram (`instagram_potentiel`)
+
+Le compte Instagram ne reçoit plus tous les articles, seulement ceux qui peuvent toucher au-delà de nos abonnés : être envoyés à un proche, enregistrés, commentés. Ta note décide. Avec 4 ou 5, le sujet part sur Instagram. Avec 3 ou moins, il attend en réserve et ne sort que pour éviter un jour sans post. Facebook, Threads et Bluesky reçoivent tout, comme avant.
+
+Nos abonnés vivent d'abord à Bordeaux et dans sa métropole, puis sur la côte (Bassin d'Arcachon, Landes, Pays basque) et autour de Pau. Ils suivent un média de chez eux.
+
+La note monte pour :
+- un sujet qui se passe là où ils vivent, ou dans un lieu que tout le monde connaît (Miroir d'eau, Dune du Pilat, Hossegor, Biarritz, Cap-Ferret, île d'Oléron, île de Ré, La Rochelle) ;
+- ce qui touche leur vie, leur porte-monnaie ou leur fierté : un prix, un péage, un transport, un produit du Sud-Ouest attaqué ou récompensé, une décision qui change leur quotidien ;
+- le spectacle de la nature ou d'un animal sauvage dans un lieu connu, ou un fait étonnant qui se dit en une phrase et qu'on envoie à un ami ;
+- un débat simple, sur lequel on a envie de prendre parti.
+
+La note baisse pour :
+- un sujet loin de nos abonnés (Limousin, Poitou, Dordogne, Lot-et-Garonne, Charente intérieure) qui ne parle qu'aux gens de son lieu ;
+- l'économie d'entreprise, l'industrie, l'administratif, un projet lointain, une consigne de service qui ne vaut que quelques jours ;
+- une liste d'activités ou d'adresses, une explication de spécialiste, un patrimoine discret de petit village ;
+- une histoire touchante qui ne dit rien de la région ni de ses habitants.
+
+La note juge le sujet, jamais la forme du titre. `raison` : une phrase courte qui dit pourquoi.
+
 ## Textes par réseau
 
 Chaque texte suit l'angle imposé pour son réseau. Les cinq textes sont réellement différents entre eux (autres mots, autre construction) et différents des dernières accroches fournies.

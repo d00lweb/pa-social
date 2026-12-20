@@ -371,7 +371,7 @@
       <article><b>Je veux savoir où en est le robot, depuis mon téléphone</b><p><code class="cmd" tabindex="0">/statut</code> pour l’état des réseaux, <code class="cmd" tabindex="0">/file</code> pour les posts à venir.</p></article>
       <article><b>Un post a échoué ou n’est pas parti</b><p>L’alerte arrive sur Telegram. Le journal de chaque passage du robot dit pourquoi.</p><a href="https://github.com/d00lweb/pa-social/actions" target="_blank" rel="noopener">Journal des passages ↗</a></article>
       <article><b>Je veux changer le ton des textes</b><p>La charte éditoriale suivie par l’IA se modifie comme un document : ton, formules interdites, longueurs, emojis.</p><a href="https://github.com/d00lweb/pa-social/blob/main/prompts/editorial.md" target="_blank" rel="noopener">Ouvrir la charte ↗</a></article>
-      <article><b>Un Reel est sorti sur Instagram</b><p>Depuis le 14/12/2026 (test de trois semaines), un article d’au moins 3 photos sort en Reel à la place de son carrousel, un par jour au plus. Sa musique vient d’une liste validée à l’oreille par la rédaction : tant que cette liste est vide, aucun Reel ne sort et tout part en carrousel. Environ 30 minutes après, un message Telegram donne le lien du Reel et les comptes à mentionner pour le partager en story. Pour arrêter les Reels : passer <code>"actif"</code> à <code>false</code> dans <code>config/reels.json</code>, tout repart en carrousel.</p><a href="https://github.com/d00lweb/pa-social/blob/main/config/reels.json" target="_blank" rel="noopener">Ouvrir le réglage ↗</a></article>
+      <article><b>Un article n’est pas parti sur Instagram</b><p>Depuis le 20/12/2026, Instagram ne reçoit que les sujets notés 4 ou 5 sur 5 par le rédacteur ; les autres attendent en réserve et le meilleur comble un créneau vide. Pour publier un article précis : le relancer à la main, il part sans passer par le tri. Pour que tout reparte comme avant : passer <code>"actif"</code> à <code>false</code> dans <code>config/tri-instagram.json</code>.</p><a href="https://github.com/d00lweb/pa-social/blob/main/config/tri-instagram.json" target="_blank" rel="noopener">Ouvrir le réglage ↗</a></article>
       <article><b>Je dois publier sur X</b><p>Le kit arrive sur Telegram : visuel, texte, comptes à taguer, lieu et description d’image, chacun dans son propre message à copier.</p></article>
     </div>
   </section>
@@ -444,8 +444,9 @@
     instagram: {
       nom: 'Instagram', glyph: 'IG', couleur: 'linear-gradient(135deg,#F58529,#DD2A7B 55%,#8134AF)',
       compte: '@lovaquitaine', url: 'https://www.instagram.com/lovaquitaine/',
-      publication: 'Carrousel de 2 ou 3 images (Reels coupés le 19/12/2026)', rythme: '2 par jour', acces: 'Jeton Meta',
+      publication: 'Carrousel de 2 ou 3 images (Reels coupés le 19/12/2026)', rythme: '2 par jour, sujets triés', acces: 'Jeton Meta',
       details: [
+        ['Sujets', 'Depuis le 20/12/2026, seuls les articles notés 4 ou 5 sur 5 par le rédacteur partent (lieu de nos abonnés, quotidien, fierté, nature, débat). Les autres attendent en réserve : un créneau vide reçoit le meilleur d’entre eux noté 2 ou plus, et le meilleur part quoi qu’il arrive après 20 h sans post ; après 3 jours, il est écarté d’Instagram. Les autres réseaux reçoivent tout.'],
         ['Publication', 'Carrousel de 2 ou 3 images : le titre sur la photo, puis le texte de l’article. Reels : testés du 14 au 19/12/2026, coupés par la rédaction (moins de comptes touchés que les carrousels).'],
         ['Texte', '1ʳᵉ ligne de 125 caractères au plus (avant « plus »), 1 à 3 emojis, 3 hashtags.'],
         ['Lien de l’article', 'Un post Instagram n’a pas de lien cliquable : il passe par le sticker de la story.'],

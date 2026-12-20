@@ -38,6 +38,8 @@ export const DossierSchema = z.object({
   // localisation du sujet : du plus précis au plus large, chaîne vide si inconnu
   lieu: z.object({ precis: z.string(), ville: z.string(), departement: z.string() }),
   instagram: z.object({ texte: z.string(), hashtags: z.array(z.string()) }),
+  // potentiel Instagram (20/12/2026) : note de 1 à 5 et sa raison ; sous le seuil, le sujet attend en réserve
+  instagram_potentiel: z.object({ note: z.number().int(), raison: z.string() }),
   facebook: z.object({ texte: z.string() }),
   bluesky: z.object({ texte: z.string(), hashtag: z.string() }),
   threads: z.object({ texte: z.string(), sujet: z.string() }),

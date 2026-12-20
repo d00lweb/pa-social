@@ -4,6 +4,7 @@ import { GuardError, DeferError, jetonInvalide, siteIndisponible, panneReseau, s
 import { loadHistory, saveHistory, loadQueue, saveQueue, loadJson, saveJson, hasPublished, lastPublishedAt } from './core/state.mjs';
 import { planDueAt, recheck, countToday, nextDay, passageDe, ordonnerFile, dayKey, canalElargi, natureDe, jourLimite } from './core/scheduler.mjs';
 import { scoresAilleurs } from './core/priorite.mjs';
+import { trierInstagram } from './core/tri-instagram.mjs';
 import { NETWORKS, NAMES, shortId, parseCommand, defaultControls, isPaused, needsValidation, targets, applyDecision, annulerListe } from './core/control.mjs';
 import { fetchItems, lireFlux, matchArticle } from './sources/rss.mjs';
 import { buildDossier, rubriqueJustifiee, avantCarrousel3, carrouselComplet, completerCarrousel } from './brain/dossier.mjs';
@@ -420,7 +421,13 @@ const canalDuJour = (channel, { queue, history, scores = {} }) => {
   return canauxDuPassage.get(channel.id);
 };
 
+// tri des sujets Instagram (20/12/2026), relu à chaque passage : coupé en une ligne dans config/tri-instagram.json
+const TRI_INSTAGRAM = JSON.parse(readFileSync(fromRoot('config/tri-instagram.json'), 'utf8'));
+
 async function ordonner({ queue, history, controls }) {
+  for (const c of trierInstagram({ items: queue, historique: history, now: Date.now(), timeZone: TZ, reglage: TRI_INSTAGRAM })) {
+    console.log(`Tri Instagram (${c.statut}) : « ${c.titre} », ${c.raison}`);
+  }
   // les anciens passent dans l'ordre de leur résultat sur les réseaux où ils sont déjà sortis
   const scores = scoresAilleurs(await loadJson('mesures.json', []).catch(() => []));
   const canaux = Object.fromEntries(enabledChannels().filter((c) => !isPaused(controls, c.id)).map((c) => [c.id, canalDuJour(c, { queue, history, scores })]));
@@ -567,6 +574,8 @@ async function execute({ history, queue, memory, controls, now, items: articles 
         ...(photoSeule ? { photoSeule: true } : {}),
         // un Reel était prévu, le carrousel est parti à sa place : la raison, pour le suivi du test
         ...(!reelPublie && (reelManque || reel) ? { reelManque: reelManque ?? 'refusé par Instagram' } : {}),
+        // Instagram : note du tri et pourquoi il est parti (filet : faute de sujet fort), pour mesurer le tri
+        ...(channel.id === 'instagram' && item.dossier?.instagram_potentiel ? { potentiel: item.dossier.instagram_potentiel.note, ...(item.tri === 'filet' ? { filet: true } : {}) } : {}),
         // Facebook : format du jour, quand la publication a dû partir autrement (repli en lien)
         ...(pkg.formatPrevu && pkg.formatPrevu !== pkg.mode ? { formatPrevu: pkg.formatPrevu } : {}),
         // Instagram : les tags réellement posés, pas ceux prévus (03/12/2026)

@@ -115,6 +115,11 @@ export function construire({ history, queue, mesures = [], rapports = [], mainte
     .filter((q) => ['blocked', 'failed', 'perime'].includes(q.status))
     .map((q) => ({ channel: q.channel, statut: q.status, titre: titre(q), raison: q.status === 'perime' ? q.raison ?? 'sujet daté' : q.lastError ?? 'garde-fou', quand: new Date(q.dueAt).toISOString() }));
 
+  // tri Instagram (20/12/2026) : ce qui attend en réserve ou a été écarté, avec la note du rédacteur
+  const triInstagram = queue
+    .filter((q) => q.channel === 'instagram' && ['reserve', 'ecarte'].includes(q.status))
+    .map((q) => ({ statut: q.status, titre: titre(q), note: q.dossier?.instagram_potentiel?.note ?? null, raison: q.dossier?.instagram_potentiel?.raison ?? q.raison ?? '', quand: new Date(q.article?.date ?? q.dueAt).toISOString() }));
+
   return {
     genereLe: new Date(maintenant).toISOString(),
     jour: dayKey(maintenant, TZ),
@@ -123,6 +128,7 @@ export function construire({ history, queue, mesures = [], rapports = [], mainte
     publications,
     file,
     alertes,
+    triInstagram,
     mesures: resume(mesures),
     rapports,
     jetons: jetons(),

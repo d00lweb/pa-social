@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-20T13:00:39.425Z",
+  "genereLe": "2026-12-20T13:12:15.477Z",
   "jour": "2026-12-20",
   "reseaux": {
     "instagram": {
@@ -131,7 +131,7 @@
         "reponse"
       ],
       "aujourdhui": 1,
-      "semaine": 21,
+      "semaine": 20,
       "total": 162,
       "dernier": "2026-12-20T07:17:16.755Z",
       "lienDernier": "https://www.threads.com/@lovaquitaine/post/DhKVx6IkaHG"
@@ -665,7 +665,7 @@
   "alertes": [],
   "triInstagram": [],
   "mesures": {
-    "releves": 1177,
+    "releves": 1178,
     "parReseau": {
       "instagram": {
         "posts": 131,
@@ -680,8 +680,8 @@
         "interactionsMoyennes": 29.9
       },
       "threads": {
-        "posts": 141,
-        "interactionsMoyennes": 15.1
+        "posts": 142,
+        "interactionsMoyennes": 15
       }
     }
   },
@@ -788,7 +788,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-20T12:01:06.699Z"
+    "derniere": "2026-12-20T13:12:15.477Z"
   },
   "abonnes": {
     "instagram": {
@@ -827,7 +827,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-20T13:00:48.042Z",
+    "genereLe": "2026-12-20T13:12:23.894Z",
     "posts": 200,
     "parReseau": {
       "facebook": {
@@ -1083,29 +1083,29 @@
   },
   "couts": {
     "jour": {
-      "appels": 12,
-      "entree": 109787,
-      "sortie": 11283,
-      "cout": 0.739482,
+      "appels": 13,
+      "entree": 109791,
+      "sortie": 12675,
+      "cout": 0.858873,
       "cle": "2026-12-20"
     },
     "semaine": {
-      "appels": 102,
-      "entree": 899961,
-      "sortie": 87271,
-      "cout": 5.226173999999999
+      "appels": 103,
+      "entree": 899965,
+      "sortie": 88663,
+      "cout": 5.345565
     },
     "mois": {
-      "appels": 247,
-      "entree": 2534226,
-      "sortie": 239990,
-      "cout": 14.667738,
+      "appels": 248,
+      "entree": 2534230,
+      "sortie": 241382,
+      "cout": 14.787129,
       "cle": "2026-12"
     },
-    "projection": 22.73,
-    "moyenneAppel": 0.0594,
+    "projection": 22.92,
+    "moyenneAppel": 0.0596,
     "parModele": {
-      "claude-opus-5-5": 153,
+      "claude-opus-5-5": 154,
       "claude-sonnet-5-5": 94
     },
     "serie": [
@@ -1163,7 +1163,7 @@
       ],
       [
         "2026-12-20",
-        0.7395
+        0.8589
       ]
     ],
     "depuis": "2026-09-23"

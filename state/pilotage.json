@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-21T10:00:59.788Z",
+  "genereLe": "2026-12-21T10:20:51.173Z",
   "jour": "2026-12-21",
   "reseaux": {
     "instagram": {
@@ -130,11 +130,11 @@
       "formats": [
         "reponse"
       ],
-      "aujourdhui": 1,
+      "aujourdhui": 2,
       "semaine": 20,
-      "total": 163,
-      "dernier": "2026-12-21T06:36:23.162Z",
-      "lienDernier": "https://www.threads.com/@lovaquitaine/post/DhM1_UeFtNB"
+      "total": 164,
+      "dernier": "2026-12-21T10:30:59.815Z",
+      "lienDernier": "https://www.threads.com/@lovaquitaine/post/DhNQzkDFlgG"
     },
     "x": {
       "actif": false,
@@ -176,7 +176,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36804",
       "titre": "Le père Noël a surfé à Hossegor juste avant la tempête Diane et ses vagues géantes",
       "lien": "https://passion-aquitaine.ouest-france.fr/pere-noel-surf-hossegor-landes/",
-      "at": "2026-12-21T07:32:09.263Z",
+      "at": "2026-12-21T10:30:59.815Z",
       "reseaux": {
         "instagram": {
           "texte": "Au guidon du jet-ski qui tractait le père Noël surfeur, il y avait… un renne 🦌\n⠀\nÀ la Centrale d’Hossegor, le père Noël a pris les vagues en costume rouge, filmé au drone. Une tradition qui remonte au moins à 2012 🏄 Pour croiser le père Noël au sec, rendez-vous au kiosque du centre-ville jusqu’à la veille de Noël, de 11h à 13h.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Hossegor #Surf #PereNoel",
@@ -201,6 +201,14 @@
           "reponse": null,
           "sujet": null,
           "publieLe": "2026-12-21T07:32:09.263Z"
+        },
+        "threads": {
+          "texte": "Des vagues de 8 à 9 mètres annoncées au large des Landes 🌪️ La tempête Diane a fermé des plages, mais le père Noël avait pris de l’avance : quatre jours plus tôt, il surfait à la Centrale d’Hossegor, tracté par un jet-ski piloté par un renne. À Vieux-Boucau, il n’a même pas pu venir. Vous l’aviez déjà vu sur une planche ?",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261221-b4e2af76-th.jpg",
+          "mode": "reponse",
+          "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/pere-noel-surf-hossegor-landes/",
+          "sujet": "Soorts-Hossegor",
+          "publieLe": "2026-12-21T10:30:59.815Z"
         }
       }
     },
@@ -399,6 +407,16 @@
   ],
   "publications": [
     {
+      "channel": "threads",
+      "at": "2026-12-21T10:30:59.815Z",
+      "titre": "Le père Noël a surfé à Hossegor juste avant la tempête Diane et ses vagues géantes",
+      "lien": "https://passion-aquitaine.ouest-france.fr/pere-noel-surf-hossegor-landes/",
+      "lienPost": "https://www.threads.com/@lovaquitaine/post/DhNQzkDFlgG",
+      "format": "reponse",
+      "texte": "Des vagues de 8 à 9 mètres annoncées au large des Landes 🌪️ La tempête Diane a fermé des plages, mais le père Noël avait pris de l’avance : quatre jours plus tôt, il surfait à la Centrale d’Hossegor, tracté par un jet-ski piloté par un renne. À Vieux-Boucau, il n’a même pas pu venir. Vous l’aviez déjà vu sur une planche ?",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261221-b4e2af76-th.jpg"
+    },
+    {
       "channel": "bluesky",
       "at": "2026-12-21T07:32:09.263Z",
       "titre": "Le père Noël a surfé à Hossegor juste avant la tempête Diane et ses vagues géantes",
@@ -487,28 +505,9 @@
       "format": "photo",
       "texte": "Autour des usines de Lacq, l’odeur la plus signalée n’est ni le gaz ni l’œuf pourri, mais le pain 🥐\nL’article en commentaire 👇🏻",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261220-396b6cee-fb.jpg?v=390771b8"
-    },
-    {
-      "channel": "bluesky",
-      "at": "2026-12-20T08:04:08.783Z",
-      "titre": "Près de Pau, ces riverains flairent les usines comme des parfumeurs",
-      "lien": "https://passion-aquitaine.ouest-france.fr/lacq-odeur-pain-riverains-usines/",
-      "lienPost": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n53krsc2c42p",
-      "format": "card",
-      "texte": "Habitant du #Béarn, vous pouvez devenir un « nez » : 32 heures de formation gratuite pour nommer précisément une odeur d’usine et aider à remonter jusqu’à une fuite autour de #Lacq 👃\n@atmona.bsky.social",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261220-396b6cee-bsky.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "threads",
-      "dueAt": "2026-12-21T10:27:31.878Z",
-      "prochainPassage": "2026-12-21T11:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Le père Noël a surfé à Hossegor juste avant la tempête Diane et ses vagues géantes"
-    },
     {
       "channel": "bluesky",
       "dueAt": "2026-12-21T11:06:20.372Z",
@@ -702,7 +701,7 @@
   "alertes": [],
   "triInstagram": [],
   "mesures": {
-    "releves": 1195,
+    "releves": 1196,
     "parReseau": {
       "instagram": {
         "posts": 133,
@@ -717,7 +716,7 @@
         "interactionsMoyennes": 29.5
       },
       "threads": {
-        "posts": 143,
+        "posts": 144,
         "interactionsMoyennes": 14.9
       }
     }
@@ -864,7 +863,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-21T10:01:07.365Z",
+    "genereLe": "2026-12-21T10:31:04.782Z",
     "posts": 210,
     "parReseau": {
       "facebook": {
@@ -1065,7 +1064,7 @@
       }
     },
     "publies": {
-      "threads": 58,
+      "threads": 59,
       "x": 7,
       "instagram": 51,
       "facebook": 52,

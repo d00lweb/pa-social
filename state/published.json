@@ -15709,5 +15709,98 @@
       "reponse": "🔎 Pour tout savoir : https://passion-aquitaine.ouest-france.fr/vin-sous-marin-saint-jean-de-luz-egiategia/",
       "sujet": "Ciboure"
     }
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36795",
+    "channel": "instagram",
+    "at": "2026-12-21T17:13:30.869Z",
+    "mediaId": "18033638144868817",
+    "titre": "Achetés au prix fort par des Chinois, ces châteaux bordelais pourraient se revendre à perte",
+    "lien": "https://passion-aquitaine.ouest-france.fr/proprietaires-chinois-chateaux-bordelais-vente/",
+    "lienPost": "https://www.instagram.com/p/DhN_OfSFzGN/",
+    "format": null,
+    "potentiel": 4,
+    "mention": true,
+    "tags": {
+      "poses": [
+        {
+          "handle": "chateauloudenne",
+          "nom": "Chateau Loudenne",
+          "echelon": "sujet",
+          "role": "sujet",
+          "preuve": 3,
+          "abonnes": 7292,
+          "recherche": true
+        },
+        {
+          "handle": "chateau_bellerive",
+          "nom": "Château Bellerive",
+          "echelon": "sujet",
+          "role": "acteur",
+          "preuve": 3,
+          "abonnes": 306,
+          "recherche": true
+        },
+        {
+          "handle": "chateau_de_la_riviere",
+          "nom": "Château de La Rivière",
+          "echelon": "sujet",
+          "role": "acteur",
+          "preuve": 3,
+          "abonnes": 5235,
+          "recherche": true
+        },
+        {
+          "handle": "medocvignoble",
+          "nom": "Office de tourisme Médoc-Vignoble",
+          "echelon": "sujet",
+          "role": "acteur",
+          "preuve": 3,
+          "abonnes": 2877
+        },
+        {
+          "handle": "crus_bourgeois_du_medoc",
+          "nom": "Crus Bourgeois du Médoc",
+          "echelon": "theme",
+          "role": "theme",
+          "preuve": 3,
+          "abonnes": null
+        },
+        {
+          "handle": "vinsdebordeaux",
+          "nom": "Vins de Bordeaux (CIVB)",
+          "echelon": "theme",
+          "role": "theme",
+          "preuve": 3,
+          "abonnes": null
+        }
+      ],
+      "refuses": [],
+      "incertains": []
+    },
+    "collaborateurs": [
+      "chateauloudenne",
+      "chateau_de_la_riviere",
+      "medocvignoble",
+      "chateau_bellerive",
+      "crus_bourgeois_du_medoc"
+    ],
+    "apercu": {
+      "texte": "🍷 Un hectare de bordeaux rouge vaut presque moitié moins qu’il y a quatre ans, et des châteaux chinois cherchent preneur\n⠀\nUne cinquantaine de domaines du Bordelais rachetés par des propriétaires chinois sont à vendre. Dans le Médoc, l’appellation a perdu 29 % de sa valeur en 2025, et la Chine a bu 61 % de vin en moins en cinq ans.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Bordeaux #VinDeBordeaux #Medoc",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261220-abd0236a-1.jpg",
+      "mode": null,
+      "reponse": null,
+      "sujet": null
+    },
+    "invitations": {
+      "le": "2026-12-21T17:00:56.740Z",
+      "etats": {
+        "chateauloudenne": "attente",
+        "chateau_de_la_riviere": "attente",
+        "medocvignoble": "attente",
+        "chateau_bellerive": "attente",
+        "crus_bourgeois_du_medoc": "attente"
+      }
+    }
   }
 ]

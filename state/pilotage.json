@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-21T08:01:15.738Z",
+  "genereLe": "2026-12-21T08:20:47.541Z",
   "jour": "2026-12-21",
   "reseaux": {
     "instagram": {
@@ -702,7 +702,7 @@
   "alertes": [],
   "triInstagram": [],
   "mesures": {
-    "releves": 1192,
+    "releves": 1193,
     "parReseau": {
       "instagram": {
         "posts": 132,
@@ -864,8 +864,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-21T08:01:21.360Z",
-    "posts": 209,
+    "genereLe": "2026-12-21T08:20:54.946Z",
+    "posts": 210,
     "parReseau": {
       "facebook": {
         "posts": 49,
@@ -880,7 +880,7 @@
         "moyenne": 7
       },
       "bluesky": {
-        "posts": 57,
+        "posts": 58,
         "moyenne": 0.1
       }
     },
@@ -894,7 +894,7 @@
         "moyenne": 5
       },
       "card": {
-        "posts": 22,
+        "posts": 23,
         "moyenne": 0.1
       },
       "reply": {
@@ -908,8 +908,8 @@
     },
     "parCreneau": {
       "matin": {
-        "posts": 97,
-        "moyenne": 43.9
+        "posts": 98,
+        "moyenne": 43.4
       },
       "après-midi": {
         "posts": 70,
@@ -1001,7 +1001,7 @@
           "moyenne": 0.1
         },
         "8 h – 9 h 30": {
-          "posts": 19,
+          "posts": 20,
           "moyenne": 0
         },
         "15 h 30 – 16 h": {
@@ -1035,32 +1035,29 @@
       "creneauReseau": "8 h – 9 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36698",
-      "channel": "instagram",
-      "mediaId": "17914469889670974",
-      "publieLe": "2026-12-19T18:26:56.911Z",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36755",
+      "channel": "bluesky",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n53krsc2c42p",
+      "publieLe": "2026-12-20T08:04:08.783Z",
+      "format": "card",
       "jalon": 1,
-      "releveLe": "2026-12-20T19:00:45.026Z",
+      "releveLe": "2026-12-21T08:20:47.541Z",
       "likes": 0,
       "commentairesBruts": 0,
-      "partages": null,
-      "vues": 589,
-      "portee": 411,
-      "enregistrements": 0,
-      "envois": 1,
+      "partages": 0,
+      "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Poitiers-Montmorillon, des rails neufs gondolés par la sécheresse",
-      "lien": "https://www.instagram.com/p/DhI-DOJiU6M/",
-      "format": null,
-      "mention": false,
-      "creneau": "soir",
-      "creneauReseau": "18 h – 19 h 30"
+      "titre": "Près de Pau, ces riverains flairent les usines comme des parfumeurs",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n53krsc2c42p",
+      "mention": true,
+      "creneau": "matin",
+      "creneauReseau": "8 h – 9 h 30"
     },
     "mentions": {
       "avec": {
-        "posts": 73,
-        "moyenne": 7.6
+        "posts": 74,
+        "moyenne": 7.5
       },
       "sans": {
         "posts": 136,

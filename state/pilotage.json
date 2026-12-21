@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-21T15:21:22.590Z",
+  "genereLe": "2026-12-21T16:00:42.175Z",
   "jour": "2026-12-21",
   "reseaux": {
     "instagram": {
@@ -97,7 +97,7 @@
       },
       "formats": null,
       "aujourdhui": 2,
-      "semaine": 26,
+      "semaine": 25,
       "total": 159,
       "dernier": "2026-12-21T12:24:27.009Z",
       "lienDernier": "https://www.facebook.com/1720946116697936/posts/1835732348552645"
@@ -131,7 +131,7 @@
         "reponse"
       ],
       "aujourdhui": 3,
-      "semaine": 20,
+      "semaine": 19,
       "total": 165,
       "dernier": "2026-12-21T12:35:16.726Z",
       "lienDernier": "https://www.threads.com/@lovaquitaine/post/DhNe-2XlhYG"
@@ -665,7 +665,7 @@
   "alertes": [],
   "triInstagram": [],
   "mesures": {
-    "releves": 1203,
+    "releves": 1205,
     "parReseau": {
       "instagram": {
         "posts": 134,
@@ -676,12 +676,12 @@
         "interactionsMoyennes": 0.1
       },
       "facebook": {
-        "posts": 133,
-        "interactionsMoyennes": 31.7
+        "posts": 134,
+        "interactionsMoyennes": 37.7
       },
       "threads": {
-        "posts": 145,
-        "interactionsMoyennes": 14.8
+        "posts": 146,
+        "interactionsMoyennes": 15.2
       }
     }
   },
@@ -827,12 +827,12 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-21T15:21:31.971Z",
+    "genereLe": "2026-12-21T16:00:50.021Z",
     "posts": 212,
     "parReseau": {
       "facebook": {
         "posts": 50,
-        "moyenne": 123.2
+        "moyenne": 138.3
       },
       "threads": {
         "posts": 57,
@@ -870,13 +870,13 @@
       }
     },
     "parCreneau": {
+      "après-midi": {
+        "posts": 72,
+        "moyenne": 49.6
+      },
       "matin": {
         "posts": 98,
         "moyenne": 43.5
-      },
-      "après-midi": {
-        "posts": 72,
-        "moyenne": 39.1
       },
       "soir": {
         "posts": 42,
@@ -933,6 +933,10 @@
           "posts": 8,
           "moyenne": 207
         },
+        "16 h 20 – 17 h": {
+          "posts": 5,
+          "moyenne": 202.4
+        },
         "hors créneau": {
           "posts": 7,
           "moyenne": 194.4
@@ -940,10 +944,6 @@
         "8 h – 9 h 30": {
           "posts": 19,
           "moyenne": 148.3
-        },
-        "16 h 20 – 17 h": {
-          "posts": 5,
-          "moyenne": 51
         },
         "20 h – 21 h 30": {
           "posts": 11,
@@ -973,7 +973,7 @@
         }
       }
     },
-    "interactionsTotal": 7593,
+    "interactionsTotal": 8350,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -1024,7 +1024,7 @@
       },
       "sans": {
         "posts": 137,
-        "moyenne": 51.3
+        "moyenne": 56.8
       }
     },
     "publies": {
@@ -1070,7 +1070,7 @@
       "x": null
     },
     "engagement": {
-      "facebook": 0.29,
+      "facebook": 0.32,
       "threads": 1.61,
       "instagram": 0.07
     },

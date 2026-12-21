@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-21T20:20:51.895Z",
+  "genereLe": "2026-12-21T21:00:49.935Z",
   "jour": "2026-12-21",
   "reseaux": {
     "instagram": {
@@ -97,7 +97,7 @@
       },
       "formats": null,
       "aujourdhui": 3,
-      "semaine": 26,
+      "semaine": 25,
       "total": 160,
       "dernier": "2026-12-21T19:12:53.096Z",
       "lienDernier": "https://www.facebook.com/1720946116697936/posts/1836128881846325"
@@ -647,7 +647,7 @@
   "alertes": [],
   "triInstagram": [],
   "mesures": {
-    "releves": 1209,
+    "releves": 1211,
     "parReseau": {
       "instagram": {
         "posts": 135,
@@ -658,8 +658,8 @@
         "interactionsMoyennes": 0.1
       },
       "facebook": {
-        "posts": 134,
-        "interactionsMoyennes": 37.7
+        "posts": 135,
+        "interactionsMoyennes": 37.4
       },
       "threads": {
         "posts": 146,
@@ -719,9 +719,9 @@
     },
     "facebook": {
       "publications": 5,
-      "vues": 148660,
+      "vues": 83507,
       "invisible": false,
-      "depuis": "2026-12-19T12:10:34.566Z"
+      "depuis": "2026-12-19T16:06:00.847Z"
     },
     "alertes": {
       "threads": "2026-11-S3",
@@ -770,7 +770,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-21T19:21:32.563Z"
+    "derniere": "2026-12-21T21:00:49.935Z"
   },
   "abonnes": {
     "instagram": {
@@ -809,12 +809,12 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-21T20:20:58.025Z",
-    "posts": 214,
+    "genereLe": "2026-12-21T21:00:57.128Z",
+    "posts": 215,
     "parReseau": {
       "facebook": {
-        "posts": 50,
-        "moyenne": 138.3
+        "posts": 51,
+        "moyenne": 136.8
       },
       "threads": {
         "posts": 57,
@@ -861,8 +861,8 @@
         "moyenne": 43.5
       },
       "soir": {
-        "posts": 44,
-        "moyenne": 11.9
+        "posts": 45,
+        "moyenne": 13
       }
     },
     "parCreneauReseau": {
@@ -928,8 +928,8 @@
           "moyenne": 148.3
         },
         "20 h – 21 h 30": {
-          "posts": 11,
-          "moyenne": 6.3
+          "posts": 12,
+          "moyenne": 10.8
         }
       },
       "bluesky": {
@@ -955,7 +955,7 @@
         }
       }
     },
-    "interactionsTotal": 8362,
+    "interactionsTotal": 8422,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -1005,7 +1005,7 @@
         "moyenne": 7.6
       },
       "sans": {
-        "posts": 138,
+        "posts": 139,
         "moyenne": 56.4
       }
     },
@@ -1059,7 +1059,7 @@
     "conseils": [
       "Threads : le créneau 13 h – 14 h 30 fait 3,5 fois mieux que 10 h – 11 h 30 (37.4 contre 10.6 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Instagram : le créneau 12 h – 13 h 30 fait 1,7 fois mieux que 7 h 20 – 8 h 30 (9.6 contre 5.5 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Facebook : le créneau 12 h 30 – 13 h 20 fait 32,9 fois mieux que 20 h – 21 h 30 (207 contre 6.3 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Facebook : le créneau 12 h 30 – 13 h 20 fait 19,2 fois mieux que 20 h – 21 h 30 (207 contre 10.8 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Le format « reponse » fait 192 fois mieux que « image » (19.2 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
     ]
   },

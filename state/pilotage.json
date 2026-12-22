@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-22T11:00:50.708Z",
+  "genereLe": "2026-12-22T11:16:45.433Z",
   "jour": "2026-12-22",
   "reseaux": {
     "instagram": {
@@ -683,7 +683,7 @@
     }
   ],
   "mesures": {
-    "releves": 1222,
+    "releves": 1223,
     "parReseau": {
       "instagram": {
         "posts": 137,
@@ -845,8 +845,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-22T11:00:55.428Z",
-    "posts": 220,
+    "genereLe": "2026-12-22T11:16:49.785Z",
+    "posts": 221,
     "parReseau": {
       "facebook": {
         "posts": 52,
@@ -861,8 +861,8 @@
         "moyenne": 7.2
       },
       "bluesky": {
-        "posts": 60,
-        "moyenne": 0.1
+        "posts": 61,
+        "moyenne": 0
       }
     },
     "parFormat": {
@@ -883,14 +883,14 @@
         "moyenne": 0.1
       },
       "image": {
-        "posts": 19,
+        "posts": 20,
         "moyenne": 0
       }
     },
     "parCreneau": {
       "après-midi": {
-        "posts": 72,
-        "moyenne": 49.6
+        "posts": 73,
+        "moyenne": 48.9
       },
       "matin": {
         "posts": 103,
@@ -974,7 +974,7 @@
           "moyenne": 0.3
         },
         "12 h – 13 h 30": {
-          "posts": 16,
+          "posts": 17,
           "moyenne": 0.1
         },
         "18 h – 19 h 30": {
@@ -1016,24 +1016,24 @@
       "creneauReseau": "8 h – 9 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36804",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36771",
       "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n55zhj5emh2e",
-      "publieLe": "2026-12-21T07:32:09.263Z",
-      "format": "card",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n56fgkpliq24",
+      "publieLe": "2026-12-21T11:06:22.383Z",
+      "format": "image",
       "jalon": 1,
-      "releveLe": "2026-12-22T08:00:45.145Z",
+      "releveLe": "2026-12-22T11:16:45.433Z",
       "likes": 0,
       "commentairesBruts": 0,
       "partages": 0,
       "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Le père Noël a surfé à Hossegor juste avant la tempête Diane et ses vagues géantes",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n55zhj5emh2e",
+      "titre": "À Saint-Jean-de-Luz, ce vin passe jusqu’à 18 mois au fond de la mer",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n56fgkpliq24",
       "mention": false,
-      "creneau": "matin",
-      "creneauReseau": "8 h – 9 h 30"
+      "creneau": "après-midi",
+      "creneauReseau": "12 h – 13 h 30"
     },
     "mentions": {
       "avec": {
@@ -1041,8 +1041,8 @@
         "moyenne": 7.6
       },
       "sans": {
-        "posts": 143,
-        "moyenne": 55.1
+        "posts": 144,
+        "moyenne": 54.7
       }
     },
     "publies": {

@@ -15970,5 +15970,95 @@
       "reponse": "👉 Tous les détails : https://passion-aquitaine.ouest-france.fr/castor-gironde-blanquefort-incendies/",
       "sujet": null
     }
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36842",
+    "channel": "instagram",
+    "at": "2026-12-22T12:26:12.720Z",
+    "mediaId": "17910156267355432",
+    "titre": "Un castor repéré près de Bordeaux, une première en Gironde",
+    "lien": "https://passion-aquitaine.ouest-france.fr/castor-gironde-blanquefort-incendies/",
+    "lienPost": "https://www.instagram.com/p/DhQDI8FpTU4/",
+    "format": null,
+    "potentiel": 5,
+    "mention": true,
+    "tags": {
+      "poses": [
+        {
+          "handle": "ofbiodiversite",
+          "nom": "Office français de la biodiversité",
+          "echelon": "sujet",
+          "role": "source",
+          "preuve": 3,
+          "abonnes": 53414
+        },
+        {
+          "handle": "bordeauxmetropole",
+          "nom": "Bordeaux Métropole",
+          "echelon": "sujet",
+          "role": "source",
+          "preuve": 3,
+          "abonnes": 72802
+        },
+        {
+          "handle": "villedeblanquefort",
+          "nom": "Ville de Blanquefort",
+          "echelon": "commune",
+          "role": "commune",
+          "preuve": 2,
+          "abonnes": 3794
+        },
+        {
+          "handle": "cistude.nature",
+          "nom": "Cistude Nature",
+          "echelon": "theme",
+          "role": "theme",
+          "preuve": 3,
+          "abonnes": null
+        }
+      ],
+      "refuses": [],
+      "incertains": []
+    },
+    "collaborateurs": [
+      "bordeauxmetropole",
+      "ofbiodiversite",
+      "villedeblanquefort",
+      "cistude.nature"
+    ],
+    "apercu": {
+      "texte": "21 kg, 1,20 m et une queue plate : 🦫 un castor d’Europe vit à Blanquefort, aux portes de Bordeaux.\n⠀\nUne première officielle en Gironde, confirmée par l’OFB grâce aux photos d’un habitant. Pour ne pas le confondre avec le ragondin, regardez sa queue plate et écailleuse. Et des chercheurs le voient comme un allié contre les incendies 🔥\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Gironde #Castor #Biodiversite",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261222-0cd2274d-1.jpg",
+      "mode": null,
+      "reponse": null,
+      "sujet": null
+    },
+    "invitations": {
+      "le": "2026-12-22T12:20:54.738Z",
+      "etats": {
+        "bordeauxmetropole": "attente",
+        "ofbiodiversite": "attente",
+        "villedeblanquefort": "attente",
+        "cistude.nature": "attente"
+      }
+    }
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36822",
+    "channel": "threads",
+    "at": "2026-12-22T12:32:05.524Z",
+    "mediaId": "18142260544732511",
+    "titre": "Cognac, pourquoi les vignerons boudent la prime de 10 000 euros",
+    "lien": "https://passion-aquitaine.ouest-france.fr/cognac-arrachage-vignes-prime-10000-euros/",
+    "lienPost": "https://www.threads.com/@lovaquitaine/post/DhQDfvDkYPn",
+    "format": "reponse",
+    "mention": false,
+    "apercu": {
+      "texte": "🍇 Entre Jarnac et Segonzac, le vignoble du cognac recule, mais pas comme prévu. La prime de 10 000 euros pour arracher à jamais ne convainc presque personne : à peine 500 hectares. Les Charentais choisissent l’arrachage partiel ou temporaire, pour produire moins sans abandonner leurs droits. Un attachement à la terre dans une région où 72 500 personnes vivent du cognac.",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261222-8722c8ad-th.jpg",
+      "mode": "reponse",
+      "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/cognac-arrachage-vignes-prime-10000-euros/",
+      "sujet": "Cognac"
+    }
   }
 ]

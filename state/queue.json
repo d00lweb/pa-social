@@ -2647,154 +2647,6 @@
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36647",
-    "channel": "instagram",
-    "dueAt": 1797960483041,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "Ces séismes de midi dans les Deux-Sèvres sont des tirs de mine",
-      "link": "https://passion-aquitaine.ouest-france.fr/seismes-deux-sevres-tirs-de-mine-carrieres/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36647",
-      "pubDate": "Sun, 13 Dec 2026 06:30:16 +0000",
-      "date": 1797143416000,
-      "categories": [
-        "Actus",
-        "Deux-Sèvres"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/tir-mine-explosion.jpg",
-      "description": "Dans les Deux-Sèvres, les petits séismes détectés vers midi près de Parthenay et Thouars sont des tirs de mine de carrières."
-    },
-    "dossier": {
-      "nature": "evergreen",
-      "sensible": false,
-      "rubrique": "Deux-Sèvres",
-      "visuel": {
-        "titre": "Ces séismes de midi sont en réalité des tirs de mine",
-        "surlignage": "tirs de mine",
-        "description": "Près de Parthenay et Thouars, les sismographes captent de petites secousses en semaine, entre 11 h et 13 h. Aucune faille n’a bougé : ce sont les explosions des carrières de roche dure.",
-        "texte_alternatif": "Une carrière de roche dure du nord des Deux-Sèvres, près de Thouars et Parthenay, où les tirs de mine provoquent de petites secousses captées par les sismographes."
-      },
-      "entites": [
-        {
-          "nom": "Réseau national de surveillance sismique",
-          "role": "source",
-          "type": "organisation"
-        },
-        {
-          "nom": "Université de Strasbourg",
-          "role": "tutelle",
-          "type": "organisation"
-        },
-        {
-          "nom": "France Séisme",
-          "role": "source",
-          "type": "organisation"
-        },
-        {
-          "nom": "Centre sismologique euro-méditerranéen",
-          "role": "source",
-          "type": "organisation"
-        },
-        {
-          "nom": "BCSF-RéNaSS",
-          "role": "source",
-          "type": "organisation"
-        },
-        {
-          "nom": "Carrière de la Noubleau",
-          "role": "acteur",
-          "type": "lieu"
-        }
-      ],
-      "domaines": [
-        "sismologie",
-        "géologie"
-      ],
-      "tags": {
-        "ton": "normal",
-        "commune": false,
-        "tourisme": false
-      },
-      "comptes_theme": [],
-      "lieu": {
-        "id": "104023509634749",
-        "nom": "Deux-Sèvres",
-        "niveau": "departement"
-      },
-      "instagram": {
-        "texte": "La terre tremble à midi près de Parthenay, et aucune faille n’a bougé 💥\nCe sont les tirs de mine des carrières de roche dure du Thouarsais, captés par les sismographes des Deux-Sèvres. Le bon réflexe : sur France Séisme, chaque fiche indique « tremblement de terre » ou « tir de carrière ».",
-        "hashtags": [
-          "#DeuxSèvres",
-          "#Séisme",
-          "#Carrière"
-        ]
-      },
-      "facebook": {
-        "texte": "Une secousse près de Thouars un jour de semaine vers midi, vous pensiez vraiment à un séisme ⛏️"
-      },
-      "bluesky": {
-        "texte": "Magnitude 1,9 à 12 h 05, près de Bressuire. Dans les Deux-Sèvres, les petits séismes de midi n’ont rien de naturel : ce sont des tirs de mine de carrières, que les sismographes repèrent jusqu’à des dizaines de kilomètres 🪨",
-        "hashtag": "#DeuxSèvres"
-      },
-      "threads": {
-        "texte": "🧨 Parthenay, Thouars, Bressuire : dans le nord des Deux-Sèvres, la terre frémit souvent à l’heure du déjeuner. Le Réseau national de surveillance sismique a tranché : ces secousses viennent des carrières qui abattent la roche à l’explosif. L’indice qui les trahit se lit dans les ondes enregistrées.",
-        "sujet": "Deux-Sèvres"
-      },
-      "x": {
-        "texte": "Un séisme de magnitude 2,0 annoncé vers midi dans le nord des Deux-Sèvres 🌍 En réalité, ces secousses de semaine sont des tirs de mine de carrières."
-      },
-      "source": "ia",
-      "promptVersion": 17,
-      "model": "claude-opus-5-5",
-      "usage": {
-        "input": 17586,
-        "output": 1360
-      },
-      "angles": {
-        "instagram": "image évocatrice",
-        "facebook": "question intrigante",
-        "bluesky": "chiffre ou fait marquant en tête",
-        "threads": "lieu en tête",
-        "x": "effet de surprise"
-      },
-      "lieuSource": {
-        "precis": "",
-        "ville": "Parthenay",
-        "departement": "Deux-Sèvres"
-      },
-      "lieuNom": "Parthenay",
-      "commune": "Parthenay",
-      "comptes": {
-        "instagram": [
-          {
-            "nom": "Université de Strasbourg",
-            "handle": "unistra",
-            "abonnes": 44697,
-            "preuve": 3,
-            "role": "tutelle",
-            "echelon": "sujet",
-            "type": "organisation",
-            "inviter": 1
-          }
-        ],
-        "x": [],
-        "bluesky": [],
-        "threads": [],
-        "facebook": []
-      },
-      "comptesV": 4
-    },
-    "previewSent": false,
-    "prevuInitialement": 1798024234499,
-    "raison": "un autre post occupait déjà ce créneau",
-    "reel": {
-      "non": "2 photo(s) créditée(s), il en faut 3",
-      "le": "2026-12-14T16:20:37.546Z"
-    },
-    "tri": "garde"
-  },
-  {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36647",
     "channel": "facebook",
     "dueAt": 1798009913457,
     "status": "pending",
@@ -2820,7 +2672,23 @@
         "titre": "Ces séismes de midi sont en réalité des tirs de mine",
         "surlignage": "tirs de mine",
         "description": "Près de Parthenay et Thouars, les sismographes captent de petites secousses en semaine, entre 11 h et 13 h. Aucune faille n’a bougé : ce sont les explosions des carrières de roche dure.",
-        "texte_alternatif": "Une carrière de roche dure du nord des Deux-Sèvres, près de Thouars et Parthenay, où les tirs de mine provoquent de petites secousses captées par les sismographes."
+        "texte_alternatif": "Une carrière de roche dure du nord des Deux-Sèvres, près de Thouars et Parthenay, où les tirs de mine provoquent de petites secousses captées par les sismographes.",
+        "sujet": "Les faux séismes des carrières des Deux-Sèvres",
+        "essentiel": [
+          {
+            "gros": "11 h – 13 h",
+            "texte": "créneau en semaine où tombent toutes ces secousses près de Parthenay"
+          },
+          {
+            "gros": "Magnitude 1,9",
+            "texte": "tir de carrière enregistré le 29 juillet 2022 à 15 km de Bressuire"
+          },
+          {
+            "gros": "Ondes P",
+            "texte": "une explosion en produit surtout, un vrai séisme libère une onde S"
+          }
+        ],
+        "accroche": "À Saint-Varent, la carrière de la Noubleau abat la diorite depuis 1926, et un grand-duc niche sur ses gradins"
       },
       "entites": [
         {

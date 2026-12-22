@@ -129,6 +129,7 @@ export async function completerCarrousel(article, dossier, { memory = {}, log = 
       log(`   Carrousel : rédacteur indisponible (${err.message})`);
       break;
     }
+    if (r.essais > 1) log('   IA : sortie hors schéma, redemandée (carrousel)');
     const champs = typesetCarrousel(r.dossier);
     const problems = checkCarrousel(champs, ctx);
     if (!problems.length) {
@@ -219,6 +220,11 @@ export async function buildDossier(article, { memory, useCache = false, log = co
     try {
       result = await askEditor({ system, payload: corrections ? { ...payload, corrections } : payload, model: modele, effort });
     } catch (err) {
+      // un essai précédent a donné un dossier bon hors carrousel : on le garde, il est déjà payé
+      if (reste) {
+        log(`   IA indisponible à l'essai ${attempt} (${err.message}) : dossier de l'essai précédent gardé`);
+        break;
+      }
       log(`   IA indisponible (${err.message}) : règles de secours`);
       // prévenir une fois tant que ça dure : sans rédacteur, les cinq réseaux publient une copie dégradée
       await signalerIaIndisponible(err.message, { now: Date.now() }).catch(() => {});
@@ -226,6 +232,7 @@ export async function buildDossier(article, { memory, useCache = false, log = co
     }
     // le rédacteur a répondu : une panne signalée plus tôt est réglée
     if (attempt === 1) await iaRetablie().catch(() => {});
+    if (result.essais > 1) log('   IA : sortie hors schéma, redemandée');
     // Les rubriques permises sont plus étroites que les noms propres permis : une zone d'identité
     // n'est acceptable que si les données la justifient (voir candidateZones), sinon la rubrique
     // retombe sur la commune, le département ou un thème.

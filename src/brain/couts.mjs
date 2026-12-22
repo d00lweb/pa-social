@@ -24,7 +24,7 @@ export const TARIFS = {
   'claude-haiku-4-5': { entree: 1, sortie: 5 },
 };
 export const TARIF_DEFAUT = TARIFS['claude-opus-5'];
-// Lecture de cache : 10 % du prix d'entrée (5 % sur les modèles 5.5 et 5.6). Écriture : 125 %.
+// Lecture de cache : 10 % du prix d'entrée (5 % pour Opus et Sonnet 5.5 et 5.6, voir cacheLu). Écriture : 125 %.
 const CACHE_LU = 0.1;
 const CACHE_ECRIT = 1.25;
 

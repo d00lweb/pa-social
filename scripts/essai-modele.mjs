@@ -60,7 +60,9 @@ for (const arm of arms) {
     const essais = refuses.length + (dossier.source === 'ia' ? 1 : 0);
     const valide = dossier.source === 'ia';
     if (!valide) replis += 1;
-    appels += Math.max(1, essais);
+    // une sortie redemandée ou deux sorties illisibles de suite : un appel de plus, facturé
+    const redemandes = messages.filter((m) => m.startsWith('IA : sortie hors schéma, redemandée') || m.includes('deux fois de suite')).length;
+    appels += Math.max(1, essais) + redemandes;
     // chaque motif de refus est compté : c'est ce qui dit où un modèle décroche
     for (const m of refuses) {
       for (const p of m.replace(/^IA essai d+ refusé : /, '').split(' | ')) {

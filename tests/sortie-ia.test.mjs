@@ -36,8 +36,10 @@ test('rédacteur : une sortie hors schéma est redemandée une fois, puis abando
   // chaque essai est compté : il est facturé
   assert.equal(comptes, 2);
   assert.deepEqual(r.dossier, { titre: 'bon' });
+  // le journal peut dire qu'il a fallu redemander
+  assert.equal(r.essais, 2);
   let n = 0;
-  await assert.rejects(() => askEditor({ system: 's', payload: { a: 1 }, model: 'claude-sonnet-5-6', effort: 'low', schema: Schema, quoi: 'essai', compter, envoyer: async () => { n += 1; return reponse('schema_enforcement_failed'); } }), /hors schéma/);
+  await assert.rejects(() => askEditor({ system: 's', payload: { a: 1 }, model: 'claude-sonnet-5-6', effort: 'low', schema: Schema, quoi: 'essai', compter, envoyer: async () => { n += 1; return reponse('schema_enforcement_failed'); } }), /hors schéma, deux fois de suite \(schema_enforcement_failed, schema_enforcement_failed\)/);
   assert.equal(n, ESSAIS_SORTIE);
 });
 

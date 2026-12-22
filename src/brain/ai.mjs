@@ -52,6 +52,7 @@ export const ESSAIS_SORTIE = 2;
 export async function askEditor({ system, payload, model, effort, quoi = 'dossier', schema = DossierSchema, envoyer = null, compter = enregistrer }) {
   if (!envoyer) client ??= new Anthropic();
   const appel = envoyer ?? ((r) => client.beta.messages.create(r));
+  const arrets = [];
   for (let essai = 1; ; essai++) {
     const response = await appel(requete({ system, payload, model, effort, schema }));
 
@@ -59,7 +60,9 @@ export async function askEditor({ system, payload, model, effort, quoi = 'dossie
     await compter({ modele: response.model, usage: response.usage, quoi });
 
     const dossier = lireSortie(response, schema);
-    if (dossier) return { dossier, usage: response.usage, model: response.model };
-    if (essai >= ESSAIS_SORTIE) throw new Error('sortie hors schéma, deux fois de suite');
+    // `essais` : nombre d'appels faits pour cette sortie, pour le journal
+    if (dossier) return { dossier, usage: response.usage, model: response.model, essais: essai };
+    arrets.push(response.stop_reason ?? 'inconnu');
+    if (essai >= ESSAIS_SORTIE) throw new Error(`sortie hors schéma, deux fois de suite (${arrets.join(', ')})`);
   }
 }

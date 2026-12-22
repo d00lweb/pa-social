@@ -190,7 +190,9 @@ export async function demanderTextes({ payload, images, model = ed.model, effort
   await enregistrer({ modele: response.model, usage: response.usage, quoi: 'reel' });
   if (response.stop_reason === 'refusal') throw new Error('refus du modèle');
   if (response.stop_reason === 'max_tokens') throw new Error('réponse tronquée');
-  const text = response.content.filter((b) => b.type === 'text').map((b) => b.text).join('');
+  // modèles 5.6 : sortie hors schéma, statut 200
+  if (response.stop_reason === 'schema_enforcement_failed') throw new Error('sortie hors schéma');
+  const text = response.content.filter((b) => b.type === 'text').at(-1)?.text ?? '';
   return ReelSchema.parse(JSON.parse(text));
 }
 

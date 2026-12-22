@@ -68,10 +68,11 @@ test('modèle daté : le tarif est retrouvé, pas celui d’Opus par défaut', a
 test('Sonnet 5.5 et Opus 5.5 : comptés à leur prix, pas à celui d’Opus 5 par défaut', async () => {
   const { cout, tarifDe, TARIFS } = await import('../src/brain/couts.mjs');
   // 29/09/2026 : absent de la table, Sonnet 5.5 aurait été compté au tarif Opus 5, 2,5 fois trop cher
-  assert.deepEqual(tarifDe('claude-sonnet-5-5'), { entree: 2, sortie: 10 });
-  assert.deepEqual(tarifDe('claude-sonnet-5-5'), TARIFS['claude-sonnet-5'], 'même prix par jeton que Sonnet 5');
+  // 22/12/2026 : la lecture de cache de Sonnet 5.5 est facturée 5 % du prix d'entrée (0,10 $ le million), pas 10 %
+  assert.deepEqual(tarifDe('claude-sonnet-5-5'), { entree: 2, sortie: 10, cacheLu: 0.05 });
+  assert.deepEqual({ entree: tarifDe('claude-sonnet-5-5').entree, sortie: tarifDe('claude-sonnet-5-5').sortie }, TARIFS['claude-sonnet-5'], 'même prix par jeton que Sonnet 5, hors lecture de cache');
   const usage = { input_tokens: 10000, output_tokens: 2000, cache_read_input_tokens: 10000 };
-  assert.equal(Math.round(cout(usage, 'claude-sonnet-5-5') * 1e4) / 1e4, 0.042, '10 000 × 2 + 10 000 × 0,2 + 2 000 × 10 millionièmes');
+  assert.equal(Math.round(cout(usage, 'claude-sonnet-5-5') * 1e4) / 1e4, 0.041, '10 000 × 2 + 10 000 × 0,1 + 2 000 × 10 millionièmes');
   // Opus 5.5 facture la lecture de cache 5 % du prix d'entrée, pas 10 %
   assert.equal(Math.round(cout(usage, 'claude-opus-5-5') * 1e4) / 1e4, 0.082, '10 000 × 4 + 10 000 × 0,2 + 2 000 × 20 millionièmes');
 });

@@ -73,9 +73,10 @@ export async function demanderSujet(buffer, { titre = '' } = {}) {
   }, { timeout: 20_000, maxRetries: 1 }); // jamais plus d'une minute de retard sur une publication
   await enregistrer({ modele: response.model, usage: response.usage, quoi: 'cadrage' });
   // réponse payée mais inutilisable : gardée comme telle, la photo n'est pas redemandée
-  if (response.stop_reason === 'refusal' || response.stop_reason === 'max_tokens') return { vide: true, raison: response.stop_reason };
+  // « schema_enforcement_failed » (modèles 5.6) : sortie hors schéma, statut 200
+  if (['refusal', 'max_tokens', 'schema_enforcement_failed'].includes(response.stop_reason)) return { vide: true, raison: response.stop_reason };
   try {
-    const text = response.content.filter((b) => b.type === 'text').map((b) => b.text).join('');
+    const text = response.content.filter((b) => b.type === 'text').at(-1)?.text ?? '';
     return { ...SujetSchema.parse(JSON.parse(text)), w: info.width, h: info.height };
   } catch {
     return { vide: true, raison: 'réponse illisible' };

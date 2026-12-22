@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-22T18:20:49.431Z",
+  "genereLe": "2026-12-22T19:00:45.611Z",
   "jour": "2026-12-22",
   "reseaux": {
     "instagram": {
@@ -65,7 +65,7 @@
         "reply"
       ],
       "aujourdhui": 3,
-      "semaine": 19,
+      "semaine": 18,
       "total": 172,
       "dernier": "2026-12-22T18:26:09.449Z",
       "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n5bohuuq5623"
@@ -96,11 +96,11 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 2,
-      "semaine": 24,
-      "total": 162,
-      "dernier": "2026-12-22T12:16:08.362Z",
-      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1836919091767304"
+      "aujourdhui": 3,
+      "semaine": 25,
+      "total": 163,
+      "dernier": "2026-12-22T19:12:19.832Z",
+      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1837335335059013"
     },
     "threads": {
       "actif": true,
@@ -176,7 +176,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36822",
       "titre": "Cognac, pourquoi les vignerons boudent la prime de 10 000 euros",
       "lien": "https://passion-aquitaine.ouest-france.fr/cognac-arrachage-vignes-prime-10000-euros/",
-      "at": "2026-12-22T18:26:09.449Z",
+      "at": "2026-12-22T19:12:19.832Z",
       "reseaux": {
         "threads": {
           "texte": "🍇 Entre Jarnac et Segonzac, le vignoble du cognac recule, mais pas comme prévu. La prime de 10 000 euros pour arracher à jamais ne convainc presque personne : à peine 500 hectares. Les Charentais choisissent l’arrachage partiel ou temporaire, pour produire moins sans abandonner leurs droits. Un attachement à la terre dans une région où 72 500 personnes vivent du cognac.",
@@ -193,6 +193,14 @@
           "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/cognac-arrachage-vignes-prime-10000-euros/",
           "sujet": null,
           "publieLe": "2026-12-22T18:26:09.449Z"
+        },
+        "facebook": {
+          "texte": "À 10 000 € l’hectare, pourquoi si peu de vignerons du cognac acceptent d’arracher leurs vignes à jamais ? 🍇\nL’article en commentaire 👇🏻",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261222-8722c8ad-fb.jpg?v=da0f3df2",
+          "mode": "photo",
+          "reponse": "📍 L'histoire complète : https://passion-aquitaine.ouest-france.fr/cognac-arrachage-vignes-prime-10000-euros/",
+          "sujet": null,
+          "publieLe": "2026-12-22T19:12:19.832Z"
         }
       }
     },
@@ -383,6 +391,16 @@
   ],
   "publications": [
     {
+      "channel": "facebook",
+      "at": "2026-12-22T19:12:19.832Z",
+      "titre": "Cognac, pourquoi les vignerons boudent la prime de 10 000 euros",
+      "lien": "https://passion-aquitaine.ouest-france.fr/cognac-arrachage-vignes-prime-10000-euros/",
+      "lienPost": "https://www.facebook.com/1720946116697936/posts/1837335335059013",
+      "format": "photo",
+      "texte": "À 10 000 € l’hectare, pourquoi si peu de vignerons du cognac acceptent d’arracher leurs vignes à jamais ? 🍇\nL’article en commentaire 👇🏻",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261222-8722c8ad-fb.jpg?v=da0f3df2"
+    },
+    {
       "channel": "bluesky",
       "at": "2026-12-22T18:26:09.449Z",
       "titre": "Cognac, pourquoi les vignerons boudent la prime de 10 000 euros",
@@ -471,28 +489,9 @@
       "format": "reponse",
       "texte": "Le maire de Tarbes préside l’organisme qui gère le parc des expositions. Pourtant, il dit n’avoir pas été prévenu de la location au Canon français ℹ️ Le banquet doit se tenir entre les deux tours, et Pascal Claverie redoute un remake de Biarritz, où des policiers avaient été blessés. Il demande à la préfète de pouvoir le déplacer.",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261222-3baec964-th.jpg"
-    },
-    {
-      "channel": "bluesky",
-      "at": "2026-12-22T07:24:01.106Z",
-      "titre": "Canon français entre les deux tours, le maire de Tarbes craint un nouveau Biarritz",
-      "lien": "https://passion-aquitaine.ouest-france.fr/canon-francais-tarbes-banquet-presidentielle/",
-      "lienPost": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n5ajhv4fin2x",
-      "format": "card",
-      "texte": "À #Tarbes, le maire veut déplacer le banquet du Canon français prévu au parc des expositions 🗞️ Il craint des heurts comme à Biarritz, et une présidentielle avancée placerait le repas la veille du second tour.",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261222-3baec964-bsky.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-22T19:10:21.262Z",
-      "prochainPassage": "2026-12-22T19:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Cognac, pourquoi les vignerons boudent la prime de 10 000 euros"
-    },
     {
       "channel": "facebook",
       "dueAt": "2026-12-23T07:11:53.457Z",
@@ -629,14 +628,14 @@
     }
   ],
   "mesures": {
-    "releves": 1236,
+    "releves": 1237,
     "parReseau": {
       "instagram": {
         "posts": 140,
         "interactionsMoyennes": 10.5
       },
       "bluesky": {
-        "posts": 153,
+        "posts": 154,
         "interactionsMoyennes": 0.1
       },
       "facebook": {
@@ -791,7 +790,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-22T18:26:20.786Z",
+    "genereLe": "2026-12-22T19:12:24.289Z",
     "posts": 225,
     "parReseau": {
       "facebook": {
@@ -995,7 +994,7 @@
       "threads": 63,
       "x": 7,
       "instagram": 56,
-      "facebook": 56,
+      "facebook": 57,
       "bluesky": 64
     },
     "abonnes": {

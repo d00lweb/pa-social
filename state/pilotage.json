@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-22T07:21:14.101Z",
+  "genereLe": "2026-12-22T08:00:45.145Z",
   "jour": "2026-12-22",
   "reseaux": {
     "instagram": {
@@ -29,7 +29,7 @@
       },
       "formats": null,
       "aujourdhui": 1,
-      "semaine": 27,
+      "semaine": 26,
       "total": 163,
       "dernier": "2026-12-22T07:12:49.503Z",
       "lienDernier": "https://www.instagram.com/p/DhPfR5GFrLH/"
@@ -96,11 +96,11 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 0,
+      "aujourdhui": 1,
       "semaine": 25,
-      "total": 160,
-      "dernier": "2026-12-21T19:12:53.096Z",
-      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1836128881846325"
+      "total": 161,
+      "dernier": "2026-12-22T08:13:37.861Z",
+      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1836700101789203"
     },
     "threads": {
       "actif": true,
@@ -176,7 +176,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36833",
       "titre": "Canon français entre les deux tours, le maire de Tarbes craint un nouveau Biarritz",
       "lien": "https://passion-aquitaine.ouest-france.fr/canon-francais-tarbes-banquet-presidentielle/",
-      "at": "2026-12-22T07:32:33.517Z",
+      "at": "2026-12-22T08:13:37.861Z",
       "reseaux": {
         "bluesky": {
           "texte": "À #Tarbes, le maire veut déplacer le banquet du Canon français prévu au parc des expositions 🗞️ Il craint des heurts comme à Biarritz, et une présidentielle avancée placerait le repas la veille du second tour.",
@@ -193,6 +193,14 @@
           "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/canon-francais-tarbes-banquet-presidentielle/",
           "sujet": "Tarbes",
           "publieLe": "2026-12-22T07:32:33.517Z"
+        },
+        "facebook": {
+          "texte": "Le maire de Tarbes veut déplacer le banquet du Canon français, prévu entre les deux tours 📰\nL’article en commentaire 👇🏻",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261222-3baec964-fb.jpg?v=9a170c7a",
+          "mode": "photo",
+          "reponse": "📍 L'histoire complète : https://passion-aquitaine.ouest-france.fr/canon-francais-tarbes-banquet-presidentielle/",
+          "sujet": null,
+          "publieLe": "2026-12-22T08:13:37.861Z"
         }
       }
     },
@@ -399,6 +407,16 @@
   ],
   "publications": [
     {
+      "channel": "facebook",
+      "at": "2026-12-22T08:13:37.861Z",
+      "titre": "Canon français entre les deux tours, le maire de Tarbes craint un nouveau Biarritz",
+      "lien": "https://passion-aquitaine.ouest-france.fr/canon-francais-tarbes-banquet-presidentielle/",
+      "lienPost": "https://www.facebook.com/1720946116697936/posts/1836700101789203",
+      "format": "photo",
+      "texte": "Le maire de Tarbes veut déplacer le banquet du Canon français, prévu entre les deux tours 📰\nL’article en commentaire 👇🏻",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261222-3baec964-fb.jpg?v=9a170c7a"
+    },
+    {
       "channel": "threads",
       "at": "2026-12-22T07:32:33.517Z",
       "titre": "Canon français entre les deux tours, le maire de Tarbes craint un nouveau Biarritz",
@@ -487,32 +505,49 @@
       "format": "image",
       "texte": "Au pied de la digue de l’Artha, la houle berce des cuves de #vin à 15 mètres de fond 🌊 Au #PaysBasque, l’océan y offre une température stable et un mouvement permanent, sans sulfites ajoutés selon le domaine.\n➡️ Lire l’article",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261221-9e7e575f-bsky.jpg"
-    },
-    {
-      "channel": "threads",
-      "at": "2026-12-21T10:30:59.815Z",
-      "titre": "Le père Noël a surfé à Hossegor juste avant la tempête Diane et ses vagues géantes",
-      "lien": "https://passion-aquitaine.ouest-france.fr/pere-noel-surf-hossegor-landes/",
-      "lienPost": "https://www.threads.com/@lovaquitaine/post/DhNQzkDFlgG",
-      "format": "reponse",
-      "texte": "Des vagues de 8 à 9 mètres annoncées au large des Landes 🌪️ La tempête Diane a fermé des plages, mais le père Noël avait pris de l’avance : quatre jours plus tôt, il surfait à la Centrale d’Hossegor, tracté par un jet-ski piloté par un renne. À Vieux-Boucau, il n’a même pas pu venir. Vous l’aviez déjà vu sur une planche ?",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261221-b4e2af76-th.jpg"
     }
   ],
   "file": [
     {
-      "channel": "facebook",
-      "dueAt": "2026-12-22T08:10:25.269Z",
-      "prochainPassage": "2026-12-22T08:20:00.000Z",
+      "channel": "threads",
+      "dueAt": "2026-12-22T09:24:01.118Z",
+      "prochainPassage": "2026-12-22T10:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": null,
       "raison": null,
-      "titre": "Canon français entre les deux tours, le maire de Tarbes craint un nouveau Biarritz"
+      "titre": "Un castor repéré près de Bordeaux, une première en Gironde"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-22T12:07:55.457Z",
+      "prochainPassage": "2026-12-22T12:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Un castor repéré près de Bordeaux, une première en Gironde"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-22T12:14:03.351Z",
+      "prochainPassage": "2026-12-22T12:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Un castor repéré près de Bordeaux, une première en Gironde"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-22T12:25:33.183Z",
+      "prochainPassage": "2026-12-22T13:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Un castor repéré près de Bordeaux, une première en Gironde"
     },
     {
       "channel": "threads",
-      "dueAt": "2026-12-22T10:28:34.961Z",
-      "prochainPassage": "2026-12-22T11:00:00.000Z",
+      "dueAt": "2026-12-22T12:29:01.478Z",
+      "prochainPassage": "2026-12-22T13:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": null,
       "raison": null,
@@ -520,8 +555,8 @@
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-22T11:27:26.878Z",
-      "prochainPassage": "2026-12-22T12:00:00.000Z",
+      "dueAt": "2026-12-22T17:28:03.041Z",
+      "prochainPassage": "2026-12-22T18:00:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": "2026-12-23T11:10:34.499Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -529,8 +564,8 @@
     },
     {
       "channel": "bluesky",
-      "dueAt": "2026-12-22T12:03:22.838Z",
-      "prochainPassage": "2026-12-22T12:20:00.000Z",
+      "dueAt": "2026-12-22T18:26:07.817Z",
+      "prochainPassage": "2026-12-22T19:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": null,
       "raison": null,
@@ -538,44 +573,35 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-22T12:08:55.244Z",
-      "prochainPassage": "2026-12-22T12:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Cognac, pourquoi les vignerons boudent la prime de 10 000 euros"
-    },
-    {
-      "channel": "instagram",
-      "dueAt": "2026-12-22T17:11:33.865Z",
-      "prochainPassage": "2026-12-22T17:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-20T11:29:30.337Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers"
-    },
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-22T19:14:42.234Z",
+      "dueAt": "2026-12-22T19:10:21.262Z",
       "prochainPassage": "2026-12-22T19:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Cognac, pourquoi les vignerons boudent la prime de 10 000 euros"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-23T07:11:53.457Z",
+      "prochainPassage": "2026-12-23T07:20:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": "2026-12-22T08:09:56.607Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Ces séismes de midi dans les Deux-Sèvres sont des tirs de mine"
     },
     {
-      "channel": "facebook",
-      "dueAt": "2026-12-23T07:09:59.301Z",
-      "prochainPassage": "2026-12-23T07:20:00.000Z",
+      "channel": "instagram",
+      "dueAt": "2026-12-23T07:29:11.632Z",
+      "prochainPassage": "2026-12-23T08:00:00.000Z",
       "nature": "actu",
-      "prevuInitialement": "2026-12-19T08:06:19.360Z",
+      "prevuInitialement": "2026-12-20T11:29:30.337Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers"
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-23T07:14:33.980Z",
-      "prochainPassage": "2026-12-23T07:20:00.000Z",
+      "dueAt": "2026-12-23T12:10:23.327Z",
+      "prochainPassage": "2026-12-23T12:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-13T17:33:55.568Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -583,8 +609,26 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-23T12:14:50.747Z",
+      "dueAt": "2026-12-23T12:14:00.200Z",
       "prochainPassage": "2026-12-23T12:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-19T08:06:19.360Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-23T18:12:12.788Z",
+      "prochainPassage": "2026-12-23T18:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-19T17:13:02.968Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-23T19:09:03.321Z",
+      "prochainPassage": "2026-12-23T19:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-12T19:11:33.288Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -592,17 +636,8 @@
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-23T12:27:17.859Z",
-      "prochainPassage": "2026-12-23T13:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-19T17:13:02.968Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine"
-    },
-    {
-      "channel": "instagram",
-      "dueAt": "2026-12-23T17:04:05.029Z",
-      "prochainPassage": "2026-12-23T17:20:00.000Z",
+      "dueAt": "2026-12-24T06:24:45.929Z",
+      "prochainPassage": "2026-12-24T07:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-17T17:11:23.560Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -610,8 +645,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-23T19:33:36.166Z",
-      "prochainPassage": "2026-12-23T20:00:00.000Z",
+      "dueAt": "2026-12-24T07:08:08.682Z",
+      "prochainPassage": "2026-12-24T07:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-18T20:05:12.280Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -619,8 +654,8 @@
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-24T07:12:00.471Z",
-      "prochainPassage": "2026-12-24T07:20:00.000Z",
+      "dueAt": "2026-12-24T11:30:07.659Z",
+      "prochainPassage": "2026-12-24T12:00:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": "2026-12-13T11:31:03.894Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -628,8 +663,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-24T08:06:43.466Z",
-      "prochainPassage": "2026-12-24T08:20:00.000Z",
+      "dueAt": "2026-12-24T12:23:00.000Z",
+      "prochainPassage": "2026-12-24T13:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-16T20:03:25.545Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -637,8 +672,8 @@
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-24T12:04:41.719Z",
-      "prochainPassage": "2026-12-24T12:20:00.000Z",
+      "dueAt": "2026-12-24T17:25:46.867Z",
+      "prochainPassage": "2026-12-24T18:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-21T12:13:45.470Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -646,8 +681,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-24T12:23:00.000Z",
-      "prochainPassage": "2026-12-24T13:00:00.000Z",
+      "dueAt": "2026-12-24T20:04:04.763Z",
+      "prochainPassage": "2026-12-24T20:20:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": "2026-12-12T07:34:46.566Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -655,8 +690,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-24T20:27:35.999Z",
-      "prochainPassage": "2026-12-24T21:00:00.000Z",
+      "dueAt": "2026-12-25T07:27:32.458Z",
+      "prochainPassage": "2026-12-25T08:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-20T07:24:37.538Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -681,10 +716,10 @@
     }
   ],
   "mesures": {
-    "releves": 1215,
+    "releves": 1220,
     "parReseau": {
       "instagram": {
-        "posts": 136,
+        "posts": 137,
         "interactionsMoyennes": 10.7
       },
       "bluesky": {
@@ -692,8 +727,8 @@
         "interactionsMoyennes": 0.1
       },
       "facebook": {
-        "posts": 135,
-        "interactionsMoyennes": 37.4
+        "posts": 136,
+        "interactionsMoyennes": 37.7
       },
       "threads": {
         "posts": 147,
@@ -753,9 +788,9 @@
     },
     "facebook": {
       "publications": 5,
-      "vues": 83507,
+      "vues": 41160,
       "invisible": false,
-      "depuis": "2026-12-19T16:06:00.847Z"
+      "depuis": "2026-12-19T20:26:06.217Z"
     },
     "alertes": {
       "threads": "2026-11-S3",
@@ -843,23 +878,23 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-22T07:32:36.885Z",
-    "posts": 216,
+    "genereLe": "2026-12-22T08:13:48.488Z",
+    "posts": 219,
     "parReseau": {
       "facebook": {
-        "posts": 51,
-        "moyenne": 136.8
+        "posts": 52,
+        "moyenne": 134.7
       },
       "threads": {
         "posts": 58,
         "moyenne": 18.9
       },
       "instagram": {
-        "posts": 48,
+        "posts": 49,
         "moyenne": 7.2
       },
       "bluesky": {
-        "posts": 59,
+        "posts": 60,
         "moyenne": 0.1
       }
     },
@@ -873,7 +908,7 @@
         "moyenne": 5
       },
       "card": {
-        "posts": 23,
+        "posts": 24,
         "moyenne": 0.1
       },
       "reply": {
@@ -891,8 +926,8 @@
         "moyenne": 49.6
       },
       "matin": {
-        "posts": 99,
-        "moyenne": 43.1
+        "posts": 102,
+        "moyenne": 42.1
       },
       "soir": {
         "posts": 45,
@@ -936,8 +971,8 @@
           "moyenne": 6.3
         },
         "7 h 20 – 8 h 30": {
-          "posts": 8,
-          "moyenne": 5.5
+          "posts": 9,
+          "moyenne": 5.4
         },
         "hors créneau": {
           "posts": 7,
@@ -958,8 +993,8 @@
           "moyenne": 194.4
         },
         "8 h – 9 h 30": {
-          "posts": 19,
-          "moyenne": 148.3
+          "posts": 20,
+          "moyenne": 142.3
         },
         "20 h – 21 h 30": {
           "posts": 12,
@@ -980,7 +1015,7 @@
           "moyenne": 0.1
         },
         "8 h – 9 h 30": {
-          "posts": 20,
+          "posts": 21,
           "moyenne": 0
         },
         "15 h 30 – 16 h": {
@@ -989,7 +1024,7 @@
         }
       }
     },
-    "interactionsTotal": 8424,
+    "interactionsTotal": 8457,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -1014,40 +1049,40 @@
       "creneauReseau": "8 h – 9 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36795",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36804",
       "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n54nnjm5py2p",
-      "publieLe": "2026-12-20T18:28:06.436Z",
-      "format": "image",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n55zhj5emh2e",
+      "publieLe": "2026-12-21T07:32:09.263Z",
+      "format": "card",
       "jalon": 1,
-      "releveLe": "2026-12-21T19:00:45.423Z",
+      "releveLe": "2026-12-22T08:00:45.145Z",
       "likes": 0,
       "commentairesBruts": 0,
       "partages": 0,
       "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Achetés au prix fort par des Chinois, ces châteaux bordelais pourraient se revendre à perte",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n54nnjm5py2p",
+      "titre": "Le père Noël a surfé à Hossegor juste avant la tempête Diane et ses vagues géantes",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n55zhj5emh2e",
       "mention": false,
-      "creneau": "soir",
-      "creneauReseau": "18 h – 19 h 30"
+      "creneau": "matin",
+      "creneauReseau": "8 h – 9 h 30"
     },
     "mentions": {
       "avec": {
-        "posts": 76,
+        "posts": 77,
         "moyenne": 7.6
       },
       "sans": {
-        "posts": 140,
-        "moyenne": 56
+        "posts": 142,
+        "moyenne": 55.4
       }
     },
     "publies": {
       "threads": 61,
       "x": 7,
       "instagram": 54,
-      "facebook": 54,
+      "facebook": 55,
       "bluesky": 62
     },
     "abonnes": {
@@ -1086,42 +1121,42 @@
       "x": null
     },
     "engagement": {
-      "facebook": 0.32,
+      "facebook": 0.31,
       "threads": 1.58,
       "instagram": 0.07
     },
     "conseils": [
       "Threads : le créneau 13 h – 14 h 30 fait 3,5 fois mieux que 10 h – 11 h 30 (37.4 contre 10.6 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Instagram : le créneau 12 h – 13 h 30 fait 1,7 fois mieux que 7 h 20 – 8 h 30 (9.6 contre 5.5 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Instagram : le créneau 12 h – 13 h 30 fait 1,8 fois mieux que 7 h 20 – 8 h 30 (9.6 contre 5.4 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Facebook : le créneau 12 h 30 – 13 h 20 fait 19,2 fois mieux que 20 h – 21 h 30 (207 contre 10.8 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Le format « reponse » fait 189 fois mieux que « image » (18.9 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
     ]
   },
   "couts": {
     "jour": {
-      "appels": 5,
-      "entree": 3956,
-      "sortie": 6749,
-      "cout": 0.282106,
+      "appels": 7,
+      "entree": 4017,
+      "sortie": 10260,
+      "cout": 0.450741,
       "cle": "2026-12-22"
     },
     "semaine": {
-      "appels": 67,
-      "entree": 413520,
-      "sortie": 54019,
-      "cout": 3.268643
+      "appels": 69,
+      "entree": 413581,
+      "sortie": 57530,
+      "cout": 3.437278
     },
     "mois": {
-      "appels": 265,
-      "entree": 2551717,
-      "sortie": 258149,
-      "cout": 15.667473,
+      "appels": 267,
+      "entree": 2551778,
+      "sortie": 261660,
+      "cout": 15.836108,
       "cle": "2026-12"
     },
-    "projection": 22.08,
-    "moyenneAppel": 0.0591,
+    "projection": 22.31,
+    "moyenneAppel": 0.0593,
     "parModele": {
-      "claude-opus-5-5": 162,
+      "claude-opus-5-5": 164,
       "claude-sonnet-5-5": 103
     },
     "serie": [
@@ -1179,7 +1214,7 @@
       ],
       [
         "2026-12-22",
-        0.2821
+        0.4507
       ]
     ],
     "depuis": "2026-09-23"

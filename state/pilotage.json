@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-22T11:21:03.311Z",
+  "genereLe": "2026-12-22T12:01:11.441Z",
   "jour": "2026-12-22",
   "reseaux": {
     "instagram": {
@@ -29,7 +29,7 @@
       },
       "formats": null,
       "aujourdhui": 1,
-      "semaine": 26,
+      "semaine": 25,
       "total": 163,
       "dernier": "2026-12-22T07:12:49.503Z",
       "lienDernier": "https://www.instagram.com/p/DhPfR5GFrLH/"
@@ -64,11 +64,11 @@
         "image",
         "reply"
       ],
-      "aujourdhui": 1,
+      "aujourdhui": 2,
       "semaine": 19,
-      "total": 170,
-      "dernier": "2026-12-22T07:24:01.106Z",
-      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n5ajhv4fin2x"
+      "total": 171,
+      "dernier": "2026-12-22T12:07:57.141Z",
+      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n5azdlu5mt2v"
     },
     "facebook": {
       "actif": true,
@@ -96,11 +96,11 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 1,
-      "semaine": 25,
-      "total": 161,
-      "dernier": "2026-12-22T08:13:37.861Z",
-      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1836700101789203"
+      "aujourdhui": 2,
+      "semaine": 26,
+      "total": 162,
+      "dernier": "2026-12-22T12:16:08.362Z",
+      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1836919091767304"
     },
     "threads": {
       "actif": true,
@@ -176,7 +176,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36842",
       "titre": "Un castor repéré près de Bordeaux, une première en Gironde",
       "lien": "https://passion-aquitaine.ouest-france.fr/castor-gironde-blanquefort-incendies/",
-      "at": "2026-12-22T09:28:00.036Z",
+      "at": "2026-12-22T12:16:08.362Z",
       "reseaux": {
         "threads": {
           "texte": "Si vous croisez un saule rongé près des jalles de Bordeaux, pensez au castor 🌳 Un castor d’Europe a été confirmé à Blanquefort, une première en Gironde. Pour le distinguer du ragondin, regardez la queue : plate et écailleuse. Chaque indice transmis à l’OFB aide à suivre sa progression le long de la Garonne.",
@@ -185,6 +185,22 @@
           "reponse": "📍 L'histoire complète : https://passion-aquitaine.ouest-france.fr/castor-gironde-blanquefort-incendies/",
           "sujet": "Blanquefort",
           "publieLe": "2026-12-22T09:28:00.036Z"
+        },
+        "bluesky": {
+          "texte": "🦫 Le plus grand rongeur d’Europe s’est installé à #Blanquefort, une première officielle en #Gironde. Et il intéresse les spécialistes des incendies : ses barrages gardent la végétation verte quand tout brûle autour.",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261222-0cd2274d-bsky.jpg",
+          "mode": "reply",
+          "reponse": "📖 L'article complet : https://passion-aquitaine.ouest-france.fr/castor-gironde-blanquefort-incendies/",
+          "sujet": null,
+          "publieLe": "2026-12-22T12:07:57.141Z"
+        },
+        "facebook": {
+          "texte": "Aux portes de Bordeaux, à Blanquefort, un castor d’Europe a été confirmé par l’OFB 🌿\nL’article en commentaire 👇🏻",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261222-0cd2274d-fb.jpg?v=3bf863ca",
+          "mode": "photo",
+          "reponse": "👉 Tous les détails : https://passion-aquitaine.ouest-france.fr/castor-gironde-blanquefort-incendies/",
+          "sujet": null,
+          "publieLe": "2026-12-22T12:16:08.362Z"
         }
       }
     },
@@ -383,6 +399,26 @@
   ],
   "publications": [
     {
+      "channel": "facebook",
+      "at": "2026-12-22T12:16:08.362Z",
+      "titre": "Un castor repéré près de Bordeaux, une première en Gironde",
+      "lien": "https://passion-aquitaine.ouest-france.fr/castor-gironde-blanquefort-incendies/",
+      "lienPost": "https://www.facebook.com/1720946116697936/posts/1836919091767304",
+      "format": "photo",
+      "texte": "Aux portes de Bordeaux, à Blanquefort, un castor d’Europe a été confirmé par l’OFB 🌿\nL’article en commentaire 👇🏻",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261222-0cd2274d-fb.jpg?v=3bf863ca"
+    },
+    {
+      "channel": "bluesky",
+      "at": "2026-12-22T12:07:57.141Z",
+      "titre": "Un castor repéré près de Bordeaux, une première en Gironde",
+      "lien": "https://passion-aquitaine.ouest-france.fr/castor-gironde-blanquefort-incendies/",
+      "lienPost": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n5azdlu5mt2v",
+      "format": "reply",
+      "texte": "🦫 Le plus grand rongeur d’Europe s’est installé à #Blanquefort, une première officielle en #Gironde. Et il intéresse les spécialistes des incendies : ses barrages gardent la végétation verte quand tout brûle autour.",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261222-0cd2274d-bsky.jpg"
+    },
+    {
       "channel": "threads",
       "at": "2026-12-22T09:28:00.036Z",
       "titre": "Un castor repéré près de Bordeaux, une première en Gironde",
@@ -461,47 +497,9 @@
       "format": "reponse",
       "texte": "Et si la meilleure cave était l’océan ? Dans la baie de Saint-Jean-de-Luz, le domaine Egiategia immerge ses vins depuis 2007 🍾 Les cuvées y restent de quatre à dix-huit mois, sous une pression naturelle de 2 à 3 bars. Le procédé basque fermente aujourd’hui jusqu’au large de l’Australie. Vous oseriez trinquer avec un vin né sous la houle ?",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261221-9e7e575f-th.jpg"
-    },
-    {
-      "channel": "instagram",
-      "at": "2026-12-21T12:28:30.326Z",
-      "titre": "À Saint-Jean-de-Luz, ce vin passe jusqu’à 18 mois au fond de la mer",
-      "lien": "https://passion-aquitaine.ouest-france.fr/vin-sous-marin-saint-jean-de-luz-egiategia/",
-      "lienPost": "https://www.instagram.com/p/DhNenbrFbkF/",
-      "format": null,
-      "texte": "Des cuves de vin posées à 15 mètres sous la baie de Saint-Jean-de-Luz, où les bulles naissent au rythme des marées 🌊\n⠀\nAu chai Egiategia de Socoa, à Ciboure, on déguste face aux cuves immergées, toute l’année sur réservation, pour 20 à 50 euros. Une idée pour les fêtes au Pays basque 🥂\n⠀\n➡️ Article complet : lien en bio\n⠀\n#PaysBasque #SaintJeanDeLuz #VinSousMarin",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261221-9e7e575f-1.jpg"
-    },
-    {
-      "channel": "facebook",
-      "at": "2026-12-21T12:24:27.009Z",
-      "titre": "À Saint-Jean-de-Luz, ce vin passe jusqu’à 18 mois au fond de la mer",
-      "lien": "https://passion-aquitaine.ouest-france.fr/vin-sous-marin-saint-jean-de-luz-egiategia/",
-      "lienPost": "https://www.facebook.com/1720946116697936/posts/1835732348552645",
-      "format": "photo",
-      "texte": "Sous l’eau de la baie, ce n’est pas une bouteille qui fermente mais le vin lui-même, directement en cuve 🫧\nL’article en commentaire 👇🏻",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261221-9e7e575f-fb.jpg?v=dbac20dd"
     }
   ],
   "file": [
-    {
-      "channel": "bluesky",
-      "dueAt": "2026-12-22T12:07:55.457Z",
-      "prochainPassage": "2026-12-22T12:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Un castor repéré près de Bordeaux, une première en Gironde"
-    },
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-22T12:14:03.351Z",
-      "prochainPassage": "2026-12-22T12:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Un castor repéré près de Bordeaux, une première en Gironde"
-    },
     {
       "channel": "instagram",
       "dueAt": "2026-12-22T12:25:33.183Z",
@@ -683,14 +681,14 @@
     }
   ],
   "mesures": {
-    "releves": 1223,
+    "releves": 1225,
     "parReseau": {
       "instagram": {
-        "posts": 137,
+        "posts": 138,
         "interactionsMoyennes": 10.7
       },
       "bluesky": {
-        "posts": 151,
+        "posts": 152,
         "interactionsMoyennes": 0.1
       },
       "facebook": {
@@ -845,7 +843,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-22T11:21:08.508Z",
+    "genereLe": "2026-12-22T12:16:12.285Z",
     "posts": 221,
     "parReseau": {
       "facebook": {
@@ -890,7 +888,7 @@
     "parCreneau": {
       "après-midi": {
         "posts": 73,
-        "moyenne": 48.9
+        "moyenne": 49
       },
       "matin": {
         "posts": 103,
@@ -927,7 +925,7 @@
       "instagram": {
         "12 h – 13 h 30": {
           "posts": 17,
-          "moyenne": 9.6
+          "moyenne": 9.8
         },
         "21 h 30 – 22 h 30": {
           "posts": 5,
@@ -991,7 +989,7 @@
         }
       }
     },
-    "interactionsTotal": 8458,
+    "interactionsTotal": 8460,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -1049,8 +1047,8 @@
       "threads": 62,
       "x": 7,
       "instagram": 54,
-      "facebook": 55,
-      "bluesky": 62
+      "facebook": 56,
+      "bluesky": 63
     },
     "abonnes": {
       "instagram": {
@@ -1094,7 +1092,7 @@
     },
     "conseils": [
       "Threads : le créneau 13 h – 14 h 30 fait 3,7 fois mieux que 10 h – 11 h 30 (37.4 contre 10.1 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Instagram : le créneau 12 h – 13 h 30 fait 1,8 fois mieux que 7 h 20 – 8 h 30 (9.6 contre 5.4 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Instagram : le créneau 12 h – 13 h 30 fait 1,8 fois mieux que 7 h 20 – 8 h 30 (9.8 contre 5.4 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Facebook : le créneau 12 h 30 – 13 h 20 fait 19,2 fois mieux que 20 h – 21 h 30 (207 contre 10.8 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Le format « reponse » fait 186 fois mieux que « image » (18.6 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
     ]

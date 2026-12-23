@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-23T19:00:43.921Z",
+  "genereLe": "2026-12-23T19:25:38.798Z",
   "jour": "2026-12-23",
   "reseaux": {
     "instagram": {
@@ -96,11 +96,11 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 2,
-      "semaine": 24,
-      "total": 165,
-      "dernier": "2026-12-23T12:25:05.918Z",
-      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1838176008308279"
+      "aujourdhui": 3,
+      "semaine": 25,
+      "total": 166,
+      "dernier": "2026-12-23T19:34:20.696Z",
+      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1838602598265620"
     },
     "threads": {
       "actif": true,
@@ -176,7 +176,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36865",
       "titre": "800 000 € de dettes, cette vigneronne girondine sauve ses vignes",
       "lien": "https://passion-aquitaine.ouest-france.fr/vigneronne-gironde-plan-redressement-15-ans/",
-      "at": "2026-12-23T18:27:39.913Z",
+      "at": "2026-12-23T19:34:20.696Z",
       "reseaux": {
         "threads": {
           "texte": "Imaginez des poules qui picorent entre les ceps, des ruches près d’une tiny house, quelques ânes. C’est la Maison du Berneuilh, à Arbis, dans l’Entre-deux-Mers. Sa vigneronne doit 800 000 €, mais le tribunal vient de lui donner quinze ans pour s’en sortir, sans renoncer au vin, qui restera « l’ADN de la maison » 🌾",
@@ -201,6 +201,14 @@
           "reponse": null,
           "sujet": null,
           "publieLe": "2026-12-23T18:27:39.913Z"
+        },
+        "facebook": {
+          "texte": "Chaque tonneau de 900 litres lui coûte 1 500 € à produire, le négoce le lui achète 500 à 600 € 💶\nL’article en commentaire 👇🏻",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261223-4d82948f-fb.jpg?v=690c4543",
+          "mode": "photo",
+          "reponse": "📖 L'article complet : https://passion-aquitaine.ouest-france.fr/vigneronne-gironde-plan-redressement-15-ans/",
+          "sujet": null,
+          "publieLe": "2026-12-23T19:34:20.696Z"
         }
       }
     },
@@ -391,6 +399,16 @@
   ],
   "publications": [
     {
+      "channel": "facebook",
+      "at": "2026-12-23T19:34:20.696Z",
+      "titre": "800 000 € de dettes, cette vigneronne girondine sauve ses vignes",
+      "lien": "https://passion-aquitaine.ouest-france.fr/vigneronne-gironde-plan-redressement-15-ans/",
+      "lienPost": "https://www.facebook.com/1720946116697936/posts/1838602598265620",
+      "format": "photo",
+      "texte": "Chaque tonneau de 900 litres lui coûte 1 500 € à produire, le négoce le lui achète 500 à 600 € 💶\nL’article en commentaire 👇🏻",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261223-4d82948f-fb.jpg?v=690c4543"
+    },
+    {
       "channel": "instagram",
       "at": "2026-12-23T18:27:39.913Z",
       "titre": "800 000 € de dettes, cette vigneronne girondine sauve ses vignes",
@@ -479,28 +497,9 @@
       "format": "reply",
       "texte": "Automobilistes de @villedebordeaux.bsky.social, une règle à retenir : hors place peinte, se garer dans les 5 mètres avant un passage #piéton coûte 135 euros. Et 1 500 places tracées au sol doivent bientôt disparaître 🚸\n@bordeauxmetropole.bsky.social",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261223-7c69e8b4-bsky.jpg"
-    },
-    {
-      "channel": "instagram",
-      "at": "2026-12-23T07:27:56.353Z",
-      "titre": "Bordeaux doit effacer 1 500 places de parking avant le 31 décembre",
-      "lien": "https://passion-aquitaine.ouest-france.fr/passages-pietons-places-parking-supprimees-bordeaux/",
-      "lienPost": "https://www.instagram.com/p/DhSFzNKmrNa/",
-      "format": null,
-      "texte": "À Bordeaux, 1 500 places de parking peintes par la mairie vont disparaître d’ici le 31 décembre 🚗\n⠀\nLa loi interdit désormais de stationner dans les cinq mètres avant un passage piéton. Bon à savoir : hors place peinte au sol, s’y arrêter même deux minutes coûte 135 euros, ramenés à 90 euros en cas de paiement rapide.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Bordeaux #PassagePieton #Stationnement",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261223-7c69e8b4-1.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-23T19:31:32.810Z",
-      "prochainPassage": "2026-12-23T20:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "800 000 € de dettes, cette vigneronne girondine sauve ses vignes"
-    },
     {
       "channel": "instagram",
       "dueAt": "2026-12-24T07:23:01.218Z",
@@ -637,7 +636,7 @@
     }
   ],
   "mesures": {
-    "releves": 1263,
+    "releves": 1264,
     "parReseau": {
       "instagram": {
         "posts": 143,
@@ -709,9 +708,9 @@
     },
     "facebook": {
       "publications": 5,
-      "vues": 173031,
+      "vues": 233510,
       "invisible": false,
-      "depuis": "2026-12-21T07:31:41.765Z"
+      "depuis": "2026-12-21T12:24:27.009Z"
     },
     "alertes": {
       "threads": "2026-11-S3",
@@ -799,12 +798,12 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-23T19:00:53.843Z",
-    "posts": 237,
+    "genereLe": "2026-12-23T19:34:27.497Z",
+    "posts": 238,
     "parReseau": {
       "facebook": {
-        "posts": 56,
-        "moyenne": 150.4
+        "posts": 57,
+        "moyenne": 149.4
       },
       "threads": {
         "posts": 63,
@@ -851,8 +850,8 @@
         "moyenne": 40.2
       },
       "soir": {
-        "posts": 49,
-        "moyenne": 16.7
+        "posts": 50,
+        "moyenne": 18.2
       }
     },
     "parCreneauReseau": {
@@ -918,8 +917,8 @@
           "moyenne": 137.1
         },
         "20 h – 21 h 30": {
-          "posts": 13,
-          "moyenne": 10.1
+          "posts": 14,
+          "moyenne": 16
         }
       },
       "bluesky": {
@@ -945,7 +944,7 @@
         }
       }
     },
-    "interactionsTotal": 9916,
+    "interactionsTotal": 10009,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -995,15 +994,15 @@
         "moyenne": 7.5
       },
       "sans": {
-        "posts": 155,
-        "moyenne": 60
+        "posts": 156,
+        "moyenne": 60.2
       }
     },
     "publies": {
       "threads": 66,
       "x": 7,
       "instagram": 59,
-      "facebook": 59,
+      "facebook": 60,
       "bluesky": 67
     },
     "abonnes": {
@@ -1049,7 +1048,7 @@
     "conseils": [
       "Threads : le créneau 13 h – 14 h 30 fait 3,3 fois mieux que 10 h – 11 h 30 (32.5 contre 9.8 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Instagram : le créneau 12 h – 13 h 30 fait 1,9 fois mieux que 7 h 20 – 8 h 30 (9.8 contre 5.2 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Facebook : le créneau 12 h 30 – 13 h 20 fait 27,9 fois mieux que 20 h – 21 h 30 (281.6 contre 10.1 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Facebook : le créneau 12 h 30 – 13 h 20 fait 17,6 fois mieux que 20 h – 21 h 30 (281.6 contre 16 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Le format « reponse » fait 176 fois mieux que « image » (17.6 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
     ]
   },

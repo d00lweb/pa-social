@@ -1,0 +1,31 @@
+{
+  "v": 1,
+  "guid": "https://passion-aquitaine.ouest-france.fr/?p=36822",
+  "lien": "https://passion-aquitaine.ouest-france.fr/cognac-arrachage-vignes-prime-10000-euros/",
+  "faitLe": "2026-12-23T08:13:52.517Z",
+  "origine": "dashboard",
+  "comptes": [
+    {
+      "pseudo": "cognac_official",
+      "nom": "Cognac - BNIC (Bureau national interprofessionnel du cognac)",
+      "role": "principal",
+      "type": "organisation",
+      "page": "https://www.instagram.com/cognac_official/"
+    },
+    {
+      "pseudo": "min_agriculture",
+      "nom": "Ministère de l'Agriculture",
+      "role": "acteur",
+      "type": "organisation",
+      "page": "https://agriculture.gouv.fr/",
+      "critique": true
+    },
+    {
+      "pseudo": "cognac_painturaud_freres",
+      "nom": "Maison Painturaud Frères",
+      "role": "acteur",
+      "type": "organisation",
+      "page": "https://www.instagram.com/cognac_painturaud_freres/"
+    }
+  ]
+}

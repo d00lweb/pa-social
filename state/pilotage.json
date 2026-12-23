@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-23T18:01:07.688Z",
+  "genereLe": "2026-12-23T18:20:37.243Z",
   "jour": "2026-12-23",
   "reseaux": {
     "instagram": {
@@ -28,11 +28,11 @@
         "end": 7
       },
       "formats": null,
-      "aujourdhui": 2,
-      "semaine": 24,
-      "total": 167,
-      "dernier": "2026-12-23T12:27:20.842Z",
-      "lienDernier": "https://www.instagram.com/p/DhSoEhjD6C1/"
+      "aujourdhui": 3,
+      "semaine": 25,
+      "total": 168,
+      "dernier": "2026-12-23T18:27:39.913Z",
+      "lienDernier": "https://www.instagram.com/p/DhTRTmXmmOC/"
     },
     "bluesky": {
       "actif": true,
@@ -64,11 +64,11 @@
         "image",
         "reply"
       ],
-      "aujourdhui": 2,
-      "semaine": 17,
-      "total": 174,
-      "dernier": "2026-12-23T12:03:13.173Z",
-      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n5djk2g6nb2y"
+      "aujourdhui": 3,
+      "semaine": 18,
+      "total": 175,
+      "dernier": "2026-12-23T18:23:40.785Z",
+      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n5e6sejnki22"
     },
     "facebook": {
       "actif": true,
@@ -176,7 +176,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36865",
       "titre": "800 000 € de dettes, cette vigneronne girondine sauve ses vignes",
       "lien": "https://passion-aquitaine.ouest-france.fr/vigneronne-gironde-plan-redressement-15-ans/",
-      "at": "2026-12-23T12:36:27.842Z",
+      "at": "2026-12-23T18:27:39.913Z",
       "reseaux": {
         "threads": {
           "texte": "Imaginez des poules qui picorent entre les ceps, des ruches près d’une tiny house, quelques ânes. C’est la Maison du Berneuilh, à Arbis, dans l’Entre-deux-Mers. Sa vigneronne doit 800 000 €, mais le tribunal vient de lui donner quinze ans pour s’en sortir, sans renoncer au vin, qui restera « l’ADN de la maison » 🌾",
@@ -185,6 +185,22 @@
           "reponse": "🔎 Pour tout savoir : https://passion-aquitaine.ouest-france.fr/vigneronne-gironde-plan-redressement-15-ans/",
           "sujet": "Arbis",
           "publieLe": "2026-12-23T12:36:27.842Z"
+        },
+        "bluesky": {
+          "texte": "En #Gironde, près de la moitié des viticulteurs français entrés en procédure collective début 2026. Parmi eux, une vigneronne d’Arbis qui 🐓 élève désormais poules et poulets entre ses vignes pour rembourser 800 000 €",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261223-4d82948f-bsky.jpg",
+          "mode": "card",
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-12-23T18:23:40.785Z"
+        },
+        "instagram": {
+          "texte": "🐔 Des poules entre les ceps pour sauver un domaine endetté de 800 000 € dans l’Entre-deux-Mers\n⠀\nÀ Arbis, Amandine Noriega vendait son vin en vrac à perte : un tonneau lui coûte 1 500 € et part à 500 ou 600 €. Le tribunal lui accorde quinze ans pour se relever, jusqu’en 2041 🍇\n⠀\n➡️ Article complet : lien en bio\n⠀\n#EntreDeuxMers #VinDeBordeaux #Viticulture",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261223-4d82948f-1.jpg",
+          "mode": null,
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-12-23T18:27:39.913Z"
         }
       }
     },
@@ -375,6 +391,26 @@
   ],
   "publications": [
     {
+      "channel": "instagram",
+      "at": "2026-12-23T18:27:39.913Z",
+      "titre": "800 000 € de dettes, cette vigneronne girondine sauve ses vignes",
+      "lien": "https://passion-aquitaine.ouest-france.fr/vigneronne-gironde-plan-redressement-15-ans/",
+      "lienPost": "https://www.instagram.com/p/DhTRTmXmmOC/",
+      "format": null,
+      "texte": "🐔 Des poules entre les ceps pour sauver un domaine endetté de 800 000 € dans l’Entre-deux-Mers\n⠀\nÀ Arbis, Amandine Noriega vendait son vin en vrac à perte : un tonneau lui coûte 1 500 € et part à 500 ou 600 €. Le tribunal lui accorde quinze ans pour se relever, jusqu’en 2041 🍇\n⠀\n➡️ Article complet : lien en bio\n⠀\n#EntreDeuxMers #VinDeBordeaux #Viticulture",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261223-4d82948f-1.jpg"
+    },
+    {
+      "channel": "bluesky",
+      "at": "2026-12-23T18:23:40.785Z",
+      "titre": "800 000 € de dettes, cette vigneronne girondine sauve ses vignes",
+      "lien": "https://passion-aquitaine.ouest-france.fr/vigneronne-gironde-plan-redressement-15-ans/",
+      "lienPost": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n5e6sejnki22",
+      "format": "card",
+      "texte": "En #Gironde, près de la moitié des viticulteurs français entrés en procédure collective début 2026. Parmi eux, une vigneronne d’Arbis qui 🐓 élève désormais poules et poulets entre ses vignes pour rembourser 800 000 €",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261223-4d82948f-bsky.jpg"
+    },
+    {
       "channel": "threads",
       "at": "2026-12-23T12:36:27.842Z",
       "titre": "800 000 € de dettes, cette vigneronne girondine sauve ses vignes",
@@ -453,47 +489,9 @@
       "format": null,
       "texte": "À Bordeaux, 1 500 places de parking peintes par la mairie vont disparaître d’ici le 31 décembre 🚗\n⠀\nLa loi interdit désormais de stationner dans les cinq mètres avant un passage piéton. Bon à savoir : hors place peinte au sol, s’y arrêter même deux minutes coûte 135 euros, ramenés à 90 euros en cas de paiement rapide.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Bordeaux #PassagePieton #Stationnement",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261223-7c69e8b4-1.jpg"
-    },
-    {
-      "channel": "threads",
-      "at": "2026-12-23T07:27:05.217Z",
-      "titre": "Bordeaux doit effacer 1 500 places de parking avant le 31 décembre",
-      "lien": "https://passion-aquitaine.ouest-france.fr/passages-pietons-places-parking-supprimees-bordeaux/",
-      "lienPost": "https://www.threads.com/@lovaquitaine/post/DhSFSC4FRcs",
-      "format": "reponse",
-      "texte": "🅿️ Détail étonnant : la seule exception qui permet encore aux voitures de se garer juste avant un passage piéton, ce sont les places peintes par les communes. Et ce sont précisément celles que la loi demande d’effacer avant le 31 décembre. À @villedebordeaux, 1 500 sont concernées. La règle vise seulement les 5 mètres avant le passage, pas ceux d’après. Vous en connaissez près de chez vous ?\n@bordeauxmetropole",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261223-7c69e8b4-th.jpg"
-    },
-    {
-      "channel": "facebook",
-      "at": "2026-12-22T19:12:19.832Z",
-      "titre": "Cognac, pourquoi les vignerons boudent la prime de 10 000 euros",
-      "lien": "https://passion-aquitaine.ouest-france.fr/cognac-arrachage-vignes-prime-10000-euros/",
-      "lienPost": "https://www.facebook.com/1720946116697936/posts/1837335335059013",
-      "format": "photo",
-      "texte": "À 10 000 € l’hectare, pourquoi si peu de vignerons du cognac acceptent d’arracher leurs vignes à jamais ? 🍇\nL’article en commentaire 👇🏻",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261222-8722c8ad-fb.jpg?v=da0f3df2"
     }
   ],
   "file": [
-    {
-      "channel": "bluesky",
-      "dueAt": "2026-12-23T18:23:38.846Z",
-      "prochainPassage": "2026-12-23T19:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "800 000 € de dettes, cette vigneronne girondine sauve ses vignes"
-    },
-    {
-      "channel": "instagram",
-      "dueAt": "2026-12-23T18:27:02.763Z",
-      "prochainPassage": "2026-12-23T19:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "800 000 € de dettes, cette vigneronne girondine sauve ses vignes"
-    },
     {
       "channel": "facebook",
       "dueAt": "2026-12-23T19:31:32.810Z",
@@ -801,7 +799,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-23T18:01:13.571Z",
+    "genereLe": "2026-12-23T18:27:44.549Z",
     "posts": 236,
     "parReseau": {
       "facebook": {
@@ -1004,9 +1002,9 @@
     "publies": {
       "threads": 66,
       "x": 7,
-      "instagram": 58,
+      "instagram": 59,
       "facebook": 59,
-      "bluesky": 66
+      "bluesky": 67
     },
     "abonnes": {
       "instagram": {
@@ -1057,30 +1055,30 @@
   },
   "couts": {
     "jour": {
-      "appels": 9,
-      "entree": 9641,
-      "sortie": 7280,
-      "cout": 0.438067,
+      "appels": 10,
+      "entree": 11555,
+      "sortie": 7402,
+      "cout": 0.443115,
       "cle": "2026-12-23"
     },
     "semaine": {
-      "appels": 60,
-      "entree": 236623,
-      "sortie": 47914,
-      "cout": 2.852966
+      "appels": 61,
+      "entree": 238537,
+      "sortie": 48036,
+      "cout": 2.858014
     },
     "mois": {
-      "appels": 281,
-      "entree": 2569068,
-      "sortie": 269621,
-      "cout": 16.318336,
+      "appels": 282,
+      "entree": 2570982,
+      "sortie": 269743,
+      "cout": 16.323383999999997,
       "cle": "2026-12"
     },
-    "projection": 21.99,
-    "moyenneAppel": 0.0581,
+    "projection": 22,
+    "moyenneAppel": 0.0579,
     "parModele": {
       "claude-opus-5-5": 169,
-      "claude-sonnet-5-5": 112
+      "claude-sonnet-5-5": 113
     },
     "serie": [
       [
@@ -1137,7 +1135,7 @@
       ],
       [
         "2026-12-23",
-        0.4381
+        0.4431
       ]
     ],
     "depuis": "2026-09-23"

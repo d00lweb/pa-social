@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-23T07:20:48.551Z",
+  "genereLe": "2026-12-23T08:00:53.846Z",
   "jour": "2026-12-23",
   "reseaux": {
     "instagram": {
@@ -97,7 +97,7 @@
       },
       "formats": null,
       "aujourdhui": 1,
-      "semaine": 26,
+      "semaine": 25,
       "total": 164,
       "dernier": "2026-12-23T07:36:57.659Z",
       "lienDernier": "https://www.facebook.com/1720946116697936/posts/1837918431667370"
@@ -628,7 +628,7 @@
     }
   ],
   "mesures": {
-    "releves": 1242,
+    "releves": 1245,
     "parReseau": {
       "instagram": {
         "posts": 141,
@@ -639,8 +639,8 @@
         "interactionsMoyennes": 0.1
       },
       "facebook": {
-        "posts": 138,
-        "interactionsMoyennes": 41.3
+        "posts": 139,
+        "interactionsMoyennes": 41.6
       },
       "threads": {
         "posts": 151,
@@ -790,37 +790,37 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-23T07:37:03.048Z",
-    "posts": 227,
+    "genereLe": "2026-12-23T08:01:02.915Z",
+    "posts": 229,
     "parReseau": {
       "facebook": {
         "posts": 54,
-        "moyenne": 134.3
+        "moyenne": 134.9
       },
       "threads": {
-        "posts": 60,
-        "moyenne": 18.3
+        "posts": 61,
+        "moyenne": 18.1
       },
       "instagram": {
         "posts": 52,
         "moyenne": 7.1
       },
       "bluesky": {
-        "posts": 61,
+        "posts": 62,
         "moyenne": 0
       }
     },
     "parFormat": {
       "reponse": {
-        "posts": 60,
-        "moyenne": 18.3
+        "posts": 61,
+        "moyenne": 18.1
       },
       "reel": {
         "posts": 3,
         "moyenne": 5
       },
       "card": {
-        "posts": 24,
+        "posts": 25,
         "moyenne": 0.1
       },
       "reply": {
@@ -838,8 +838,8 @@
         "moyenne": 47.5
       },
       "matin": {
-        "posts": 104,
-        "moyenne": 41.4
+        "posts": 106,
+        "moyenne": 40.9
       },
       "soir": {
         "posts": 47,
@@ -857,8 +857,8 @@
           "moyenne": 29
         },
         "7 h – 8 h 30": {
-          "posts": 20,
-          "moyenne": 16.3
+          "posts": 21,
+          "moyenne": 15.6
         },
         "10 h – 11 h 30": {
           "posts": 18,
@@ -906,7 +906,7 @@
         },
         "8 h – 9 h 30": {
           "posts": 20,
-          "moyenne": 142.3
+          "moyenne": 144
         },
         "20 h – 21 h 30": {
           "posts": 13,
@@ -927,7 +927,7 @@
           "moyenne": 0.1
         },
         "8 h – 9 h 30": {
-          "posts": 21,
+          "posts": 22,
           "moyenne": 0
         },
         "15 h 30 – 16 h": {
@@ -936,7 +936,7 @@
         }
       }
     },
-    "interactionsTotal": 8723,
+    "interactionsTotal": 8758,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -961,24 +961,24 @@
       "creneauReseau": "8 h – 9 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36771",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36833",
       "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n56fgkpliq24",
-      "publieLe": "2026-12-21T11:06:22.383Z",
-      "format": "image",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n5ajhv4fin2x",
+      "publieLe": "2026-12-22T07:24:01.106Z",
+      "format": "card",
       "jalon": 1,
-      "releveLe": "2026-12-22T11:16:45.433Z",
+      "releveLe": "2026-12-23T08:00:53.846Z",
       "likes": 0,
       "commentairesBruts": 0,
       "partages": 0,
       "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "À Saint-Jean-de-Luz, ce vin passe jusqu’à 18 mois au fond de la mer",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n56fgkpliq24",
+      "titre": "Canon français entre les deux tours, le maire de Tarbes craint un nouveau Biarritz",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n5ajhv4fin2x",
       "mention": false,
-      "creneau": "après-midi",
-      "creneauReseau": "12 h – 13 h 30"
+      "creneau": "matin",
+      "creneauReseau": "8 h – 9 h 30"
     },
     "mentions": {
       "avec": {
@@ -986,8 +986,8 @@
         "moyenne": 7.5
       },
       "sans": {
-        "posts": 147,
-        "moyenne": 55.3
+        "posts": 149,
+        "moyenne": 54.8
       }
     },
     "publies": {
@@ -1033,15 +1033,15 @@
       "x": null
     },
     "engagement": {
-      "facebook": 0.31,
-      "threads": 1.53,
+      "facebook": 0.32,
+      "threads": 1.52,
       "instagram": 0.07
     },
     "conseils": [
       "Threads : le créneau 13 h – 14 h 30 fait 3,4 fois mieux que 10 h – 11 h 30 (34.8 contre 10.1 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Instagram : le créneau 12 h – 13 h 30 fait 1,9 fois mieux que 7 h 20 – 8 h 30 (9.7 contre 5.2 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Facebook : le créneau 16 h 20 – 17 h fait 20 fois mieux que 20 h – 21 h 30 (202.4 contre 10.1 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Le format « reponse » fait 183 fois mieux que « image » (18.3 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
+      "Le format « reponse » fait 181 fois mieux que « image » (18.1 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
     ]
   },
   "couts": {

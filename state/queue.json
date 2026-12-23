@@ -2,7 +2,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
     "channel": "instagram",
-    "dueAt": 1798111807659,
+    "dueAt": 1798133592738,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -241,7 +241,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
     "channel": "facebook",
-    "dueAt": 1798142644763,
+    "dueAt": 1798187092462,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -479,7 +479,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36536",
     "channel": "instagram",
-    "dueAt": 1798027823327,
+    "dueAt": 1798047020866,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -653,7 +653,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36536",
     "channel": "facebook",
-    "dueAt": 1798052943321,
+    "dueAt": 1798100013640,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -822,7 +822,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36591",
     "channel": "instagram",
-    "dueAt": 1798093485929,
+    "dueAt": 1798112096188,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -987,7 +987,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36591",
     "channel": "facebook",
-    "dueAt": 1798114980000,
+    "dueAt": 1798139341474,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1151,7 +1151,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36562",
     "channel": "instagram",
-    "dueAt": 1798049532788,
+    "dueAt": 1798097346955,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1410,7 +1410,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36562",
     "channel": "facebook",
-    "dueAt": 1798096088682,
+    "dueAt": 1798114980000,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1664,7 +1664,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36582",
     "channel": "instagram",
-    "dueAt": 1798010951632,
+    "dueAt": 1798028753259,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1887,7 +1887,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36582",
     "channel": "facebook",
-    "dueAt": 1798028040200,
+    "dueAt": 1798053141104,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2105,7 +2105,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
     "channel": "instagram",
-    "dueAt": 1798133146867,
+    "dueAt": 1798182596946,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2377,7 +2377,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
     "channel": "facebook",
-    "dueAt": 1798183652458,
+    "dueAt": 1798200760132,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2648,7 +2648,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36647",
     "channel": "facebook",
-    "dueAt": 1798009913457,
+    "dueAt": 1798027470206,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -3240,5 +3240,998 @@
     "nouveau": true,
     "tri": "reserve",
     "raison": "potentiel Instagram 3/5 : en réserve"
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36849",
+    "channel": "instagram",
+    "dueAt": 1798010794715,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Bordeaux doit effacer 1 500 places de parking avant le 31 décembre",
+      "link": "https://passion-aquitaine.ouest-france.fr/passages-pietons-places-parking-supprimees-bordeaux/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36849",
+      "pubDate": "Wed, 23 Dec 2026 06:30:41 +0000",
+      "date": 1798007441000,
+      "categories": [
+        "Actus",
+        "Bordeaux",
+        "Économie",
+        "Gironde",
+        "Transports"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/parking-passage-pieton.jpg",
+      "description": "Au 31 décembre 2026, les communes doivent effacer les places de parking avant les passages piétons. Bordeaux en comptait 1 500."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "perime": "2026-12-31",
+      "rubrique": "Bordeaux",
+      "visuel": {
+        "titre": "Bordeaux doit effacer 1 500 places de parking avant le 31 décembre",
+        "surlignage": "1 500 places",
+        "description": "La loi impose de supprimer les places de stationnement situées dans les cinq mètres avant un passage piéton. Paradoxe : ces places ont été peintes par les mairies elles-mêmes.",
+        "texte_alternatif": "Une voiture garée juste avant un passage piéton à Bordeaux, où 1 500 places de parking doivent être effacées pour que piétons et conducteurs se voient avant la traversée.",
+        "essentiel": [
+          {
+            "gros": "1 000",
+            "texte": "passages piétons non conformes recensés sur la seule ville de Bordeaux"
+          },
+          {
+            "gros": "1,5 million d’€",
+            "texte": "le coût estimé par la métropole pour mettre ces passages aux normes"
+          },
+          {
+            "gros": "135 euros",
+            "texte": "l’amende pour stationner dans les 5 mètres avant un passage hors place peinte"
+          }
+        ],
+        "sujet": "Les places de parking avant les passages piétons",
+        "accroche": "Pour remplacer les voitures, le Cerema mise sur des arceaux à vélos : un espace laissé vide attire vite les deux-roues motorisés."
+      },
+      "entites": [
+        {
+          "nom": "Bordeaux Métropole",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Bordeaux",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Cerema",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Limoges",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Jean-Didier Berger",
+          "role": "acteur",
+          "type": "elu"
+        },
+        {
+          "nom": "Assemblée nationale",
+          "role": "tutelle",
+          "type": "organisation"
+        },
+        {
+          "nom": "ministère des Transports",
+          "role": "acteur",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "piéton",
+        "stationnement",
+        "mobilité"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": {
+        "id": "115838035093755",
+        "nom": "Bordeaux",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "À Bordeaux, 1 500 places de parking peintes par la mairie vont disparaître d’ici le 31 décembre 🚗\nLa loi interdit désormais de stationner dans les cinq mètres avant un passage piéton. Bon à savoir : hors place peinte au sol, s’y arrêter même deux minutes coûte 135 euros, ramenés à 90 euros en cas de paiement rapide.",
+        "hashtags": [
+          "#Bordeaux",
+          "#PassagePieton",
+          "#Stationnement"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 5,
+        "raison": "Décision qui change le quotidien et le porte-monnaie des automobilistes bordelais, avec un paradoxe facile à partager."
+      },
+      "facebook": {
+        "texte": "Ces 1 500 places vouées à disparaître à Bordeaux, ce sont les mairies elles-mêmes qui les avaient peintes 🎨"
+      },
+      "bluesky": {
+        "texte": "Automobilistes de Bordeaux, une règle à retenir : hors place peinte, se garer dans les 5 mètres avant un passage piéton coûte 135 euros. Et 1 500 places tracées au sol doivent bientôt disparaître 🚸",
+        "hashtag": "#Bordeaux"
+      },
+      "threads": {
+        "texte": "🅿️ Détail étonnant : la seule exception qui permet encore aux voitures de se garer juste avant un passage piéton, ce sont les places peintes par les communes. Et ce sont précisément celles que la loi demande d’effacer avant le 31 décembre. À Bordeaux, 1 500 sont concernées. La règle vise seulement les 5 mètres avant le passage, pas ceux d’après. Vous en connaissez près de chez vous ?",
+        "sujet": "Bordeaux"
+      },
+      "x": {
+        "texte": "Sur les cinq derniers mètres avant chaque passage piéton, un arceau à vélos va remplacer la voiture 🚲 À Bordeaux, 1 500 places de parking doivent être effacées avant le 31 décembre."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 4,
+        "output": 1462
+      },
+      "angles": {
+        "instagram": "lieu en tête",
+        "facebook": "effet de surprise",
+        "bluesky": "bénéfice pour le lecteur",
+        "threads": "détail méconnu",
+        "x": "image évocatrice"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Bordeaux",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Bordeaux",
+      "commune": "Bordeaux",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 207290,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 1
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole",
+            "abonnes": 72795,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Assemblée nationale",
+            "handle": "assembleenationale",
+            "abonnes": 141174,
+            "preuve": 3,
+            "role": "tutelle",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          }
+        ],
+        "x": [
+          {
+            "nom": "Bordeaux",
+            "handle": "Bordeaux",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "BxMetro",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux.bsky.social",
+            "abonnes": 1019,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole.bsky.social",
+            "abonnes": 395,
+            "preuve": 2,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 207290,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole",
+            "abonnes": 72795,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 4
+    },
+    "previewSent": false,
+    "tri": "garde"
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36849",
+    "channel": "bluesky",
+    "dueAt": 1798011001493,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Bordeaux doit effacer 1 500 places de parking avant le 31 décembre",
+      "link": "https://passion-aquitaine.ouest-france.fr/passages-pietons-places-parking-supprimees-bordeaux/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36849",
+      "pubDate": "Wed, 23 Dec 2026 06:30:41 +0000",
+      "date": 1798007441000,
+      "categories": [
+        "Actus",
+        "Bordeaux",
+        "Économie",
+        "Gironde",
+        "Transports"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/parking-passage-pieton.jpg",
+      "description": "Au 31 décembre 2026, les communes doivent effacer les places de parking avant les passages piétons. Bordeaux en comptait 1 500."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "perime": "2026-12-31",
+      "rubrique": "Bordeaux",
+      "visuel": {
+        "titre": "Bordeaux doit effacer 1 500 places de parking avant le 31 décembre",
+        "surlignage": "1 500 places",
+        "description": "La loi impose de supprimer les places de stationnement situées dans les cinq mètres avant un passage piéton. Paradoxe : ces places ont été peintes par les mairies elles-mêmes.",
+        "texte_alternatif": "Une voiture garée juste avant un passage piéton à Bordeaux, où 1 500 places de parking doivent être effacées pour que piétons et conducteurs se voient avant la traversée.",
+        "essentiel": [
+          {
+            "gros": "1 000",
+            "texte": "passages piétons non conformes recensés sur la seule ville de Bordeaux"
+          },
+          {
+            "gros": "1,5 million d’€",
+            "texte": "le coût estimé par la métropole pour mettre ces passages aux normes"
+          },
+          {
+            "gros": "135 euros",
+            "texte": "l’amende pour stationner dans les 5 mètres avant un passage hors place peinte"
+          }
+        ],
+        "sujet": "Les places de parking avant les passages piétons",
+        "accroche": "Pour remplacer les voitures, le Cerema mise sur des arceaux à vélos : un espace laissé vide attire vite les deux-roues motorisés."
+      },
+      "entites": [
+        {
+          "nom": "Bordeaux Métropole",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Bordeaux",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Cerema",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Limoges",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Jean-Didier Berger",
+          "role": "acteur",
+          "type": "elu"
+        },
+        {
+          "nom": "Assemblée nationale",
+          "role": "tutelle",
+          "type": "organisation"
+        },
+        {
+          "nom": "ministère des Transports",
+          "role": "acteur",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "piéton",
+        "stationnement",
+        "mobilité"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": {
+        "id": "115838035093755",
+        "nom": "Bordeaux",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "À Bordeaux, 1 500 places de parking peintes par la mairie vont disparaître d’ici le 31 décembre 🚗\nLa loi interdit désormais de stationner dans les cinq mètres avant un passage piéton. Bon à savoir : hors place peinte au sol, s’y arrêter même deux minutes coûte 135 euros, ramenés à 90 euros en cas de paiement rapide.",
+        "hashtags": [
+          "#Bordeaux",
+          "#PassagePieton",
+          "#Stationnement"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 5,
+        "raison": "Décision qui change le quotidien et le porte-monnaie des automobilistes bordelais, avec un paradoxe facile à partager."
+      },
+      "facebook": {
+        "texte": "Ces 1 500 places vouées à disparaître à Bordeaux, ce sont les mairies elles-mêmes qui les avaient peintes 🎨"
+      },
+      "bluesky": {
+        "texte": "Automobilistes de Bordeaux, une règle à retenir : hors place peinte, se garer dans les 5 mètres avant un passage piéton coûte 135 euros. Et 1 500 places tracées au sol doivent bientôt disparaître 🚸",
+        "hashtag": "#Bordeaux"
+      },
+      "threads": {
+        "texte": "🅿️ Détail étonnant : la seule exception qui permet encore aux voitures de se garer juste avant un passage piéton, ce sont les places peintes par les communes. Et ce sont précisément celles que la loi demande d’effacer avant le 31 décembre. À Bordeaux, 1 500 sont concernées. La règle vise seulement les 5 mètres avant le passage, pas ceux d’après. Vous en connaissez près de chez vous ?",
+        "sujet": "Bordeaux"
+      },
+      "x": {
+        "texte": "Sur les cinq derniers mètres avant chaque passage piéton, un arceau à vélos va remplacer la voiture 🚲 À Bordeaux, 1 500 places de parking doivent être effacées avant le 31 décembre."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 4,
+        "output": 1462
+      },
+      "angles": {
+        "instagram": "lieu en tête",
+        "facebook": "effet de surprise",
+        "bluesky": "bénéfice pour le lecteur",
+        "threads": "détail méconnu",
+        "x": "image évocatrice"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Bordeaux",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Bordeaux",
+      "commune": "Bordeaux",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 207290,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 1
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole",
+            "abonnes": 72795,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Assemblée nationale",
+            "handle": "assembleenationale",
+            "abonnes": 141174,
+            "preuve": 3,
+            "role": "tutelle",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          }
+        ],
+        "x": [
+          {
+            "nom": "Bordeaux",
+            "handle": "Bordeaux",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "BxMetro",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux.bsky.social",
+            "abonnes": 1019,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole.bsky.social",
+            "abonnes": 395,
+            "preuve": 2,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 207290,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole",
+            "abonnes": 72795,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 4
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36849",
+    "channel": "facebook",
+    "dueAt": 1798011275934,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Bordeaux doit effacer 1 500 places de parking avant le 31 décembre",
+      "link": "https://passion-aquitaine.ouest-france.fr/passages-pietons-places-parking-supprimees-bordeaux/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36849",
+      "pubDate": "Wed, 23 Dec 2026 06:30:41 +0000",
+      "date": 1798007441000,
+      "categories": [
+        "Actus",
+        "Bordeaux",
+        "Économie",
+        "Gironde",
+        "Transports"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/parking-passage-pieton.jpg",
+      "description": "Au 31 décembre 2026, les communes doivent effacer les places de parking avant les passages piétons. Bordeaux en comptait 1 500."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "perime": "2026-12-31",
+      "rubrique": "Bordeaux",
+      "visuel": {
+        "titre": "Bordeaux doit effacer 1 500 places de parking avant le 31 décembre",
+        "surlignage": "1 500 places",
+        "description": "La loi impose de supprimer les places de stationnement situées dans les cinq mètres avant un passage piéton. Paradoxe : ces places ont été peintes par les mairies elles-mêmes.",
+        "texte_alternatif": "Une voiture garée juste avant un passage piéton à Bordeaux, où 1 500 places de parking doivent être effacées pour que piétons et conducteurs se voient avant la traversée.",
+        "essentiel": [
+          {
+            "gros": "1 000",
+            "texte": "passages piétons non conformes recensés sur la seule ville de Bordeaux"
+          },
+          {
+            "gros": "1,5 million d’€",
+            "texte": "le coût estimé par la métropole pour mettre ces passages aux normes"
+          },
+          {
+            "gros": "135 euros",
+            "texte": "l’amende pour stationner dans les 5 mètres avant un passage hors place peinte"
+          }
+        ],
+        "sujet": "Les places de parking avant les passages piétons",
+        "accroche": "Pour remplacer les voitures, le Cerema mise sur des arceaux à vélos : un espace laissé vide attire vite les deux-roues motorisés."
+      },
+      "entites": [
+        {
+          "nom": "Bordeaux Métropole",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Bordeaux",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Cerema",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Limoges",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Jean-Didier Berger",
+          "role": "acteur",
+          "type": "elu"
+        },
+        {
+          "nom": "Assemblée nationale",
+          "role": "tutelle",
+          "type": "organisation"
+        },
+        {
+          "nom": "ministère des Transports",
+          "role": "acteur",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "piéton",
+        "stationnement",
+        "mobilité"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": {
+        "id": "115838035093755",
+        "nom": "Bordeaux",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "À Bordeaux, 1 500 places de parking peintes par la mairie vont disparaître d’ici le 31 décembre 🚗\nLa loi interdit désormais de stationner dans les cinq mètres avant un passage piéton. Bon à savoir : hors place peinte au sol, s’y arrêter même deux minutes coûte 135 euros, ramenés à 90 euros en cas de paiement rapide.",
+        "hashtags": [
+          "#Bordeaux",
+          "#PassagePieton",
+          "#Stationnement"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 5,
+        "raison": "Décision qui change le quotidien et le porte-monnaie des automobilistes bordelais, avec un paradoxe facile à partager."
+      },
+      "facebook": {
+        "texte": "Ces 1 500 places vouées à disparaître à Bordeaux, ce sont les mairies elles-mêmes qui les avaient peintes 🎨"
+      },
+      "bluesky": {
+        "texte": "Automobilistes de Bordeaux, une règle à retenir : hors place peinte, se garer dans les 5 mètres avant un passage piéton coûte 135 euros. Et 1 500 places tracées au sol doivent bientôt disparaître 🚸",
+        "hashtag": "#Bordeaux"
+      },
+      "threads": {
+        "texte": "🅿️ Détail étonnant : la seule exception qui permet encore aux voitures de se garer juste avant un passage piéton, ce sont les places peintes par les communes. Et ce sont précisément celles que la loi demande d’effacer avant le 31 décembre. À Bordeaux, 1 500 sont concernées. La règle vise seulement les 5 mètres avant le passage, pas ceux d’après. Vous en connaissez près de chez vous ?",
+        "sujet": "Bordeaux"
+      },
+      "x": {
+        "texte": "Sur les cinq derniers mètres avant chaque passage piéton, un arceau à vélos va remplacer la voiture 🚲 À Bordeaux, 1 500 places de parking doivent être effacées avant le 31 décembre."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 4,
+        "output": 1462
+      },
+      "angles": {
+        "instagram": "lieu en tête",
+        "facebook": "effet de surprise",
+        "bluesky": "bénéfice pour le lecteur",
+        "threads": "détail méconnu",
+        "x": "image évocatrice"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Bordeaux",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Bordeaux",
+      "commune": "Bordeaux",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 207290,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 1
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole",
+            "abonnes": 72795,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Assemblée nationale",
+            "handle": "assembleenationale",
+            "abonnes": 141174,
+            "preuve": 3,
+            "role": "tutelle",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          }
+        ],
+        "x": [
+          {
+            "nom": "Bordeaux",
+            "handle": "Bordeaux",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "BxMetro",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux.bsky.social",
+            "abonnes": 1019,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole.bsky.social",
+            "abonnes": 395,
+            "preuve": 2,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 207290,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole",
+            "abonnes": 72795,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 4
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36849",
+    "channel": "threads",
+    "dueAt": 1798010584333,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Bordeaux doit effacer 1 500 places de parking avant le 31 décembre",
+      "link": "https://passion-aquitaine.ouest-france.fr/passages-pietons-places-parking-supprimees-bordeaux/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36849",
+      "pubDate": "Wed, 23 Dec 2026 06:30:41 +0000",
+      "date": 1798007441000,
+      "categories": [
+        "Actus",
+        "Bordeaux",
+        "Économie",
+        "Gironde",
+        "Transports"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/parking-passage-pieton.jpg",
+      "description": "Au 31 décembre 2026, les communes doivent effacer les places de parking avant les passages piétons. Bordeaux en comptait 1 500."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "perime": "2026-12-31",
+      "rubrique": "Bordeaux",
+      "visuel": {
+        "titre": "Bordeaux doit effacer 1 500 places de parking avant le 31 décembre",
+        "surlignage": "1 500 places",
+        "description": "La loi impose de supprimer les places de stationnement situées dans les cinq mètres avant un passage piéton. Paradoxe : ces places ont été peintes par les mairies elles-mêmes.",
+        "texte_alternatif": "Une voiture garée juste avant un passage piéton à Bordeaux, où 1 500 places de parking doivent être effacées pour que piétons et conducteurs se voient avant la traversée.",
+        "essentiel": [
+          {
+            "gros": "1 000",
+            "texte": "passages piétons non conformes recensés sur la seule ville de Bordeaux"
+          },
+          {
+            "gros": "1,5 million d’€",
+            "texte": "le coût estimé par la métropole pour mettre ces passages aux normes"
+          },
+          {
+            "gros": "135 euros",
+            "texte": "l’amende pour stationner dans les 5 mètres avant un passage hors place peinte"
+          }
+        ],
+        "sujet": "Les places de parking avant les passages piétons",
+        "accroche": "Pour remplacer les voitures, le Cerema mise sur des arceaux à vélos : un espace laissé vide attire vite les deux-roues motorisés."
+      },
+      "entites": [
+        {
+          "nom": "Bordeaux Métropole",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Bordeaux",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Cerema",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Limoges",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Jean-Didier Berger",
+          "role": "acteur",
+          "type": "elu"
+        },
+        {
+          "nom": "Assemblée nationale",
+          "role": "tutelle",
+          "type": "organisation"
+        },
+        {
+          "nom": "ministère des Transports",
+          "role": "acteur",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "piéton",
+        "stationnement",
+        "mobilité"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": {
+        "id": "115838035093755",
+        "nom": "Bordeaux",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "À Bordeaux, 1 500 places de parking peintes par la mairie vont disparaître d’ici le 31 décembre 🚗\nLa loi interdit désormais de stationner dans les cinq mètres avant un passage piéton. Bon à savoir : hors place peinte au sol, s’y arrêter même deux minutes coûte 135 euros, ramenés à 90 euros en cas de paiement rapide.",
+        "hashtags": [
+          "#Bordeaux",
+          "#PassagePieton",
+          "#Stationnement"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 5,
+        "raison": "Décision qui change le quotidien et le porte-monnaie des automobilistes bordelais, avec un paradoxe facile à partager."
+      },
+      "facebook": {
+        "texte": "Ces 1 500 places vouées à disparaître à Bordeaux, ce sont les mairies elles-mêmes qui les avaient peintes 🎨"
+      },
+      "bluesky": {
+        "texte": "Automobilistes de Bordeaux, une règle à retenir : hors place peinte, se garer dans les 5 mètres avant un passage piéton coûte 135 euros. Et 1 500 places tracées au sol doivent bientôt disparaître 🚸",
+        "hashtag": "#Bordeaux"
+      },
+      "threads": {
+        "texte": "🅿️ Détail étonnant : la seule exception qui permet encore aux voitures de se garer juste avant un passage piéton, ce sont les places peintes par les communes. Et ce sont précisément celles que la loi demande d’effacer avant le 31 décembre. À Bordeaux, 1 500 sont concernées. La règle vise seulement les 5 mètres avant le passage, pas ceux d’après. Vous en connaissez près de chez vous ?",
+        "sujet": "Bordeaux"
+      },
+      "x": {
+        "texte": "Sur les cinq derniers mètres avant chaque passage piéton, un arceau à vélos va remplacer la voiture 🚲 À Bordeaux, 1 500 places de parking doivent être effacées avant le 31 décembre."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input": 4,
+        "output": 1462
+      },
+      "angles": {
+        "instagram": "lieu en tête",
+        "facebook": "effet de surprise",
+        "bluesky": "bénéfice pour le lecteur",
+        "threads": "détail méconnu",
+        "x": "image évocatrice"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Bordeaux",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Bordeaux",
+      "commune": "Bordeaux",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 207290,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 1
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole",
+            "abonnes": 72795,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Assemblée nationale",
+            "handle": "assembleenationale",
+            "abonnes": 141174,
+            "preuve": 3,
+            "role": "tutelle",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          }
+        ],
+        "x": [
+          {
+            "nom": "Bordeaux",
+            "handle": "Bordeaux",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "BxMetro",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux.bsky.social",
+            "abonnes": 1019,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole.bsky.social",
+            "abonnes": 395,
+            "preuve": 2,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "Bordeaux",
+            "handle": "villedebordeaux",
+            "abonnes": 207290,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          },
+          {
+            "nom": "Bordeaux Métropole",
+            "handle": "bordeauxmetropole",
+            "abonnes": 72795,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 4
+    },
+    "previewSent": false
   }
 ]

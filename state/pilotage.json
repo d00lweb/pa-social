@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-24T15:00:47.685Z",
+  "genereLe": "2026-12-24T15:21:13.743Z",
   "jour": "2026-12-24",
   "reseaux": {
     "instagram": {
@@ -96,11 +96,11 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 2,
-      "semaine": 24,
-      "total": 168,
-      "dernier": "2026-12-24T12:08:28.676Z",
-      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1839350924857454"
+      "aujourdhui": 3,
+      "semaine": 25,
+      "total": 169,
+      "dernier": "2026-12-24T15:30:15.236Z",
+      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1839581171501096"
     },
     "threads": {
       "actif": true,
@@ -176,7 +176,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36900",
       "titre": "Paris-Limoges, le train neuf déraille avant son premier passager",
       "lien": "https://passion-aquitaine.ouest-france.fr/train-oxygene-paris-limoges-deraillement/",
-      "at": "2026-12-24T15:07:07.662Z",
+      "at": "2026-12-24T15:30:15.236Z",
       "reseaux": {
         "bluesky": {
           "texte": "ℹ️ Onze techniciens à bord, tous indemnes : six jours après sa présentation à #Limoges, le #train Oxygène a vu une rame d’essai quitter les rails entre Cahors et Montauban. Malveillance, voie ou rame : la cause reste inconnue.\n@sncf-voyageurs.bsky.social @sncfreseau.bsky.social\n➡️ Lire l’article",
@@ -185,6 +185,14 @@
           "reponse": null,
           "sujet": null,
           "publieLe": "2026-12-24T15:07:07.662Z"
+        },
+        "facebook": {
+          "texte": "À Limoges, on monte encore dans des voitures Corail dont certaines approchent les 50 ans 🗞️\nL’article en commentaire 👇🏻",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261224-f63af9ba-fb.jpg?v=1f0b0088",
+          "mode": "photo",
+          "reponse": "🔎 Pour tout savoir : https://passion-aquitaine.ouest-france.fr/train-oxygene-paris-limoges-deraillement/",
+          "sujet": null,
+          "publieLe": "2026-12-24T15:30:15.236Z"
         }
       }
     },
@@ -351,6 +359,16 @@
   ],
   "publications": [
     {
+      "channel": "facebook",
+      "at": "2026-12-24T15:30:15.236Z",
+      "titre": "Paris-Limoges, le train neuf déraille avant son premier passager",
+      "lien": "https://passion-aquitaine.ouest-france.fr/train-oxygene-paris-limoges-deraillement/",
+      "lienPost": "https://www.facebook.com/1720946116697936/posts/1839581171501096",
+      "format": "photo",
+      "texte": "À Limoges, on monte encore dans des voitures Corail dont certaines approchent les 50 ans 🗞️\nL’article en commentaire 👇🏻",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261224-f63af9ba-fb.jpg?v=1f0b0088"
+    },
+    {
       "channel": "bluesky",
       "at": "2026-12-24T15:07:07.662Z",
       "titre": "Paris-Limoges, le train neuf déraille avant son premier passager",
@@ -439,28 +457,9 @@
       "format": "reponse",
       "texte": "🏖️ À Neuvic, en Haute-Corrèze, la plage de la Triouzoune attendra le retour des pluies. Le lac est très bas, mais les centrales hydroélectriques tournent toujours et provoquent des mouvements d’eau soudains. Les abords deviennent instables, au point que la préfecture en interdit l’accès. EDF se veut rassurant sur un point : des lacs bas ne veulent pas dire une pénurie d’électricité cet hiver.\n@prefet19",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261224-811a72d4-th.jpg"
-    },
-    {
-      "channel": "instagram",
-      "at": "2026-12-24T07:24:03.961Z",
-      "titre": "Garorock 2027 plante 45 arbres adultes pour un festival à l’ombre",
-      "lien": "https://passion-aquitaine.ouest-france.fr/garorock-2027-arbres-ventriglisse-camping/",
-      "lienPost": "https://www.instagram.com/p/DhUqJy2DdIc/",
-      "format": null,
-      "texte": "Pas de jeunes pousses à Garorock : les 45 arbres plantés à Marmande sont déjà adultes, pour donner de l’ombre dès juin.\n⠀\nLe festival du Lot-et-Garonne ajoute des zones de fraîcheur au camping et sépare les entrées des campeurs et des non-campeurs. À garder pour l’été 2027 : ⛺ le camping ouvre le jeudi 24 juin à 9 h pour les pass 3 jours et les pass 2 jours vendredi et samedi.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Garorock #Marmande #Festival",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261224-5702eea6-1.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-24T15:28:14.470Z",
-      "prochainPassage": "2026-12-24T16:00:00.000Z",
-      "nature": "actu_chaude",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Paris-Limoges, le train neuf déraille avant son premier passager"
-    },
     {
       "channel": "instagram",
       "dueAt": "2026-12-24T17:26:48.214Z",
@@ -759,7 +758,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-24T14:21:04.065Z"
+    "derniere": "2026-12-24T15:21:13.743Z"
   },
   "abonnes": {
     "instagram": {
@@ -798,7 +797,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-24T15:07:17.771Z",
+    "genereLe": "2026-12-24T15:30:19.247Z",
     "posts": 247,
     "parReseau": {
       "facebook": {
@@ -1002,7 +1001,7 @@
       "threads": 69,
       "x": 7,
       "instagram": 61,
-      "facebook": 62,
+      "facebook": 63,
       "bluesky": 70
     },
     "abonnes": {

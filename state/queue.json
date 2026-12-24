@@ -241,7 +241,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
     "channel": "facebook",
-    "dueAt": 1798270412884,
+    "dueAt": 1798286831907,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -653,7 +653,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36536",
     "channel": "facebook",
-    "dueAt": 1798183774379,
+    "dueAt": 1798201736699,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -987,7 +987,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36591",
     "channel": "facebook",
-    "dueAt": 1798229632610,
+    "dueAt": 1798272534362,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1410,7 +1410,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36562",
     "channel": "facebook",
-    "dueAt": 1798200431467,
+    "dueAt": 1798230338801,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1887,7 +1887,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36582",
     "channel": "facebook",
-    "dueAt": 1798143961613,
+    "dueAt": 1798187344887,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2377,7 +2377,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
     "channel": "facebook",
-    "dueAt": 1798286825944,
+    "dueAt": 1798316730533,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2648,7 +2648,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36647",
     "channel": "facebook",
-    "dueAt": 1798114980000,
+    "dueAt": 1798144148524,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -3519,7 +3519,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36883",
     "channel": "bluesky",
-    "dueAt": 1798100964783,
+    "dueAt": 1798111753930,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -3793,7 +3793,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36883",
     "channel": "facebook",
-    "dueAt": 1798096109066,
+    "dueAt": 1798114103025,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -4067,7 +4067,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36883",
     "channel": "threads",
-    "dueAt": 1798097310575,
+    "dueAt": 1798104782391,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -4330,6 +4330,821 @@
             "role": "acteur",
             "echelon": "sujet",
             "type": "artiste"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 4
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36878",
+    "channel": "instagram",
+    "dueAt": 1798096800000,
+    "status": "reserve",
+    "attempts": 0,
+    "article": {
+      "title": "Des lacs de Corrèze si bas que le préfet redoute des sables mouvants",
+      "link": "https://passion-aquitaine.ouest-france.fr/lacs-correze-interdits-sables-mouvants/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36878",
+      "pubDate": "Thu, 24 Dec 2026 06:30:09 +0000",
+      "date": 1798093809000,
+      "categories": [
+        "Actus",
+        "Corrèze",
+        "Lacs",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/lacs-fermes-correze.jpg",
+      "description": "Le préfet de la Corrèze interdit trois lacs de barrage jusqu’au 31 janvier car ils exposent les promeneurs à des sables mouvants."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "perime": "2027-01-31",
+      "rubrique": "Corrèze",
+      "visuel": {
+        "titre": "Des lacs si bas que le préfet redoute des sables mouvants",
+        "surlignage": "sables mouvants",
+        "description": "En Haute-Corrèze, la sécheresse a mis à nu les berges de trois lacs de barrage. Le sol y est gorgé d’eau et instable : la préfecture en interdit l’accès pour protéger les promeneurs et préserver les poissons.",
+        "texte_alternatif": "Le lac de la Triouzoune, à Neuvic en Corrèze, est très bas après des mois de sécheresse. Ses rives sont interdites au public, car les promeneurs risquent d’y être pris dans des sables mouvants.",
+        "essentiel": [
+          {
+            "gros": "Interdit",
+            "texte": "pêche, navigation et accès aux berges de trois lacs de Haute-Corrèze"
+          },
+          {
+            "gros": "31 janvier",
+            "texte": "fin de l’interdiction à la Triouzoune, à la Valette et aux Chaumettes"
+          },
+          {
+            "gros": "410 hectares",
+            "texte": "la taille du lac de la Triouzoune, à Neuvic, fréquenté l’été par les familles"
+          }
+        ],
+        "sujet": "Lacs de barrage interdits en Haute-Corrèze",
+        "accroche": "Même très bas, ces lacs continuent de produire de l’électricité, et l’eau peut y remonter sans prévenir."
+      },
+      "entites": [
+        {
+          "nom": "Lac de la Triouzoune",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Lac de la Valette",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Lac des Chaumettes",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Préfecture de la Corrèze",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "EDF",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Neuvic",
+          "role": "theme",
+          "type": "organisation"
+        },
+        {
+          "nom": "Marcillac-la-Croisille",
+          "role": "theme",
+          "type": "organisation"
+        },
+        {
+          "nom": "Roche-le-Peyroux",
+          "role": "theme",
+          "type": "organisation"
+        },
+        {
+          "nom": "RTE",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Vincent Berton",
+          "role": "acteur",
+          "type": "personne"
+        }
+      ],
+      "domaines": [
+        "hydroélectricité",
+        "pêche",
+        "randonnée"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "tourismecorreze"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Des sables mouvants là où, l’été, les familles étendent leur serviette : le lac de la Triouzoune est interdit d’accès 🏜️\nEn Corrèze, la sécheresse a découvert de larges bandes de berges, gorgées d’eau et instables. La Triouzoune à Neuvic, la Valette à Marcillac-la-Croisille et les Chaumettes à Roche-le-Peyroux sont fermés jusqu’au 31 janvier 2027. Pour admirer ces lacs sans risque, restez sur les sentiers balisés et les belvédères.",
+        "hashtags": [
+          "#Corrèze",
+          "#Triouzoune",
+          "#Sécheresse"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 3,
+        "raison": "Les sables mouvants en plein hiver étonnent, mais ces lacs de Haute-Corrèze sont loin de nos abonnés."
+      },
+      "facebook": {
+        "texte": "Iriez-vous marcher au bord d’un lac où l’eau peut remonter sans prévenir, comme à Neuvic ? 🥾"
+      },
+      "bluesky": {
+        "texte": "410 hectares, une plage Pavillon bleu et des rives désormais interdites : en Corrèze, le lac de la Triouzoune est fermé au public, comme ceux de la Valette et des Chaumettes. En cause, un sol instable découvert par la baisse des eaux ⚠️",
+        "hashtag": "#Corrèze"
+      },
+      "threads": {
+        "texte": "🏖️ À Neuvic, en Haute-Corrèze, la plage de la Triouzoune attendra le retour des pluies. Le lac est très bas, mais les centrales hydroélectriques tournent toujours et provoquent des mouvements d’eau soudains. Les abords deviennent instables, au point que la préfecture en interdit l’accès. EDF se veut rassurant sur un point : des lacs bas ne veulent pas dire une pénurie d’électricité cet hiver.",
+        "sujet": "Corrèze"
+      },
+      "x": {
+        "texte": "On peut risquer les sables mouvants en plein hiver, au bord d’un lac de barrage corrézien 🚷 La Triouzoune, la Valette et les Chaumettes sont interdites aux promeneurs, aux pêcheurs et aux bateaux jusqu’au 31 janvier."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 34,
+        "output": 3083
+      },
+      "angles": {
+        "instagram": "image évocatrice",
+        "facebook": "question intrigante",
+        "bluesky": "chiffre ou fait marquant en tête",
+        "threads": "lieu en tête",
+        "x": "effet de surprise"
+      },
+      "lieuSource": {
+        "precis": "Lac de la Triouzoune",
+        "ville": "Neuvic",
+        "departement": "Corrèze"
+      },
+      "lieuNom": "Lac de la Triouzoune",
+      "commune": "Neuvic",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Préfecture de la Corrèze",
+            "handle": "prefet19",
+            "abonnes": 1861,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          }
+        ],
+        "x": [
+          {
+            "nom": "Préfecture de la Corrèze",
+            "handle": "Prefet19",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [],
+        "threads": [
+          {
+            "nom": "Préfecture de la Corrèze",
+            "handle": "prefet19",
+            "abonnes": 1861,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 4
+    },
+    "previewSent": false,
+    "nouveau": true,
+    "tri": "reserve",
+    "raison": "potentiel Instagram 3/5 : en réserve"
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36878",
+    "channel": "bluesky",
+    "dueAt": 1798097502479,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Des lacs de Corrèze si bas que le préfet redoute des sables mouvants",
+      "link": "https://passion-aquitaine.ouest-france.fr/lacs-correze-interdits-sables-mouvants/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36878",
+      "pubDate": "Thu, 24 Dec 2026 06:30:09 +0000",
+      "date": 1798093809000,
+      "categories": [
+        "Actus",
+        "Corrèze",
+        "Lacs",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/lacs-fermes-correze.jpg",
+      "description": "Le préfet de la Corrèze interdit trois lacs de barrage jusqu’au 31 janvier car ils exposent les promeneurs à des sables mouvants."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "perime": "2027-01-31",
+      "rubrique": "Corrèze",
+      "visuel": {
+        "titre": "Des lacs si bas que le préfet redoute des sables mouvants",
+        "surlignage": "sables mouvants",
+        "description": "En Haute-Corrèze, la sécheresse a mis à nu les berges de trois lacs de barrage. Le sol y est gorgé d’eau et instable : la préfecture en interdit l’accès pour protéger les promeneurs et préserver les poissons.",
+        "texte_alternatif": "Le lac de la Triouzoune, à Neuvic en Corrèze, est très bas après des mois de sécheresse. Ses rives sont interdites au public, car les promeneurs risquent d’y être pris dans des sables mouvants.",
+        "essentiel": [
+          {
+            "gros": "Interdit",
+            "texte": "pêche, navigation et accès aux berges de trois lacs de Haute-Corrèze"
+          },
+          {
+            "gros": "31 janvier",
+            "texte": "fin de l’interdiction à la Triouzoune, à la Valette et aux Chaumettes"
+          },
+          {
+            "gros": "410 hectares",
+            "texte": "la taille du lac de la Triouzoune, à Neuvic, fréquenté l’été par les familles"
+          }
+        ],
+        "sujet": "Lacs de barrage interdits en Haute-Corrèze",
+        "accroche": "Même très bas, ces lacs continuent de produire de l’électricité, et l’eau peut y remonter sans prévenir."
+      },
+      "entites": [
+        {
+          "nom": "Lac de la Triouzoune",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Lac de la Valette",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Lac des Chaumettes",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Préfecture de la Corrèze",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "EDF",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Neuvic",
+          "role": "theme",
+          "type": "organisation"
+        },
+        {
+          "nom": "Marcillac-la-Croisille",
+          "role": "theme",
+          "type": "organisation"
+        },
+        {
+          "nom": "Roche-le-Peyroux",
+          "role": "theme",
+          "type": "organisation"
+        },
+        {
+          "nom": "RTE",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Vincent Berton",
+          "role": "acteur",
+          "type": "personne"
+        }
+      ],
+      "domaines": [
+        "hydroélectricité",
+        "pêche",
+        "randonnée"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "tourismecorreze"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Des sables mouvants là où, l’été, les familles étendent leur serviette : le lac de la Triouzoune est interdit d’accès 🏜️\nEn Corrèze, la sécheresse a découvert de larges bandes de berges, gorgées d’eau et instables. La Triouzoune à Neuvic, la Valette à Marcillac-la-Croisille et les Chaumettes à Roche-le-Peyroux sont fermés jusqu’au 31 janvier 2027. Pour admirer ces lacs sans risque, restez sur les sentiers balisés et les belvédères.",
+        "hashtags": [
+          "#Corrèze",
+          "#Triouzoune",
+          "#Sécheresse"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 3,
+        "raison": "Les sables mouvants en plein hiver étonnent, mais ces lacs de Haute-Corrèze sont loin de nos abonnés."
+      },
+      "facebook": {
+        "texte": "Iriez-vous marcher au bord d’un lac où l’eau peut remonter sans prévenir, comme à Neuvic ? 🥾"
+      },
+      "bluesky": {
+        "texte": "410 hectares, une plage Pavillon bleu et des rives désormais interdites : en Corrèze, le lac de la Triouzoune est fermé au public, comme ceux de la Valette et des Chaumettes. En cause, un sol instable découvert par la baisse des eaux ⚠️",
+        "hashtag": "#Corrèze"
+      },
+      "threads": {
+        "texte": "🏖️ À Neuvic, en Haute-Corrèze, la plage de la Triouzoune attendra le retour des pluies. Le lac est très bas, mais les centrales hydroélectriques tournent toujours et provoquent des mouvements d’eau soudains. Les abords deviennent instables, au point que la préfecture en interdit l’accès. EDF se veut rassurant sur un point : des lacs bas ne veulent pas dire une pénurie d’électricité cet hiver.",
+        "sujet": "Corrèze"
+      },
+      "x": {
+        "texte": "On peut risquer les sables mouvants en plein hiver, au bord d’un lac de barrage corrézien 🚷 La Triouzoune, la Valette et les Chaumettes sont interdites aux promeneurs, aux pêcheurs et aux bateaux jusqu’au 31 janvier."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 34,
+        "output": 3083
+      },
+      "angles": {
+        "instagram": "image évocatrice",
+        "facebook": "question intrigante",
+        "bluesky": "chiffre ou fait marquant en tête",
+        "threads": "lieu en tête",
+        "x": "effet de surprise"
+      },
+      "lieuSource": {
+        "precis": "Lac de la Triouzoune",
+        "ville": "Neuvic",
+        "departement": "Corrèze"
+      },
+      "lieuNom": "Lac de la Triouzoune",
+      "commune": "Neuvic",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Préfecture de la Corrèze",
+            "handle": "prefet19",
+            "abonnes": 1861,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          }
+        ],
+        "x": [
+          {
+            "nom": "Préfecture de la Corrèze",
+            "handle": "Prefet19",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [],
+        "threads": [
+          {
+            "nom": "Préfecture de la Corrèze",
+            "handle": "prefet19",
+            "abonnes": 1861,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 4
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36878",
+    "channel": "facebook",
+    "dueAt": 1798097694877,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Des lacs de Corrèze si bas que le préfet redoute des sables mouvants",
+      "link": "https://passion-aquitaine.ouest-france.fr/lacs-correze-interdits-sables-mouvants/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36878",
+      "pubDate": "Thu, 24 Dec 2026 06:30:09 +0000",
+      "date": 1798093809000,
+      "categories": [
+        "Actus",
+        "Corrèze",
+        "Lacs",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/lacs-fermes-correze.jpg",
+      "description": "Le préfet de la Corrèze interdit trois lacs de barrage jusqu’au 31 janvier car ils exposent les promeneurs à des sables mouvants."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "perime": "2027-01-31",
+      "rubrique": "Corrèze",
+      "visuel": {
+        "titre": "Des lacs si bas que le préfet redoute des sables mouvants",
+        "surlignage": "sables mouvants",
+        "description": "En Haute-Corrèze, la sécheresse a mis à nu les berges de trois lacs de barrage. Le sol y est gorgé d’eau et instable : la préfecture en interdit l’accès pour protéger les promeneurs et préserver les poissons.",
+        "texte_alternatif": "Le lac de la Triouzoune, à Neuvic en Corrèze, est très bas après des mois de sécheresse. Ses rives sont interdites au public, car les promeneurs risquent d’y être pris dans des sables mouvants.",
+        "essentiel": [
+          {
+            "gros": "Interdit",
+            "texte": "pêche, navigation et accès aux berges de trois lacs de Haute-Corrèze"
+          },
+          {
+            "gros": "31 janvier",
+            "texte": "fin de l’interdiction à la Triouzoune, à la Valette et aux Chaumettes"
+          },
+          {
+            "gros": "410 hectares",
+            "texte": "la taille du lac de la Triouzoune, à Neuvic, fréquenté l’été par les familles"
+          }
+        ],
+        "sujet": "Lacs de barrage interdits en Haute-Corrèze",
+        "accroche": "Même très bas, ces lacs continuent de produire de l’électricité, et l’eau peut y remonter sans prévenir."
+      },
+      "entites": [
+        {
+          "nom": "Lac de la Triouzoune",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Lac de la Valette",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Lac des Chaumettes",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Préfecture de la Corrèze",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "EDF",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Neuvic",
+          "role": "theme",
+          "type": "organisation"
+        },
+        {
+          "nom": "Marcillac-la-Croisille",
+          "role": "theme",
+          "type": "organisation"
+        },
+        {
+          "nom": "Roche-le-Peyroux",
+          "role": "theme",
+          "type": "organisation"
+        },
+        {
+          "nom": "RTE",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Vincent Berton",
+          "role": "acteur",
+          "type": "personne"
+        }
+      ],
+      "domaines": [
+        "hydroélectricité",
+        "pêche",
+        "randonnée"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "tourismecorreze"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Des sables mouvants là où, l’été, les familles étendent leur serviette : le lac de la Triouzoune est interdit d’accès 🏜️\nEn Corrèze, la sécheresse a découvert de larges bandes de berges, gorgées d’eau et instables. La Triouzoune à Neuvic, la Valette à Marcillac-la-Croisille et les Chaumettes à Roche-le-Peyroux sont fermés jusqu’au 31 janvier 2027. Pour admirer ces lacs sans risque, restez sur les sentiers balisés et les belvédères.",
+        "hashtags": [
+          "#Corrèze",
+          "#Triouzoune",
+          "#Sécheresse"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 3,
+        "raison": "Les sables mouvants en plein hiver étonnent, mais ces lacs de Haute-Corrèze sont loin de nos abonnés."
+      },
+      "facebook": {
+        "texte": "Iriez-vous marcher au bord d’un lac où l’eau peut remonter sans prévenir, comme à Neuvic ? 🥾"
+      },
+      "bluesky": {
+        "texte": "410 hectares, une plage Pavillon bleu et des rives désormais interdites : en Corrèze, le lac de la Triouzoune est fermé au public, comme ceux de la Valette et des Chaumettes. En cause, un sol instable découvert par la baisse des eaux ⚠️",
+        "hashtag": "#Corrèze"
+      },
+      "threads": {
+        "texte": "🏖️ À Neuvic, en Haute-Corrèze, la plage de la Triouzoune attendra le retour des pluies. Le lac est très bas, mais les centrales hydroélectriques tournent toujours et provoquent des mouvements d’eau soudains. Les abords deviennent instables, au point que la préfecture en interdit l’accès. EDF se veut rassurant sur un point : des lacs bas ne veulent pas dire une pénurie d’électricité cet hiver.",
+        "sujet": "Corrèze"
+      },
+      "x": {
+        "texte": "On peut risquer les sables mouvants en plein hiver, au bord d’un lac de barrage corrézien 🚷 La Triouzoune, la Valette et les Chaumettes sont interdites aux promeneurs, aux pêcheurs et aux bateaux jusqu’au 31 janvier."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 34,
+        "output": 3083
+      },
+      "angles": {
+        "instagram": "image évocatrice",
+        "facebook": "question intrigante",
+        "bluesky": "chiffre ou fait marquant en tête",
+        "threads": "lieu en tête",
+        "x": "effet de surprise"
+      },
+      "lieuSource": {
+        "precis": "Lac de la Triouzoune",
+        "ville": "Neuvic",
+        "departement": "Corrèze"
+      },
+      "lieuNom": "Lac de la Triouzoune",
+      "commune": "Neuvic",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Préfecture de la Corrèze",
+            "handle": "prefet19",
+            "abonnes": 1861,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          }
+        ],
+        "x": [
+          {
+            "nom": "Préfecture de la Corrèze",
+            "handle": "Prefet19",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [],
+        "threads": [
+          {
+            "nom": "Préfecture de la Corrèze",
+            "handle": "prefet19",
+            "abonnes": 1861,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 4
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36878",
+    "channel": "threads",
+    "dueAt": 1798097301823,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Des lacs de Corrèze si bas que le préfet redoute des sables mouvants",
+      "link": "https://passion-aquitaine.ouest-france.fr/lacs-correze-interdits-sables-mouvants/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36878",
+      "pubDate": "Thu, 24 Dec 2026 06:30:09 +0000",
+      "date": 1798093809000,
+      "categories": [
+        "Actus",
+        "Corrèze",
+        "Lacs",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/lacs-fermes-correze.jpg",
+      "description": "Le préfet de la Corrèze interdit trois lacs de barrage jusqu’au 31 janvier car ils exposent les promeneurs à des sables mouvants."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "perime": "2027-01-31",
+      "rubrique": "Corrèze",
+      "visuel": {
+        "titre": "Des lacs si bas que le préfet redoute des sables mouvants",
+        "surlignage": "sables mouvants",
+        "description": "En Haute-Corrèze, la sécheresse a mis à nu les berges de trois lacs de barrage. Le sol y est gorgé d’eau et instable : la préfecture en interdit l’accès pour protéger les promeneurs et préserver les poissons.",
+        "texte_alternatif": "Le lac de la Triouzoune, à Neuvic en Corrèze, est très bas après des mois de sécheresse. Ses rives sont interdites au public, car les promeneurs risquent d’y être pris dans des sables mouvants.",
+        "essentiel": [
+          {
+            "gros": "Interdit",
+            "texte": "pêche, navigation et accès aux berges de trois lacs de Haute-Corrèze"
+          },
+          {
+            "gros": "31 janvier",
+            "texte": "fin de l’interdiction à la Triouzoune, à la Valette et aux Chaumettes"
+          },
+          {
+            "gros": "410 hectares",
+            "texte": "la taille du lac de la Triouzoune, à Neuvic, fréquenté l’été par les familles"
+          }
+        ],
+        "sujet": "Lacs de barrage interdits en Haute-Corrèze",
+        "accroche": "Même très bas, ces lacs continuent de produire de l’électricité, et l’eau peut y remonter sans prévenir."
+      },
+      "entites": [
+        {
+          "nom": "Lac de la Triouzoune",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Lac de la Valette",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Lac des Chaumettes",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Préfecture de la Corrèze",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "EDF",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Neuvic",
+          "role": "theme",
+          "type": "organisation"
+        },
+        {
+          "nom": "Marcillac-la-Croisille",
+          "role": "theme",
+          "type": "organisation"
+        },
+        {
+          "nom": "Roche-le-Peyroux",
+          "role": "theme",
+          "type": "organisation"
+        },
+        {
+          "nom": "RTE",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Vincent Berton",
+          "role": "acteur",
+          "type": "personne"
+        }
+      ],
+      "domaines": [
+        "hydroélectricité",
+        "pêche",
+        "randonnée"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "tourismecorreze"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Des sables mouvants là où, l’été, les familles étendent leur serviette : le lac de la Triouzoune est interdit d’accès 🏜️\nEn Corrèze, la sécheresse a découvert de larges bandes de berges, gorgées d’eau et instables. La Triouzoune à Neuvic, la Valette à Marcillac-la-Croisille et les Chaumettes à Roche-le-Peyroux sont fermés jusqu’au 31 janvier 2027. Pour admirer ces lacs sans risque, restez sur les sentiers balisés et les belvédères.",
+        "hashtags": [
+          "#Corrèze",
+          "#Triouzoune",
+          "#Sécheresse"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 3,
+        "raison": "Les sables mouvants en plein hiver étonnent, mais ces lacs de Haute-Corrèze sont loin de nos abonnés."
+      },
+      "facebook": {
+        "texte": "Iriez-vous marcher au bord d’un lac où l’eau peut remonter sans prévenir, comme à Neuvic ? 🥾"
+      },
+      "bluesky": {
+        "texte": "410 hectares, une plage Pavillon bleu et des rives désormais interdites : en Corrèze, le lac de la Triouzoune est fermé au public, comme ceux de la Valette et des Chaumettes. En cause, un sol instable découvert par la baisse des eaux ⚠️",
+        "hashtag": "#Corrèze"
+      },
+      "threads": {
+        "texte": "🏖️ À Neuvic, en Haute-Corrèze, la plage de la Triouzoune attendra le retour des pluies. Le lac est très bas, mais les centrales hydroélectriques tournent toujours et provoquent des mouvements d’eau soudains. Les abords deviennent instables, au point que la préfecture en interdit l’accès. EDF se veut rassurant sur un point : des lacs bas ne veulent pas dire une pénurie d’électricité cet hiver.",
+        "sujet": "Corrèze"
+      },
+      "x": {
+        "texte": "On peut risquer les sables mouvants en plein hiver, au bord d’un lac de barrage corrézien 🚷 La Triouzoune, la Valette et les Chaumettes sont interdites aux promeneurs, aux pêcheurs et aux bateaux jusqu’au 31 janvier."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 34,
+        "output": 3083
+      },
+      "angles": {
+        "instagram": "image évocatrice",
+        "facebook": "question intrigante",
+        "bluesky": "chiffre ou fait marquant en tête",
+        "threads": "lieu en tête",
+        "x": "effet de surprise"
+      },
+      "lieuSource": {
+        "precis": "Lac de la Triouzoune",
+        "ville": "Neuvic",
+        "departement": "Corrèze"
+      },
+      "lieuNom": "Lac de la Triouzoune",
+      "commune": "Neuvic",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Préfecture de la Corrèze",
+            "handle": "prefet19",
+            "abonnes": 1861,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          }
+        ],
+        "x": [
+          {
+            "nom": "Préfecture de la Corrèze",
+            "handle": "Prefet19",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [],
+        "threads": [
+          {
+            "nom": "Préfecture de la Corrèze",
+            "handle": "prefet19",
+            "abonnes": 1861,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
           }
         ],
         "facebook": []

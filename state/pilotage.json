@@ -1,17 +1,13 @@
 {
-  "genereLe": "2026-12-24T22:20:38.006Z",
-  "jour": "2026-12-24",
+  "genereLe": "2026-12-24T23:01:09.451Z",
+  "jour": "2026-12-25",
   "reseaux": {
     "instagram": {
       "actif": true,
       "pause": false,
       "manuel": false,
-      "maxParJour": 3,
+      "maxParJour": 2,
       "creneaux": [
-        [
-          "07:20",
-          "08:30"
-        ],
         [
           "12:00",
           "13:30"
@@ -28,7 +24,7 @@
         "end": 7
       },
       "formats": null,
-      "aujourdhui": 3,
+      "aujourdhui": 0,
       "semaine": 23,
       "total": 171,
       "dernier": "2026-12-24T17:27:18.235Z",
@@ -64,7 +60,7 @@
         "image",
         "reply"
       ],
-      "aujourdhui": 3,
+      "aujourdhui": 0,
       "semaine": 17,
       "total": 178,
       "dernier": "2026-12-24T15:07:07.662Z",
@@ -96,7 +92,7 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 3,
+      "aujourdhui": 0,
       "semaine": 23,
       "total": 169,
       "dernier": "2026-12-24T15:30:15.236Z",
@@ -130,7 +126,7 @@
       "formats": [
         "reponse"
       ],
-      "aujourdhui": 3,
+      "aujourdhui": 0,
       "semaine": 17,
       "total": 174,
       "dernier": "2026-12-24T12:13:25.183Z",
@@ -471,15 +467,6 @@
       "titre": "Garorock 2027 plante 45 arbres adultes pour un festival à l’ombre"
     },
     {
-      "channel": "instagram",
-      "dueAt": "2026-12-25T07:24:03.645Z",
-      "prochainPassage": "2026-12-25T08:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-19T17:13:02.968Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine"
-    },
-    {
       "channel": "bluesky",
       "dueAt": "2026-12-25T07:29:06.818Z",
       "prochainPassage": "2026-12-25T08:00:00.000Z",
@@ -490,16 +477,16 @@
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-25T12:25:56.699Z",
-      "prochainPassage": "2026-12-25T13:00:00.000Z",
+      "dueAt": "2026-12-25T11:33:49.680Z",
+      "prochainPassage": "2026-12-25T12:00:00.000Z",
       "nature": "actu",
-      "prevuInitialement": "2026-12-17T17:11:23.560Z",
+      "prevuInitialement": "2026-12-19T17:13:02.968Z",
       "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Poitiers va climatiser ses écoles dès l’été, sans hausse d’impôts"
+      "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine"
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-25T12:28:56.699Z",
+      "dueAt": "2026-12-25T12:23:00.000Z",
       "prochainPassage": "2026-12-25T13:00:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": "2026-12-22T08:09:56.607Z",
@@ -508,12 +495,12 @@
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-25T18:10:02.605Z",
-      "prochainPassage": "2026-12-25T18:20:00.000Z",
-      "nature": "evergreen",
-      "prevuInitialement": "2026-12-13T11:31:03.894Z",
+      "dueAt": "2026-12-25T17:09:36.508Z",
+      "prochainPassage": "2026-12-25T17:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-17T17:11:23.560Z",
       "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais"
+      "titre": "Poitiers va climatiser ses écoles dès l’été, sans hausse d’impôts"
     },
     {
       "channel": "facebook",
@@ -523,15 +510,6 @@
       "prevuInitialement": "2026-12-19T08:06:19.360Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers"
-    },
-    {
-      "channel": "instagram",
-      "dueAt": "2026-12-26T07:06:46.171Z",
-      "prochainPassage": "2026-12-26T07:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-21T12:13:45.470Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux"
     },
     {
       "channel": "facebook",
@@ -550,6 +528,24 @@
       "prevuInitialement": "2026-12-18T20:05:12.280Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-26T12:13:00.429Z",
+      "prochainPassage": "2026-12-26T12:20:00.000Z",
+      "nature": "evergreen",
+      "prevuInitialement": "2026-12-13T11:31:03.894Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-26T18:25:38.387Z",
+      "prochainPassage": "2026-12-26T19:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-21T12:13:45.470Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux"
     },
     {
       "channel": "facebook",
@@ -645,7 +641,7 @@
   ],
   "jetons": {
     "v": 2,
-    "verifieLe": "2026-12-23T23:01:08.324Z",
+    "verifieLe": "2026-12-24T23:01:09.451Z",
     "meta": {
       "expireLe": null,
       "restant": null,
@@ -669,7 +665,7 @@
     },
     "threads": {
       "expireLe": "2027-02-14T16:04:34.000Z",
-      "restant": 53,
+      "restant": 52,
       "renouvellement": "automatique",
       "valide": true,
       "type": "USER",
@@ -741,46 +737,46 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-24T21:20:53.947Z"
+    "derniere": "2026-12-24T23:01:09.451Z"
   },
   "abonnes": {
     "instagram": {
-      "debut": 10145,
-      "fin": 10146,
-      "gain": 1,
+      "debut": 10144,
+      "fin": 10147,
+      "gain": 3,
       "pct": 0,
-      "depuis": "2026-12-17",
-      "au": "2026-12-24"
+      "depuis": "2026-12-18",
+      "au": "2026-12-25"
     },
     "facebook": {
-      "debut": 42661,
-      "fin": 42846,
-      "gain": 185,
-      "pct": 0.4,
-      "depuis": "2026-12-17",
-      "au": "2026-12-24"
+      "debut": 42665,
+      "fin": 42858,
+      "gain": 193,
+      "pct": 0.5,
+      "depuis": "2026-12-18",
+      "au": "2026-12-25"
     },
     "bluesky": {
       "debut": 19,
       "fin": 19,
       "gain": 0,
       "pct": 0,
-      "depuis": "2026-12-17",
-      "au": "2026-12-24"
+      "depuis": "2026-12-18",
+      "au": "2026-12-25"
     },
     "threads": {
       "debut": 1190,
       "fin": 1192,
       "gain": 2,
       "pct": 0.2,
-      "depuis": "2026-12-17",
-      "au": "2026-12-24"
+      "depuis": "2026-12-18",
+      "au": "2026-12-25"
     },
     "x": null
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-24T22:20:44.418Z",
+    "genereLe": "2026-12-24T23:01:18.470Z",
     "posts": 250,
     "parReseau": {
       "facebook": {
@@ -990,19 +986,19 @@
     "abonnes": {
       "instagram": {
         "debut": 10127,
-        "fin": 10146,
-        "gain": 19,
+        "fin": 10147,
+        "gain": 20,
         "pct": 0.2,
         "depuis": "2026-12-01",
-        "au": "2026-12-24"
+        "au": "2026-12-25"
       },
       "facebook": {
         "debut": 42542,
-        "fin": 42846,
-        "gain": 304,
+        "fin": 42858,
+        "gain": 316,
         "pct": 0.7,
         "depuis": "2026-12-01",
-        "au": "2026-12-24"
+        "au": "2026-12-25"
       },
       "bluesky": {
         "debut": 16,
@@ -1010,7 +1006,7 @@
         "gain": 3,
         "pct": 18.8,
         "depuis": "2026-12-01",
-        "au": "2026-12-24"
+        "au": "2026-12-25"
       },
       "threads": {
         "debut": 1179,
@@ -1018,7 +1014,7 @@
         "gain": 13,
         "pct": 1.1,
         "depuis": "2026-12-01",
-        "au": "2026-12-24"
+        "au": "2026-12-25"
       },
       "x": null
     },
@@ -1036,11 +1032,11 @@
   },
   "couts": {
     "jour": {
-      "appels": 15,
-      "entree": 15882,
-      "sortie": 22383,
-      "cout": 0.884659,
-      "cle": "2026-12-24"
+      "appels": 0,
+      "entree": 0,
+      "sortie": 0,
+      "cout": 0,
+      "cle": "2026-12-25"
     },
     "semaine": {
       "appels": 64,
@@ -1055,7 +1051,7 @@
       "cout": 17.208042999999996,
       "cle": "2026-12"
     },
-    "projection": 22.23,
+    "projection": 21.34,
     "moyenneAppel": 0.0579,
     "parModele": {
       "claude-opus-5-5": 169,
@@ -1063,10 +1059,6 @@
       "claude-opus-5-6": 7
     },
     "serie": [
-      [
-        "2026-12-11",
-        0.8789
-      ],
       [
         "2026-12-12",
         0.6114
@@ -1118,6 +1110,10 @@
       [
         "2026-12-24",
         0.8847
+      ],
+      [
+        "2026-12-25",
+        0
       ]
     ],
     "depuis": "2026-09-23"

@@ -190,7 +190,7 @@ function surLeSite(pseudos, { nom, site }) {
   return portent.length ? portent : liste.slice(0, 1);
 }
 
-async function instagramDe(entite, { table, fiche, site, scan, liens, image, outils, log }) {
+async function instagramDe(entite, { table, fiche, site, scan, liens, image, outils, log, sansDevinette = false }) {
   const nom = entite.nom;
   const dSite = domaine(site);
   const renvoieAuSite = (c) => Boolean(dSite && c?.site && domaine(c.site) === dSite);
@@ -226,6 +226,9 @@ async function instagramDe(entite, { table, fiche, site, scan, liens, image, out
       return garde;
     }
   }
+
+  // Un artiste que sa fiche ne départage pas : seul ce qui est déclaré vaut, aucun pseudo bâti sur son nom
+  if (sansDevinette) return [];
 
   // 2 et 3. Ce qu'on construit, décrit par l'API puis jugé
   // Un artiste se juge à part : son nom tient souvent en un mot, sa biographie est souvent anglaise.
@@ -339,21 +342,35 @@ async function parDomaine(domaines, outils) {
   return [];
 }
 
+// Un compte qui se dit lui-même non officiel n'est pas celui de l'entité, même inscrit sur sa fiche :
+// le 24/12/2026, Wikidata donnait à un groupe un compte « Unofficial … account », tenu par un fan.
+// Le mot doit qualifier un compte : « the unofficial wine capital » ne dit rien du compte lui-même.
+const NON_OFFICIEL = /(?<![\p{L}])(unofficial(?:[ -]+[\p{L}\p{N}'’.-]+){0,3}?[ -]+(?:account|page|profile|feed|bot)|\(\s*unofficial\s*\)|(?:compte|page|profil)(?: +[\p{L}'’-]+){0,2}? +non[ -]officiel(?:le)?|conta n[ãa]o oficial|cuenta no oficial|fans?[ -]?(?:account|page|club|site)|compte de fans?|parody account|compte parodique|compte de parodie)(?![\p{L}])/iu;
+export const seDitNonOfficiel = (c) => NON_OFFICIEL.test(`${c?.nom ?? ''} ${c?.description ?? ''}`);
+
+// Audience en dessous de laquelle un compte Bluesky n'est pas retenu quand seul son nom affiché le
+// désigne : le 24/12/2026, sur quatre comptes en file trouvés ainsi, trois étaient faux (une parodie à
+// 479 abonnés pour une agence d'architecture, un fan, un inconnu) et aucun n'était prouvé.
+export const AUDIENCE_BLUESKY_TROUVE = 1000;
+// Une personne ou un artiste ne se cherche jamais par son nom : homonymes, fans et parodies le portent.
+const JAMAIS_PAR_LE_NOM = ['artiste', 'personne'];
+
 async function blueskyDe(entite, { fiche, scan, site, instagram, outils }) {
   for (const h of uniques([fiche?.bluesky, ...(scan.bluesky ?? [])])) {
     const p = await outils.profilBluesky(h);
-    if (p) return [{ handle: p.handle, nom: p.nom, abonnes: p.abonnes, preuve: PREUVE.DECLAREE }];
+    if (p && !seDitNonOfficiel(p)) return [{ handle: p.handle, nom: p.nom, abonnes: p.abonnes, preuve: PREUVE.DECLAREE }];
   }
   const verifie = await parDomaine([domaine(site), ...instagram.map((c) => domaine(c.site))], outils);
   if (verifie.length) return verifie;
-  const jumeaux = await jumeauxBluesky(instagram, outils);
+  // le jumeau d'un artiste : un fan reprend volontiers son pseudo Instagram, d'où la même audience minimale
+  const jumeaux = await jumeauxBluesky(instagram, outils, entite.type === 'artiste' ? { plancher: AUDIENCE_BLUESKY_TROUVE } : {});
   if (jumeaux.length) return jumeaux.slice(0, 1);
-  if (entite.seul) return [];
-  // Dernier recours, la recherche : le nom doit correspondre mot pour mot, et le profil être sain
+  if (entite.seul || JAMAIS_PAR_LE_NOM.includes(entite.type)) return [];
+  // Dernier recours, la recherche : le nom doit correspondre mot pour mot, le profil être sain et suivi
   const candidats = ((await outils.chercherBluesky(entite.nom)) ?? []).filter((c) => correspond(entite.nom, c));
   for (const c of candidats) {
     const compte = { ...c, ...((await outils.profilBluesky(c.handle)) ?? {}) };
-    if (!suspect(compte) && semblFrancais(compte.description, { local: true })) return [{ handle: compte.handle, nom: compte.nom, abonnes: compte.abonnes, preuve: PREUVE.TROUVEE }];
+    if (!suspect(compte) && (compte.abonnes ?? 0) >= AUDIENCE_BLUESKY_TROUVE && semblFrancais(compte.description, { local: true })) return [{ handle: compte.handle, nom: compte.nom, abonnes: compte.abonnes, preuve: PREUVE.TROUVEE }];
   }
   return [];
 }
@@ -367,10 +384,19 @@ export async function decrireEnseignes(pseudos, nom, outils) {
 
 export async function identifier(entite, { contexte = '', liens = { sites: [], instagram: [] }, image = null, enseignes = [], outils, log = () => {} }) {
   const table = depuisTable(entite.nom) ?? {};
-  const fiche = await outils.fiche(entite.nom, contexte);
-  if (fiche?.politique) {
+  const reponse = await outils.fiche(entite.nom, contexte, { type: entite.type });
+  if (reponse?.politique) {
     log(`   « ${entite.nom} » : élu ou parti selon Wikidata, jamais tagué`);
     return { instagram: [], x: [], threads: [], bluesky: [], facebook: [], site: null };
+  }
+  // Un artiste que sa fiche ne départage pas : aucun pseudo deviné (24/12/2026, un compte de fans de
+  // 5 983 abonnés tagué et invité à la place d'une chanteuse qui en a des millions). Ce que l'équipe a
+  // enseigné, la table, l'article et son site restent pris.
+  const sansDevinette = Boolean(reponse?.abstention);
+  const fiche = sansDevinette ? null : reponse;
+  if (sansDevinette) {
+    const motif = { panne: 'Wikidata n’a pas tout répondu', homonymes: 'plusieurs artistes de ce nom sur Wikidata', incertaine: 'une fiche d’artiste de ce nom, trop peu sûre' }[reponse.abstention] ?? 'fiche incertaine';
+    log(`   « ${entite.nom} » : ${motif}, aucun pseudo deviné`);
   }
   // le site officiel : celui de la fiche, sinon le lien de l'article dont l'adresse épelle le nom
   const site = fiche?.site ?? siteCite(entite.nom, liens.sites);
@@ -378,7 +404,7 @@ export async function identifier(entite, { contexte = '', liens = { sites: [], i
   // ce que l'équipe a enseigné passe avant toute recherche
   const instagram = enseignes.length
     ? await decrireEnseignes(enseignes, entite.nom, outils)
-    : await instagramDe(entite, { table, fiche, site, scan, liens, image, outils, log });
+    : await instagramDe(entite, { table, fiche, site, scan, liens, image, outils, log, sansDevinette });
   const [threads, bluesky] = await Promise.all([
     threadsDe(instagram, { declares: [fiche?.threads, ...(scan.threads ?? [])], outils }),
     table.bluesky ? [{ handle: table.bluesky, preuve: PREUVE.DECLAREE }] : blueskyDe(entite, { fiche, scan, site, instagram, outils }),

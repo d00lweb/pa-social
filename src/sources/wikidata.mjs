@@ -38,6 +38,22 @@ export const autrePays = (claims) => {
 // Élu ou parti (20/12/2026, @emmanuelmacron tagué et invité le 17/12) : membre d'un parti (P102), métier
 // « personnalité politique » (P106 = Q82955) ou parti politique (P31 = Q7278). Règle de Rem : jamais un élu.
 const ids = (claims, p) => (claims?.[p] ?? []).map((c) => c?.mainsnak?.datavalue?.value?.id).filter(Boolean);
+
+// Fiche d'un artiste de scène (24/12/2026) : elle porte un identifiant d'artiste chez MusicBrainz (P434),
+// Spotify (P1902), Discogs (P1953) ou Apple Music (P2850). Relevé ce jour-là sur dix artistes : tous en
+// portent ; l'album, la chanson, le film ou le prénom du même nom, jamais. L'indice ne suffit pas seul :
+// « nova », l'étoile, en porte un par erreur.
+const IDS_ARTISTE = ['P434', 'P1902', 'P1953', 'P2850'];
+export const artisteDeScene = (claims) => IDS_ARTISTE.some((p) => (claims?.[p] ?? []).length > 0);
+// Une fiche gardée pour sa seule nature d'artiste doit être connue : trois Wikipédia au moins en parlent
+// si elle se rattache à la France (Odezenne 3, Vald 7, PLK 8), dix sinon (Morcheeba 28, Kneecap 32,
+// Placebo 56 ; son homonyme belge, 1), et elle domine tout autre artiste du même nom (trois fois plus).
+// Une fiche d'ailleurs ne passe jamais devant un artiste d'ici du même nom.
+export const NOTORIETE_ARTISTE = { ici: 3, ailleurs: 10 };
+export const DOMINATION_ARTISTE = 3;
+const HORS_WIKIPEDIA = new Set(['commonswiki', 'specieswiki', 'metawiki', 'wikidatawiki', 'mediawikiwiki', 'sourceswiki', 'foundationwiki', 'incubatorwiki', 'outreachwiki']);
+const wikipedias = (sitelinks) => Object.keys(sitelinks ?? {}).filter((k) => /wiki$/.test(k) && !HORS_WIKIPEDIA.has(k)).length;
+const enFrance = (claims) => ['P17', 'P495', 'P27'].some((p) => ids(claims, p).includes(FRANCE));
 export const politique = (claims) => ids(claims, 'P102').length > 0 || ids(claims, 'P106').includes('Q82955') || ids(claims, 'P31').includes('Q7278');
 
 // « Ville de Bordeaux » tombe sur un cargo, « Bordeaux » sur la ville et ses comptes :
@@ -63,11 +79,15 @@ const renseignee = (f) => Boolean(f && (f.insta || f.x || f.bluesky || f.threads
 // Cherche l'entité par son nom et renvoie ses comptes déclarés ; null si aucune fiche.
 // `partiel` : le libellé peut porter d'autres mots que le nom cherché — une commune composée
 // (« Hossegor » pour Soorts-Hossegor). Réservé aux cas où le contexte départage à coup sûr.
-export async function fiche(nom, contexte = '', { partiel = false } = {}) {
+// `type` : la nature que le rédacteur donne à l'entité. Pour « artiste », la réponse peut être une
+// abstention, `{ abstention: 'homonymes' | 'incertaine' | 'panne' }` : rien n'est sûr, rien ne doit être deviné.
+export async function fiche(nom, contexte = '', { partiel = false, type = null } = {}) {
   const propre = String(nom ?? '').trim().toLowerCase();
   if (!propre) return null;
   // le contexte change le résultat : il fait donc partie de la clé du cache
-  const cle = `${propre}|${String(contexte ?? '').length}|${partiel}`;
+  const artiste = type === 'artiste';
+  // (le texte entier, pas sa longueur : deux articles de même longueur partageaient une fiche)
+  const cle = `${propre}|${String(contexte ?? '')}|${partiel}|${artiste}`;
   // la promesse est gardée, pas seulement le résultat : deux demandes simultanées ne font qu'une recherche
   if (!cache.has(cle)) {
     cache.set(cle, (async () => {
@@ -75,7 +95,7 @@ export async function fiche(nom, contexte = '', { partiel = false } = {}) {
       for (const variante of variantes(String(nom).trim())) {
         // ficheBrute ne retient que des fiches qui portent le nom : « Département de la Gironde »
         // tombait sur Gallica, et nous aurions tagué la BnF à la place du Département
-        const trouvee = await ficheBrute(variante, contexte, partiel);
+        const trouvee = await ficheBrute(variante, contexte, partiel, artiste);
         if (!trouvee) continue;
         if (trouvee.politique) { resultat = trouvee; break; }
         // on garde la première fiche qui porte vraiment des comptes
@@ -121,7 +141,14 @@ function porteLeNom(nom, r, partiel) {
 // quand elle dit « club de football » ou « parc zoologique ». Pour lui, la fiche qui porte des
 // comptes l'emporte : sans cette priorité, « Girondins de Bordeaux C », l'équipe réserve, gagnait
 // parce que sa description contenait « National ».
-async function ficheBrute(nom, contexte = '', partiel = false) {
+//
+// 24/12/2026, les artistes à l'affiche d'un festival : le contexte (titre, chapô, rubriques) parle
+// d'arbres plantés, pas de « rappeur » ni de « groupe britannique ». La fiche de Placebo tombait pour son
+// pays, celles d'Angèle et de Vald faute d'un mot commun, et un pseudo deviné partait à leur place.
+// Pour une entité « artiste », là où ces règles ne gardent aucune fiche appuyée par l'article, la fiche
+// d'artiste de scène qui déclare des comptes ou un site, connue et sans rival de son nom, est gardée.
+// Une fiche d'artiste de ce nom qui ne s'impose pas, ou Wikidata qui ne répond pas à tout : abstention.
+async function ficheBrute(nom, contexte = '', partiel = false, artiste = false) {
   const mots = motsDistinctifs(contexte);
   const duNom = motsDistinctifs(nom);
   const complet = motsCles(nom).length >= 2;
@@ -129,13 +156,20 @@ async function ficheBrute(nom, contexte = '', partiel = false) {
     + (renseignee(c) ? (complet ? 3 : 1) : 0)
     + (c.site ? 0.5 : 0);
   const candidats = [];
+  const scene = [];
+  let panne = false;
+  const comptesDe = (claims) => Object.fromEntries(Object.entries(PROPS).map(([k, p]) => [k, valeur(claims, p)]));
   try {
     const recherche = await json(`${API}?action=wbsearchentities&search=${encodeURIComponent(nom)}&language=fr&uselang=fr&format=json&limit=8`);
     for (const top of (recherche.search ?? []).filter((r) => porteLeNom(nom, r, partiel))) {
-      const detail = await json(`${API}?action=wbgetentities&ids=${top.id}&props=claims&format=json`);
+      const detail = await json(`${API}?action=wbgetentities&ids=${top.id}&props=${artiste ? 'claims|sitelinks' : 'claims'}&format=json`);
       const claims = detail.entities?.[top.id]?.claims ?? {};
+      const deScene = artiste && artisteDeScene(claims) && !politique(claims);
+      if (deScene) {
+        scene.push({ id: top.id, label: top.label ?? nom, description: top.description ?? '', ...comptesDe(claims), liens: wikipedias(detail.entities?.[top.id]?.sitelinks), ici: enFrance(claims) });
+      }
       if (mots.size && autrePays(claims) && ![...motsDistinctifs(top.description)].some((m) => !duNom.has(m) && mots.has(m))) {
-        console.log(`   Wikidata « ${nom} » : fiche ${top.id} écartée (autre pays, l'article n'en parle pas)`);
+        if (!deScene) console.log(`   Wikidata « ${nom} » : fiche ${top.id} écartée (autre pays, l'article n'en parle pas)`);
         continue;
       }
       if (politique(claims)) {
@@ -146,7 +180,7 @@ async function ficheBrute(nom, contexte = '', partiel = false) {
         id: top.id,
         label: top.label ?? nom,
         description: top.description ?? '',
-        ...Object.fromEntries(Object.entries(PROPS).map(([k, p]) => [k, valeur(claims, p)])),
+        ...comptesDe(claims),
       };
       candidats.push(candidat);
       // une fiche qui porte les comptes ET colle au contexte ne sera pas battue : on s'arrête là
@@ -155,10 +189,31 @@ async function ficheBrute(nom, contexte = '', partiel = false) {
   } catch (e) {
     // réseau indisponible : on préfère aucune mention à une mention hasardeuse
     console.error(`   Wikidata « ${nom} » : ${e.message}`);
+    panne = true;
   }
-  if (!candidats.length) return null;
   const classe = [...candidats].sort((a, b) => note(b) - note(a));
   // un nom d'un seul mot sans appui dans le contexte : rien ne départage, on s'abstient
-  if (mots.size && !complet && note(classe[0]) < 2) return null;
-  return classe[0];
+  const retenue = !candidats.length || (mots.size && !complet && note(classe[0]) < 2) ? null : classe[0];
+  if (!artiste) return retenue;
+  // la fiche que l'article désigne passe avant tout, comme pour les autres entités
+  const appuyee = (c) => mots.size > 0 && [...motsDistinctifs(c.description)].some((m) => mots.has(m));
+  if (retenue && appuyee(retenue)) return retenue;
+  // des fiches ont pu manquer : un homonyme non vu ne doit pas faire gagner le premier lu
+  if (panne) return { id: null, label: nom, description: '', abstention: 'panne' };
+  const [premiere, seconde] = [...scene].sort((a, b) => b.liens - a.liens);
+  const connue = premiere && premiere.liens >= (premiere.ici ? NOTORIETE_ARTISTE.ici : NOTORIETE_ARTISTE.ailleurs);
+  // un artiste d'ici porte ce nom : une fiche d'ailleurs, même bien plus connue, ne passe pas devant lui
+  const rivalIci = Boolean(premiere) && !premiere.ici && scene.some((c) => c.ici);
+  if (connue && !rivalIci && (renseignee(premiere) || premiere.site) && (!seconde || premiere.liens >= DOMINATION_ARTISTE * seconde.liens)) {
+    const { liens: _liens, ici: _ici, ...gardee } = premiere;
+    return gardee;
+  }
+  // un nom complet garde la fiche des règles communes, comme avant, tant qu'aucun autre artiste ne porte ce nom
+  if (retenue && scene.every((c) => c.id === retenue.id)) return retenue;
+  // un artiste de ce nom existe, sans s'imposer : deviner un pseudo risquerait de tomber sur un autre
+  if (premiere) {
+    console.log(`   Wikidata « ${nom} » : ${scene.length} fiche(s) d'artiste de ce nom (${scene.map((c) => c.id).join(', ')}), aucune ne s'impose`);
+    return { id: null, label: nom, description: '', abstention: seconde ? 'homonymes' : 'incertaine' };
+  }
+  return null;
 }

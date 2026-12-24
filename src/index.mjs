@@ -58,8 +58,8 @@ const say = (text, extra, type = null) => send(text, extra, { type }).catch((e) 
 
 // Jeton qui sert à chaque réseau : un refus Meta touche Facebook et Instagram, un seul message
 const JETONS = { meta: 'Meta', threads: 'Threads' };
-// version des règles de sélection des comptes : un plan plus ancien est refait (3 : doctrine de Rem, 03/12/2026 ; 4 : fiches d'un autre pays, 14/12/2026)
-const COMPTES_V = 4;
+// version des règles de sélection des comptes : un plan plus ancien est refait (3 : doctrine de Rem, 03/12/2026 ; 4 : fiches d'un autre pays, 14/12/2026 ; 5 : artistes et Bluesky, 24/12/2026)
+const COMPTES_V = 5;
 const jetonDe = (reseau) => (['instagram', 'facebook'].includes(reseau) ? 'meta' : reseau);
 
 // Un article perdu pour un réseau : un message par article, complété si d'autres réseaux échouent

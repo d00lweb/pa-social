@@ -241,7 +241,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
     "channel": "facebook",
-    "dueAt": 1798316898614,
+    "dueAt": 1798355604554,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -653,7 +653,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36536",
     "channel": "facebook",
-    "dueAt": 1798230550039,
+    "dueAt": 1798272252334,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -987,7 +987,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36591",
     "channel": "facebook",
-    "dueAt": 1798287780000,
+    "dueAt": 1798312149016,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1410,7 +1410,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36562",
     "channel": "facebook",
-    "dueAt": 1798272445467,
+    "dueAt": 1798286623428,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1664,7 +1664,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36582",
     "channel": "facebook",
-    "dueAt": 1798201736699,
+    "dueAt": 1798228986341,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2154,7 +2154,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
     "channel": "facebook",
-    "dueAt": 1798356773823,
+    "dueAt": 1798373195637,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2425,7 +2425,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36647",
     "channel": "facebook",
-    "dueAt": 1798186999514,
+    "dueAt": 1798201736699,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -3021,7 +3021,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36883",
     "channel": "bluesky",
-    "dueAt": 1798133414706,
+    "dueAt": 1798183746818,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -3290,12 +3290,14 @@
       },
       "comptesV": 4
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1798133414706,
+    "raison": "le nombre de posts du jour était atteint"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36883",
     "channel": "facebook",
-    "dueAt": 1798143788836,
+    "dueAt": 1798182897649,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -3564,7 +3566,9 @@
       },
       "comptesV": 4
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1798143788836,
+    "raison": "le nombre de posts du jour était atteint"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36878",
@@ -3944,5 +3948,1112 @@
     "nouveau": true,
     "tri": "reserve",
     "raison": "potentiel Instagram 3/5 : en réserve"
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36900",
+    "channel": "instagram",
+    "dueAt": 1798124400000,
+    "status": "reserve",
+    "attempts": 0,
+    "article": {
+      "title": "Paris-Limoges, le train neuf déraille avant son premier passager",
+      "link": "https://passion-aquitaine.ouest-france.fr/train-oxygene-paris-limoges-deraillement/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36900",
+      "pubDate": "Thu, 24 Dec 2026 13:19:30 +0000",
+      "date": 1798118370000,
+      "categories": [
+        "Actus",
+        "Économie",
+        "Haute-Vienne",
+        "Limoges",
+        "Transports"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/train-oxygene-limoges.jpg",
+      "description": "Six jours après sa présentation à Limoges, une rame d’essai du train Oxygène a déraillé. 200 km de rails abîmés et 2027 sous surveillance."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": true,
+      "perime": "",
+      "rubrique": "Limoges",
+      "visuel": {
+        "titre": "Paris-Limoges, le train neuf déraille avant son premier passager",
+        "surlignage": "train neuf déraille",
+        "description": "Une rame d’essai du train Oxygène a quitté les rails entre Cahors et Montauban, sans faire de blessé. La cause reste inconnue et trois pistes sont étudiées.",
+        "texte_alternatif": "Le train Oxygène, destiné à relier Paris, Limoges et Toulouse, a été présenté en gare de Limoges six jours avant le déraillement d’une rame d’essai entre Cahors et Montauban.",
+        "essentiel": [
+          {
+            "gros": "200 km",
+            "texte": "de rails abîmés par le déraillement d’une rame d’essai Oxygène"
+          },
+          {
+            "gros": "Été 2027",
+            "texte": "la mise en service prévue du train Oxygène, désormais sous surveillance"
+          },
+          {
+            "gros": "28 rames",
+            "texte": "Oxygène commandées pour Paris-Toulouse et Paris-Clermont-Ferrand"
+          }
+        ],
+        "sujet": "Train Oxygène : le déraillement d’une rame d’essai",
+        "accroche": "En attendant les rames neuves, les Limousins montent dans des voitures Corail, une série lancée en 1975."
+      },
+      "entites": [
+        {
+          "nom": "SNCF Voyageurs",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "CAF",
+          "role": "cible",
+          "type": "organisation"
+        },
+        {
+          "nom": "SNCF",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "SNCF Réseau",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Limoges",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Bureau d’enquêtes sur les accidents de transport terrestre",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Établissement public de sécurité ferroviaire",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "ministère des Transports",
+          "role": "tutelle",
+          "type": "organisation"
+        },
+        {
+          "nom": "CGT cheminots",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Agence d’essai ferroviaire",
+          "role": "acteur",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "train",
+        "transport"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "sncfvoyageurs",
+        "groupesncf"
+      ],
+      "lieu": {
+        "id": "111518152200515",
+        "nom": "Limoges",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "200 km de rails abîmés, aucun blessé : 📰 le train Oxygène promis à Limoges a déraillé pendant un essai\nL’accident s’est produit entre Cahors et Montauban, six jours après la présentation du train en gare de Limoges. Les trains circulent toujours entre Paris et Limoges, et Toulouse doit retrouver ses Intercités le mardi 29 décembre. Reste à savoir si les rames neuves seront prêtes pour l’été 2027.",
+        "hashtags": [
+          "#Limoges",
+          "#TrainOxygène",
+          "#Intercités"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 2,
+        "raison": "Fait marquant, mais la ligne concerne surtout le Limousin, loin de Bordeaux, de la côte et de Pau."
+      },
+      "facebook": {
+        "texte": "À Limoges, on monte encore dans des voitures Corail dont certaines approchent les 50 ans 🗞️"
+      },
+      "bluesky": {
+        "texte": "ℹ️ Onze techniciens à bord, tous indemnes : six jours après sa présentation à Limoges, le train Oxygène a vu une rame d’essai quitter les rails entre Cahors et Montauban. Malveillance, voie ou rame : la cause reste inconnue.",
+        "hashtag": "#Limoges"
+      },
+      "threads": {
+        "texte": "Si vous voyagez entre Limoges et Toulouse, les Intercités doivent de nouveau rouler jusqu’au bout le mardi 29 décembre 📍\nLe tronçon Cahors-Montauban est le plus touché par le déraillement d’une rame d’essai Oxygène. Entre Paris et Limoges, les trains n’ont jamais cessé de circuler. Pour les rames neuves, avec leurs 418 places et leurs dix emplacements vélos, l’échéance officielle reste l’été 2027.",
+        "sujet": "Limoges"
+      },
+      "x": {
+        "texte": "Le train Oxygène promis à Limoges devait d’abord rouler en 2023. Après le déraillement d’une rame d’essai, 📰 un représentant de la CGT cheminots évoque 2028 ou 2029. La SNCF, elle, n’annonce aucun report."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 46,
+        "output": 3593
+      },
+      "angles": {
+        "instagram": "chiffre ou fait marquant en tête",
+        "facebook": "lieu en tête",
+        "bluesky": "effet de surprise",
+        "threads": "bénéfice pour le lecteur",
+        "x": "détail méconnu"
+      },
+      "lieuSource": {
+        "precis": "Gare de Limoges",
+        "ville": "Limoges",
+        "departement": "Haute-Vienne"
+      },
+      "lieuNom": "Gare de Limoges",
+      "commune": "Limoges",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "SNCF Voyageurs",
+            "handle": "sncfvoyageurs",
+            "abonnes": 131205,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Limoges",
+            "handle": "ville_de_limoges",
+            "abonnes": 47188,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 2
+          },
+          {
+            "nom": "SNCF Réseau",
+            "handle": "sncfreseau",
+            "abonnes": 27999,
+            "preuve": 2,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "handle": "groupesncf",
+            "nom": "Groupe SNCF",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "train-et-mobilite-en-nouvelle-aquitaine",
+            "nonInvite": true
+          }
+        ],
+        "x": [
+          {
+            "nom": "SNCF Voyageurs",
+            "handle": "SNCFVoyageurs",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Limoges",
+            "handle": "VilleLimoges87",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "SNCF Voyageurs",
+            "handle": "sncf-voyageurs.bsky.social",
+            "abonnes": 1118,
+            "preuve": 1,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "SNCF Réseau",
+            "handle": "sncfreseau.bsky.social",
+            "abonnes": 682,
+            "preuve": 2,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "SNCF Voyageurs",
+            "handle": "sncfvoyageurs",
+            "abonnes": 131205,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Limoges",
+            "handle": "ville_de_limoges",
+            "abonnes": 47188,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false,
+    "nouveau": true,
+    "tri": "reserve",
+    "raison": "potentiel Instagram 2/5 : en réserve"
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36900",
+    "channel": "bluesky",
+    "dueAt": 1798124825230,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Paris-Limoges, le train neuf déraille avant son premier passager",
+      "link": "https://passion-aquitaine.ouest-france.fr/train-oxygene-paris-limoges-deraillement/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36900",
+      "pubDate": "Thu, 24 Dec 2026 13:19:30 +0000",
+      "date": 1798118370000,
+      "categories": [
+        "Actus",
+        "Économie",
+        "Haute-Vienne",
+        "Limoges",
+        "Transports"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/train-oxygene-limoges.jpg",
+      "description": "Six jours après sa présentation à Limoges, une rame d’essai du train Oxygène a déraillé. 200 km de rails abîmés et 2027 sous surveillance."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": true,
+      "perime": "",
+      "rubrique": "Limoges",
+      "visuel": {
+        "titre": "Paris-Limoges, le train neuf déraille avant son premier passager",
+        "surlignage": "train neuf déraille",
+        "description": "Une rame d’essai du train Oxygène a quitté les rails entre Cahors et Montauban, sans faire de blessé. La cause reste inconnue et trois pistes sont étudiées.",
+        "texte_alternatif": "Le train Oxygène, destiné à relier Paris, Limoges et Toulouse, a été présenté en gare de Limoges six jours avant le déraillement d’une rame d’essai entre Cahors et Montauban.",
+        "essentiel": [
+          {
+            "gros": "200 km",
+            "texte": "de rails abîmés par le déraillement d’une rame d’essai Oxygène"
+          },
+          {
+            "gros": "Été 2027",
+            "texte": "la mise en service prévue du train Oxygène, désormais sous surveillance"
+          },
+          {
+            "gros": "28 rames",
+            "texte": "Oxygène commandées pour Paris-Toulouse et Paris-Clermont-Ferrand"
+          }
+        ],
+        "sujet": "Train Oxygène : le déraillement d’une rame d’essai",
+        "accroche": "En attendant les rames neuves, les Limousins montent dans des voitures Corail, une série lancée en 1975."
+      },
+      "entites": [
+        {
+          "nom": "SNCF Voyageurs",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "CAF",
+          "role": "cible",
+          "type": "organisation"
+        },
+        {
+          "nom": "SNCF",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "SNCF Réseau",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Limoges",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Bureau d’enquêtes sur les accidents de transport terrestre",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Établissement public de sécurité ferroviaire",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "ministère des Transports",
+          "role": "tutelle",
+          "type": "organisation"
+        },
+        {
+          "nom": "CGT cheminots",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Agence d’essai ferroviaire",
+          "role": "acteur",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "train",
+        "transport"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "sncfvoyageurs",
+        "groupesncf"
+      ],
+      "lieu": {
+        "id": "111518152200515",
+        "nom": "Limoges",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "200 km de rails abîmés, aucun blessé : 📰 le train Oxygène promis à Limoges a déraillé pendant un essai\nL’accident s’est produit entre Cahors et Montauban, six jours après la présentation du train en gare de Limoges. Les trains circulent toujours entre Paris et Limoges, et Toulouse doit retrouver ses Intercités le mardi 29 décembre. Reste à savoir si les rames neuves seront prêtes pour l’été 2027.",
+        "hashtags": [
+          "#Limoges",
+          "#TrainOxygène",
+          "#Intercités"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 2,
+        "raison": "Fait marquant, mais la ligne concerne surtout le Limousin, loin de Bordeaux, de la côte et de Pau."
+      },
+      "facebook": {
+        "texte": "À Limoges, on monte encore dans des voitures Corail dont certaines approchent les 50 ans 🗞️"
+      },
+      "bluesky": {
+        "texte": "ℹ️ Onze techniciens à bord, tous indemnes : six jours après sa présentation à Limoges, le train Oxygène a vu une rame d’essai quitter les rails entre Cahors et Montauban. Malveillance, voie ou rame : la cause reste inconnue.",
+        "hashtag": "#Limoges"
+      },
+      "threads": {
+        "texte": "Si vous voyagez entre Limoges et Toulouse, les Intercités doivent de nouveau rouler jusqu’au bout le mardi 29 décembre 📍\nLe tronçon Cahors-Montauban est le plus touché par le déraillement d’une rame d’essai Oxygène. Entre Paris et Limoges, les trains n’ont jamais cessé de circuler. Pour les rames neuves, avec leurs 418 places et leurs dix emplacements vélos, l’échéance officielle reste l’été 2027.",
+        "sujet": "Limoges"
+      },
+      "x": {
+        "texte": "Le train Oxygène promis à Limoges devait d’abord rouler en 2023. Après le déraillement d’une rame d’essai, 📰 un représentant de la CGT cheminots évoque 2028 ou 2029. La SNCF, elle, n’annonce aucun report."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 46,
+        "output": 3593
+      },
+      "angles": {
+        "instagram": "chiffre ou fait marquant en tête",
+        "facebook": "lieu en tête",
+        "bluesky": "effet de surprise",
+        "threads": "bénéfice pour le lecteur",
+        "x": "détail méconnu"
+      },
+      "lieuSource": {
+        "precis": "Gare de Limoges",
+        "ville": "Limoges",
+        "departement": "Haute-Vienne"
+      },
+      "lieuNom": "Gare de Limoges",
+      "commune": "Limoges",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "SNCF Voyageurs",
+            "handle": "sncfvoyageurs",
+            "abonnes": 131205,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Limoges",
+            "handle": "ville_de_limoges",
+            "abonnes": 47188,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 2
+          },
+          {
+            "nom": "SNCF Réseau",
+            "handle": "sncfreseau",
+            "abonnes": 27999,
+            "preuve": 2,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "handle": "groupesncf",
+            "nom": "Groupe SNCF",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "train-et-mobilite-en-nouvelle-aquitaine",
+            "nonInvite": true
+          }
+        ],
+        "x": [
+          {
+            "nom": "SNCF Voyageurs",
+            "handle": "SNCFVoyageurs",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Limoges",
+            "handle": "VilleLimoges87",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "SNCF Voyageurs",
+            "handle": "sncf-voyageurs.bsky.social",
+            "abonnes": 1118,
+            "preuve": 1,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "SNCF Réseau",
+            "handle": "sncfreseau.bsky.social",
+            "abonnes": 682,
+            "preuve": 2,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "SNCF Voyageurs",
+            "handle": "sncfvoyageurs",
+            "abonnes": 131205,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Limoges",
+            "handle": "ville_de_limoges",
+            "abonnes": 47188,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36900",
+    "channel": "facebook",
+    "dueAt": 1798126094470,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Paris-Limoges, le train neuf déraille avant son premier passager",
+      "link": "https://passion-aquitaine.ouest-france.fr/train-oxygene-paris-limoges-deraillement/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36900",
+      "pubDate": "Thu, 24 Dec 2026 13:19:30 +0000",
+      "date": 1798118370000,
+      "categories": [
+        "Actus",
+        "Économie",
+        "Haute-Vienne",
+        "Limoges",
+        "Transports"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/train-oxygene-limoges.jpg",
+      "description": "Six jours après sa présentation à Limoges, une rame d’essai du train Oxygène a déraillé. 200 km de rails abîmés et 2027 sous surveillance."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": true,
+      "perime": "",
+      "rubrique": "Limoges",
+      "visuel": {
+        "titre": "Paris-Limoges, le train neuf déraille avant son premier passager",
+        "surlignage": "train neuf déraille",
+        "description": "Une rame d’essai du train Oxygène a quitté les rails entre Cahors et Montauban, sans faire de blessé. La cause reste inconnue et trois pistes sont étudiées.",
+        "texte_alternatif": "Le train Oxygène, destiné à relier Paris, Limoges et Toulouse, a été présenté en gare de Limoges six jours avant le déraillement d’une rame d’essai entre Cahors et Montauban.",
+        "essentiel": [
+          {
+            "gros": "200 km",
+            "texte": "de rails abîmés par le déraillement d’une rame d’essai Oxygène"
+          },
+          {
+            "gros": "Été 2027",
+            "texte": "la mise en service prévue du train Oxygène, désormais sous surveillance"
+          },
+          {
+            "gros": "28 rames",
+            "texte": "Oxygène commandées pour Paris-Toulouse et Paris-Clermont-Ferrand"
+          }
+        ],
+        "sujet": "Train Oxygène : le déraillement d’une rame d’essai",
+        "accroche": "En attendant les rames neuves, les Limousins montent dans des voitures Corail, une série lancée en 1975."
+      },
+      "entites": [
+        {
+          "nom": "SNCF Voyageurs",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "CAF",
+          "role": "cible",
+          "type": "organisation"
+        },
+        {
+          "nom": "SNCF",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "SNCF Réseau",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Limoges",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Bureau d’enquêtes sur les accidents de transport terrestre",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Établissement public de sécurité ferroviaire",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "ministère des Transports",
+          "role": "tutelle",
+          "type": "organisation"
+        },
+        {
+          "nom": "CGT cheminots",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Agence d’essai ferroviaire",
+          "role": "acteur",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "train",
+        "transport"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "sncfvoyageurs",
+        "groupesncf"
+      ],
+      "lieu": {
+        "id": "111518152200515",
+        "nom": "Limoges",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "200 km de rails abîmés, aucun blessé : 📰 le train Oxygène promis à Limoges a déraillé pendant un essai\nL’accident s’est produit entre Cahors et Montauban, six jours après la présentation du train en gare de Limoges. Les trains circulent toujours entre Paris et Limoges, et Toulouse doit retrouver ses Intercités le mardi 29 décembre. Reste à savoir si les rames neuves seront prêtes pour l’été 2027.",
+        "hashtags": [
+          "#Limoges",
+          "#TrainOxygène",
+          "#Intercités"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 2,
+        "raison": "Fait marquant, mais la ligne concerne surtout le Limousin, loin de Bordeaux, de la côte et de Pau."
+      },
+      "facebook": {
+        "texte": "À Limoges, on monte encore dans des voitures Corail dont certaines approchent les 50 ans 🗞️"
+      },
+      "bluesky": {
+        "texte": "ℹ️ Onze techniciens à bord, tous indemnes : six jours après sa présentation à Limoges, le train Oxygène a vu une rame d’essai quitter les rails entre Cahors et Montauban. Malveillance, voie ou rame : la cause reste inconnue.",
+        "hashtag": "#Limoges"
+      },
+      "threads": {
+        "texte": "Si vous voyagez entre Limoges et Toulouse, les Intercités doivent de nouveau rouler jusqu’au bout le mardi 29 décembre 📍\nLe tronçon Cahors-Montauban est le plus touché par le déraillement d’une rame d’essai Oxygène. Entre Paris et Limoges, les trains n’ont jamais cessé de circuler. Pour les rames neuves, avec leurs 418 places et leurs dix emplacements vélos, l’échéance officielle reste l’été 2027.",
+        "sujet": "Limoges"
+      },
+      "x": {
+        "texte": "Le train Oxygène promis à Limoges devait d’abord rouler en 2023. Après le déraillement d’une rame d’essai, 📰 un représentant de la CGT cheminots évoque 2028 ou 2029. La SNCF, elle, n’annonce aucun report."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 46,
+        "output": 3593
+      },
+      "angles": {
+        "instagram": "chiffre ou fait marquant en tête",
+        "facebook": "lieu en tête",
+        "bluesky": "effet de surprise",
+        "threads": "bénéfice pour le lecteur",
+        "x": "détail méconnu"
+      },
+      "lieuSource": {
+        "precis": "Gare de Limoges",
+        "ville": "Limoges",
+        "departement": "Haute-Vienne"
+      },
+      "lieuNom": "Gare de Limoges",
+      "commune": "Limoges",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "SNCF Voyageurs",
+            "handle": "sncfvoyageurs",
+            "abonnes": 131205,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Limoges",
+            "handle": "ville_de_limoges",
+            "abonnes": 47188,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 2
+          },
+          {
+            "nom": "SNCF Réseau",
+            "handle": "sncfreseau",
+            "abonnes": 27999,
+            "preuve": 2,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "handle": "groupesncf",
+            "nom": "Groupe SNCF",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "train-et-mobilite-en-nouvelle-aquitaine",
+            "nonInvite": true
+          }
+        ],
+        "x": [
+          {
+            "nom": "SNCF Voyageurs",
+            "handle": "SNCFVoyageurs",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Limoges",
+            "handle": "VilleLimoges87",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "SNCF Voyageurs",
+            "handle": "sncf-voyageurs.bsky.social",
+            "abonnes": 1118,
+            "preuve": 1,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "SNCF Réseau",
+            "handle": "sncfreseau.bsky.social",
+            "abonnes": 682,
+            "preuve": 2,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "SNCF Voyageurs",
+            "handle": "sncfvoyageurs",
+            "abonnes": 131205,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Limoges",
+            "handle": "ville_de_limoges",
+            "abonnes": 47188,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36900",
+    "channel": "threads",
+    "dueAt": 1798178863958,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Paris-Limoges, le train neuf déraille avant son premier passager",
+      "link": "https://passion-aquitaine.ouest-france.fr/train-oxygene-paris-limoges-deraillement/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36900",
+      "pubDate": "Thu, 24 Dec 2026 13:19:30 +0000",
+      "date": 1798118370000,
+      "categories": [
+        "Actus",
+        "Économie",
+        "Haute-Vienne",
+        "Limoges",
+        "Transports"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/train-oxygene-limoges.jpg",
+      "description": "Six jours après sa présentation à Limoges, une rame d’essai du train Oxygène a déraillé. 200 km de rails abîmés et 2027 sous surveillance."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": true,
+      "perime": "",
+      "rubrique": "Limoges",
+      "visuel": {
+        "titre": "Paris-Limoges, le train neuf déraille avant son premier passager",
+        "surlignage": "train neuf déraille",
+        "description": "Une rame d’essai du train Oxygène a quitté les rails entre Cahors et Montauban, sans faire de blessé. La cause reste inconnue et trois pistes sont étudiées.",
+        "texte_alternatif": "Le train Oxygène, destiné à relier Paris, Limoges et Toulouse, a été présenté en gare de Limoges six jours avant le déraillement d’une rame d’essai entre Cahors et Montauban.",
+        "essentiel": [
+          {
+            "gros": "200 km",
+            "texte": "de rails abîmés par le déraillement d’une rame d’essai Oxygène"
+          },
+          {
+            "gros": "Été 2027",
+            "texte": "la mise en service prévue du train Oxygène, désormais sous surveillance"
+          },
+          {
+            "gros": "28 rames",
+            "texte": "Oxygène commandées pour Paris-Toulouse et Paris-Clermont-Ferrand"
+          }
+        ],
+        "sujet": "Train Oxygène : le déraillement d’une rame d’essai",
+        "accroche": "En attendant les rames neuves, les Limousins montent dans des voitures Corail, une série lancée en 1975."
+      },
+      "entites": [
+        {
+          "nom": "SNCF Voyageurs",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "CAF",
+          "role": "cible",
+          "type": "organisation"
+        },
+        {
+          "nom": "SNCF",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "SNCF Réseau",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Limoges",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Bureau d’enquêtes sur les accidents de transport terrestre",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Établissement public de sécurité ferroviaire",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "ministère des Transports",
+          "role": "tutelle",
+          "type": "organisation"
+        },
+        {
+          "nom": "CGT cheminots",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Agence d’essai ferroviaire",
+          "role": "acteur",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "train",
+        "transport"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "sncfvoyageurs",
+        "groupesncf"
+      ],
+      "lieu": {
+        "id": "111518152200515",
+        "nom": "Limoges",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "200 km de rails abîmés, aucun blessé : 📰 le train Oxygène promis à Limoges a déraillé pendant un essai\nL’accident s’est produit entre Cahors et Montauban, six jours après la présentation du train en gare de Limoges. Les trains circulent toujours entre Paris et Limoges, et Toulouse doit retrouver ses Intercités le mardi 29 décembre. Reste à savoir si les rames neuves seront prêtes pour l’été 2027.",
+        "hashtags": [
+          "#Limoges",
+          "#TrainOxygène",
+          "#Intercités"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 2,
+        "raison": "Fait marquant, mais la ligne concerne surtout le Limousin, loin de Bordeaux, de la côte et de Pau."
+      },
+      "facebook": {
+        "texte": "À Limoges, on monte encore dans des voitures Corail dont certaines approchent les 50 ans 🗞️"
+      },
+      "bluesky": {
+        "texte": "ℹ️ Onze techniciens à bord, tous indemnes : six jours après sa présentation à Limoges, le train Oxygène a vu une rame d’essai quitter les rails entre Cahors et Montauban. Malveillance, voie ou rame : la cause reste inconnue.",
+        "hashtag": "#Limoges"
+      },
+      "threads": {
+        "texte": "Si vous voyagez entre Limoges et Toulouse, les Intercités doivent de nouveau rouler jusqu’au bout le mardi 29 décembre 📍\nLe tronçon Cahors-Montauban est le plus touché par le déraillement d’une rame d’essai Oxygène. Entre Paris et Limoges, les trains n’ont jamais cessé de circuler. Pour les rames neuves, avec leurs 418 places et leurs dix emplacements vélos, l’échéance officielle reste l’été 2027.",
+        "sujet": "Limoges"
+      },
+      "x": {
+        "texte": "Le train Oxygène promis à Limoges devait d’abord rouler en 2023. Après le déraillement d’une rame d’essai, 📰 un représentant de la CGT cheminots évoque 2028 ou 2029. La SNCF, elle, n’annonce aucun report."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 46,
+        "output": 3593
+      },
+      "angles": {
+        "instagram": "chiffre ou fait marquant en tête",
+        "facebook": "lieu en tête",
+        "bluesky": "effet de surprise",
+        "threads": "bénéfice pour le lecteur",
+        "x": "détail méconnu"
+      },
+      "lieuSource": {
+        "precis": "Gare de Limoges",
+        "ville": "Limoges",
+        "departement": "Haute-Vienne"
+      },
+      "lieuNom": "Gare de Limoges",
+      "commune": "Limoges",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "SNCF Voyageurs",
+            "handle": "sncfvoyageurs",
+            "abonnes": 131205,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Limoges",
+            "handle": "ville_de_limoges",
+            "abonnes": 47188,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 2
+          },
+          {
+            "nom": "SNCF Réseau",
+            "handle": "sncfreseau",
+            "abonnes": 27999,
+            "preuve": 2,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "handle": "groupesncf",
+            "nom": "Groupe SNCF",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "train-et-mobilite-en-nouvelle-aquitaine",
+            "nonInvite": true
+          }
+        ],
+        "x": [
+          {
+            "nom": "SNCF Voyageurs",
+            "handle": "SNCFVoyageurs",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Limoges",
+            "handle": "VilleLimoges87",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          }
+        ],
+        "bluesky": [
+          {
+            "nom": "SNCF Voyageurs",
+            "handle": "sncf-voyageurs.bsky.social",
+            "abonnes": 1118,
+            "preuve": 1,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "SNCF Réseau",
+            "handle": "sncfreseau.bsky.social",
+            "abonnes": 682,
+            "preuve": 2,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "threads": [
+          {
+            "nom": "SNCF Voyageurs",
+            "handle": "sncfvoyageurs",
+            "abonnes": 131205,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Limoges",
+            "handle": "ville_de_limoges",
+            "abonnes": 47188,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu"
+          }
+        ],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
   }
 ]

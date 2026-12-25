@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-25T18:20:35.339Z",
+  "genereLe": "2026-12-25T19:00:48.477Z",
   "jour": "2026-12-25",
   "reseaux": {
     "instagram": {
@@ -29,7 +29,7 @@
       },
       "formats": null,
       "aujourdhui": 3,
-      "semaine": 24,
+      "semaine": 23,
       "total": 174,
       "dernier": "2026-12-25T17:10:57.646Z",
       "lienDernier": "https://www.instagram.com/p/DhYSHM1JTcH/"
@@ -96,11 +96,11 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 2,
-      "semaine": 22,
-      "total": 171,
-      "dernier": "2026-12-25T12:15:07.333Z",
-      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1840638604728686"
+      "aujourdhui": 3,
+      "semaine": 23,
+      "total": 172,
+      "dernier": "2026-12-25T19:05:48.852Z",
+      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1841033471355866"
     },
     "threads": {
       "actif": true,
@@ -176,7 +176,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36911",
       "titre": "Gagné à Bressuire, le ticket à 157 millions caché dans la crèche",
       "lien": "https://passion-aquitaine.ouest-france.fr/euromillions-bressuire-157-millions-creche/",
-      "at": "2026-12-25T17:27:34.883Z",
+      "at": "2026-12-25T19:05:48.852Z",
       "reseaux": {
         "threads": {
           "texte": "Un sapin, des santons et, au milieu, un petit reçu qui vaut 157 millions d’euros. Dans le Bocage bressuirais, une famille a fait de sa crèche un coffre-fort. Elle rêve maintenant d’une maison plus spacieuse, de voyages et d’une place dans les tribunes des Jeux olympiques de Los Angeles 🎁",
@@ -201,6 +201,14 @@
           "reponse": null,
           "sujet": null,
           "publieLe": "2026-12-25T17:27:34.883Z"
+        },
+        "facebook": {
+          "texte": "Sur les 157 606 502 euros gagnés à Bressuire, la famille ne paiera aucun impôt sur le gain 💶\nL’article en commentaire 👇🏻",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261225-a1498ff8-fb.jpg?v=16f6f70a",
+          "mode": "photo",
+          "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/euromillions-bressuire-157-millions-creche/",
+          "sujet": null,
+          "publieLe": "2026-12-25T19:05:48.852Z"
         }
       }
     },
@@ -359,6 +367,16 @@
   ],
   "publications": [
     {
+      "channel": "facebook",
+      "at": "2026-12-25T19:05:48.852Z",
+      "titre": "Gagné à Bressuire, le ticket à 157 millions caché dans la crèche",
+      "lien": "https://passion-aquitaine.ouest-france.fr/euromillions-bressuire-157-millions-creche/",
+      "lienPost": "https://www.facebook.com/1720946116697936/posts/1841033471355866",
+      "format": "photo",
+      "texte": "Sur les 157 606 502 euros gagnés à Bressuire, la famille ne paiera aucun impôt sur le gain 💶\nL’article en commentaire 👇🏻",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261225-a1498ff8-fb.jpg?v=16f6f70a"
+    },
+    {
       "channel": "bluesky",
       "at": "2026-12-25T17:27:34.883Z",
       "titre": "Gagné à Bressuire, le ticket à 157 millions caché dans la crèche",
@@ -447,28 +465,9 @@
       "format": null,
       "texte": "À Saint-Magne, en Gironde, 423 lagunes se cachent sous les pins, un record dans la forêt des Landes 🌲\n⠀\nCes ronds d’eau douce, remplis par la pluie et la nappe, sont plus de 6 000 dans les Landes de Gascogne, et personne ne s’accorde sur leur origine. Pour en approcher quelques-unes, une écobalade des lagunes existe à Brocas. Beaucoup d’autres restent sur des terrains privés, à l’abri des regards.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#ForetDesLandes #Gironde #Lagunes",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261225-d3a0cf18-1.jpg"
-    },
-    {
-      "channel": "facebook",
-      "at": "2026-12-25T07:16:27.540Z",
-      "titre": "Garorock 2027 plante 45 arbres adultes pour un festival à l’ombre",
-      "lien": "https://passion-aquitaine.ouest-france.fr/garorock-2027-arbres-ventriglisse-camping/",
-      "lienPost": "https://www.facebook.com/1720946116697936/posts/1840372464755300",
-      "format": "photo",
-      "texte": "Un ventriglisse va s’installer au camping de Garorock, pour se rafraîchir entre deux concerts 💦\nL’article en commentaire 👇🏻",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261224-5702eea6-fb.jpg?v=c3f2825b"
     }
   ],
   "file": [
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-25T19:03:23.005Z",
-      "prochainPassage": "2026-12-25T19:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Gagné à Bressuire, le ticket à 157 millions caché dans la crèche"
-    },
     {
       "channel": "threads",
       "dueAt": "2026-12-26T07:10:01.434Z",
@@ -633,11 +632,11 @@
     }
   ],
   "mesures": {
-    "releves": 1313,
+    "releves": 1314,
     "parReseau": {
       "instagram": {
-        "posts": 150,
-        "interactionsMoyennes": 10.5
+        "posts": 151,
+        "interactionsMoyennes": 10.4
       },
       "bluesky": {
         "posts": 163,
@@ -795,7 +794,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-25T18:20:41.683Z",
+    "genereLe": "2026-12-25T19:05:55.011Z",
     "posts": 262,
     "parReseau": {
       "facebook": {
@@ -999,7 +998,7 @@
       "threads": 72,
       "x": 7,
       "instagram": 65,
-      "facebook": 65,
+      "facebook": 66,
       "bluesky": 73
     },
     "abonnes": {

@@ -2,7 +2,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
     "channel": "instagram",
-    "dueAt": 1798287180429,
+    "dueAt": 1798266757550,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -241,7 +241,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
     "channel": "facebook",
-    "dueAt": 1798355604554,
+    "dueAt": 1798374180000,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -479,7 +479,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36536",
     "channel": "facebook",
-    "dueAt": 1798272252334,
+    "dueAt": 1798286928982,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -800,7 +800,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36591",
     "channel": "facebook",
-    "dueAt": 1798312149016,
+    "dueAt": 1798359954120,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1223,7 +1223,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36562",
     "channel": "facebook",
-    "dueAt": 1798286623428,
+    "dueAt": 1798316900843,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1477,7 +1477,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36582",
     "channel": "facebook",
-    "dueAt": 1798228986341,
+    "dueAt": 1798273402719,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1695,7 +1695,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
     "channel": "instagram",
-    "dueAt": 1798309538387,
+    "dueAt": 1798284271399,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1967,7 +1967,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
     "channel": "facebook",
-    "dueAt": 1798373195637,
+    "dueAt": 1798403147118,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2238,7 +2238,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36647",
     "channel": "facebook",
-    "dueAt": 1798201380000,
+    "dueAt": 1798230218173,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2398,7 +2398,7 @@
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36822",
     "channel": "instagram",
     "dueAt": 1798135200000,
-    "status": "reserve",
+    "status": "ecarte",
     "attempts": 0,
     "article": {
       "title": "Cognac, pourquoi les vignerons boudent la prime de 10 000 euros",
@@ -2616,13 +2616,13 @@
     "previewSent": false,
     "nouveau": true,
     "tri": "reserve",
-    "raison": "potentiel Instagram 3/5 : en réserve"
+    "raison": "potentiel Instagram 3/5 : resté en réserve"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36833",
     "channel": "instagram",
     "dueAt": 1798201200000,
-    "status": "reserve",
+    "status": "ecarte",
     "attempts": 0,
     "article": {
       "title": "Canon français entre les deux tours, le maire de Tarbes craint un nouveau Biarritz",
@@ -2829,12 +2829,12 @@
     "previewSent": false,
     "nouveau": true,
     "tri": "reserve",
-    "raison": "potentiel Instagram 3/5 : en réserve"
+    "raison": "potentiel Instagram 3/5 : resté en réserve"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36883",
     "channel": "bluesky",
-    "dueAt": 1798183746818,
+    "dueAt": 1798197799658,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2998,7 +2998,7 @@
           {
             "nom": "Garorock",
             "handle": "festivalgarorock",
-            "abonnes": 146923,
+            "abonnes": 146957,
             "preuve": 3,
             "role": "sujet",
             "echelon": "sujet",
@@ -3006,10 +3006,19 @@
             "inviter": 1
           },
           {
+            "nom": "Placebo",
+            "handle": "placeboworld",
+            "abonnes": 454582,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "artiste"
+          },
+          {
             "nom": "Angèle",
-            "handle": "angele.official",
-            "abonnes": 5983,
-            "preuve": 2,
+            "handle": "angele_vl",
+            "abonnes": 3959632,
+            "preuve": 3,
             "role": "acteur",
             "echelon": "sujet",
             "type": "artiste",
@@ -3018,7 +3027,7 @@
           {
             "nom": "David Guetta",
             "handle": "davidguetta",
-            "abonnes": 12485471,
+            "abonnes": 12485358,
             "preuve": 3,
             "role": "acteur",
             "echelon": "sujet",
@@ -3026,29 +3035,54 @@
             "inviter": 2
           },
           {
-            "nom": "Ville de Marmande",
-            "handle": "villedemarmande",
-            "abonnes": 5330,
+            "nom": "PLK",
+            "handle": "plkpb",
+            "abonnes": 1624470,
             "preuve": 3,
-            "role": "commune",
-            "echelon": "commune",
-            "thematique": true,
-            "nature": "mairie",
-            "inviter": 5
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "artiste",
+            "inviter": 4
           },
           {
-            "nom": "Tourisme Lot-et-Garonne",
-            "handle": "tourismelotetgaronne",
-            "abonnes": 12338,
+            "nom": "Vald",
+            "handle": "valdsullyvan",
+            "abonnes": 1257688,
             "preuve": 3,
-            "role": "territoire",
-            "echelon": "territoire",
-            "thematique": true,
-            "tourisme": true,
-            "inviter": 4
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "artiste"
+          },
+          {
+            "nom": "Kneecap",
+            "handle": "kneecap32",
+            "abonnes": 1348836,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "artiste",
+            "inviter": 5
           }
         ],
         "x": [
+          {
+            "nom": "Placebo",
+            "handle": "placeboworld",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "artiste"
+          },
+          {
+            "nom": "Angèle",
+            "handle": "angele_vl",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "artiste"
+          },
           {
             "nom": "David Guetta",
             "handle": "davidguetta",
@@ -3059,35 +3093,7 @@
             "type": "artiste"
           }
         ],
-        "bluesky": [
-          {
-            "nom": "Placebo",
-            "handle": "bntdecostas.bsky.social",
-            "abonnes": 122,
-            "preuve": 1,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "artiste"
-          },
-          {
-            "nom": "David Guetta",
-            "handle": "davidguettamusic.bsky.social",
-            "abonnes": 1392,
-            "preuve": 1,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "artiste"
-          },
-          {
-            "nom": "Kneecap",
-            "handle": "kneecap05.bsky.social",
-            "abonnes": 34,
-            "preuve": 1,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "artiste"
-          }
-        ],
+        "bluesky": [],
         "threads": [
           {
             "nom": "David Guetta",
@@ -3101,286 +3107,10 @@
         ],
         "facebook": []
       },
-      "comptesV": 4
+      "comptesV": 5
     },
     "previewSent": false,
     "prevuInitialement": 1798133414706,
-    "raison": "le nombre de posts du jour était atteint"
-  },
-  {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36883",
-    "channel": "facebook",
-    "dueAt": 1798182897649,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "Garorock 2027 plante 45 arbres adultes pour un festival à l’ombre",
-      "link": "https://passion-aquitaine.ouest-france.fr/garorock-2027-arbres-ventriglisse-camping/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36883",
-      "pubDate": "Thu, 24 Dec 2026 05:45:36 +0000",
-      "date": 1798091136000,
-      "categories": [
-        "Actus",
-        "Agenda",
-        "Culture",
-        "Festivals",
-        "Lot-et-Garonne"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/garorock-2027.jpg",
-      "description": "Garorock plante 45 arbres adultes, installe un ventriglisse et double les files d’entrée du camping pour juin 2027 à Marmande."
-    },
-    "dossier": {
-      "nature": "actu",
-      "sensible": false,
-      "perime": "2027-06-27",
-      "rubrique": "Lot-et-Garonne",
-      "visuel": {
-        "titre": "Garorock 2027 plante 45 arbres adultes pour un festival à l’ombre",
-        "surlignage": "45 arbres adultes",
-        "description": "À Marmande, Garorock repense son site et son camping : zones de fraîcheur, entrées séparées, retour de la grande roue. Une réponse aux festivaliers après une édition 2026 bousculée par la canicule.",
-        "texte_alternatif": "Le festival Garorock, sur la plaine de la Filhole à Marmande, prépare son édition de juin 2027 avec 45 arbres déjà adultes pour donner de l’ombre aux festivaliers.",
-        "essentiel": [
-          {
-            "gros": "2 fois plus",
-            "texte": "de files d’entrée au camping de Garorock, avec des zones d’attente ombragées"
-          },
-          {
-            "gros": "Ventriglisse",
-            "texte": "une glissade au camping de Garorock pour se rafraîchir entre deux concerts"
-          },
-          {
-            "gros": "84 euros",
-            "texte": "le prix de départ du pass une journée pour Garorock 2027, à Marmande"
-          }
-        ],
-        "sujet": "Garorock : un festival repensé contre la chaleur",
-        "accroche": "Vigilance rouge, concerts annulés : après la canicule de juin 2026, Garorock a revu sa copie en écoutant son public."
-      },
-      "entites": [
-        {
-          "nom": "Garorock",
-          "role": "sujet",
-          "type": "evenement"
-        },
-        {
-          "nom": "Marmande",
-          "role": "sujet",
-          "type": "lieu"
-        },
-        {
-          "nom": "Placebo",
-          "role": "acteur",
-          "type": "artiste"
-        },
-        {
-          "nom": "Angèle",
-          "role": "acteur",
-          "type": "artiste"
-        },
-        {
-          "nom": "David Guetta",
-          "role": "acteur",
-          "type": "artiste"
-        },
-        {
-          "nom": "Theodora",
-          "role": "acteur",
-          "type": "artiste"
-        },
-        {
-          "nom": "PLK",
-          "role": "acteur",
-          "type": "artiste"
-        },
-        {
-          "nom": "Vald",
-          "role": "acteur",
-          "type": "artiste"
-        },
-        {
-          "nom": "Kneecap",
-          "role": "acteur",
-          "type": "artiste"
-        },
-        {
-          "nom": "nestiprod",
-          "role": "acteur",
-          "type": "organisation"
-        }
-      ],
-      "domaines": [
-        "festival",
-        "musique"
-      ],
-      "tags": {
-        "ton": "normal",
-        "commune": true,
-        "tourisme": true
-      },
-      "comptes_theme": [
-        "festivalgarorock",
-        "tourismelotetgaronne"
-      ],
-      "lieu": null,
-      "instagram": {
-        "texte": "Pas de jeunes pousses à Garorock : les 45 arbres plantés à Marmande sont déjà adultes, pour donner de l’ombre dès juin.\nLe festival du Lot-et-Garonne ajoute des zones de fraîcheur au camping et sépare les entrées des campeurs et des non-campeurs. À garder pour l’été 2027 : ⛺ le camping ouvre le jeudi 24 juin à 9 h pour les pass 3 jours et les pass 2 jours vendredi et samedi.",
-        "hashtags": [
-          "#Garorock",
-          "#Marmande",
-          "#Festival"
-        ]
-      },
-      "instagram_potentiel": {
-        "note": 4,
-        "raison": "Grand festival connu dans tout le Sud-Ouest, avec un fait simple à envoyer aux amis qui y vont et un écho à la canicule de 2026."
-      },
-      "facebook": {
-        "texte": "Un ventriglisse va s’installer au camping de Garorock, pour se rafraîchir entre deux concerts 💦"
-      },
-      "bluesky": {
-        "texte": "🌡️ Comment garder un festival au frais quand les étés chauffent ? À Marmande, Garorock répond par des zones d’attente ombragées, des entrées distinctes pour campeurs et non-campeurs, et 45 arbres au bord de la Garonne.",
-        "hashtag": "#Marmande"
-      },
-      "threads": {
-        "texte": "Deux fois plus de files d’entrée au camping : Garorock a retenu la leçon de l’été 2026 🎪\nLa longue attente en plein soleil avait marqué les festivaliers. « On vous a écoutés », répondent les organisateurs, qui promettent aussi de l’ombre, une signalétique revue et le retour de la grande roue à Marmande. Et vous, qu’est-ce qui compte le plus pour bien vivre un festival en pleine chaleur ?",
-        "sujet": "Garorock"
-      },
-      "x": {
-        "texte": "Sur la plaine de la Filhole, à Marmande, Garorock tire les leçons de la canicule de 2026 : 🌳 45 arbres adultes, des zones de fraîcheur au camping et des accès repensés pour l’édition du 25 au 27 juin 2027."
-      },
-      "source": "ia",
-      "promptVersion": 21,
-      "model": "claude-opus-5-6",
-      "usage": {
-        "input": 4,
-        "output": 3273
-      },
-      "angles": {
-        "instagram": "détail méconnu",
-        "facebook": "image évocatrice",
-        "bluesky": "question intrigante",
-        "threads": "chiffre ou fait marquant en tête",
-        "x": "lieu en tête"
-      },
-      "lieuSource": {
-        "precis": "Plaine de la Filhole",
-        "ville": "Marmande",
-        "departement": "Lot-et-Garonne"
-      },
-      "lieuNom": "Plaine de la Filhole",
-      "commune": "Marmande",
-      "comptes": {
-        "instagram": [
-          {
-            "nom": "Garorock",
-            "handle": "festivalgarorock",
-            "abonnes": 146923,
-            "preuve": 3,
-            "role": "sujet",
-            "echelon": "sujet",
-            "type": "evenement",
-            "inviter": 1
-          },
-          {
-            "nom": "Angèle",
-            "handle": "angele.official",
-            "abonnes": 5983,
-            "preuve": 2,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "artiste",
-            "inviter": 3
-          },
-          {
-            "nom": "David Guetta",
-            "handle": "davidguetta",
-            "abonnes": 12485471,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "artiste",
-            "inviter": 2
-          },
-          {
-            "nom": "Ville de Marmande",
-            "handle": "villedemarmande",
-            "abonnes": 5330,
-            "preuve": 3,
-            "role": "commune",
-            "echelon": "commune",
-            "thematique": true,
-            "nature": "mairie",
-            "inviter": 5
-          },
-          {
-            "nom": "Tourisme Lot-et-Garonne",
-            "handle": "tourismelotetgaronne",
-            "abonnes": 12338,
-            "preuve": 3,
-            "role": "territoire",
-            "echelon": "territoire",
-            "thematique": true,
-            "tourisme": true,
-            "inviter": 4
-          }
-        ],
-        "x": [
-          {
-            "nom": "David Guetta",
-            "handle": "davidguetta",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "artiste"
-          }
-        ],
-        "bluesky": [
-          {
-            "nom": "Placebo",
-            "handle": "bntdecostas.bsky.social",
-            "abonnes": 122,
-            "preuve": 1,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "artiste"
-          },
-          {
-            "nom": "David Guetta",
-            "handle": "davidguettamusic.bsky.social",
-            "abonnes": 1392,
-            "preuve": 1,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "artiste"
-          },
-          {
-            "nom": "Kneecap",
-            "handle": "kneecap05.bsky.social",
-            "abonnes": 34,
-            "preuve": 1,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "artiste"
-          }
-        ],
-        "threads": [
-          {
-            "nom": "David Guetta",
-            "handle": "davidguetta",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "artiste"
-          }
-        ],
-        "facebook": []
-      },
-      "comptesV": 4
-    },
-    "previewSent": false,
-    "prevuInitialement": 1798143788836,
     "raison": "le nombre de posts du jour était atteint"
   },
   {
@@ -4040,5 +3770,642 @@
     "nouveau": true,
     "tri": "reserve",
     "raison": "potentiel Instagram 2/5 : en réserve"
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36859",
+    "channel": "instagram",
+    "dueAt": 1798183708256,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Forêt des Landes : l’énigme de ces 6 000 points d’eau cachés",
+      "link": "https://passion-aquitaine.ouest-france.fr/lagunes-landes-gascogne-mares-origine-mystere/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36859",
+      "pubDate": "Fri, 25 Dec 2026 06:30:55 +0000",
+      "date": 1798180255000,
+      "categories": [
+        "Forêts",
+        "Gironde",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/lagune-landes.jpg",
+      "description": "Plus de 6 000 points d’eau se cachent sous les pins des Landes de Gascogne. Record à Saint-Magne, en Gironde."
+    },
+    "dossier": {
+      "nature": "evergreen",
+      "sensible": false,
+      "perime": "",
+      "rubrique": "Forêt des Landes",
+      "visuel": {
+        "titre": "L’énigme des 6 000 points d’eau cachés sous les pins des Landes de Gascogne",
+        "surlignage": "6 000 points",
+        "description": "Rondes, peu profondes et presque invisibles depuis les pistes, les lagunes de la forêt des Landes ont été recensées une à une. Leur origine divise encore les scientifiques, et près d’un quart d’entre elles ont disparu.",
+        "texte_alternatif": "Une lagune de la forêt des Landes de Gascogne, point d’eau douce rond et peu profond caché parmi les pins, comme il en existe plus de 6 000 entre la Gironde, les Landes et le Lot-et-Garonne.",
+        "sujet": "Les lagunes secrètes de la forêt landaise",
+        "essentiel": [
+          {
+            "gros": "423 lagunes",
+            "texte": "à Saint-Magne, en Gironde, la commune qui en compte le plus"
+          },
+          {
+            "gros": "1 845",
+            "texte": "lagunes au moins ont disparu de la forêt landaise entre 1950 et 2021"
+          },
+          {
+            "gros": "0,22 hectare",
+            "texte": "la surface moyenne d’une lagune des Landes, remplie d’eau douce"
+          }
+        ],
+        "accroche": "« Écoute les grenouilles, tu trouveras les lagunes » : un vieux proverbe gascon livre la méthode pour les dénicher."
+      },
+      "entites": [
+        {
+          "nom": "Conservatoire botanique national Sud-Atlantique",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "PNR Landes de Gascogne",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Saint-Magne",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "BRGM",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Brocas",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Hostens",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Saint-Laurent-Médoc",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Cabanac-et-Villagrains",
+          "role": "sujet",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "botanique",
+        "biodiversité",
+        "forêt"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "instagram": {
+        "texte": "À Saint-Magne, en Gironde, 423 lagunes se cachent sous les pins, un record dans la forêt des Landes 🌲\nCes ronds d’eau douce, remplis par la pluie et la nappe, sont plus de 6 000 dans les Landes de Gascogne, et personne ne s’accorde sur leur origine. Pour en approcher quelques-unes, une écobalade des lagunes existe à Brocas. Beaucoup d’autres restent sur des terrains privés, à l’abri des regards.",
+        "hashtags": [
+          "#ForetDesLandes",
+          "#Gironde",
+          "#Lagunes"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 4,
+        "raison": "Un mystère naturel qui se raconte en une phrase, dans une forêt familière des Bordelais et des Landais, avec un record en Gironde."
+      },
+      "facebook": {
+        "texte": "La commune qui compte le plus de lagunes de la forêt des Landes se trouve en Gironde, pas dans les Landes 💧"
+      },
+      "bluesky": {
+        "texte": "Pour approcher les discrètes lagunes de la forêt landaise, direction l’écobalade de Brocas. Entre Gironde, Landes et Lot-et-Garonne, ces creux d’eau douce abritent chacun 20 à 30 espèces de plantes typiques, dont le faux-cresson de Thore, protégé 🌿",
+        "hashtag": "#Gironde"
+      },
+      "threads": {
+        "texte": "🐸 « Escota las graulhas, que trobaras las lagüas » : écoute les grenouilles, tu trouveras les lagunes. Ce proverbe gascon reste un bon guide dans la forêt des Landes, où ces ronds d’eau mesurent en moyenne 0,22 hectare, environ un tiers de terrain de football. Depuis les pistes, on passe souvent à côté sans les voir. En avez-vous déjà croisé une au détour d’un sentier ?",
+        "sujet": "Forêt des Landes"
+      },
+      "x": {
+        "texte": "Des ronds d’eau parfaits, visibles du ciel et presque introuvables depuis les pistes : la forêt des Landes cache plus de 6 000 lagunes 🛰️ Glace enfouie, dunes anciennes ou cavités souterraines, leur origine reste discutée."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 69,
+        "output": 1654
+      },
+      "angles": {
+        "instagram": "lieu en tête",
+        "facebook": "effet de surprise",
+        "bluesky": "bénéfice pour le lecteur",
+        "threads": "détail méconnu",
+        "x": "image évocatrice"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Saint-Magne",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Saint-Magne",
+      "commune": "Saint-Magne",
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false,
+    "tri": "garde"
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36859",
+    "channel": "bluesky",
+    "dueAt": 1798186044475,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Forêt des Landes : l’énigme de ces 6 000 points d’eau cachés",
+      "link": "https://passion-aquitaine.ouest-france.fr/lagunes-landes-gascogne-mares-origine-mystere/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36859",
+      "pubDate": "Fri, 25 Dec 2026 06:30:55 +0000",
+      "date": 1798180255000,
+      "categories": [
+        "Forêts",
+        "Gironde",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/lagune-landes.jpg",
+      "description": "Plus de 6 000 points d’eau se cachent sous les pins des Landes de Gascogne. Record à Saint-Magne, en Gironde."
+    },
+    "dossier": {
+      "nature": "evergreen",
+      "sensible": false,
+      "perime": "",
+      "rubrique": "Forêt des Landes",
+      "visuel": {
+        "titre": "L’énigme des 6 000 points d’eau cachés sous les pins des Landes de Gascogne",
+        "surlignage": "6 000 points",
+        "description": "Rondes, peu profondes et presque invisibles depuis les pistes, les lagunes de la forêt des Landes ont été recensées une à une. Leur origine divise encore les scientifiques, et près d’un quart d’entre elles ont disparu.",
+        "texte_alternatif": "Une lagune de la forêt des Landes de Gascogne, point d’eau douce rond et peu profond caché parmi les pins, comme il en existe plus de 6 000 entre la Gironde, les Landes et le Lot-et-Garonne.",
+        "sujet": "Les lagunes secrètes de la forêt landaise",
+        "essentiel": [
+          {
+            "gros": "423 lagunes",
+            "texte": "à Saint-Magne, en Gironde, la commune qui en compte le plus"
+          },
+          {
+            "gros": "1 845",
+            "texte": "lagunes au moins ont disparu de la forêt landaise entre 1950 et 2021"
+          },
+          {
+            "gros": "0,22 hectare",
+            "texte": "la surface moyenne d’une lagune des Landes, remplie d’eau douce"
+          }
+        ],
+        "accroche": "« Écoute les grenouilles, tu trouveras les lagunes » : un vieux proverbe gascon livre la méthode pour les dénicher."
+      },
+      "entites": [
+        {
+          "nom": "Conservatoire botanique national Sud-Atlantique",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "PNR Landes de Gascogne",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Saint-Magne",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "BRGM",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Brocas",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Hostens",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Saint-Laurent-Médoc",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Cabanac-et-Villagrains",
+          "role": "sujet",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "botanique",
+        "biodiversité",
+        "forêt"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "instagram": {
+        "texte": "À Saint-Magne, en Gironde, 423 lagunes se cachent sous les pins, un record dans la forêt des Landes 🌲\nCes ronds d’eau douce, remplis par la pluie et la nappe, sont plus de 6 000 dans les Landes de Gascogne, et personne ne s’accorde sur leur origine. Pour en approcher quelques-unes, une écobalade des lagunes existe à Brocas. Beaucoup d’autres restent sur des terrains privés, à l’abri des regards.",
+        "hashtags": [
+          "#ForetDesLandes",
+          "#Gironde",
+          "#Lagunes"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 4,
+        "raison": "Un mystère naturel qui se raconte en une phrase, dans une forêt familière des Bordelais et des Landais, avec un record en Gironde."
+      },
+      "facebook": {
+        "texte": "La commune qui compte le plus de lagunes de la forêt des Landes se trouve en Gironde, pas dans les Landes 💧"
+      },
+      "bluesky": {
+        "texte": "Pour approcher les discrètes lagunes de la forêt landaise, direction l’écobalade de Brocas. Entre Gironde, Landes et Lot-et-Garonne, ces creux d’eau douce abritent chacun 20 à 30 espèces de plantes typiques, dont le faux-cresson de Thore, protégé 🌿",
+        "hashtag": "#Gironde"
+      },
+      "threads": {
+        "texte": "🐸 « Escota las graulhas, que trobaras las lagüas » : écoute les grenouilles, tu trouveras les lagunes. Ce proverbe gascon reste un bon guide dans la forêt des Landes, où ces ronds d’eau mesurent en moyenne 0,22 hectare, environ un tiers de terrain de football. Depuis les pistes, on passe souvent à côté sans les voir. En avez-vous déjà croisé une au détour d’un sentier ?",
+        "sujet": "Forêt des Landes"
+      },
+      "x": {
+        "texte": "Des ronds d’eau parfaits, visibles du ciel et presque introuvables depuis les pistes : la forêt des Landes cache plus de 6 000 lagunes 🛰️ Glace enfouie, dunes anciennes ou cavités souterraines, leur origine reste discutée."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 69,
+        "output": 1654
+      },
+      "angles": {
+        "instagram": "lieu en tête",
+        "facebook": "effet de surprise",
+        "bluesky": "bénéfice pour le lecteur",
+        "threads": "détail méconnu",
+        "x": "image évocatrice"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Saint-Magne",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Saint-Magne",
+      "commune": "Saint-Magne",
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36859",
+    "channel": "facebook",
+    "dueAt": 1798201380000,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Forêt des Landes : l’énigme de ces 6 000 points d’eau cachés",
+      "link": "https://passion-aquitaine.ouest-france.fr/lagunes-landes-gascogne-mares-origine-mystere/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36859",
+      "pubDate": "Fri, 25 Dec 2026 06:30:55 +0000",
+      "date": 1798180255000,
+      "categories": [
+        "Forêts",
+        "Gironde",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/lagune-landes.jpg",
+      "description": "Plus de 6 000 points d’eau se cachent sous les pins des Landes de Gascogne. Record à Saint-Magne, en Gironde."
+    },
+    "dossier": {
+      "nature": "evergreen",
+      "sensible": false,
+      "perime": "",
+      "rubrique": "Forêt des Landes",
+      "visuel": {
+        "titre": "L’énigme des 6 000 points d’eau cachés sous les pins des Landes de Gascogne",
+        "surlignage": "6 000 points",
+        "description": "Rondes, peu profondes et presque invisibles depuis les pistes, les lagunes de la forêt des Landes ont été recensées une à une. Leur origine divise encore les scientifiques, et près d’un quart d’entre elles ont disparu.",
+        "texte_alternatif": "Une lagune de la forêt des Landes de Gascogne, point d’eau douce rond et peu profond caché parmi les pins, comme il en existe plus de 6 000 entre la Gironde, les Landes et le Lot-et-Garonne.",
+        "sujet": "Les lagunes secrètes de la forêt landaise",
+        "essentiel": [
+          {
+            "gros": "423 lagunes",
+            "texte": "à Saint-Magne, en Gironde, la commune qui en compte le plus"
+          },
+          {
+            "gros": "1 845",
+            "texte": "lagunes au moins ont disparu de la forêt landaise entre 1950 et 2021"
+          },
+          {
+            "gros": "0,22 hectare",
+            "texte": "la surface moyenne d’une lagune des Landes, remplie d’eau douce"
+          }
+        ],
+        "accroche": "« Écoute les grenouilles, tu trouveras les lagunes » : un vieux proverbe gascon livre la méthode pour les dénicher."
+      },
+      "entites": [
+        {
+          "nom": "Conservatoire botanique national Sud-Atlantique",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "PNR Landes de Gascogne",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Saint-Magne",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "BRGM",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Brocas",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Hostens",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Saint-Laurent-Médoc",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Cabanac-et-Villagrains",
+          "role": "sujet",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "botanique",
+        "biodiversité",
+        "forêt"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "instagram": {
+        "texte": "À Saint-Magne, en Gironde, 423 lagunes se cachent sous les pins, un record dans la forêt des Landes 🌲\nCes ronds d’eau douce, remplis par la pluie et la nappe, sont plus de 6 000 dans les Landes de Gascogne, et personne ne s’accorde sur leur origine. Pour en approcher quelques-unes, une écobalade des lagunes existe à Brocas. Beaucoup d’autres restent sur des terrains privés, à l’abri des regards.",
+        "hashtags": [
+          "#ForetDesLandes",
+          "#Gironde",
+          "#Lagunes"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 4,
+        "raison": "Un mystère naturel qui se raconte en une phrase, dans une forêt familière des Bordelais et des Landais, avec un record en Gironde."
+      },
+      "facebook": {
+        "texte": "La commune qui compte le plus de lagunes de la forêt des Landes se trouve en Gironde, pas dans les Landes 💧"
+      },
+      "bluesky": {
+        "texte": "Pour approcher les discrètes lagunes de la forêt landaise, direction l’écobalade de Brocas. Entre Gironde, Landes et Lot-et-Garonne, ces creux d’eau douce abritent chacun 20 à 30 espèces de plantes typiques, dont le faux-cresson de Thore, protégé 🌿",
+        "hashtag": "#Gironde"
+      },
+      "threads": {
+        "texte": "🐸 « Escota las graulhas, que trobaras las lagüas » : écoute les grenouilles, tu trouveras les lagunes. Ce proverbe gascon reste un bon guide dans la forêt des Landes, où ces ronds d’eau mesurent en moyenne 0,22 hectare, environ un tiers de terrain de football. Depuis les pistes, on passe souvent à côté sans les voir. En avez-vous déjà croisé une au détour d’un sentier ?",
+        "sujet": "Forêt des Landes"
+      },
+      "x": {
+        "texte": "Des ronds d’eau parfaits, visibles du ciel et presque introuvables depuis les pistes : la forêt des Landes cache plus de 6 000 lagunes 🛰️ Glace enfouie, dunes anciennes ou cavités souterraines, leur origine reste discutée."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 69,
+        "output": 1654
+      },
+      "angles": {
+        "instagram": "lieu en tête",
+        "facebook": "effet de surprise",
+        "bluesky": "bénéfice pour le lecteur",
+        "threads": "détail méconnu",
+        "x": "image évocatrice"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Saint-Magne",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Saint-Magne",
+      "commune": "Saint-Magne",
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36859",
+    "channel": "threads",
+    "dueAt": 1798194459978,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Forêt des Landes : l’énigme de ces 6 000 points d’eau cachés",
+      "link": "https://passion-aquitaine.ouest-france.fr/lagunes-landes-gascogne-mares-origine-mystere/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36859",
+      "pubDate": "Fri, 25 Dec 2026 06:30:55 +0000",
+      "date": 1798180255000,
+      "categories": [
+        "Forêts",
+        "Gironde",
+        "Nature"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/lagune-landes.jpg",
+      "description": "Plus de 6 000 points d’eau se cachent sous les pins des Landes de Gascogne. Record à Saint-Magne, en Gironde."
+    },
+    "dossier": {
+      "nature": "evergreen",
+      "sensible": false,
+      "perime": "",
+      "rubrique": "Forêt des Landes",
+      "visuel": {
+        "titre": "L’énigme des 6 000 points d’eau cachés sous les pins des Landes de Gascogne",
+        "surlignage": "6 000 points",
+        "description": "Rondes, peu profondes et presque invisibles depuis les pistes, les lagunes de la forêt des Landes ont été recensées une à une. Leur origine divise encore les scientifiques, et près d’un quart d’entre elles ont disparu.",
+        "texte_alternatif": "Une lagune de la forêt des Landes de Gascogne, point d’eau douce rond et peu profond caché parmi les pins, comme il en existe plus de 6 000 entre la Gironde, les Landes et le Lot-et-Garonne.",
+        "sujet": "Les lagunes secrètes de la forêt landaise",
+        "essentiel": [
+          {
+            "gros": "423 lagunes",
+            "texte": "à Saint-Magne, en Gironde, la commune qui en compte le plus"
+          },
+          {
+            "gros": "1 845",
+            "texte": "lagunes au moins ont disparu de la forêt landaise entre 1950 et 2021"
+          },
+          {
+            "gros": "0,22 hectare",
+            "texte": "la surface moyenne d’une lagune des Landes, remplie d’eau douce"
+          }
+        ],
+        "accroche": "« Écoute les grenouilles, tu trouveras les lagunes » : un vieux proverbe gascon livre la méthode pour les dénicher."
+      },
+      "entites": [
+        {
+          "nom": "Conservatoire botanique national Sud-Atlantique",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "PNR Landes de Gascogne",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Saint-Magne",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "BRGM",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Brocas",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Hostens",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Saint-Laurent-Médoc",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Cabanac-et-Villagrains",
+          "role": "sujet",
+          "type": "lieu"
+        }
+      ],
+      "domaines": [
+        "botanique",
+        "biodiversité",
+        "forêt"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "instagram": {
+        "texte": "À Saint-Magne, en Gironde, 423 lagunes se cachent sous les pins, un record dans la forêt des Landes 🌲\nCes ronds d’eau douce, remplis par la pluie et la nappe, sont plus de 6 000 dans les Landes de Gascogne, et personne ne s’accorde sur leur origine. Pour en approcher quelques-unes, une écobalade des lagunes existe à Brocas. Beaucoup d’autres restent sur des terrains privés, à l’abri des regards.",
+        "hashtags": [
+          "#ForetDesLandes",
+          "#Gironde",
+          "#Lagunes"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 4,
+        "raison": "Un mystère naturel qui se raconte en une phrase, dans une forêt familière des Bordelais et des Landais, avec un record en Gironde."
+      },
+      "facebook": {
+        "texte": "La commune qui compte le plus de lagunes de la forêt des Landes se trouve en Gironde, pas dans les Landes 💧"
+      },
+      "bluesky": {
+        "texte": "Pour approcher les discrètes lagunes de la forêt landaise, direction l’écobalade de Brocas. Entre Gironde, Landes et Lot-et-Garonne, ces creux d’eau douce abritent chacun 20 à 30 espèces de plantes typiques, dont le faux-cresson de Thore, protégé 🌿",
+        "hashtag": "#Gironde"
+      },
+      "threads": {
+        "texte": "🐸 « Escota las graulhas, que trobaras las lagüas » : écoute les grenouilles, tu trouveras les lagunes. Ce proverbe gascon reste un bon guide dans la forêt des Landes, où ces ronds d’eau mesurent en moyenne 0,22 hectare, environ un tiers de terrain de football. Depuis les pistes, on passe souvent à côté sans les voir. En avez-vous déjà croisé une au détour d’un sentier ?",
+        "sujet": "Forêt des Landes"
+      },
+      "x": {
+        "texte": "Des ronds d’eau parfaits, visibles du ciel et presque introuvables depuis les pistes : la forêt des Landes cache plus de 6 000 lagunes 🛰️ Glace enfouie, dunes anciennes ou cavités souterraines, leur origine reste discutée."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 69,
+        "output": 1654
+      },
+      "angles": {
+        "instagram": "lieu en tête",
+        "facebook": "effet de surprise",
+        "bluesky": "bénéfice pour le lecteur",
+        "threads": "détail méconnu",
+        "x": "image évocatrice"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Saint-Magne",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Saint-Magne",
+      "commune": "Saint-Magne",
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
   }
 ]

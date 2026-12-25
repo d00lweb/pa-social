@@ -1,13 +1,17 @@
 {
-  "genereLe": "2026-12-25T06:20:52.297Z",
+  "genereLe": "2026-12-25T07:00:52.164Z",
   "jour": "2026-12-25",
   "reseaux": {
     "instagram": {
       "actif": true,
       "pause": false,
       "manuel": false,
-      "maxParJour": 2,
+      "maxParJour": 3,
       "creneaux": [
+        [
+          "07:20",
+          "08:30"
+        ],
         [
           "12:00",
           "13:30"
@@ -92,11 +96,11 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 0,
-      "semaine": 23,
-      "total": 169,
-      "dernier": "2026-12-24T15:30:15.236Z",
-      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1839581171501096"
+      "aujourdhui": 1,
+      "semaine": 24,
+      "total": 170,
+      "dernier": "2026-12-25T07:16:27.540Z",
+      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1840372464755300"
     },
     "threads": {
       "actif": true,
@@ -127,7 +131,7 @@
         "reponse"
       ],
       "aujourdhui": 1,
-      "semaine": 18,
+      "semaine": 17,
       "total": 175,
       "dernier": "2026-12-25T06:10:42.339Z",
       "lienDernier": "https://www.threads.com/@lovaquitaine/post/DhXGQL-G9Cw"
@@ -168,6 +172,38 @@
     }
   },
   "articles": [
+    {
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36883",
+      "titre": "Garorock 2027 plante 45 arbres adultes pour un festival à l’ombre",
+      "lien": "https://passion-aquitaine.ouest-france.fr/garorock-2027-arbres-ventriglisse-camping/",
+      "at": "2026-12-25T07:16:27.540Z",
+      "reseaux": {
+        "instagram": {
+          "texte": "Pas de jeunes pousses à Garorock : les 45 arbres plantés à Marmande sont déjà adultes, pour donner de l’ombre dès juin.\n⠀\nLe festival du Lot-et-Garonne ajoute des zones de fraîcheur au camping et sépare les entrées des campeurs et des non-campeurs. À garder pour l’été 2027 : ⛺ le camping ouvre le jeudi 24 juin à 9 h pour les pass 3 jours et les pass 2 jours vendredi et samedi.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Garorock #Marmande #Festival",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261224-5702eea6-1.jpg",
+          "mode": null,
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-12-24T07:24:03.961Z"
+        },
+        "threads": {
+          "texte": "Deux fois plus de files d’entrée au camping : Garorock a retenu la leçon de l’été 2026 🎪\nLa longue attente en plein soleil avait marqué les festivaliers. « On vous a écoutés », répondent les organisateurs, qui promettent aussi de l’ombre, une signalétique revue et le retour de la grande roue à Marmande. Et vous, qu’est-ce qui compte le plus pour bien vivre un festival en pleine chaleur ?\n@davidguetta",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261224-5702eea6-th.jpg",
+          "mode": "reponse",
+          "reponse": "🔎 Pour tout savoir : https://passion-aquitaine.ouest-france.fr/garorock-2027-arbres-ventriglisse-camping/",
+          "sujet": "Marmande",
+          "publieLe": "2026-12-24T09:37:04.776Z"
+        },
+        "facebook": {
+          "texte": "Un ventriglisse va s’installer au camping de Garorock, pour se rafraîchir entre deux concerts 💦\nL’article en commentaire 👇🏻",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261224-5702eea6-fb.jpg?v=c3f2825b",
+          "mode": "photo",
+          "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/garorock-2027-arbres-ventriglisse-camping/",
+          "sujet": null,
+          "publieLe": "2026-12-25T07:16:27.540Z"
+        }
+      }
+    },
     {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36900",
       "titre": "Paris-Limoges, le train neuf déraille avant son premier passager",
@@ -297,30 +333,6 @@
       }
     },
     {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36883",
-      "titre": "Garorock 2027 plante 45 arbres adultes pour un festival à l’ombre",
-      "lien": "https://passion-aquitaine.ouest-france.fr/garorock-2027-arbres-ventriglisse-camping/",
-      "at": "2026-12-24T09:37:04.776Z",
-      "reseaux": {
-        "instagram": {
-          "texte": "Pas de jeunes pousses à Garorock : les 45 arbres plantés à Marmande sont déjà adultes, pour donner de l’ombre dès juin.\n⠀\nLe festival du Lot-et-Garonne ajoute des zones de fraîcheur au camping et sépare les entrées des campeurs et des non-campeurs. À garder pour l’été 2027 : ⛺ le camping ouvre le jeudi 24 juin à 9 h pour les pass 3 jours et les pass 2 jours vendredi et samedi.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Garorock #Marmande #Festival",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261224-5702eea6-1.jpg",
-          "mode": null,
-          "reponse": null,
-          "sujet": null,
-          "publieLe": "2026-12-24T07:24:03.961Z"
-        },
-        "threads": {
-          "texte": "Deux fois plus de files d’entrée au camping : Garorock a retenu la leçon de l’été 2026 🎪\nLa longue attente en plein soleil avait marqué les festivaliers. « On vous a écoutés », répondent les organisateurs, qui promettent aussi de l’ombre, une signalétique revue et le retour de la grande roue à Marmande. Et vous, qu’est-ce qui compte le plus pour bien vivre un festival en pleine chaleur ?\n@davidguetta",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261224-5702eea6-th.jpg",
-          "mode": "reponse",
-          "reponse": "🔎 Pour tout savoir : https://passion-aquitaine.ouest-france.fr/garorock-2027-arbres-ventriglisse-camping/",
-          "sujet": "Marmande",
-          "publieLe": "2026-12-24T09:37:04.776Z"
-        }
-      }
-    },
-    {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36878",
       "titre": "Des lacs de Corrèze si bas que le préfet redoute des sables mouvants",
       "lien": "https://passion-aquitaine.ouest-france.fr/lacs-correze-interdits-sables-mouvants/",
@@ -354,6 +366,16 @@
     }
   ],
   "publications": [
+    {
+      "channel": "facebook",
+      "at": "2026-12-25T07:16:27.540Z",
+      "titre": "Garorock 2027 plante 45 arbres adultes pour un festival à l’ombre",
+      "lien": "https://passion-aquitaine.ouest-france.fr/garorock-2027-arbres-ventriglisse-camping/",
+      "lienPost": "https://www.facebook.com/1720946116697936/posts/1840372464755300",
+      "format": "photo",
+      "texte": "Un ventriglisse va s’installer au camping de Garorock, pour se rafraîchir entre deux concerts 💦\nL’article en commentaire 👇🏻",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261224-5702eea6-fb.jpg?v=c3f2825b"
+    },
     {
       "channel": "threads",
       "at": "2026-12-25T06:10:42.339Z",
@@ -443,32 +465,40 @@
       "format": "reponse",
       "texte": "Deux fois plus de files d’entrée au camping : Garorock a retenu la leçon de l’été 2026 🎪\nLa longue attente en plein soleil avait marqué les festivaliers. « On vous a écoutés », répondent les organisateurs, qui promettent aussi de l’ombre, une signalétique revue et le retour de la grande roue à Marmande. Et vous, qu’est-ce qui compte le plus pour bien vivre un festival en pleine chaleur ?\n@davidguetta",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261224-5702eea6-th.jpg"
-    },
-    {
-      "channel": "facebook",
-      "at": "2026-12-24T07:36:31.109Z",
-      "titre": "Des lacs de Corrèze si bas que le préfet redoute des sables mouvants",
-      "lien": "https://passion-aquitaine.ouest-france.fr/lacs-correze-interdits-sables-mouvants/",
-      "lienPost": "https://www.facebook.com/1720946116697936/posts/1839118494880697",
-      "format": "photo",
-      "texte": "Iriez-vous marcher au bord d’un lac où l’eau peut remonter sans prévenir, comme à Neuvic ? 🥾\nL’article en commentaire 👇🏻",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261224-811a72d4-fb.jpg?v=d75dfd4e"
     }
   ],
   "file": [
     {
-      "channel": "facebook",
-      "dueAt": "2026-12-25T07:14:57.649Z",
-      "prochainPassage": "2026-12-25T07:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-24T20:23:08.836Z",
-      "raison": "le nombre de posts du jour était atteint",
-      "titre": "Garorock 2027 plante 45 arbres adultes pour un festival à l’ombre"
+      "channel": "instagram",
+      "dueAt": "2026-12-25T07:28:28.256Z",
+      "prochainPassage": "2026-12-25T08:00:00.000Z",
+      "nature": "evergreen",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Forêt des Landes : l’énigme de ces 6 000 points d’eau cachés"
     },
     {
       "channel": "bluesky",
-      "dueAt": "2026-12-25T07:29:06.818Z",
-      "prochainPassage": "2026-12-25T08:00:00.000Z",
+      "dueAt": "2026-12-25T08:07:24.475Z",
+      "prochainPassage": "2026-12-25T08:20:00.000Z",
+      "nature": "evergreen",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Forêt des Landes : l’énigme de ces 6 000 points d’eau cachés"
+    },
+    {
+      "channel": "threads",
+      "dueAt": "2026-12-25T10:27:39.978Z",
+      "prochainPassage": "2026-12-25T11:00:00.000Z",
+      "nature": "evergreen",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Forêt des Landes : l’énigme de ces 6 000 points d’eau cachés"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-25T11:23:19.658Z",
+      "prochainPassage": "2026-12-25T12:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-24T17:30:14.706Z",
       "raison": "le nombre de posts du jour était atteint",
@@ -488,9 +518,9 @@
       "dueAt": "2026-12-25T12:23:00.000Z",
       "prochainPassage": "2026-12-25T13:00:00.000Z",
       "nature": "evergreen",
-      "prevuInitialement": "2026-12-22T08:09:56.607Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Ces séismes de midi dans les Deux-Sèvres sont des tirs de mine"
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Forêt des Landes : l’énigme de ces 6 000 points d’eau cachés"
     },
     {
       "channel": "instagram",
@@ -503,44 +533,35 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-25T20:03:06.341Z",
-      "prochainPassage": "2026-12-25T20:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-19T08:06:19.360Z",
+      "dueAt": "2026-12-25T20:23:38.173Z",
+      "prochainPassage": "2026-12-25T21:00:00.000Z",
+      "nature": "evergreen",
+      "prevuInitialement": "2026-12-22T08:09:56.607Z",
       "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers"
-    },
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-26T08:04:12.334Z",
-      "prochainPassage": "2026-12-26T08:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-12T19:11:33.288Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Près de 1000 logements menacés pour finir la Sagrada Família, les riverains résistent"
-    },
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-26T12:03:43.428Z",
-      "prochainPassage": "2026-12-26T12:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-18T20:05:12.280Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine"
+      "titre": "Ces séismes de midi dans les Deux-Sèvres sont des tirs de mine"
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-26T12:13:00.429Z",
-      "prochainPassage": "2026-12-26T12:20:00.000Z",
+      "dueAt": "2026-12-26T06:32:37.550Z",
+      "prochainPassage": "2026-12-26T07:00:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": "2026-12-13T11:31:03.894Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais"
     },
     {
+      "channel": "facebook",
+      "dueAt": "2026-12-26T08:23:22.719Z",
+      "prochainPassage": "2026-12-26T09:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-19T08:06:19.360Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers"
+    },
+    {
       "channel": "instagram",
-      "dueAt": "2026-12-26T18:25:38.387Z",
-      "prochainPassage": "2026-12-26T19:00:00.000Z",
+      "dueAt": "2026-12-26T11:24:31.399Z",
+      "prochainPassage": "2026-12-26T12:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-21T12:13:45.470Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -548,8 +569,26 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-26T19:09:09.016Z",
-      "prochainPassage": "2026-12-26T19:20:00.000Z",
+      "dueAt": "2026-12-26T12:08:48.982Z",
+      "prochainPassage": "2026-12-26T12:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-12T19:11:33.288Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Près de 1000 logements menacés pour finir la Sagrada Família, les riverains résistent"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-26T20:28:20.843Z",
+      "prochainPassage": "2026-12-26T21:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-18T20:05:12.280Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-27T08:25:54.120Z",
+      "prochainPassage": "2026-12-27T09:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-16T20:03:25.545Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -557,8 +596,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-27T07:13:24.554Z",
-      "prochainPassage": "2026-12-27T07:20:00.000Z",
+      "dueAt": "2026-12-27T12:23:00.000Z",
+      "prochainPassage": "2026-12-27T13:00:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": "2026-12-12T07:34:46.566Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -566,8 +605,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-27T12:06:35.637Z",
-      "prochainPassage": "2026-12-27T12:20:00.000Z",
+      "dueAt": "2026-12-27T20:25:47.118Z",
+      "prochainPassage": "2026-12-27T21:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-20T07:24:37.538Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -577,14 +616,14 @@
   "alertes": [],
   "triInstagram": [
     {
-      "statut": "reserve",
+      "statut": "ecarte",
       "titre": "Cognac, pourquoi les vignerons boudent la prime de 10 000 euros",
       "note": 3,
       "raison": "Crise du cognac qui parle à la fierté régionale, mais sujet économique et loin du cœur de l'audience bordelaise.",
       "quand": "2026-12-22T06:30:17.000Z"
     },
     {
-      "statut": "reserve",
+      "statut": "ecarte",
       "titre": "Canon français entre les deux tours, le maire de Tarbes craint un nouveau Biarritz",
       "note": 3,
       "raison": "Sujet politique centré sur Tarbes, hors de notre zone, malgré l'écho des heurts de Biarritz.",
@@ -613,7 +652,7 @@
     }
   ],
   "mesures": {
-    "releves": 1292,
+    "releves": 1293,
     "parReseau": {
       "instagram": {
         "posts": 148,
@@ -628,8 +667,8 @@
         "interactionsMoyennes": 43.7
       },
       "threads": {
-        "posts": 157,
-        "interactionsMoyennes": 14.4
+        "posts": 158,
+        "interactionsMoyennes": 14.3
       }
     }
   },
@@ -736,7 +775,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-25T05:21:14.958Z"
+    "derniere": "2026-12-25T07:00:52.164Z"
   },
   "abonnes": {
     "instagram": {
@@ -775,7 +814,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-25T06:20:57.528Z",
+    "genereLe": "2026-12-25T07:16:33.740Z",
     "posts": 250,
     "parReseau": {
       "facebook": {
@@ -979,7 +1018,7 @@
       "threads": 70,
       "x": 7,
       "instagram": 62,
-      "facebook": 63,
+      "facebook": 64,
       "bluesky": 70
     },
     "abonnes": {
@@ -1031,31 +1070,31 @@
   },
   "couts": {
     "jour": {
-      "appels": 0,
-      "entree": 0,
-      "sortie": 0,
-      "cout": 0,
+      "appels": 4,
+      "entree": 191,
+      "sortie": 6833,
+      "cout": 0.261213,
       "cle": "2026-12-25"
     },
     "semaine": {
-      "appels": 64,
-      "entree": 166249,
-      "sortie": 63631,
-      "cout": 3.289555
+      "appels": 68,
+      "entree": 166440,
+      "sortie": 70464,
+      "cout": 3.550768
     },
     "mois": {
-      "appels": 297,
-      "entree": 2586864,
-      "sortie": 292126,
-      "cout": 17.208042999999996,
+      "appels": 301,
+      "entree": 2587055,
+      "sortie": 298959,
+      "cout": 17.469255999999998,
       "cle": "2026-12"
     },
-    "projection": 21.34,
-    "moyenneAppel": 0.0579,
+    "projection": 21.66,
+    "moyenneAppel": 0.058,
     "parModele": {
       "claude-opus-5-5": 169,
       "claude-sonnet-5-5": 121,
-      "claude-opus-5-6": 7
+      "claude-opus-5-6": 11
     },
     "serie": [
       [
@@ -1112,7 +1151,7 @@
       ],
       [
         "2026-12-25",
-        0
+        0.2612
       ]
     ],
     "depuis": "2026-09-23"

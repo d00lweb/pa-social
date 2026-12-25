@@ -148,11 +148,6 @@
   ],
   "mentionsParReseau": {
     "instagram": [
-      "ville_de_limoges",
-      "chudelimoges",
-      "chu_de_poitiers",
-      "sepansoaquitaine",
-      "universitedebordeaux",
       "prefet33",
       "observatoire_cote_aquitaine",
       "bassindarcachon",
@@ -297,7 +292,12 @@
       "villesaintyrieix",
       "stopmines87",
       "grizzlybear",
-      "brgm_fr"
+      "brgm_fr",
+      "mobhotel",
+      "kingkongliveonstage",
+      "bordeauxmetropole",
+      "villedebordeaux",
+      "visitbordeaux"
     ],
     "x": [
       "MairieAngouleme",
@@ -434,7 +434,8 @@
       "angele_vl",
       "davidguetta",
       "plbressuire",
-      "CANTtweets"
+      "CANTtweets",
+      "BxMetro"
     ],
     "threads": [
       "villedemerignac",
@@ -514,7 +515,9 @@
       "creditmutuel",
       "sncfvoyageurs",
       "ville_de_limoges",
-      "davidguetta"
+      "davidguetta",
+      "mobhotel",
+      "bordeauxmetropole"
     ],
     "bluesky": [
       "villedebordeaux.bsky.social",
@@ -583,21 +586,28 @@
       "davidguettamusic.bsky.social",
       "kneecap05.bsky.social",
       "sncf-voyageurs.bsky.social",
-      "sncfreseau.bsky.social"
+      "sncfreseau.bsky.social",
+      "bordeauxmetropole.bsky.social"
     ]
   },
   "dernieresMentions": {
     "instagram": [
-      "villesaintyrieix",
-      "stopmines87",
-      "grizzlybear",
-      "brgm_fr"
+      "mobhotel",
+      "kingkongliveonstage",
+      "bordeauxmetropole",
+      "villedebordeaux",
+      "visitbordeaux"
     ],
     "x": [
-      "CANTtweets"
+      "BxMetro"
     ],
-    "bluesky": [],
-    "threads": [],
+    "bluesky": [
+      "bordeauxmetropole.bsky.social"
+    ],
+    "threads": [
+      "mobhotel",
+      "bordeauxmetropole"
+    ],
     "facebook": []
   },
   "angles3": [
@@ -693,11 +703,11 @@
       "tag": "2026-12-08T11:05:22.769Z"
     },
     "villedebordeaux": {
-      "tag": "2026-12-23T07:27:56.353Z",
+      "tag": "2026-12-25T17:10:57.646Z",
       "invitation": "2026-12-23T07:27:56.353Z"
     },
     "visitbordeaux": {
-      "tag": "2026-12-17T07:33:21.715Z",
+      "tag": "2026-12-25T17:10:57.646Z",
       "invitation": "2026-12-09T06:06:34.149Z"
     },
     "vinsdebordeaux": {
@@ -819,8 +829,8 @@
       "invitation": "2026-12-13T18:29:14.843Z"
     },
     "bordeauxmetropole": {
-      "tag": "2026-12-23T07:27:56.353Z",
-      "invitation": "2026-12-23T07:27:56.353Z"
+      "tag": "2026-12-25T17:10:57.646Z",
+      "invitation": "2026-12-25T17:10:57.646Z"
     },
     "villedelegecapferret": {
       "tag": "2026-12-14T12:13:37.065Z",
@@ -1152,6 +1162,22 @@
     },
     "lesvitrinesdebressuire": {
       "tag": "2026-12-25T11:29:39.915Z"
+    },
+    "mobhotel": {
+      "tag": "2026-12-25T17:10:57.646Z",
+      "invitation": "2026-12-25T17:10:57.646Z"
+    },
+    "atelierkingkong": {
+      "tag": "2026-12-25T17:10:57.646Z",
+      "invitation": "2026-12-25T17:10:57.646Z"
+    },
+    "groupe_cardinal": {
+      "tag": "2026-12-25T17:10:57.646Z",
+      "invitation": "2026-12-25T17:10:57.646Z"
+    },
+    "kingkongliveonstage": {
+      "tag": "2026-12-25T17:10:57.646Z",
+      "invitation": "2026-12-25T17:10:57.646Z"
     }
   },
   "reels": {

@@ -17459,5 +17459,80 @@
       "reponse": "📖 L'article complet : https://passion-aquitaine.ouest-france.fr/cochonglier-cochon-sanglier-landes/",
       "sujet": null
     }
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36906",
+    "channel": "instagram",
+    "at": "2026-12-26T18:03:56.708Z",
+    "mediaId": "18478858702189115",
+    "titre": "Cloné en 2003, le bouquetin des Pyrénées a disparu deux fois",
+    "lien": "https://passion-aquitaine.ouest-france.fr/bouquetin-pyrenees-clone-disparu-deux-fois-2/",
+    "lienPost": "https://www.instagram.com/p/Dha8-TvjV99/",
+    "format": null,
+    "potentiel": 4,
+    "mention": true,
+    "tags": {
+      "poses": [
+        {
+          "handle": "parc_national_pyrenees",
+          "nom": "Parc national des Pyrénées",
+          "echelon": "sujet",
+          "role": "sujet",
+          "preuve": 3,
+          "abonnes": 28468,
+          "recherche": true
+        },
+        {
+          "handle": "inrae",
+          "nom": "INRAE",
+          "echelon": "sujet",
+          "role": "acteur",
+          "preuve": 3,
+          "abonnes": 39368,
+          "recherche": true
+        },
+        {
+          "handle": "ecologie_gouv",
+          "nom": "Conseil national de la protection de la nature",
+          "echelon": "sujet",
+          "role": "source",
+          "preuve": 3,
+          "abonnes": 79154
+        },
+        {
+          "handle": "pyrenees_bearnaises_tourisme",
+          "nom": "Pyrénées Béarnaises Tourisme",
+          "echelon": "commune",
+          "role": "commune",
+          "preuve": 3,
+          "abonnes": 10868,
+          "recherche": true
+        }
+      ],
+      "refuses": [],
+      "incertains": []
+    },
+    "collaborateurs": [
+      "parc_national_pyrenees",
+      "inrae",
+      "ecologie_gouv",
+      "pyrenees_bearnaises_tourisme"
+    ],
+    "apercu": {
+      "texte": "Des fragments de peau conservés dans le froid ont ramené un animal éteint à la vie, pour quelques minutes.\n⠀\nIls venaient de Celia, dernier bouquetin des Pyrénées, morte sous un arbre en 2000. Son clone n’a pas survécu, mais en vallée d’Aspe, en Béarn, 🐐 plus de cinquante bouquetins ibériques peuplaient déjà les falaises en 2022. Si vous en croisez un en randonnée, vous pouvez signaler votre observation sur le site du programme de réintroduction.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Béarn #Bouquetin #Pyrénées",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261226-5966c61a-1.jpg",
+      "mode": null,
+      "reponse": null,
+      "sujet": null
+    },
+    "invitations": {
+      "le": "2026-12-26T18:00:50.218Z",
+      "etats": {
+        "parc_national_pyrenees": "attente",
+        "inrae": "attente",
+        "ecologie_gouv": "attente",
+        "pyrenees_bearnaises_tourisme": "attente"
+      }
+    }
   }
 ]

@@ -479,7 +479,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36536",
     "channel": "facebook",
-    "dueAt": 1798460580000,
+    "dueAt": 1798486096016,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -964,7 +964,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36562",
     "channel": "facebook",
-    "dueAt": 1798489720610,
+    "dueAt": 1798398715015,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1229,7 +1229,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36582",
     "channel": "facebook",
-    "dueAt": 1798402101092,
+    "dueAt": 1798446525990,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1990,7 +1990,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36647",
     "channel": "facebook",
-    "dueAt": 1798446223258,
+    "dueAt": 1798460580000,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -3908,201 +3908,6 @@
     "nouveau": true,
     "tri": "reserve",
     "raison": "potentiel Instagram 3/5 : en réserve"
-  },
-  {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36906",
-    "channel": "instagram",
-    "dueAt": 1798308202168,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "Cloné en 2003, le bouquetin des Pyrénées a disparu deux fois",
-      "link": "https://passion-aquitaine.ouest-france.fr/bouquetin-pyrenees-clone-disparu-deux-fois-2/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36906",
-      "pubDate": "Sat, 26 Dec 2026 06:30:19 +0000",
-      "date": 1798266619000,
-      "categories": [
-        "Animaux",
-        "Nature",
-        "Pyrénées-Atlantiques"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/bouquetin-iberique-pyrenees.jpg",
-      "description": "Cloné en 2003, le bouquetin des Pyrénées n’a vécu que quelques minutes. En vallée d’Aspe, son cousin ibérique a pris la relève."
-    },
-    "dossier": {
-      "nature": "evergreen",
-      "sensible": false,
-      "perime": "",
-      "rubrique": "Béarn",
-      "visuel": {
-        "titre": "Cloné en 2003, le bouquetin des Pyrénées a disparu deux fois",
-        "surlignage": "bouquetin des Pyrénées",
-        "description": "Le clone du dernier bouquetin des Pyrénées n’a vécu que quelques minutes. En vallée d’Aspe, des cousins venus d’Espagne ont repris les falaises, et des cabris y naissent chaque année.",
-        "texte_alternatif": "Le bouquetin a retrouvé les falaises de la vallée d’Aspe, en Béarn, grâce à des cousins ibériques. La sous-espèce des Pyrénées, elle, s’est éteinte malgré la naissance d’un clone en 2003.",
-        "essentiel": [
-          {
-            "gros": "600 individus",
-            "texte": "la population estimée de bouquetins dans les Pyrénées françaises en 2024"
-          },
-          {
-            "gros": "285 embryons",
-            "texte": "reconstitués dans une seule expérience pour cloner le bouquetin Celia"
-          },
-          {
-            "gros": "1910",
-            "texte": "les deux derniers bouquetins du versant français tués près du lac de Gaube"
-          }
-        ],
-        "sujet": "Le retour du bouquetin dans les Pyrénées",
-        "accroche": "Celia, la dernière de sa sous-espèce, a vécu seule en Aragon jusqu’à ce qu’un arbre s’abatte sur elle."
-      },
-      "entites": [
-        {
-          "nom": "Parc national des Pyrénées",
-          "role": "acteur",
-          "type": "organisation"
-        },
-        {
-          "nom": "Accous",
-          "role": "sujet",
-          "type": "lieu"
-        },
-        {
-          "nom": "vallée d’Aspe",
-          "role": "sujet",
-          "type": "lieu"
-        },
-        {
-          "nom": "Inrae",
-          "role": "acteur",
-          "type": "organisation"
-        },
-        {
-          "nom": "Conseil national de la protection de la nature",
-          "role": "source",
-          "type": "organisation"
-        },
-        {
-          "nom": "préfecture d’Occitanie",
-          "role": "source",
-          "type": "organisation"
-        },
-        {
-          "nom": "Cauterets",
-          "role": "theme",
-          "type": "lieu"
-        },
-        {
-          "nom": "Gavarnie-Gèdre",
-          "role": "theme",
-          "type": "lieu"
-        }
-      ],
-      "domaines": [
-        "faune",
-        "biodiversité",
-        "montagne"
-      ],
-      "tags": {
-        "ton": "normal",
-        "commune": true,
-        "tourisme": true
-      },
-      "comptes_theme": [
-        "parc_national_pyrenees",
-        "pyrenees_bearnaises_tourisme"
-      ],
-      "lieu": null,
-      "instagram": {
-        "texte": "Des fragments de peau conservés dans le froid ont ramené un animal éteint à la vie, pour quelques minutes.\nIls venaient de Celia, dernier bouquetin des Pyrénées, morte sous un arbre en 2000. Son clone n’a pas survécu, mais en vallée d’Aspe, en Béarn, 🐐 plus de cinquante bouquetins ibériques peuplaient déjà les falaises en 2022. Si vous en croisez un en randonnée, vous pouvez signaler votre observation sur le site du programme de réintroduction.",
-        "hashtags": [
-          "#Béarn",
-          "#Bouquetin",
-          "#Pyrénées"
-        ]
-      },
-      "instagram_potentiel": {
-        "note": 4,
-        "raison": "Un fait étonnant qui se dit en une phrase, avec un animal sauvage revenu dans les montagnes proches de Pau."
-      },
-      "facebook": {
-        "texte": "Au-dessus d’Accous, des cabris naissent là où le bouquetin manquait depuis plus d’un siècle ⛰️"
-      },
-      "bluesky": {
-        "texte": "🧬 Peut-on vraiment ressusciter une espèce disparue ? Un ADN congelé l’a permis pour le bouquetin des Pyrénées, le temps d’un souffle. En Béarn, le retour durable de l’animal tient à une méthode plus ancienne : la réintroduction.",
-        "hashtag": "#Béarn"
-      },
-      "threads": {
-        "texte": "285 embryons reconstitués dans une seule expérience, et un unique cabri né au bout de l’aventure 🔬 C’était le clone de Celia, dernier bouquetin des Pyrénées. Une malformation des poumons l’a emporté en moins d’une heure. Aujourd’hui, ce sont ses cousins ibériques, issus d’une sierra proche de Madrid, qui peuplent la vallée d’Aspe. Vous en avez déjà aperçu en randonnée ?",
-        "sujet": "Pyrénées"
-      },
-      "x": {
-        "texte": "En vallée d’Aspe, les bouquetins sont revenus grâce à une quarantaine d’animaux lâchés à Accous entre 2019 et 2021. Leur point faible : 🏔️ une même sierra d’origine, donc peu de diversité génétique."
-      },
-      "source": "ia",
-      "promptVersion": 21,
-      "model": "claude-opus-5-6",
-      "usage": {
-        "input": 73,
-        "output": 3853
-      },
-      "angles": {
-        "instagram": "détail méconnu",
-        "facebook": "image évocatrice",
-        "bluesky": "question intrigante",
-        "threads": "chiffre ou fait marquant en tête",
-        "x": "lieu en tête"
-      },
-      "lieuSource": {
-        "precis": "Vallée d’Aspe",
-        "ville": "Accous",
-        "departement": "Pyrénées-Atlantiques"
-      },
-      "lieuNom": "Vallée d’Aspe",
-      "commune": "Accous",
-      "comptes": {
-        "instagram": [
-          {
-            "nom": "Parc national des Pyrénées",
-            "handle": "parc_national_pyrenees",
-            "abonnes": 28458,
-            "preuve": 3,
-            "role": "acteur",
-            "echelon": "sujet",
-            "type": "organisation",
-            "inviter": 1
-          },
-          {
-            "nom": "Conseil national de la protection de la nature",
-            "handle": "ecologie_gouv",
-            "abonnes": 79154,
-            "preuve": 3,
-            "role": "source",
-            "echelon": "sujet",
-            "type": "organisation",
-            "inviter": 2
-          },
-          {
-            "handle": "pyrenees_bearnaises_tourisme",
-            "nom": "Pyrénées béarnaises (Haut-Béarn)",
-            "abonnes": null,
-            "preuve": 3,
-            "role": "theme",
-            "echelon": "theme",
-            "thematique": true,
-            "theme": "bearn",
-            "inviter": 3
-          }
-        ],
-        "x": [],
-        "bluesky": [],
-        "threads": [],
-        "facebook": []
-      },
-      "comptesV": 5
-    },
-    "previewSent": false,
-    "tri": "garde"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36906",

@@ -2,7 +2,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
     "channel": "instagram",
-    "dueAt": 1798374508923,
+    "dueAt": 1798352844887,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -241,7 +241,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
     "channel": "facebook",
-    "dueAt": 1798486379288,
+    "dueAt": 1798529282397,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -479,7 +479,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36536",
     "channel": "facebook",
-    "dueAt": 1798402094387,
+    "dueAt": 1798441589137,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -800,7 +800,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36591",
     "channel": "facebook",
-    "dueAt": 1798459584682,
+    "dueAt": 1798484686451,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -964,7 +964,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36562",
     "channel": "facebook",
-    "dueAt": 1798442986359,
+    "dueAt": 1798460077251,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1229,7 +1229,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36582",
     "channel": "facebook",
-    "dueAt": 1798358629533,
+    "dueAt": 1798373247774,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1447,7 +1447,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
     "channel": "instagram",
-    "dueAt": 1798395130677,
+    "dueAt": 1798370995308,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1719,7 +1719,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
     "channel": "facebook",
-    "dueAt": 1798529465664,
+    "dueAt": 1798546980000,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1990,7 +1990,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36647",
     "channel": "facebook",
-    "dueAt": 1798373222058,
+    "dueAt": 1798403344569,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2586,7 +2586,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36883",
     "channel": "bluesky",
-    "dueAt": 1798308540165,
+    "dueAt": 1798356411448,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -3526,7 +3526,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36859",
     "channel": "facebook",
-    "dueAt": 1798315615371,
+    "dueAt": 1798355070691,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -4107,7 +4107,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36906",
     "channel": "bluesky",
-    "dueAt": 1798287199146,
+    "dueAt": 1798309778449,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -4301,7 +4301,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36906",
     "channel": "facebook",
-    "dueAt": 1798286971029,
+    "dueAt": 1798315424307,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -4495,7 +4495,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36906",
     "channel": "threads",
-    "dueAt": 1798288264883,
+    "dueAt": 1798355329891,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -4684,7 +4684,9 @@
       },
       "comptesV": 5
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1798288264883,
+    "raison": "le nombre de posts du jour était atteint"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36952",
@@ -4834,294 +4836,8 @@
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36952",
-    "channel": "bluesky",
-    "dueAt": 1798272197711,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "Ce village girondin perd l’ADSL fin janvier, les voleurs de câbles n’ont pas attendu",
-      "link": "https://passion-aquitaine.ouest-france.fr/vols-cables-orange-gornac-gironde/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36952",
-      "pubDate": "Sat, 26 Dec 2026 07:02:22 +0000",
-      "date": 1798268542000,
-      "categories": [
-        "Actus",
-        "Gironde"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/cables-cuivre-coupes-gornac.jpg",
-      "description": "Après les vols de câbles Orange à Gornac, la réparation peut tarder, et l’aide de l’État pour passer à la fibre s’arrête le 31 janvier."
-    },
-    "dossier": {
-      "nature": "actu_chaude",
-      "sensible": false,
-      "perime": "2027-01-31",
-      "rubrique": "Gironde",
-      "visuel": {
-        "titre": "Ce village girondin perd l’ADSL fin janvier, les voleurs de câbles n’ont pas attendu",
-        "surlignage": "voleurs de câbles",
-        "description": "À Gornac, des vols de câbles Orange menacent de couper téléphone et internet avant l’arrêt du réseau cuivre. Passer à la fibre peut prendre des mois, et l’aide de l’État s’arrête le 31 janvier.",
-        "texte_alternatif": "Des câbles téléphoniques en cuivre d’Orange ont été volés à Gornac, un village de l’Entre-deux-Mers, en Gironde, à quelques semaines de la fin de l’ADSL dans la commune.",
-        "essentiel": [
-          {
-            "gros": "Quatre foyers",
-            "texte": "touchés par les vols de câbles téléphoniques à Gornac, selon le maire"
-          },
-          {
-            "gros": "400 à 1 200 €",
-            "texte": "d’aide de l’État, sous conditions, si le raccordement à la fibre échoue"
-          },
-          {
-            "gros": "44 communes",
-            "texte": "de Gironde, dont Gornac, doivent perdre l’ADSL le 31 janvier 2027"
-          }
-        ],
-        "sujet": "Vols de câbles Orange et fin de l’ADSL à Gornac",
-        "accroche": "Un camion, un enrouleur : les voleurs peuvent repartir avec 500 mètres à 1,5 km de câble, selon Orange."
-      },
-      "entites": [
-        {
-          "nom": "Gornac",
-          "role": "sujet",
-          "type": "organisation"
-        },
-        {
-          "nom": "Orange",
-          "role": "acteur",
-          "type": "organisation"
-        },
-        {
-          "nom": "Gironde Haut Méga",
-          "role": "source",
-          "type": "organisation"
-        },
-        {
-          "nom": "Arcep",
-          "role": "source",
-          "type": "organisation"
-        },
-        {
-          "nom": "Marcellin Dupart",
-          "role": "acteur",
-          "type": "elu"
-        }
-      ],
-      "domaines": [
-        "fibre",
-        "télécommunication",
-        "numérique"
-      ],
-      "tags": {
-        "ton": "normal",
-        "commune": true,
-        "tourisme": false
-      },
-      "comptes_theme": [],
-      "lieu": null,
-      "instagram": {
-        "texte": "Un camion, un enrouleur, et la ligne téléphonique s’en va, tirée par le véhicule 🚚\nÀ Gornac, en Gironde, des vols de câbles Orange menacent les derniers abonnés à l’ADSL, qui doit s’arrêter le 31 janvier 2027. À garder pour un proche encore sur le cuivre : la mairie aide gratuitement aux démarches le lundi matin, sur rendez-vous au 05 56 61 96 15.",
-        "hashtags": [
-          "#Gornac",
-          "#Gironde",
-          "#FinDuCuivre"
-        ]
-      },
-      "instagram_potentiel": {
-        "note": 3,
-        "raison": "La fin de l’ADSL touche le quotidien en Gironde, mais le sujet reste centré sur un petit village et quelques foyers."
-      },
-      "facebook": {
-        "texte": "Comment garder sa téléassistance quand des voleurs emportent les câbles du téléphone à Gornac ? ☎️"
-      },
-      "bluesky": {
-        "texte": "2 200 vols de câbles en France entre janvier et août, selon Orange : 22 % de plus qu’un an plus tôt. À Gornac, en Gironde, les gendarmes sont intervenus quatre fois en quinze jours, d’après le maire 🔌",
-        "hashtag": "#Gironde"
-      },
-      "threads": {
-        "texte": "🏡 Gornac, 450 habitants, dans l’Entre-deux-Mers. Presque toutes les maisons y sont déjà équipées pour la fibre, mais ceux qui ont gardé l’ancienne ligne peuvent perdre d’un coup le fixe et internet, parce que des câbles ont encore été volés. La mairie demande de penser aux voisins âgés ou isolés, surtout s’ils ont une téléassistance.",
-        "sujet": "Gironde"
-      },
-      "x": {
-        "texte": "Même éteint, le vieux réseau téléphonique gardera de quoi tenter les voleurs : son cuivre 📞 À Gornac, en Gironde, l’ADSL s’arrête le 31 janvier, mais aucun texte ne fixe de date pour retirer les câbles d’Orange."
-      },
-      "source": "ia",
-      "promptVersion": 21,
-      "model": "claude-opus-5-6",
-      "usage": {
-        "input": 4,
-        "output": 3186
-      },
-      "angles": {
-        "instagram": "image évocatrice",
-        "facebook": "question intrigante",
-        "bluesky": "chiffre ou fait marquant en tête",
-        "threads": "lieu en tête",
-        "x": "effet de surprise"
-      },
-      "lieuSource": {
-        "precis": "",
-        "ville": "Gornac",
-        "departement": "Gironde"
-      },
-      "lieuNom": "Gornac",
-      "commune": "Gornac",
-      "comptes": {
-        "instagram": [],
-        "x": [],
-        "bluesky": [],
-        "threads": [],
-        "facebook": []
-      },
-      "comptesV": 5
-    },
-    "previewSent": false
-  },
-  {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36952",
-    "channel": "facebook",
-    "dueAt": 1798272410685,
-    "status": "pending",
-    "attempts": 0,
-    "article": {
-      "title": "Ce village girondin perd l’ADSL fin janvier, les voleurs de câbles n’ont pas attendu",
-      "link": "https://passion-aquitaine.ouest-france.fr/vols-cables-orange-gornac-gironde/",
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36952",
-      "pubDate": "Sat, 26 Dec 2026 07:02:22 +0000",
-      "date": 1798268542000,
-      "categories": [
-        "Actus",
-        "Gironde"
-      ],
-      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/cables-cuivre-coupes-gornac.jpg",
-      "description": "Après les vols de câbles Orange à Gornac, la réparation peut tarder, et l’aide de l’État pour passer à la fibre s’arrête le 31 janvier."
-    },
-    "dossier": {
-      "nature": "actu_chaude",
-      "sensible": false,
-      "perime": "2027-01-31",
-      "rubrique": "Gironde",
-      "visuel": {
-        "titre": "Ce village girondin perd l’ADSL fin janvier, les voleurs de câbles n’ont pas attendu",
-        "surlignage": "voleurs de câbles",
-        "description": "À Gornac, des vols de câbles Orange menacent de couper téléphone et internet avant l’arrêt du réseau cuivre. Passer à la fibre peut prendre des mois, et l’aide de l’État s’arrête le 31 janvier.",
-        "texte_alternatif": "Des câbles téléphoniques en cuivre d’Orange ont été volés à Gornac, un village de l’Entre-deux-Mers, en Gironde, à quelques semaines de la fin de l’ADSL dans la commune.",
-        "essentiel": [
-          {
-            "gros": "Quatre foyers",
-            "texte": "touchés par les vols de câbles téléphoniques à Gornac, selon le maire"
-          },
-          {
-            "gros": "400 à 1 200 €",
-            "texte": "d’aide de l’État, sous conditions, si le raccordement à la fibre échoue"
-          },
-          {
-            "gros": "44 communes",
-            "texte": "de Gironde, dont Gornac, doivent perdre l’ADSL le 31 janvier 2027"
-          }
-        ],
-        "sujet": "Vols de câbles Orange et fin de l’ADSL à Gornac",
-        "accroche": "Un camion, un enrouleur : les voleurs peuvent repartir avec 500 mètres à 1,5 km de câble, selon Orange."
-      },
-      "entites": [
-        {
-          "nom": "Gornac",
-          "role": "sujet",
-          "type": "organisation"
-        },
-        {
-          "nom": "Orange",
-          "role": "acteur",
-          "type": "organisation"
-        },
-        {
-          "nom": "Gironde Haut Méga",
-          "role": "source",
-          "type": "organisation"
-        },
-        {
-          "nom": "Arcep",
-          "role": "source",
-          "type": "organisation"
-        },
-        {
-          "nom": "Marcellin Dupart",
-          "role": "acteur",
-          "type": "elu"
-        }
-      ],
-      "domaines": [
-        "fibre",
-        "télécommunication",
-        "numérique"
-      ],
-      "tags": {
-        "ton": "normal",
-        "commune": true,
-        "tourisme": false
-      },
-      "comptes_theme": [],
-      "lieu": null,
-      "instagram": {
-        "texte": "Un camion, un enrouleur, et la ligne téléphonique s’en va, tirée par le véhicule 🚚\nÀ Gornac, en Gironde, des vols de câbles Orange menacent les derniers abonnés à l’ADSL, qui doit s’arrêter le 31 janvier 2027. À garder pour un proche encore sur le cuivre : la mairie aide gratuitement aux démarches le lundi matin, sur rendez-vous au 05 56 61 96 15.",
-        "hashtags": [
-          "#Gornac",
-          "#Gironde",
-          "#FinDuCuivre"
-        ]
-      },
-      "instagram_potentiel": {
-        "note": 3,
-        "raison": "La fin de l’ADSL touche le quotidien en Gironde, mais le sujet reste centré sur un petit village et quelques foyers."
-      },
-      "facebook": {
-        "texte": "Comment garder sa téléassistance quand des voleurs emportent les câbles du téléphone à Gornac ? ☎️"
-      },
-      "bluesky": {
-        "texte": "2 200 vols de câbles en France entre janvier et août, selon Orange : 22 % de plus qu’un an plus tôt. À Gornac, en Gironde, les gendarmes sont intervenus quatre fois en quinze jours, d’après le maire 🔌",
-        "hashtag": "#Gironde"
-      },
-      "threads": {
-        "texte": "🏡 Gornac, 450 habitants, dans l’Entre-deux-Mers. Presque toutes les maisons y sont déjà équipées pour la fibre, mais ceux qui ont gardé l’ancienne ligne peuvent perdre d’un coup le fixe et internet, parce que des câbles ont encore été volés. La mairie demande de penser aux voisins âgés ou isolés, surtout s’ils ont une téléassistance.",
-        "sujet": "Gironde"
-      },
-      "x": {
-        "texte": "Même éteint, le vieux réseau téléphonique gardera de quoi tenter les voleurs : son cuivre 📞 À Gornac, en Gironde, l’ADSL s’arrête le 31 janvier, mais aucun texte ne fixe de date pour retirer les câbles d’Orange."
-      },
-      "source": "ia",
-      "promptVersion": 21,
-      "model": "claude-opus-5-6",
-      "usage": {
-        "input": 4,
-        "output": 3186
-      },
-      "angles": {
-        "instagram": "image évocatrice",
-        "facebook": "question intrigante",
-        "bluesky": "chiffre ou fait marquant en tête",
-        "threads": "lieu en tête",
-        "x": "effet de surprise"
-      },
-      "lieuSource": {
-        "precis": "",
-        "ville": "Gornac",
-        "departement": "Gironde"
-      },
-      "lieuNom": "Gornac",
-      "commune": "Gornac",
-      "comptes": {
-        "instagram": [],
-        "x": [],
-        "bluesky": [],
-        "threads": [],
-        "facebook": []
-      },
-      "comptesV": 5
-    },
-    "previewSent": false
-  },
-  {
-    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36952",
     "channel": "threads",
-    "dueAt": 1798276281580,
+    "dueAt": 1798283209145,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -5252,6 +4968,739 @@
       "commune": "Gornac",
       "comptes": {
         "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36934",
+    "channel": "instagram",
+    "dueAt": 1798273559581,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "15 000 logements de Nouvelle-Aquitaine quittent le statut de passoire thermique sans travaux",
+      "link": "https://passion-aquitaine.ouest-france.fr/dpe-2027-passoires-nouvelle-aquitaine-sans-travaux/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36934",
+      "pubDate": "Sat, 26 Dec 2026 07:30:13 +0000",
+      "date": 1798270213000,
+      "categories": [
+        "Actus",
+        "Gironde",
+        "Nouvelle Aquitaine"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/bordeaux-dpe.jpg",
+      "description": "Au 1er janvier 2027, le DPE compte l’électricité 1,7 au lieu de 1,9. Résultat, 15 000 logements de Nouvelle-Aquitaine quittent les passoires."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "perime": "",
+      "rubrique": "Nouvelle-Aquitaine",
+      "visuel": {
+        "titre": "15 000 logements quittent le statut de passoire thermique sans travaux",
+        "surlignage": "15 000 logements",
+        "description": "Le 1er janvier 2027, le DPE change de calcul pour les logements chauffés à l’électricité. Certains bailleurs retrouvent le droit de louer. La Gironde efface à elle seule 3 262 passoires.",
+        "texte_alternatif": "Des logements de Nouvelle-Aquitaine, comme une partie de ceux de Bordeaux, vont changer de classe énergétique au 1er janvier 2027, sans travaux, grâce au nouveau calcul du DPE.",
+        "essentiel": [
+          {
+            "gros": "174 277",
+            "texte": "diagnostics DPE changent de lettre dans la région, soit environ un sur huit"
+          },
+          {
+            "gros": "1,7",
+            "texte": "le nouveau coefficient de l’électricité dans le DPE, contre 1,9 en 2026"
+          },
+          {
+            "gros": "Gratuite",
+            "texte": "l’attestation de nouvelle étiquette DPE, à télécharger auprès de l’Ademe"
+          }
+        ],
+        "sujet": "DPE 2027 : l’étiquette des logements électriques",
+        "accroche": "Un studio classé G peut redevenir louable, alors qu’il consomme exactement autant d’énergie qu’avant."
+      },
+      "entites": [
+        {
+          "nom": "Ademe",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "MonsieurDPE",
+          "role": "source",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "logement",
+        "immobilier",
+        "énergie"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "anil_officiel",
+        "fnaim_officiel",
+        "francerenov_officiel",
+        "fondationpourlelogement"
+      ],
+      "lieu": {
+        "id": "115838035093755",
+        "nom": "Bordeaux",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "Un studio interdit à la location peut-il redevenir louable sans le moindre chantier ?\nOui, dès le 1er janvier 2027, s’il est chauffé à l’électricité et que son DPE passe de G à F, au moins jusqu’en 2028. En Nouvelle-Aquitaine, plus de 15 000 logements sortent des passoires thermiques, dont 3 262 en Gironde. À garder : l’attestation de nouvelle étiquette se télécharge gratuitement sur l’Observatoire DPE-Audit de l’Ademe, avec le numéro de votre DPE 🔑",
+        "hashtags": [
+          "#NouvelleAquitaine",
+          "#DPE",
+          "#Logement"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 4,
+        "raison": "Une décision qui touche directement le logement et le porte-monnaie des propriétaires et locataires, Gironde en tête, avec un paradoxe facile à raconter."
+      },
+      "facebook": {
+        "texte": "174 277 diagnostics énergétiques changent de lettre dans la région, sans une seule fenêtre remplacée 🪟"
+      },
+      "bluesky": {
+        "texte": "En Gironde, 3 262 logements sortent des passoires thermiques grâce au nouveau calcul du DPE ⚡ En Creuse, seuls 508 y échappent : près d’un logement diagnostiqué sur trois y restera classé F ou G après le 1er janvier 2027.",
+        "hashtag": "#Gironde"
+      },
+      "threads": {
+        "texte": "Mêmes murs, même chauffage, même consommation, et pourtant une autre lettre sur le DPE. Au 1er janvier 2027, l’électricité y sera comptée avec un coefficient de 1,7 au lieu de 1,9. Résultat en Charente-Maritime : 📊 un diagnostic sur six change de classe. La facture des occupants, elle, ne baisse pas pour autant.",
+        "sujet": "Logement"
+      },
+      "x": {
+        "texte": "Logement chauffé à l’électricité : votre étiquette DPE peut gagner une lettre au 1er janvier 2027, sans travaux ni nouvelle visite. L’Ademe délivre l’attestation gratuitement en ligne, avec le numéro du diagnostic 📄"
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 4,
+        "output": 3613
+      },
+      "angles": {
+        "instagram": "question intrigante",
+        "facebook": "chiffre ou fait marquant en tête",
+        "bluesky": "lieu en tête",
+        "threads": "effet de surprise",
+        "x": "bénéfice pour le lecteur"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Bordeaux",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Bordeaux",
+      "commune": "Bordeaux",
+      "comptes": {
+        "instagram": [
+          {
+            "handle": "anil_officiel",
+            "nom": "ANIL (réseau des ADIL)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "immobilier-et-logement",
+            "nonInvite": true
+          },
+          {
+            "handle": "fnaim_officiel",
+            "nom": "FNAIM",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "immobilier-et-logement",
+            "nonInvite": true
+          },
+          {
+            "handle": "francerenov_officiel",
+            "nom": "France Rénov' (Anah)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "immobilier-et-logement",
+            "nonInvite": true
+          },
+          {
+            "handle": "fondationpourlelogement",
+            "nom": "Fondation pour le logement (ex-Abbé Pierre)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "immobilier-et-logement",
+            "inviter": 1
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false,
+    "tri": "garde"
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36934",
+    "channel": "bluesky",
+    "dueAt": 1798281143704,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "15 000 logements de Nouvelle-Aquitaine quittent le statut de passoire thermique sans travaux",
+      "link": "https://passion-aquitaine.ouest-france.fr/dpe-2027-passoires-nouvelle-aquitaine-sans-travaux/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36934",
+      "pubDate": "Sat, 26 Dec 2026 07:30:13 +0000",
+      "date": 1798270213000,
+      "categories": [
+        "Actus",
+        "Gironde",
+        "Nouvelle Aquitaine"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/bordeaux-dpe.jpg",
+      "description": "Au 1er janvier 2027, le DPE compte l’électricité 1,7 au lieu de 1,9. Résultat, 15 000 logements de Nouvelle-Aquitaine quittent les passoires."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "perime": "",
+      "rubrique": "Nouvelle-Aquitaine",
+      "visuel": {
+        "titre": "15 000 logements quittent le statut de passoire thermique sans travaux",
+        "surlignage": "15 000 logements",
+        "description": "Le 1er janvier 2027, le DPE change de calcul pour les logements chauffés à l’électricité. Certains bailleurs retrouvent le droit de louer. La Gironde efface à elle seule 3 262 passoires.",
+        "texte_alternatif": "Des logements de Nouvelle-Aquitaine, comme une partie de ceux de Bordeaux, vont changer de classe énergétique au 1er janvier 2027, sans travaux, grâce au nouveau calcul du DPE.",
+        "essentiel": [
+          {
+            "gros": "174 277",
+            "texte": "diagnostics DPE changent de lettre dans la région, soit environ un sur huit"
+          },
+          {
+            "gros": "1,7",
+            "texte": "le nouveau coefficient de l’électricité dans le DPE, contre 1,9 en 2026"
+          },
+          {
+            "gros": "Gratuite",
+            "texte": "l’attestation de nouvelle étiquette DPE, à télécharger auprès de l’Ademe"
+          }
+        ],
+        "sujet": "DPE 2027 : l’étiquette des logements électriques",
+        "accroche": "Un studio classé G peut redevenir louable, alors qu’il consomme exactement autant d’énergie qu’avant."
+      },
+      "entites": [
+        {
+          "nom": "Ademe",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "MonsieurDPE",
+          "role": "source",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "logement",
+        "immobilier",
+        "énergie"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "anil_officiel",
+        "fnaim_officiel",
+        "francerenov_officiel",
+        "fondationpourlelogement"
+      ],
+      "lieu": {
+        "id": "115838035093755",
+        "nom": "Bordeaux",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "Un studio interdit à la location peut-il redevenir louable sans le moindre chantier ?\nOui, dès le 1er janvier 2027, s’il est chauffé à l’électricité et que son DPE passe de G à F, au moins jusqu’en 2028. En Nouvelle-Aquitaine, plus de 15 000 logements sortent des passoires thermiques, dont 3 262 en Gironde. À garder : l’attestation de nouvelle étiquette se télécharge gratuitement sur l’Observatoire DPE-Audit de l’Ademe, avec le numéro de votre DPE 🔑",
+        "hashtags": [
+          "#NouvelleAquitaine",
+          "#DPE",
+          "#Logement"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 4,
+        "raison": "Une décision qui touche directement le logement et le porte-monnaie des propriétaires et locataires, Gironde en tête, avec un paradoxe facile à raconter."
+      },
+      "facebook": {
+        "texte": "174 277 diagnostics énergétiques changent de lettre dans la région, sans une seule fenêtre remplacée 🪟"
+      },
+      "bluesky": {
+        "texte": "En Gironde, 3 262 logements sortent des passoires thermiques grâce au nouveau calcul du DPE ⚡ En Creuse, seuls 508 y échappent : près d’un logement diagnostiqué sur trois y restera classé F ou G après le 1er janvier 2027.",
+        "hashtag": "#Gironde"
+      },
+      "threads": {
+        "texte": "Mêmes murs, même chauffage, même consommation, et pourtant une autre lettre sur le DPE. Au 1er janvier 2027, l’électricité y sera comptée avec un coefficient de 1,7 au lieu de 1,9. Résultat en Charente-Maritime : 📊 un diagnostic sur six change de classe. La facture des occupants, elle, ne baisse pas pour autant.",
+        "sujet": "Logement"
+      },
+      "x": {
+        "texte": "Logement chauffé à l’électricité : votre étiquette DPE peut gagner une lettre au 1er janvier 2027, sans travaux ni nouvelle visite. L’Ademe délivre l’attestation gratuitement en ligne, avec le numéro du diagnostic 📄"
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 4,
+        "output": 3613
+      },
+      "angles": {
+        "instagram": "question intrigante",
+        "facebook": "chiffre ou fait marquant en tête",
+        "bluesky": "lieu en tête",
+        "threads": "effet de surprise",
+        "x": "bénéfice pour le lecteur"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Bordeaux",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Bordeaux",
+      "commune": "Bordeaux",
+      "comptes": {
+        "instagram": [
+          {
+            "handle": "anil_officiel",
+            "nom": "ANIL (réseau des ADIL)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "immobilier-et-logement",
+            "nonInvite": true
+          },
+          {
+            "handle": "fnaim_officiel",
+            "nom": "FNAIM",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "immobilier-et-logement",
+            "nonInvite": true
+          },
+          {
+            "handle": "francerenov_officiel",
+            "nom": "France Rénov' (Anah)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "immobilier-et-logement",
+            "nonInvite": true
+          },
+          {
+            "handle": "fondationpourlelogement",
+            "nom": "Fondation pour le logement (ex-Abbé Pierre)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "immobilier-et-logement",
+            "inviter": 1
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36934",
+    "channel": "facebook",
+    "dueAt": 1798284244575,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "15 000 logements de Nouvelle-Aquitaine quittent le statut de passoire thermique sans travaux",
+      "link": "https://passion-aquitaine.ouest-france.fr/dpe-2027-passoires-nouvelle-aquitaine-sans-travaux/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36934",
+      "pubDate": "Sat, 26 Dec 2026 07:30:13 +0000",
+      "date": 1798270213000,
+      "categories": [
+        "Actus",
+        "Gironde",
+        "Nouvelle Aquitaine"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/bordeaux-dpe.jpg",
+      "description": "Au 1er janvier 2027, le DPE compte l’électricité 1,7 au lieu de 1,9. Résultat, 15 000 logements de Nouvelle-Aquitaine quittent les passoires."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "perime": "",
+      "rubrique": "Nouvelle-Aquitaine",
+      "visuel": {
+        "titre": "15 000 logements quittent le statut de passoire thermique sans travaux",
+        "surlignage": "15 000 logements",
+        "description": "Le 1er janvier 2027, le DPE change de calcul pour les logements chauffés à l’électricité. Certains bailleurs retrouvent le droit de louer. La Gironde efface à elle seule 3 262 passoires.",
+        "texte_alternatif": "Des logements de Nouvelle-Aquitaine, comme une partie de ceux de Bordeaux, vont changer de classe énergétique au 1er janvier 2027, sans travaux, grâce au nouveau calcul du DPE.",
+        "essentiel": [
+          {
+            "gros": "174 277",
+            "texte": "diagnostics DPE changent de lettre dans la région, soit environ un sur huit"
+          },
+          {
+            "gros": "1,7",
+            "texte": "le nouveau coefficient de l’électricité dans le DPE, contre 1,9 en 2026"
+          },
+          {
+            "gros": "Gratuite",
+            "texte": "l’attestation de nouvelle étiquette DPE, à télécharger auprès de l’Ademe"
+          }
+        ],
+        "sujet": "DPE 2027 : l’étiquette des logements électriques",
+        "accroche": "Un studio classé G peut redevenir louable, alors qu’il consomme exactement autant d’énergie qu’avant."
+      },
+      "entites": [
+        {
+          "nom": "Ademe",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "MonsieurDPE",
+          "role": "source",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "logement",
+        "immobilier",
+        "énergie"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "anil_officiel",
+        "fnaim_officiel",
+        "francerenov_officiel",
+        "fondationpourlelogement"
+      ],
+      "lieu": {
+        "id": "115838035093755",
+        "nom": "Bordeaux",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "Un studio interdit à la location peut-il redevenir louable sans le moindre chantier ?\nOui, dès le 1er janvier 2027, s’il est chauffé à l’électricité et que son DPE passe de G à F, au moins jusqu’en 2028. En Nouvelle-Aquitaine, plus de 15 000 logements sortent des passoires thermiques, dont 3 262 en Gironde. À garder : l’attestation de nouvelle étiquette se télécharge gratuitement sur l’Observatoire DPE-Audit de l’Ademe, avec le numéro de votre DPE 🔑",
+        "hashtags": [
+          "#NouvelleAquitaine",
+          "#DPE",
+          "#Logement"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 4,
+        "raison": "Une décision qui touche directement le logement et le porte-monnaie des propriétaires et locataires, Gironde en tête, avec un paradoxe facile à raconter."
+      },
+      "facebook": {
+        "texte": "174 277 diagnostics énergétiques changent de lettre dans la région, sans une seule fenêtre remplacée 🪟"
+      },
+      "bluesky": {
+        "texte": "En Gironde, 3 262 logements sortent des passoires thermiques grâce au nouveau calcul du DPE ⚡ En Creuse, seuls 508 y échappent : près d’un logement diagnostiqué sur trois y restera classé F ou G après le 1er janvier 2027.",
+        "hashtag": "#Gironde"
+      },
+      "threads": {
+        "texte": "Mêmes murs, même chauffage, même consommation, et pourtant une autre lettre sur le DPE. Au 1er janvier 2027, l’électricité y sera comptée avec un coefficient de 1,7 au lieu de 1,9. Résultat en Charente-Maritime : 📊 un diagnostic sur six change de classe. La facture des occupants, elle, ne baisse pas pour autant.",
+        "sujet": "Logement"
+      },
+      "x": {
+        "texte": "Logement chauffé à l’électricité : votre étiquette DPE peut gagner une lettre au 1er janvier 2027, sans travaux ni nouvelle visite. L’Ademe délivre l’attestation gratuitement en ligne, avec le numéro du diagnostic 📄"
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 4,
+        "output": 3613
+      },
+      "angles": {
+        "instagram": "question intrigante",
+        "facebook": "chiffre ou fait marquant en tête",
+        "bluesky": "lieu en tête",
+        "threads": "effet de surprise",
+        "x": "bénéfice pour le lecteur"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Bordeaux",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Bordeaux",
+      "commune": "Bordeaux",
+      "comptes": {
+        "instagram": [
+          {
+            "handle": "anil_officiel",
+            "nom": "ANIL (réseau des ADIL)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "immobilier-et-logement",
+            "nonInvite": true
+          },
+          {
+            "handle": "fnaim_officiel",
+            "nom": "FNAIM",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "immobilier-et-logement",
+            "nonInvite": true
+          },
+          {
+            "handle": "francerenov_officiel",
+            "nom": "France Rénov' (Anah)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "immobilier-et-logement",
+            "nonInvite": true
+          },
+          {
+            "handle": "fondationpourlelogement",
+            "nom": "Fondation pour le logement (ex-Abbé Pierre)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "immobilier-et-logement",
+            "inviter": 1
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36934",
+    "channel": "threads",
+    "dueAt": 1798275811436,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "15 000 logements de Nouvelle-Aquitaine quittent le statut de passoire thermique sans travaux",
+      "link": "https://passion-aquitaine.ouest-france.fr/dpe-2027-passoires-nouvelle-aquitaine-sans-travaux/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36934",
+      "pubDate": "Sat, 26 Dec 2026 07:30:13 +0000",
+      "date": 1798270213000,
+      "categories": [
+        "Actus",
+        "Gironde",
+        "Nouvelle Aquitaine"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/bordeaux-dpe.jpg",
+      "description": "Au 1er janvier 2027, le DPE compte l’électricité 1,7 au lieu de 1,9. Résultat, 15 000 logements de Nouvelle-Aquitaine quittent les passoires."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "perime": "",
+      "rubrique": "Nouvelle-Aquitaine",
+      "visuel": {
+        "titre": "15 000 logements quittent le statut de passoire thermique sans travaux",
+        "surlignage": "15 000 logements",
+        "description": "Le 1er janvier 2027, le DPE change de calcul pour les logements chauffés à l’électricité. Certains bailleurs retrouvent le droit de louer. La Gironde efface à elle seule 3 262 passoires.",
+        "texte_alternatif": "Des logements de Nouvelle-Aquitaine, comme une partie de ceux de Bordeaux, vont changer de classe énergétique au 1er janvier 2027, sans travaux, grâce au nouveau calcul du DPE.",
+        "essentiel": [
+          {
+            "gros": "174 277",
+            "texte": "diagnostics DPE changent de lettre dans la région, soit environ un sur huit"
+          },
+          {
+            "gros": "1,7",
+            "texte": "le nouveau coefficient de l’électricité dans le DPE, contre 1,9 en 2026"
+          },
+          {
+            "gros": "Gratuite",
+            "texte": "l’attestation de nouvelle étiquette DPE, à télécharger auprès de l’Ademe"
+          }
+        ],
+        "sujet": "DPE 2027 : l’étiquette des logements électriques",
+        "accroche": "Un studio classé G peut redevenir louable, alors qu’il consomme exactement autant d’énergie qu’avant."
+      },
+      "entites": [
+        {
+          "nom": "Ademe",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "MonsieurDPE",
+          "role": "source",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "logement",
+        "immobilier",
+        "énergie"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "anil_officiel",
+        "fnaim_officiel",
+        "francerenov_officiel",
+        "fondationpourlelogement"
+      ],
+      "lieu": {
+        "id": "115838035093755",
+        "nom": "Bordeaux",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "Un studio interdit à la location peut-il redevenir louable sans le moindre chantier ?\nOui, dès le 1er janvier 2027, s’il est chauffé à l’électricité et que son DPE passe de G à F, au moins jusqu’en 2028. En Nouvelle-Aquitaine, plus de 15 000 logements sortent des passoires thermiques, dont 3 262 en Gironde. À garder : l’attestation de nouvelle étiquette se télécharge gratuitement sur l’Observatoire DPE-Audit de l’Ademe, avec le numéro de votre DPE 🔑",
+        "hashtags": [
+          "#NouvelleAquitaine",
+          "#DPE",
+          "#Logement"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 4,
+        "raison": "Une décision qui touche directement le logement et le porte-monnaie des propriétaires et locataires, Gironde en tête, avec un paradoxe facile à raconter."
+      },
+      "facebook": {
+        "texte": "174 277 diagnostics énergétiques changent de lettre dans la région, sans une seule fenêtre remplacée 🪟"
+      },
+      "bluesky": {
+        "texte": "En Gironde, 3 262 logements sortent des passoires thermiques grâce au nouveau calcul du DPE ⚡ En Creuse, seuls 508 y échappent : près d’un logement diagnostiqué sur trois y restera classé F ou G après le 1er janvier 2027.",
+        "hashtag": "#Gironde"
+      },
+      "threads": {
+        "texte": "Mêmes murs, même chauffage, même consommation, et pourtant une autre lettre sur le DPE. Au 1er janvier 2027, l’électricité y sera comptée avec un coefficient de 1,7 au lieu de 1,9. Résultat en Charente-Maritime : 📊 un diagnostic sur six change de classe. La facture des occupants, elle, ne baisse pas pour autant.",
+        "sujet": "Logement"
+      },
+      "x": {
+        "texte": "Logement chauffé à l’électricité : votre étiquette DPE peut gagner une lettre au 1er janvier 2027, sans travaux ni nouvelle visite. L’Ademe délivre l’attestation gratuitement en ligne, avec le numéro du diagnostic 📄"
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 4,
+        "output": 3613
+      },
+      "angles": {
+        "instagram": "question intrigante",
+        "facebook": "chiffre ou fait marquant en tête",
+        "bluesky": "lieu en tête",
+        "threads": "effet de surprise",
+        "x": "bénéfice pour le lecteur"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Bordeaux",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Bordeaux",
+      "commune": "Bordeaux",
+      "comptes": {
+        "instagram": [
+          {
+            "handle": "anil_officiel",
+            "nom": "ANIL (réseau des ADIL)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "immobilier-et-logement",
+            "nonInvite": true
+          },
+          {
+            "handle": "fnaim_officiel",
+            "nom": "FNAIM",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "immobilier-et-logement",
+            "nonInvite": true
+          },
+          {
+            "handle": "francerenov_officiel",
+            "nom": "France Rénov' (Anah)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "immobilier-et-logement",
+            "nonInvite": true
+          },
+          {
+            "handle": "fondationpourlelogement",
+            "nom": "Fondation pour le logement (ex-Abbé Pierre)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "immobilier-et-logement",
+            "inviter": 1
+          }
+        ],
         "x": [],
         "bluesky": [],
         "threads": [],

@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-26T09:01:09.724Z",
+  "genereLe": "2026-12-26T09:20:41.235Z",
   "jour": "2026-12-26",
   "reseaux": {
     "instagram": {
@@ -729,7 +729,7 @@
     }
   ],
   "mesures": {
-    "releves": 1324,
+    "releves": 1325,
     "parReseau": {
       "instagram": {
         "posts": 153,
@@ -891,16 +891,16 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-26T09:07:01.666Z",
-    "posts": 266,
+    "genereLe": "2026-12-26T09:20:47.567Z",
+    "posts": 267,
     "parReseau": {
       "facebook": {
         "posts": 64,
         "moyenne": 145.1
       },
       "threads": {
-        "posts": 70,
-        "moyenne": 15.9
+        "posts": 71,
+        "moyenne": 15.7
       },
       "instagram": {
         "posts": 61,
@@ -913,8 +913,8 @@
     },
     "parFormat": {
       "reponse": {
-        "posts": 70,
-        "moyenne": 15.9
+        "posts": 71,
+        "moyenne": 15.7
       },
       "reel": {
         "posts": 3,
@@ -939,8 +939,8 @@
         "moyenne": 58.9
       },
       "matin": {
-        "posts": 122,
-        "moyenne": 36.5
+        "posts": 123,
+        "moyenne": 36.2
       },
       "soir": {
         "posts": 54,
@@ -962,8 +962,8 @@
           "moyenne": 13.8
         },
         "10 h – 11 h 30": {
-          "posts": 21,
-          "moyenne": 9
+          "posts": 22,
+          "moyenne": 8.5
         },
         "hors créneau": {
           "posts": 5,
@@ -1062,24 +1062,24 @@
       "creneauReseau": "8 h – 9 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36859",
-      "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n5i5cckrkt2r",
-      "publieLe": "2026-12-25T08:07:27.246Z",
-      "format": "reply",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36911",
+      "channel": "threads",
+      "mediaId": "18130311055903656",
+      "publieLe": "2026-12-25T09:13:50.066Z",
+      "format": "reponse",
       "jalon": 1,
-      "releveLe": "2026-12-26T08:21:00.128Z",
+      "releveLe": "2026-12-26T09:20:41.235Z",
       "likes": 0,
       "commentairesBruts": 1,
       "partages": 0,
-      "vues": null,
+      "vues": 355,
       "commentaires": 0,
       "v": 2,
-      "titre": "Forêt des Landes : l’énigme de ces 6 000 points d’eau cachés",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n5i5cckrkt2r",
+      "titre": "Gagné à Bressuire, le ticket à 157 millions caché dans la crèche",
+      "lien": "https://www.threads.com/@lovaquitaine/post/DhXbHDAkapk",
       "mention": false,
       "creneau": "matin",
-      "creneauReseau": "8 h – 9 h 30"
+      "creneauReseau": "10 h – 11 h 30"
     },
     "mentions": {
       "avec": {
@@ -1087,8 +1087,8 @@
         "moyenne": 7.9
       },
       "sans": {
-        "posts": 170,
-        "moyenne": 59.8
+        "posts": 171,
+        "moyenne": 59.5
       }
     },
     "publies": {
@@ -1135,14 +1135,14 @@
     },
     "engagement": {
       "facebook": 0.34,
-      "threads": 1.33,
+      "threads": 1.31,
       "instagram": 0.09
     },
     "conseils": [
-      "Threads : le créneau 16 h – 17 h fait 3,2 fois mieux que 10 h – 11 h 30 (29 contre 9 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Threads : le créneau 16 h – 17 h fait 3,4 fois mieux que 10 h – 11 h 30 (29 contre 8.5 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Instagram : le créneau 12 h – 13 h 30 fait 2 fois mieux que 7 h 20 – 8 h 30 (12.7 contre 6.5 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Facebook : le créneau 12 h 30 – 13 h 20 fait 8,7 fois mieux que 20 h – 21 h 30 (269.3 contre 30.9 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Le format « reponse » fait 159 fois mieux que « image » (15.9 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
+      "Le format « reponse » fait 157 fois mieux que « image » (15.7 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
     ]
   },
   "couts": {

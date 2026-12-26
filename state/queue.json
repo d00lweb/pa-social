@@ -241,7 +241,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
     "channel": "facebook",
-    "dueAt": 1798460580000,
+    "dueAt": 1798486379288,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -479,7 +479,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36536",
     "channel": "facebook",
-    "dueAt": 1798373643957,
+    "dueAt": 1798402094387,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -800,7 +800,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36591",
     "channel": "facebook",
-    "dueAt": 1798445548545,
+    "dueAt": 1798459584682,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -964,7 +964,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36562",
     "channel": "facebook",
-    "dueAt": 1798402392461,
+    "dueAt": 1798442986359,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1229,7 +1229,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36582",
     "channel": "facebook",
-    "dueAt": 1798311943121,
+    "dueAt": 1798358629533,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1719,7 +1719,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
     "channel": "facebook",
-    "dueAt": 1798486334666,
+    "dueAt": 1798529465664,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1990,7 +1990,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36647",
     "channel": "facebook",
-    "dueAt": 1798356297203,
+    "dueAt": 1798373222058,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2586,7 +2586,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36883",
     "channel": "bluesky",
-    "dueAt": 1798284460755,
+    "dueAt": 1798308540165,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -3526,7 +3526,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36859",
     "channel": "facebook",
-    "dueAt": 1798287780000,
+    "dueAt": 1798315615371,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -4107,7 +4107,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36906",
     "channel": "bluesky",
-    "dueAt": 1798272286617,
+    "dueAt": 1798287199146,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -4301,7 +4301,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36906",
     "channel": "facebook",
-    "dueAt": 1798270330843,
+    "dueAt": 1798286971029,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -4495,7 +4495,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36906",
     "channel": "threads",
-    "dueAt": 1798280616472,
+    "dueAt": 1798288264883,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -4677,6 +4677,581 @@
             "inviter": 3
           }
         ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36952",
+    "channel": "instagram",
+    "dueAt": 1798272000000,
+    "status": "reserve",
+    "attempts": 0,
+    "article": {
+      "title": "Ce village girondin perd l’ADSL fin janvier, les voleurs de câbles n’ont pas attendu",
+      "link": "https://passion-aquitaine.ouest-france.fr/vols-cables-orange-gornac-gironde/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36952",
+      "pubDate": "Sat, 26 Dec 2026 07:02:22 +0000",
+      "date": 1798268542000,
+      "categories": [
+        "Actus",
+        "Gironde"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/cables-cuivre-coupes-gornac.jpg",
+      "description": "Après les vols de câbles Orange à Gornac, la réparation peut tarder, et l’aide de l’État pour passer à la fibre s’arrête le 31 janvier."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "perime": "2027-01-31",
+      "rubrique": "Gironde",
+      "visuel": {
+        "titre": "Ce village girondin perd l’ADSL fin janvier, les voleurs de câbles n’ont pas attendu",
+        "surlignage": "voleurs de câbles",
+        "description": "À Gornac, des vols de câbles Orange menacent de couper téléphone et internet avant l’arrêt du réseau cuivre. Passer à la fibre peut prendre des mois, et l’aide de l’État s’arrête le 31 janvier.",
+        "texte_alternatif": "Des câbles téléphoniques en cuivre d’Orange ont été volés à Gornac, un village de l’Entre-deux-Mers, en Gironde, à quelques semaines de la fin de l’ADSL dans la commune.",
+        "essentiel": [
+          {
+            "gros": "Quatre foyers",
+            "texte": "touchés par les vols de câbles téléphoniques à Gornac, selon le maire"
+          },
+          {
+            "gros": "400 à 1 200 €",
+            "texte": "d’aide de l’État, sous conditions, si le raccordement à la fibre échoue"
+          },
+          {
+            "gros": "44 communes",
+            "texte": "de Gironde, dont Gornac, doivent perdre l’ADSL le 31 janvier 2027"
+          }
+        ],
+        "sujet": "Vols de câbles Orange et fin de l’ADSL à Gornac",
+        "accroche": "Un camion, un enrouleur : les voleurs peuvent repartir avec 500 mètres à 1,5 km de câble, selon Orange."
+      },
+      "entites": [
+        {
+          "nom": "Gornac",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Orange",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Gironde Haut Méga",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Arcep",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Marcellin Dupart",
+          "role": "acteur",
+          "type": "elu"
+        }
+      ],
+      "domaines": [
+        "fibre",
+        "télécommunication",
+        "numérique"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "instagram": {
+        "texte": "Un camion, un enrouleur, et la ligne téléphonique s’en va, tirée par le véhicule 🚚\nÀ Gornac, en Gironde, des vols de câbles Orange menacent les derniers abonnés à l’ADSL, qui doit s’arrêter le 31 janvier 2027. À garder pour un proche encore sur le cuivre : la mairie aide gratuitement aux démarches le lundi matin, sur rendez-vous au 05 56 61 96 15.",
+        "hashtags": [
+          "#Gornac",
+          "#Gironde",
+          "#FinDuCuivre"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 3,
+        "raison": "La fin de l’ADSL touche le quotidien en Gironde, mais le sujet reste centré sur un petit village et quelques foyers."
+      },
+      "facebook": {
+        "texte": "Comment garder sa téléassistance quand des voleurs emportent les câbles du téléphone à Gornac ? ☎️"
+      },
+      "bluesky": {
+        "texte": "2 200 vols de câbles en France entre janvier et août, selon Orange : 22 % de plus qu’un an plus tôt. À Gornac, en Gironde, les gendarmes sont intervenus quatre fois en quinze jours, d’après le maire 🔌",
+        "hashtag": "#Gironde"
+      },
+      "threads": {
+        "texte": "🏡 Gornac, 450 habitants, dans l’Entre-deux-Mers. Presque toutes les maisons y sont déjà équipées pour la fibre, mais ceux qui ont gardé l’ancienne ligne peuvent perdre d’un coup le fixe et internet, parce que des câbles ont encore été volés. La mairie demande de penser aux voisins âgés ou isolés, surtout s’ils ont une téléassistance.",
+        "sujet": "Gironde"
+      },
+      "x": {
+        "texte": "Même éteint, le vieux réseau téléphonique gardera de quoi tenter les voleurs : son cuivre 📞 À Gornac, en Gironde, l’ADSL s’arrête le 31 janvier, mais aucun texte ne fixe de date pour retirer les câbles d’Orange."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 4,
+        "output": 3186
+      },
+      "angles": {
+        "instagram": "image évocatrice",
+        "facebook": "question intrigante",
+        "bluesky": "chiffre ou fait marquant en tête",
+        "threads": "lieu en tête",
+        "x": "effet de surprise"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Gornac",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Gornac",
+      "commune": "Gornac",
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false,
+    "nouveau": true,
+    "tri": "reserve",
+    "raison": "potentiel Instagram 3/5 : en réserve"
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36952",
+    "channel": "bluesky",
+    "dueAt": 1798272197711,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Ce village girondin perd l’ADSL fin janvier, les voleurs de câbles n’ont pas attendu",
+      "link": "https://passion-aquitaine.ouest-france.fr/vols-cables-orange-gornac-gironde/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36952",
+      "pubDate": "Sat, 26 Dec 2026 07:02:22 +0000",
+      "date": 1798268542000,
+      "categories": [
+        "Actus",
+        "Gironde"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/cables-cuivre-coupes-gornac.jpg",
+      "description": "Après les vols de câbles Orange à Gornac, la réparation peut tarder, et l’aide de l’État pour passer à la fibre s’arrête le 31 janvier."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "perime": "2027-01-31",
+      "rubrique": "Gironde",
+      "visuel": {
+        "titre": "Ce village girondin perd l’ADSL fin janvier, les voleurs de câbles n’ont pas attendu",
+        "surlignage": "voleurs de câbles",
+        "description": "À Gornac, des vols de câbles Orange menacent de couper téléphone et internet avant l’arrêt du réseau cuivre. Passer à la fibre peut prendre des mois, et l’aide de l’État s’arrête le 31 janvier.",
+        "texte_alternatif": "Des câbles téléphoniques en cuivre d’Orange ont été volés à Gornac, un village de l’Entre-deux-Mers, en Gironde, à quelques semaines de la fin de l’ADSL dans la commune.",
+        "essentiel": [
+          {
+            "gros": "Quatre foyers",
+            "texte": "touchés par les vols de câbles téléphoniques à Gornac, selon le maire"
+          },
+          {
+            "gros": "400 à 1 200 €",
+            "texte": "d’aide de l’État, sous conditions, si le raccordement à la fibre échoue"
+          },
+          {
+            "gros": "44 communes",
+            "texte": "de Gironde, dont Gornac, doivent perdre l’ADSL le 31 janvier 2027"
+          }
+        ],
+        "sujet": "Vols de câbles Orange et fin de l’ADSL à Gornac",
+        "accroche": "Un camion, un enrouleur : les voleurs peuvent repartir avec 500 mètres à 1,5 km de câble, selon Orange."
+      },
+      "entites": [
+        {
+          "nom": "Gornac",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Orange",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Gironde Haut Méga",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Arcep",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Marcellin Dupart",
+          "role": "acteur",
+          "type": "elu"
+        }
+      ],
+      "domaines": [
+        "fibre",
+        "télécommunication",
+        "numérique"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "instagram": {
+        "texte": "Un camion, un enrouleur, et la ligne téléphonique s’en va, tirée par le véhicule 🚚\nÀ Gornac, en Gironde, des vols de câbles Orange menacent les derniers abonnés à l’ADSL, qui doit s’arrêter le 31 janvier 2027. À garder pour un proche encore sur le cuivre : la mairie aide gratuitement aux démarches le lundi matin, sur rendez-vous au 05 56 61 96 15.",
+        "hashtags": [
+          "#Gornac",
+          "#Gironde",
+          "#FinDuCuivre"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 3,
+        "raison": "La fin de l’ADSL touche le quotidien en Gironde, mais le sujet reste centré sur un petit village et quelques foyers."
+      },
+      "facebook": {
+        "texte": "Comment garder sa téléassistance quand des voleurs emportent les câbles du téléphone à Gornac ? ☎️"
+      },
+      "bluesky": {
+        "texte": "2 200 vols de câbles en France entre janvier et août, selon Orange : 22 % de plus qu’un an plus tôt. À Gornac, en Gironde, les gendarmes sont intervenus quatre fois en quinze jours, d’après le maire 🔌",
+        "hashtag": "#Gironde"
+      },
+      "threads": {
+        "texte": "🏡 Gornac, 450 habitants, dans l’Entre-deux-Mers. Presque toutes les maisons y sont déjà équipées pour la fibre, mais ceux qui ont gardé l’ancienne ligne peuvent perdre d’un coup le fixe et internet, parce que des câbles ont encore été volés. La mairie demande de penser aux voisins âgés ou isolés, surtout s’ils ont une téléassistance.",
+        "sujet": "Gironde"
+      },
+      "x": {
+        "texte": "Même éteint, le vieux réseau téléphonique gardera de quoi tenter les voleurs : son cuivre 📞 À Gornac, en Gironde, l’ADSL s’arrête le 31 janvier, mais aucun texte ne fixe de date pour retirer les câbles d’Orange."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 4,
+        "output": 3186
+      },
+      "angles": {
+        "instagram": "image évocatrice",
+        "facebook": "question intrigante",
+        "bluesky": "chiffre ou fait marquant en tête",
+        "threads": "lieu en tête",
+        "x": "effet de surprise"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Gornac",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Gornac",
+      "commune": "Gornac",
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36952",
+    "channel": "facebook",
+    "dueAt": 1798272410685,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Ce village girondin perd l’ADSL fin janvier, les voleurs de câbles n’ont pas attendu",
+      "link": "https://passion-aquitaine.ouest-france.fr/vols-cables-orange-gornac-gironde/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36952",
+      "pubDate": "Sat, 26 Dec 2026 07:02:22 +0000",
+      "date": 1798268542000,
+      "categories": [
+        "Actus",
+        "Gironde"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/cables-cuivre-coupes-gornac.jpg",
+      "description": "Après les vols de câbles Orange à Gornac, la réparation peut tarder, et l’aide de l’État pour passer à la fibre s’arrête le 31 janvier."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "perime": "2027-01-31",
+      "rubrique": "Gironde",
+      "visuel": {
+        "titre": "Ce village girondin perd l’ADSL fin janvier, les voleurs de câbles n’ont pas attendu",
+        "surlignage": "voleurs de câbles",
+        "description": "À Gornac, des vols de câbles Orange menacent de couper téléphone et internet avant l’arrêt du réseau cuivre. Passer à la fibre peut prendre des mois, et l’aide de l’État s’arrête le 31 janvier.",
+        "texte_alternatif": "Des câbles téléphoniques en cuivre d’Orange ont été volés à Gornac, un village de l’Entre-deux-Mers, en Gironde, à quelques semaines de la fin de l’ADSL dans la commune.",
+        "essentiel": [
+          {
+            "gros": "Quatre foyers",
+            "texte": "touchés par les vols de câbles téléphoniques à Gornac, selon le maire"
+          },
+          {
+            "gros": "400 à 1 200 €",
+            "texte": "d’aide de l’État, sous conditions, si le raccordement à la fibre échoue"
+          },
+          {
+            "gros": "44 communes",
+            "texte": "de Gironde, dont Gornac, doivent perdre l’ADSL le 31 janvier 2027"
+          }
+        ],
+        "sujet": "Vols de câbles Orange et fin de l’ADSL à Gornac",
+        "accroche": "Un camion, un enrouleur : les voleurs peuvent repartir avec 500 mètres à 1,5 km de câble, selon Orange."
+      },
+      "entites": [
+        {
+          "nom": "Gornac",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Orange",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Gironde Haut Méga",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Arcep",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Marcellin Dupart",
+          "role": "acteur",
+          "type": "elu"
+        }
+      ],
+      "domaines": [
+        "fibre",
+        "télécommunication",
+        "numérique"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "instagram": {
+        "texte": "Un camion, un enrouleur, et la ligne téléphonique s’en va, tirée par le véhicule 🚚\nÀ Gornac, en Gironde, des vols de câbles Orange menacent les derniers abonnés à l’ADSL, qui doit s’arrêter le 31 janvier 2027. À garder pour un proche encore sur le cuivre : la mairie aide gratuitement aux démarches le lundi matin, sur rendez-vous au 05 56 61 96 15.",
+        "hashtags": [
+          "#Gornac",
+          "#Gironde",
+          "#FinDuCuivre"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 3,
+        "raison": "La fin de l’ADSL touche le quotidien en Gironde, mais le sujet reste centré sur un petit village et quelques foyers."
+      },
+      "facebook": {
+        "texte": "Comment garder sa téléassistance quand des voleurs emportent les câbles du téléphone à Gornac ? ☎️"
+      },
+      "bluesky": {
+        "texte": "2 200 vols de câbles en France entre janvier et août, selon Orange : 22 % de plus qu’un an plus tôt. À Gornac, en Gironde, les gendarmes sont intervenus quatre fois en quinze jours, d’après le maire 🔌",
+        "hashtag": "#Gironde"
+      },
+      "threads": {
+        "texte": "🏡 Gornac, 450 habitants, dans l’Entre-deux-Mers. Presque toutes les maisons y sont déjà équipées pour la fibre, mais ceux qui ont gardé l’ancienne ligne peuvent perdre d’un coup le fixe et internet, parce que des câbles ont encore été volés. La mairie demande de penser aux voisins âgés ou isolés, surtout s’ils ont une téléassistance.",
+        "sujet": "Gironde"
+      },
+      "x": {
+        "texte": "Même éteint, le vieux réseau téléphonique gardera de quoi tenter les voleurs : son cuivre 📞 À Gornac, en Gironde, l’ADSL s’arrête le 31 janvier, mais aucun texte ne fixe de date pour retirer les câbles d’Orange."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 4,
+        "output": 3186
+      },
+      "angles": {
+        "instagram": "image évocatrice",
+        "facebook": "question intrigante",
+        "bluesky": "chiffre ou fait marquant en tête",
+        "threads": "lieu en tête",
+        "x": "effet de surprise"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Gornac",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Gornac",
+      "commune": "Gornac",
+      "comptes": {
+        "instagram": [],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36952",
+    "channel": "threads",
+    "dueAt": 1798276281580,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Ce village girondin perd l’ADSL fin janvier, les voleurs de câbles n’ont pas attendu",
+      "link": "https://passion-aquitaine.ouest-france.fr/vols-cables-orange-gornac-gironde/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36952",
+      "pubDate": "Sat, 26 Dec 2026 07:02:22 +0000",
+      "date": 1798268542000,
+      "categories": [
+        "Actus",
+        "Gironde"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/cables-cuivre-coupes-gornac.jpg",
+      "description": "Après les vols de câbles Orange à Gornac, la réparation peut tarder, et l’aide de l’État pour passer à la fibre s’arrête le 31 janvier."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "perime": "2027-01-31",
+      "rubrique": "Gironde",
+      "visuel": {
+        "titre": "Ce village girondin perd l’ADSL fin janvier, les voleurs de câbles n’ont pas attendu",
+        "surlignage": "voleurs de câbles",
+        "description": "À Gornac, des vols de câbles Orange menacent de couper téléphone et internet avant l’arrêt du réseau cuivre. Passer à la fibre peut prendre des mois, et l’aide de l’État s’arrête le 31 janvier.",
+        "texte_alternatif": "Des câbles téléphoniques en cuivre d’Orange ont été volés à Gornac, un village de l’Entre-deux-Mers, en Gironde, à quelques semaines de la fin de l’ADSL dans la commune.",
+        "essentiel": [
+          {
+            "gros": "Quatre foyers",
+            "texte": "touchés par les vols de câbles téléphoniques à Gornac, selon le maire"
+          },
+          {
+            "gros": "400 à 1 200 €",
+            "texte": "d’aide de l’État, sous conditions, si le raccordement à la fibre échoue"
+          },
+          {
+            "gros": "44 communes",
+            "texte": "de Gironde, dont Gornac, doivent perdre l’ADSL le 31 janvier 2027"
+          }
+        ],
+        "sujet": "Vols de câbles Orange et fin de l’ADSL à Gornac",
+        "accroche": "Un camion, un enrouleur : les voleurs peuvent repartir avec 500 mètres à 1,5 km de câble, selon Orange."
+      },
+      "entites": [
+        {
+          "nom": "Gornac",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Orange",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Gironde Haut Méga",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Arcep",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Marcellin Dupart",
+          "role": "acteur",
+          "type": "elu"
+        }
+      ],
+      "domaines": [
+        "fibre",
+        "télécommunication",
+        "numérique"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [],
+      "lieu": null,
+      "instagram": {
+        "texte": "Un camion, un enrouleur, et la ligne téléphonique s’en va, tirée par le véhicule 🚚\nÀ Gornac, en Gironde, des vols de câbles Orange menacent les derniers abonnés à l’ADSL, qui doit s’arrêter le 31 janvier 2027. À garder pour un proche encore sur le cuivre : la mairie aide gratuitement aux démarches le lundi matin, sur rendez-vous au 05 56 61 96 15.",
+        "hashtags": [
+          "#Gornac",
+          "#Gironde",
+          "#FinDuCuivre"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 3,
+        "raison": "La fin de l’ADSL touche le quotidien en Gironde, mais le sujet reste centré sur un petit village et quelques foyers."
+      },
+      "facebook": {
+        "texte": "Comment garder sa téléassistance quand des voleurs emportent les câbles du téléphone à Gornac ? ☎️"
+      },
+      "bluesky": {
+        "texte": "2 200 vols de câbles en France entre janvier et août, selon Orange : 22 % de plus qu’un an plus tôt. À Gornac, en Gironde, les gendarmes sont intervenus quatre fois en quinze jours, d’après le maire 🔌",
+        "hashtag": "#Gironde"
+      },
+      "threads": {
+        "texte": "🏡 Gornac, 450 habitants, dans l’Entre-deux-Mers. Presque toutes les maisons y sont déjà équipées pour la fibre, mais ceux qui ont gardé l’ancienne ligne peuvent perdre d’un coup le fixe et internet, parce que des câbles ont encore été volés. La mairie demande de penser aux voisins âgés ou isolés, surtout s’ils ont une téléassistance.",
+        "sujet": "Gironde"
+      },
+      "x": {
+        "texte": "Même éteint, le vieux réseau téléphonique gardera de quoi tenter les voleurs : son cuivre 📞 À Gornac, en Gironde, l’ADSL s’arrête le 31 janvier, mais aucun texte ne fixe de date pour retirer les câbles d’Orange."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 4,
+        "output": 3186
+      },
+      "angles": {
+        "instagram": "image évocatrice",
+        "facebook": "question intrigante",
+        "bluesky": "chiffre ou fait marquant en tête",
+        "threads": "lieu en tête",
+        "x": "effet de surprise"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Gornac",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Gornac",
+      "commune": "Gornac",
+      "comptes": {
+        "instagram": [],
         "x": [],
         "bluesky": [],
         "threads": [],

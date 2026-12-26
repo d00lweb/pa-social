@@ -1879,22 +1879,22 @@
     }
   },
   "2026-12-26": {
-    "appels": 2,
-    "entree": 77,
-    "sortie": 5532,
+    "appels": 3,
+    "entree": 81,
+    "sortie": 8718,
     "cacheLu": 19178,
-    "cacheEcrit": 19178,
-    "cout": 0.210674,
+    "cacheEcrit": 35832,
+    "cout": 0.35768,
     "parModele": {
-      "claude-opus-5-6": 2
+      "claude-opus-5-6": 3
     },
     "parUsage": {
-      "dossier": 2
+      "dossier": 3
     },
     "parOrigine": {
       "robot": {
-        "appels": 2,
-        "cout": 0.210674
+        "appels": 3,
+        "cout": 0.35768
       }
     }
   }

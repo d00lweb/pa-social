@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-26T08:28:47.087Z",
+  "genereLe": "2026-12-26T09:01:09.724Z",
   "jour": "2026-12-26",
   "reseaux": {
     "instagram": {
@@ -38,7 +38,7 @@
       "actif": true,
       "pause": false,
       "manuel": false,
-      "maxParJour": 3,
+      "maxParJour": 4,
       "creneaux": [
         [
           "08:00",
@@ -47,6 +47,10 @@
         [
           "12:00",
           "13:30"
+        ],
+        [
+          "15:30",
+          "16:00"
         ],
         [
           "18:00",
@@ -106,7 +110,7 @@
       "actif": true,
       "pause": false,
       "manuel": false,
-      "maxParJour": 3,
+      "maxParJour": 4,
       "creneaux": [
         [
           "07:00",
@@ -119,6 +123,10 @@
         [
           "13:00",
           "14:30"
+        ],
+        [
+          "16:00",
+          "17:00"
         ]
       ],
       "ecart": null,
@@ -130,11 +138,11 @@
       "formats": [
         "reponse"
       ],
-      "aujourdhui": 1,
-      "semaine": 18,
-      "total": 178,
-      "dernier": "2026-12-26T07:13:46.025Z",
-      "lienDernier": "https://www.threads.com/@lovaquitaine/post/DhZyLWsFskz"
+      "aujourdhui": 2,
+      "semaine": 19,
+      "total": 179,
+      "dernier": "2026-12-26T09:06:57.960Z",
+      "lienDernier": "https://www.threads.com/@lovaquitaine/post/DhZ_KgkGx1d"
     },
     "x": {
       "actif": false,
@@ -176,7 +184,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36934",
       "titre": "15 000 logements de Nouvelle-Aquitaine quittent le statut de passoire thermique sans travaux",
       "lien": "https://passion-aquitaine.ouest-france.fr/dpe-2027-passoires-nouvelle-aquitaine-sans-travaux/",
-      "at": "2026-12-26T08:26:36.225Z",
+      "at": "2026-12-26T09:06:57.960Z",
       "reseaux": {
         "instagram": {
           "texte": "Un studio interdit à la location peut-il redevenir louable sans le moindre chantier ?\n⠀\nOui, dès le 1er janvier 2027, s’il est chauffé à l’électricité et que son DPE passe de G à F, au moins jusqu’en 2028. En Nouvelle-Aquitaine, plus de 15 000 logements sortent des passoires thermiques, dont 3 262 en Gironde. À garder : l’attestation de nouvelle étiquette se télécharge gratuitement sur l’Observatoire DPE-Audit de l’Ademe, avec le numéro de votre DPE 🔑\n⠀\n➡️ Article complet : lien en bio\n⠀\n#NouvelleAquitaine #DPE #Logement",
@@ -185,6 +193,14 @@
           "reponse": null,
           "sujet": null,
           "publieLe": "2026-12-26T08:26:36.225Z"
+        },
+        "threads": {
+          "texte": "Mêmes murs, même chauffage, même consommation, et pourtant une autre lettre sur le DPE. Au 1er janvier 2027, l’électricité y sera comptée avec un coefficient de 1,7 au lieu de 1,9. Résultat en Charente-Maritime : 📊 un diagnostic sur six change de classe. La facture des occupants, elle, ne baisse pas pour autant.",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261226-6927b5e7-th.jpg",
+          "mode": "reponse",
+          "reponse": "👉 Tous les détails : https://passion-aquitaine.ouest-france.fr/dpe-2027-passoires-nouvelle-aquitaine-sans-travaux/",
+          "sujet": "Bordeaux",
+          "publieLe": "2026-12-26T09:06:57.960Z"
         }
       }
     },
@@ -351,6 +367,16 @@
   ],
   "publications": [
     {
+      "channel": "threads",
+      "at": "2026-12-26T09:06:57.960Z",
+      "titre": "15 000 logements de Nouvelle-Aquitaine quittent le statut de passoire thermique sans travaux",
+      "lien": "https://passion-aquitaine.ouest-france.fr/dpe-2027-passoires-nouvelle-aquitaine-sans-travaux/",
+      "lienPost": "https://www.threads.com/@lovaquitaine/post/DhZ_KgkGx1d",
+      "format": "reponse",
+      "texte": "Mêmes murs, même chauffage, même consommation, et pourtant une autre lettre sur le DPE. Au 1er janvier 2027, l’électricité y sera comptée avec un coefficient de 1,7 au lieu de 1,9. Résultat en Charente-Maritime : 📊 un diagnostic sur six change de classe. La facture des occupants, elle, ne baisse pas pour autant.",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261226-6927b5e7-th.jpg"
+    },
+    {
       "channel": "instagram",
       "at": "2026-12-26T08:26:36.225Z",
       "titre": "15 000 logements de Nouvelle-Aquitaine quittent le statut de passoire thermique sans travaux",
@@ -439,28 +465,9 @@
       "format": "photo",
       "texte": "La compagnie qui cherche de l’or en Limousin y recense plus de 900 sites d’extraction gauloise 🏺\nL’article en commentaire 👇🏻",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261225-6b1e863b-fb.jpg?v=3ad3d018"
-    },
-    {
-      "channel": "bluesky",
-      "at": "2026-12-25T12:08:24.420Z",
-      "titre": "Des Canadiens parient 65 millions d’euros sur l’or enfoui du Limousin",
-      "lien": "https://passion-aquitaine.ouest-france.fr/mines-or-haute-vienne-saint-yrieix/",
-      "lienPost": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n5ikr6dtdw2a",
-      "format": "card",
-      "texte": "Des foreuses au milieu des champs, et peut-être de l’or sous les pieds 🌾 Près de l’ancienne #mine de Moulin de Cheni, dans le #Limousin, 65 sondages sont prévus. Les travaux doivent durer quatorze mois, au besoin jour et nuit.",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261225-6b1e863b-bsky.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "threads",
-      "dueAt": "2026-12-26T09:03:31.436Z",
-      "prochainPassage": "2026-12-26T09:20:00.000Z",
-      "nature": "actu_chaude",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "15 000 logements de Nouvelle-Aquitaine quittent le statut de passoire thermique sans travaux"
-    },
     {
       "channel": "bluesky",
       "dueAt": "2026-12-26T10:32:23.704Z",
@@ -490,21 +497,39 @@
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-26T12:26:31.861Z",
-      "prochainPassage": "2026-12-26T13:00:00.000Z",
+      "dueAt": "2026-12-26T12:12:44.403Z",
+      "prochainPassage": "2026-12-26T12:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Le cochonglier existe vraiment, et ce cochon filmé dans les Landes inquiète les chasseurs"
+    },
+    {
+      "channel": "threads",
+      "dueAt": "2026-12-26T13:27:30.724Z",
+      "prochainPassage": "2026-12-26T14:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Le cochonglier existe vraiment, et ce cochon filmé dans les Landes inquiète les chasseurs"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-26T15:03:00.000Z",
+      "prochainPassage": "2026-12-26T15:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Le cochonglier existe vraiment, et ce cochon filmé dans les Landes inquiète les chasseurs"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-26T18:03:22.168Z",
+      "prochainPassage": "2026-12-26T18:20:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": null,
       "raison": null,
       "titre": "Cloné en 2003, le bouquetin des Pyrénées a disparu deux fois"
-    },
-    {
-      "channel": "instagram",
-      "dueAt": "2026-12-26T17:24:46.800Z",
-      "prochainPassage": "2026-12-26T18:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-17T17:11:23.560Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Poitiers va climatiser ses écoles dès l’été, sans hausse d’impôts"
     },
     {
       "channel": "bluesky",
@@ -517,30 +542,12 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-26T20:03:44.307Z",
+      "dueAt": "2026-12-26T20:06:40.835Z",
       "prochainPassage": "2026-12-26T20:20:00.000Z",
-      "nature": "evergreen",
+      "nature": "actu",
       "prevuInitialement": null,
       "raison": null,
-      "titre": "Cloné en 2003, le bouquetin des Pyrénées a disparu deux fois"
-    },
-    {
-      "channel": "instagram",
-      "dueAt": "2026-12-27T06:27:24.887Z",
-      "prochainPassage": "2026-12-27T07:00:00.000Z",
-      "nature": "evergreen",
-      "prevuInitialement": "2026-12-13T11:31:03.894Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais"
-    },
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-27T07:04:30.691Z",
-      "prochainPassage": "2026-12-27T07:20:00.000Z",
-      "nature": "evergreen",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Forêt des Landes : l’énigme de ces 6 000 points d’eau cachés"
+      "titre": "Le cochonglier existe vraiment, et ce cochon filmé dans les Landes inquiète les chasseurs"
     },
     {
       "channel": "threads",
@@ -552,6 +559,15 @@
       "titre": "Cloné en 2003, le bouquetin des Pyrénées a disparu deux fois"
     },
     {
+      "channel": "instagram",
+      "dueAt": "2026-12-27T07:23:41.032Z",
+      "prochainPassage": "2026-12-27T08:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-17T17:11:23.560Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Poitiers va climatiser ses écoles dès l’été, sans hausse d’impôts"
+    },
+    {
       "channel": "bluesky",
       "dueAt": "2026-12-27T07:26:51.448Z",
       "prochainPassage": "2026-12-27T08:00:00.000Z",
@@ -561,9 +577,36 @@
       "titre": "Garorock 2027 plante 45 arbres adultes pour un festival à l’ombre"
     },
     {
+      "channel": "facebook",
+      "dueAt": "2026-12-27T08:27:54.383Z",
+      "prochainPassage": "2026-12-27T09:00:00.000Z",
+      "nature": "evergreen",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Cloné en 2003, le bouquetin des Pyrénées a disparu deux fois"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-27T12:09:47.600Z",
+      "prochainPassage": "2026-12-27T12:20:00.000Z",
+      "nature": "evergreen",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Forêt des Landes : l’énigme de ces 6 000 points d’eau cachés"
+    },
+    {
       "channel": "instagram",
-      "dueAt": "2026-12-27T11:29:55.308Z",
-      "prochainPassage": "2026-12-27T12:00:00.000Z",
+      "dueAt": "2026-12-27T12:25:44.804Z",
+      "prochainPassage": "2026-12-27T13:00:00.000Z",
+      "nature": "evergreen",
+      "prevuInitialement": "2026-12-13T11:31:03.894Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-27T17:31:01.717Z",
+      "prochainPassage": "2026-12-27T18:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-21T12:13:45.470Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -571,8 +614,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-27T12:07:27.774Z",
-      "prochainPassage": "2026-12-27T12:20:00.000Z",
+      "dueAt": "2026-12-27T20:08:21.092Z",
+      "prochainPassage": "2026-12-27T20:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-19T08:06:19.360Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -580,8 +623,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-27T20:29:04.569Z",
-      "prochainPassage": "2026-12-27T21:00:00.000Z",
+      "dueAt": "2026-12-28T08:23:43.258Z",
+      "prochainPassage": "2026-12-28T09:00:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": "2026-12-22T08:09:56.607Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -589,8 +632,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-28T07:06:29.137Z",
-      "prochainPassage": "2026-12-28T07:20:00.000Z",
+      "dueAt": "2026-12-28T12:23:00.000Z",
+      "prochainPassage": "2026-12-28T13:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-12T19:11:33.288Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -598,8 +641,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-28T12:14:37.251Z",
-      "prochainPassage": "2026-12-28T12:20:00.000Z",
+      "dueAt": "2026-12-28T20:28:40.610Z",
+      "prochainPassage": "2026-12-28T21:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-18T20:05:12.280Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -607,8 +650,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-28T19:04:46.451Z",
-      "prochainPassage": "2026-12-28T19:20:00.000Z",
+      "dueAt": "2026-12-29T08:12:37.472Z",
+      "prochainPassage": "2026-12-29T08:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-16T20:03:25.545Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -616,8 +659,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-29T07:28:02.397Z",
-      "prochainPassage": "2026-12-29T08:00:00.000Z",
+      "dueAt": "2026-12-29T12:23:00.000Z",
+      "prochainPassage": "2026-12-29T13:00:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": "2026-12-12T07:34:46.566Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -625,8 +668,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-29T12:23:00.000Z",
-      "prochainPassage": "2026-12-29T13:00:00.000Z",
+      "dueAt": "2026-12-29T19:11:35.389Z",
+      "prochainPassage": "2026-12-29T19:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-20T07:24:37.538Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -848,7 +891,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-26T08:28:58.026Z",
+    "genereLe": "2026-12-26T09:07:01.666Z",
     "posts": 266,
     "parReseau": {
       "facebook": {
@@ -1049,7 +1092,7 @@
       }
     },
     "publies": {
-      "threads": 73,
+      "threads": 74,
       "x": 7,
       "instagram": 66,
       "facebook": 67,
@@ -1104,31 +1147,31 @@
   },
   "couts": {
     "jour": {
-      "appels": 7,
-      "entree": 5857,
-      "sortie": 12687,
-      "cout": 0.539325,
+      "appels": 8,
+      "entree": 5861,
+      "sortie": 16546,
+      "cout": 0.712421,
       "cle": "2026-12-26"
     },
     "semaine": {
-      "appels": 83,
-      "entree": 181961,
-      "sortie": 92662,
-      "cout": 4.492932
+      "appels": 84,
+      "entree": 181965,
+      "sortie": 96521,
+      "cout": 4.666028000000001
     },
     "mois": {
-      "appels": 318,
-      "entree": 2606400,
-      "sortie": 321369,
-      "cout": 18.421187999999997,
+      "appels": 319,
+      "entree": 2606404,
+      "sortie": 325228,
+      "cout": 18.594283999999995,
       "cle": "2026-12"
     },
-    "projection": 21.96,
-    "moyenneAppel": 0.0579,
+    "projection": 22.17,
+    "moyenneAppel": 0.0583,
     "parModele": {
       "claude-opus-5-5": 169,
       "claude-sonnet-5-5": 131,
-      "claude-opus-5-6": 18
+      "claude-opus-5-6": 19
     },
     "serie": [
       [
@@ -1185,7 +1228,7 @@
       ],
       [
         "2026-12-26",
-        0.5393
+        0.7124
       ]
     ],
     "depuis": "2026-09-23"

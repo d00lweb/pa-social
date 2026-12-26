@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-26T12:00:58.260Z",
+  "genereLe": "2026-12-26T12:20:50.384Z",
   "jour": "2026-12-26",
   "reseaux": {
     "instagram": {
@@ -101,7 +101,7 @@
       },
       "formats": null,
       "aujourdhui": 2,
-      "semaine": 23,
+      "semaine": 22,
       "total": 174,
       "dernier": "2026-12-26T11:26:27.642Z",
       "lienDernier": "https://www.facebook.com/1720946116697936/posts/1841755541283659"
@@ -701,7 +701,7 @@
     }
   ],
   "mesures": {
-    "releves": 1327,
+    "releves": 1330,
     "parReseau": {
       "instagram": {
         "posts": 154,
@@ -712,8 +712,8 @@
         "interactionsMoyennes": 0.1
       },
       "facebook": {
-        "posts": 151,
-        "interactionsMoyennes": 48.4
+        "posts": 152,
+        "interactionsMoyennes": 52.3
       },
       "threads": {
         "posts": 160,
@@ -773,9 +773,9 @@
     },
     "facebook": {
       "publications": 5,
-      "vues": 83968,
+      "vues": 198836,
       "invisible": false,
-      "depuis": "2026-12-23T19:34:20.696Z"
+      "depuis": "2026-12-24T07:36:31.109Z"
     },
     "alertes": {
       "threads": "2026-11-S3",
@@ -863,12 +863,12 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-26T12:13:31.185Z",
-    "posts": 268,
+    "genereLe": "2026-12-26T12:21:01.192Z",
+    "posts": 270,
     "parReseau": {
       "facebook": {
-        "posts": 64,
-        "moyenne": 145.1
+        "posts": 65,
+        "moyenne": 150.4
       },
       "threads": {
         "posts": 71,
@@ -879,7 +879,7 @@
         "moyenne": 8.6
       },
       "bluesky": {
-        "posts": 71,
+        "posts": 72,
         "moyenne": 0.1
       }
     },
@@ -893,7 +893,7 @@
         "moyenne": 5
       },
       "card": {
-        "posts": 26,
+        "posts": 27,
         "moyenne": 0.1
       },
       "reply": {
@@ -907,8 +907,8 @@
     },
     "parCreneau": {
       "après-midi": {
-        "posts": 91,
-        "moyenne": 58.3
+        "posts": 93,
+        "moyenne": 62.3
       },
       "matin": {
         "posts": 123,
@@ -966,8 +966,8 @@
       },
       "facebook": {
         "12 h 30 – 13 h 20": {
-          "posts": 12,
-          "moyenne": 269.3
+          "posts": 13,
+          "moyenne": 286.2
         },
         "hors créneau": {
           "posts": 7,
@@ -991,10 +991,6 @@
           "posts": 3,
           "moyenne": 0.3
         },
-        "12 h – 13 h 30": {
-          "posts": 20,
-          "moyenne": 0.1
-        },
         "18 h – 19 h 30": {
           "posts": 18,
           "moyenne": 0.1
@@ -1003,13 +999,17 @@
           "posts": 25,
           "moyenne": 0
         },
+        "12 h – 13 h 30": {
+          "posts": 21,
+          "moyenne": 0
+        },
         "15 h 30 – 16 h": {
           "posts": 5,
           "moyenne": 0
         }
       }
     },
-    "interactionsTotal": 10938,
+    "interactionsTotal": 11426,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -1034,24 +1034,24 @@
       "creneauReseau": "8 h – 9 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36911",
-      "channel": "threads",
-      "mediaId": "18130311055903656",
-      "publieLe": "2026-12-25T09:13:50.066Z",
-      "format": "reponse",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36925",
+      "channel": "bluesky",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n5ikr6dtdw2a",
+      "publieLe": "2026-12-25T12:08:24.420Z",
+      "format": "card",
       "jalon": 1,
-      "releveLe": "2026-12-26T09:20:41.235Z",
+      "releveLe": "2026-12-26T12:20:50.384Z",
       "likes": 0,
-      "commentairesBruts": 1,
+      "commentairesBruts": 0,
       "partages": 0,
-      "vues": 355,
+      "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Gagné à Bressuire, le ticket à 157 millions caché dans la crèche",
-      "lien": "https://www.threads.com/@lovaquitaine/post/DhXbHDAkapk",
+      "titre": "Des Canadiens parient 65 millions d’euros sur l’or enfoui du Limousin",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n5ikr6dtdw2a",
       "mention": false,
-      "creneau": "matin",
-      "creneauReseau": "10 h – 11 h 30"
+      "creneau": "après-midi",
+      "creneauReseau": "12 h – 13 h 30"
     },
     "mentions": {
       "avec": {
@@ -1059,8 +1059,8 @@
         "moyenne": 7.9
       },
       "sans": {
-        "posts": 171,
-        "moyenne": 59.5
+        "posts": 173,
+        "moyenne": 61.6
       }
     },
     "publies": {
@@ -1106,14 +1106,14 @@
       "x": null
     },
     "engagement": {
-      "facebook": 0.34,
+      "facebook": 0.35,
       "threads": 1.31,
       "instagram": 0.08
     },
     "conseils": [
       "Threads : le créneau 16 h – 17 h fait 3,4 fois mieux que 10 h – 11 h 30 (29 contre 8.5 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Instagram : le créneau 12 h – 13 h 30 fait 1,9 fois mieux que 7 h 20 – 8 h 30 (12.2 contre 6.5 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Facebook : le créneau 12 h 30 – 13 h 20 fait 8,7 fois mieux que 20 h – 21 h 30 (269.3 contre 30.9 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Facebook : le créneau 12 h 30 – 13 h 20 fait 9,3 fois mieux que 20 h – 21 h 30 (286.2 contre 30.9 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Le format « reponse » fait 157 fois mieux que « image » (15.7 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
     ]
   },

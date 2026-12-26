@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-26T21:20:41.919Z",
+  "genereLe": "2026-12-26T22:16:03.246Z",
   "jour": "2026-12-26",
   "reseaux": {
     "instagram": {
@@ -29,7 +29,7 @@
       },
       "formats": null,
       "aujourdhui": 3,
-      "semaine": 22,
+      "semaine": 21,
       "total": 177,
       "dernier": "2026-12-26T18:03:56.708Z",
       "lienDernier": "https://www.instagram.com/p/Dha8-TvjV99/"
@@ -672,10 +672,10 @@
     }
   ],
   "mesures": {
-    "releves": 1339,
+    "releves": 1340,
     "parReseau": {
       "instagram": {
-        "posts": 155,
+        "posts": 156,
         "interactionsMoyennes": 10.3
       },
       "bluesky": {
@@ -834,7 +834,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-26T21:20:51.009Z",
+    "genereLe": "2026-12-26T22:16:10.659Z",
     "posts": 274,
     "parReseau": {
       "facebook": {
@@ -847,7 +847,7 @@
       },
       "instagram": {
         "posts": 63,
-        "moyenne": 8.6
+        "moyenne": 8.7
       },
       "bluesky": {
         "posts": 73,
@@ -887,7 +887,7 @@
       },
       "soir": {
         "posts": 57,
-        "moyenne": 21.8
+        "moyenne": 21.9
       }
     },
     "parCreneauReseau": {
@@ -920,7 +920,7 @@
         },
         "21 h 30 – 22 h 30": {
           "posts": 5,
-          "moyenne": 8.6
+          "moyenne": 9.4
         },
         "18 h – 19 h 30": {
           "posts": 16,
@@ -980,7 +980,7 @@
         }
       }
     },
-    "interactionsTotal": 11579,
+    "interactionsTotal": 11583,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -1079,7 +1079,7 @@
     "engagement": {
       "facebook": 0.35,
       "threads": 1.3,
-      "instagram": 0.08
+      "instagram": 0.09
     },
     "conseils": [
       "Threads : le créneau 16 h – 17 h fait 3,4 fois mieux que 10 h – 11 h 30 (29 contre 8.5 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",

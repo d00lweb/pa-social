@@ -1,17 +1,13 @@
 {
-  "genereLe": "2026-12-26T22:59:25.969Z",
-  "jour": "2026-12-26",
+  "genereLe": "2026-12-26T23:00:56.715Z",
+  "jour": "2026-12-27",
   "reseaux": {
     "instagram": {
       "actif": true,
       "pause": false,
       "manuel": false,
-      "maxParJour": 3,
+      "maxParJour": 2,
       "creneaux": [
-        [
-          "07:20",
-          "08:30"
-        ],
         [
           "12:00",
           "13:30"
@@ -28,7 +24,7 @@
         "end": 7
       },
       "formats": null,
-      "aujourdhui": 3,
+      "aujourdhui": 0,
       "semaine": 21,
       "total": 177,
       "dernier": "2026-12-26T18:03:56.708Z",
@@ -38,7 +34,7 @@
       "actif": true,
       "pause": false,
       "manuel": false,
-      "maxParJour": 4,
+      "maxParJour": 3,
       "creneaux": [
         [
           "08:00",
@@ -47,10 +43,6 @@
         [
           "12:00",
           "13:30"
-        ],
-        [
-          "15:30",
-          "16:00"
         ],
         [
           "18:00",
@@ -68,7 +60,7 @@
         "image",
         "reply"
       ],
-      "aujourdhui": 4,
+      "aujourdhui": 0,
       "semaine": 20,
       "total": 185,
       "dernier": "2026-12-26T18:29:40.045Z",
@@ -100,7 +92,7 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 3,
+      "aujourdhui": 0,
       "semaine": 21,
       "total": 175,
       "dernier": "2026-12-26T20:08:06.719Z",
@@ -110,7 +102,7 @@
       "actif": true,
       "pause": false,
       "manuel": false,
-      "maxParJour": 4,
+      "maxParJour": 3,
       "creneaux": [
         [
           "07:00",
@@ -123,10 +115,6 @@
         [
           "13:00",
           "14:30"
-        ],
-        [
-          "16:00",
-          "17:00"
         ]
       ],
       "ecart": null,
@@ -138,7 +126,7 @@
       "formats": [
         "reponse"
       ],
-      "aujourdhui": 4,
+      "aujourdhui": 0,
       "semaine": 20,
       "total": 181,
       "dernier": "2026-12-26T13:30:05.410Z",
@@ -502,15 +490,6 @@
       "titre": "Cloné en 2003, le bouquetin des Pyrénées a disparu deux fois"
     },
     {
-      "channel": "instagram",
-      "dueAt": "2026-12-27T07:23:41.032Z",
-      "prochainPassage": "2026-12-27T08:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-17T17:11:23.560Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Poitiers va climatiser ses écoles dès l’été, sans hausse d’impôts"
-    },
-    {
       "channel": "bluesky",
       "dueAt": "2026-12-27T07:26:51.448Z",
       "prochainPassage": "2026-12-27T08:00:00.000Z",
@@ -539,21 +518,21 @@
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-27T12:25:44.804Z",
+      "dueAt": "2026-12-27T12:26:35.748Z",
       "prochainPassage": "2026-12-27T13:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-17T17:11:23.560Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Poitiers va climatiser ses écoles dès l’été, sans hausse d’impôts"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-27T18:24:20.524Z",
+      "prochainPassage": "2026-12-27T19:00:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": "2026-12-13T11:31:03.894Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais"
-    },
-    {
-      "channel": "instagram",
-      "dueAt": "2026-12-27T17:31:01.717Z",
-      "prochainPassage": "2026-12-27T18:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-21T12:13:45.470Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux"
     },
     {
       "channel": "facebook",
@@ -572,6 +551,15 @@
       "prevuInitialement": "2026-12-19T08:06:19.360Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-28T11:24:00.142Z",
+      "prochainPassage": "2026-12-28T12:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-21T12:13:45.470Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Plus de grands 40 voiliers du monde entier font cap sur Bordeaux"
     },
     {
       "channel": "facebook",
@@ -699,7 +687,7 @@
   ],
   "jetons": {
     "v": 2,
-    "verifieLe": "2026-12-25T23:00:42.421Z",
+    "verifieLe": "2026-12-26T23:00:56.715Z",
     "meta": {
       "expireLe": null,
       "restant": null,
@@ -723,7 +711,7 @@
     },
     "threads": {
       "expireLe": "2027-02-14T16:04:34.000Z",
-      "restant": 51,
+      "restant": 50,
       "renouvellement": "automatique",
       "valide": true,
       "type": "USER",
@@ -800,41 +788,41 @@
   "abonnes": {
     "instagram": {
       "debut": 10145,
-      "fin": 10148,
-      "gain": 3,
+      "fin": 10150,
+      "gain": 5,
       "pct": 0,
-      "depuis": "2026-12-19",
-      "au": "2026-12-26"
+      "depuis": "2026-12-20",
+      "au": "2026-12-27"
     },
     "facebook": {
-      "debut": 42717,
-      "fin": 42864,
-      "gain": 147,
-      "pct": 0.3,
-      "depuis": "2026-12-19",
-      "au": "2026-12-26"
+      "debut": 42738,
+      "fin": 42908,
+      "gain": 170,
+      "pct": 0.4,
+      "depuis": "2026-12-20",
+      "au": "2026-12-27"
     },
     "bluesky": {
       "debut": 19,
       "fin": 19,
       "gain": 0,
       "pct": 0,
-      "depuis": "2026-12-19",
-      "au": "2026-12-26"
+      "depuis": "2026-12-20",
+      "au": "2026-12-27"
     },
     "threads": {
-      "debut": 1192,
+      "debut": 1193,
       "fin": 1194,
-      "gain": 2,
-      "pct": 0.2,
-      "depuis": "2026-12-19",
-      "au": "2026-12-26"
+      "gain": 1,
+      "pct": 0.1,
+      "depuis": "2026-12-20",
+      "au": "2026-12-27"
     },
     "x": null
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-26T22:59:32.470Z",
+    "genereLe": "2026-12-26T23:01:02.497Z",
     "posts": 274,
     "parReseau": {
       "facebook": {
@@ -1044,19 +1032,19 @@
     "abonnes": {
       "instagram": {
         "debut": 10127,
-        "fin": 10148,
-        "gain": 21,
+        "fin": 10150,
+        "gain": 23,
         "pct": 0.2,
         "depuis": "2026-12-01",
-        "au": "2026-12-26"
+        "au": "2026-12-27"
       },
       "facebook": {
         "debut": 42542,
-        "fin": 42864,
-        "gain": 322,
-        "pct": 0.8,
+        "fin": 42908,
+        "gain": 366,
+        "pct": 0.9,
         "depuis": "2026-12-01",
-        "au": "2026-12-26"
+        "au": "2026-12-27"
       },
       "bluesky": {
         "debut": 16,
@@ -1064,7 +1052,7 @@
         "gain": 3,
         "pct": 18.8,
         "depuis": "2026-12-01",
-        "au": "2026-12-26"
+        "au": "2026-12-27"
       },
       "threads": {
         "debut": 1179,
@@ -1072,7 +1060,7 @@
         "gain": 15,
         "pct": 1.3,
         "depuis": "2026-12-01",
-        "au": "2026-12-26"
+        "au": "2026-12-27"
       },
       "x": null
     },
@@ -1090,17 +1078,17 @@
   },
   "couts": {
     "jour": {
-      "appels": 12,
-      "entree": 13798,
-      "sortie": 16980,
-      "cout": 0.732635,
-      "cle": "2026-12-26"
+      "appels": 0,
+      "entree": 0,
+      "sortie": 0,
+      "cout": 0,
+      "cle": "2026-12-27"
     },
     "semaine": {
-      "appels": 88,
-      "entree": 189902,
-      "sortie": 96955,
-      "cout": 4.686242
+      "appels": 70,
+      "entree": 76200,
+      "sortie": 77991,
+      "cout": 3.504792
     },
     "mois": {
       "appels": 323,
@@ -1109,7 +1097,7 @@
       "cout": 18.614497999999994,
       "cle": "2026-12"
     },
-    "projection": 22.19,
+    "projection": 21.37,
     "moyenneAppel": 0.0576,
     "parModele": {
       "claude-opus-5-5": 169,
@@ -1117,10 +1105,6 @@
       "claude-opus-5-6": 19
     },
     "serie": [
-      [
-        "2026-12-13",
-        0.806
-      ],
       [
         "2026-12-14",
         1.7425
@@ -1172,6 +1156,10 @@
       [
         "2026-12-26",
         0.7326
+      ],
+      [
+        "2026-12-27",
+        0
       ]
     ],
     "depuis": "2026-09-23"

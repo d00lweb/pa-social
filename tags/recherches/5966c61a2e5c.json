@@ -1,0 +1,30 @@
+{
+  "v": 1,
+  "guid": "https://passion-aquitaine.ouest-france.fr/?p=36906",
+  "lien": "https://passion-aquitaine.ouest-france.fr/bouquetin-pyrenees-clone-disparu-deux-fois-2/",
+  "faitLe": "2026-12-26T07:25:56.639Z",
+  "origine": "dashboard",
+  "comptes": [
+    {
+      "pseudo": "parc_national_pyrenees",
+      "nom": "Parc national des Pyrénées",
+      "role": "principal",
+      "type": "organisation",
+      "page": "https://www.instagram.com/parc_national_pyrenees/"
+    },
+    {
+      "pseudo": "inrae",
+      "nom": "INRAE",
+      "role": "acteur",
+      "type": "organisation",
+      "page": "https://www.instagram.com/inrae/"
+    },
+    {
+      "pseudo": "pyrenees_bearnaises_tourisme",
+      "nom": "Office de tourisme des Pyrénées Béarnaises",
+      "role": "satellite",
+      "type": "tourisme",
+      "page": "https://www.instagram.com/pyrenees_bearnaises_tourisme/"
+    }
+  ]
+}

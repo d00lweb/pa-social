@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-27T10:20:47.254Z",
+  "genereLe": "2026-12-27T11:00:53.865Z",
   "jour": "2026-12-27",
   "reseaux": {
     "instagram": {
@@ -645,7 +645,7 @@
       "quand": "2026-12-24T06:30:09.000Z"
     },
     {
-      "statut": "reserve",
+      "statut": "ecarte",
       "titre": "Ce producteur de caviar du Périgord mise 11,6 millions d’euros pour résister à la Chine",
       "note": 3,
       "raison": "Un produit du Sud-Ouest concurrencé par la Chine et un conseil utile au réveillon, mais le sujet reste l’économie d’une entreprise de Dordogne.",
@@ -674,7 +674,7 @@
     }
   ],
   "mesures": {
-    "releves": 1349,
+    "releves": 1350,
     "parReseau": {
       "instagram": {
         "posts": 157,
@@ -797,7 +797,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-27T09:20:48.084Z"
+    "derniere": "2026-12-27T11:00:53.865Z"
   },
   "abonnes": {
     "instagram": {
@@ -836,8 +836,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-27T10:20:52.697Z",
-    "posts": 279,
+    "genereLe": "2026-12-27T11:01:00.902Z",
+    "posts": 280,
     "parReseau": {
       "facebook": {
         "posts": 67,
@@ -852,7 +852,7 @@
         "moyenne": 8.6
       },
       "bluesky": {
-        "posts": 74,
+        "posts": 75,
         "moyenne": 0.1
       }
     },
@@ -874,7 +874,7 @@
         "moyenne": 0.1
       },
       "image": {
-        "posts": 25,
+        "posts": 26,
         "moyenne": 0
       }
     },
@@ -884,8 +884,8 @@
         "moyenne": 62.6
       },
       "matin": {
-        "posts": 128,
-        "moyenne": 35.6
+        "posts": 129,
+        "moyenne": 35.4
       },
       "soir": {
         "posts": 57,
@@ -961,7 +961,7 @@
       },
       "bluesky": {
         "hors créneau": {
-          "posts": 3,
+          "posts": 4,
           "moyenne": 0.3
         },
         "18 h – 19 h 30": {
@@ -1007,27 +1007,24 @@
       "creneauReseau": "8 h – 9 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36952",
-      "channel": "facebook",
-      "mediaId": "227437307428711_1841593704633176",
-      "publieLe": "2026-12-26T08:09:58.554Z",
-      "format": null,
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36934",
+      "channel": "bluesky",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n5kvuho2az2r",
+      "publieLe": "2026-12-26T10:32:25.511Z",
+      "format": "image",
       "jalon": 1,
-      "releveLe": "2026-12-27T08:20:52.214Z",
+      "releveLe": "2026-12-27T11:00:53.865Z",
       "likes": 0,
-      "commentairesBruts": 1,
+      "commentairesBruts": 0,
       "partages": 0,
-      "vues": 6171,
-      "reactions": 2,
-      "portee": 0,
-      "clics": 90,
+      "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Ce village girondin perd l’ADSL fin janvier, les voleurs de câbles n’ont pas attendu",
-      "lien": "https://www.facebook.com/1720946116697936/posts/1841593704633176",
+      "titre": "15 000 logements de Nouvelle-Aquitaine quittent le statut de passoire thermique sans travaux",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n5kvuho2az2r",
       "mention": false,
       "creneau": "matin",
-      "creneauReseau": "8 h – 9 h 30"
+      "creneauReseau": "hors créneau"
     },
     "mentions": {
       "avec": {
@@ -1035,8 +1032,8 @@
         "moyenne": 7.9
       },
       "sans": {
-        "posts": 180,
-        "moyenne": 60.6
+        "posts": 181,
+        "moyenne": 60.3
       }
     },
     "publies": {

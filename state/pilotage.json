@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-27T15:00:44.244Z",
+  "genereLe": "2026-12-27T15:20:39.216Z",
   "jour": "2026-12-27",
   "reseaux": {
     "instagram": {
@@ -670,7 +670,7 @@
     }
   ],
   "mesures": {
-    "releves": 1356,
+    "releves": 1357,
     "parReseau": {
       "instagram": {
         "posts": 158,
@@ -793,7 +793,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-27T14:00:58.125Z"
+    "derniere": "2026-12-27T15:20:39.216Z"
   },
   "abonnes": {
     "instagram": {
@@ -832,8 +832,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-27T15:00:49.248Z",
-    "posts": 284,
+    "genereLe": "2026-12-27T15:20:46.131Z",
+    "posts": 285,
     "parReseau": {
       "facebook": {
         "posts": 68,
@@ -848,7 +848,7 @@
         "moyenne": 8.7
       },
       "bluesky": {
-        "posts": 75,
+        "posts": 76,
         "moyenne": 0.1
       }
     },
@@ -866,7 +866,7 @@
         "moyenne": 0.1
       },
       "reply": {
-        "posts": 21,
+        "posts": 22,
         "moyenne": 0.1
       },
       "image": {
@@ -876,8 +876,8 @@
     },
     "parCreneau": {
       "après-midi": {
-        "posts": 98,
-        "moyenne": 60.2
+        "posts": 99,
+        "moyenne": 59.6
       },
       "matin": {
         "posts": 129,
@@ -960,6 +960,10 @@
           "posts": 4,
           "moyenne": 0.3
         },
+        "15 h 30 – 16 h": {
+          "posts": 6,
+          "moyenne": 0.2
+        },
         "18 h – 19 h 30": {
           "posts": 19,
           "moyenne": 0.1
@@ -971,14 +975,10 @@
         "12 h – 13 h 30": {
           "posts": 21,
           "moyenne": 0
-        },
-        "15 h 30 – 16 h": {
-          "posts": 5,
-          "moyenne": 0
         }
       }
     },
-    "interactionsTotal": 11716,
+    "interactionsTotal": 11717,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -1028,8 +1028,8 @@
         "moyenne": 8
       },
       "sans": {
-        "posts": 184,
-        "moyenne": 59.3
+        "posts": 185,
+        "moyenne": 59
       }
     },
     "publies": {

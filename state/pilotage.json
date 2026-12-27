@@ -1,13 +1,17 @@
 {
-  "genereLe": "2026-12-27T07:20:53.602Z",
+  "genereLe": "2026-12-27T08:01:19.741Z",
   "jour": "2026-12-27",
   "reseaux": {
     "instagram": {
       "actif": true,
       "pause": false,
       "manuel": false,
-      "maxParJour": 2,
+      "maxParJour": 3,
       "creneaux": [
+        [
+          "07:20",
+          "08:30"
+        ],
         [
           "12:00",
           "13:30"
@@ -465,22 +469,40 @@
   ],
   "file": [
     {
-      "channel": "facebook",
-      "dueAt": "2026-12-27T08:23:02.537Z",
+      "channel": "instagram",
+      "dueAt": "2026-12-27T08:24:40.582Z",
       "prochainPassage": "2026-12-27T09:00:00.000Z",
-      "nature": "actu",
+      "nature": "actu_chaude",
       "prevuInitialement": null,
       "raison": null,
-      "titre": "Des passages piétons suspendus pour écureuils installés à Pessac"
+      "titre": "Ce qui change au 1er janvier 2027 en Nouvelle-Aquitaine, entre hausses et bonnes surprises"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-27T08:28:58.709Z",
+      "prochainPassage": "2026-12-27T09:00:00.000Z",
+      "nature": "actu_chaude",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Ce qui change au 1er janvier 2027 en Nouvelle-Aquitaine, entre hausses et bonnes surprises"
     },
     {
       "channel": "threads",
-      "dueAt": "2026-12-27T10:24:25.498Z",
-      "prochainPassage": "2026-12-27T11:00:00.000Z",
-      "nature": "actu",
+      "dueAt": "2026-12-27T09:03:07.396Z",
+      "prochainPassage": "2026-12-27T09:20:00.000Z",
+      "nature": "actu_chaude",
       "prevuInitialement": null,
       "raison": null,
-      "titre": "Des passages piétons suspendus pour écureuils installés à Pessac"
+      "titre": "Ce qui change au 1er janvier 2027 en Nouvelle-Aquitaine, entre hausses et bonnes surprises"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-27T10:06:31.209Z",
+      "prochainPassage": "2026-12-27T10:20:00.000Z",
+      "nature": "actu_chaude",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Ce qui change au 1er janvier 2027 en Nouvelle-Aquitaine, entre hausses et bonnes surprises"
     },
     {
       "channel": "instagram",
@@ -492,22 +514,31 @@
       "titre": "Des passages piétons suspendus pour écureuils installés à Pessac"
     },
     {
+      "channel": "facebook",
+      "dueAt": "2026-12-27T12:23:00.000Z",
+      "prochainPassage": "2026-12-27T13:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Des passages piétons suspendus pour écureuils installés à Pessac"
+    },
+    {
       "channel": "bluesky",
-      "dueAt": "2026-12-27T11:28:04.106Z",
-      "prochainPassage": "2026-12-27T12:00:00.000Z",
+      "dueAt": "2026-12-27T12:29:35.638Z",
+      "prochainPassage": "2026-12-27T13:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-24T17:30:14.706Z",
       "raison": "le nombre de posts du jour était atteint",
       "titre": "Garorock 2027 plante 45 arbres adultes pour un festival à l’ombre"
     },
     {
-      "channel": "facebook",
-      "dueAt": "2026-12-27T12:23:00.000Z",
-      "prochainPassage": "2026-12-27T13:00:00.000Z",
-      "nature": "evergreen",
+      "channel": "threads",
+      "dueAt": "2026-12-27T13:05:45.270Z",
+      "prochainPassage": "2026-12-27T13:20:00.000Z",
+      "nature": "actu",
       "prevuInitialement": null,
       "raison": null,
-      "titre": "Cloné en 2003, le bouquetin des Pyrénées a disparu deux fois"
+      "titre": "Des passages piétons suspendus pour écureuils installés à Pessac"
     },
     {
       "channel": "instagram",
@@ -520,26 +551,17 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-27T19:11:55.015Z",
-      "prochainPassage": "2026-12-27T19:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-18T20:05:12.280Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine"
-    },
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-28T08:28:45.990Z",
-      "prochainPassage": "2026-12-28T09:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": "2026-12-19T08:06:19.360Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers"
+      "dueAt": "2026-12-27T20:25:35.270Z",
+      "prochainPassage": "2026-12-27T21:00:00.000Z",
+      "nature": "evergreen",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Cloné en 2003, le bouquetin des Pyrénées a disparu deux fois"
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-28T11:12:37.568Z",
-      "prochainPassage": "2026-12-28T11:20:00.000Z",
+      "dueAt": "2026-12-28T06:28:21.740Z",
+      "prochainPassage": "2026-12-28T07:00:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": "2026-12-13T11:31:03.894Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -547,17 +569,17 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-28T12:23:00.000Z",
-      "prochainPassage": "2026-12-28T13:00:00.000Z",
-      "nature": "evergreen",
-      "prevuInitialement": "2026-12-22T08:09:56.607Z",
+      "dueAt": "2026-12-28T08:27:01.061Z",
+      "prochainPassage": "2026-12-28T09:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-18T20:05:12.280Z",
       "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Ces séismes de midi dans les Deux-Sèvres sont des tirs de mine"
+      "titre": "Bordeaux, une ancienne usine Seveso devient un hôtel avec piscine"
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-28T17:32:26.848Z",
-      "prochainPassage": "2026-12-28T18:00:00.000Z",
+      "dueAt": "2026-12-28T11:12:56.549Z",
+      "prochainPassage": "2026-12-28T11:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-21T12:13:45.470Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -565,8 +587,26 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-28T19:28:16.016Z",
+      "dueAt": "2026-12-28T12:23:00.000Z",
+      "prochainPassage": "2026-12-28T13:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": "2026-12-19T08:06:19.360Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-28T19:31:52.570Z",
       "prochainPassage": "2026-12-28T20:00:00.000Z",
+      "nature": "evergreen",
+      "prevuInitialement": "2026-12-22T08:09:56.607Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Ces séismes de midi dans les Deux-Sèvres sont des tirs de mine"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-29T07:34:36.729Z",
+      "prochainPassage": "2026-12-29T08:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-12T19:11:33.288Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -574,8 +614,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-29T08:24:11.686Z",
-      "prochainPassage": "2026-12-29T09:00:00.000Z",
+      "dueAt": "2026-12-29T12:23:00.000Z",
+      "prochainPassage": "2026-12-29T13:00:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": null,
       "raison": null,
@@ -583,8 +623,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-29T12:07:06.613Z",
-      "prochainPassage": "2026-12-29T12:20:00.000Z",
+      "dueAt": "2026-12-29T19:13:02.863Z",
+      "prochainPassage": "2026-12-29T19:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-16T20:03:25.545Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -592,8 +632,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-29T20:14:03.515Z",
-      "prochainPassage": "2026-12-29T20:20:00.000Z",
+      "dueAt": "2026-12-30T08:23:53.030Z",
+      "prochainPassage": "2026-12-30T09:00:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": "2026-12-12T07:34:46.566Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -601,8 +641,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-30T08:04:15.886Z",
-      "prochainPassage": "2026-12-30T08:20:00.000Z",
+      "dueAt": "2026-12-30T12:23:00.000Z",
+      "prochainPassage": "2026-12-30T13:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-20T07:24:37.538Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -785,7 +825,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-27T06:20:55.672Z"
+    "derniere": "2026-12-27T08:01:19.741Z"
   },
   "abonnes": {
     "instagram": {
@@ -824,7 +864,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-27T07:25:26.769Z",
+    "genereLe": "2026-12-27T08:02:01.775Z",
     "posts": 275,
     "parReseau": {
       "facebook": {
@@ -1080,31 +1120,31 @@
   },
   "couts": {
     "jour": {
-      "appels": 3,
-      "entree": 2060,
-      "sortie": 4589,
-      "cout": 0.194316,
+      "appels": 4,
+      "entree": 2064,
+      "sortie": 8296,
+      "cout": 0.363892,
       "cle": "2026-12-27"
     },
     "semaine": {
-      "appels": 73,
-      "entree": 78260,
-      "sortie": 82580,
-      "cout": 3.6991080000000003
+      "appels": 74,
+      "entree": 78264,
+      "sortie": 86287,
+      "cout": 3.8686840000000005
     },
     "mois": {
-      "appels": 326,
-      "entree": 2616401,
-      "sortie": 330251,
-      "cout": 18.808813999999995,
+      "appels": 327,
+      "entree": 2616405,
+      "sortie": 333958,
+      "cout": 18.978389999999994,
       "cle": "2026-12"
     },
-    "projection": 21.6,
-    "moyenneAppel": 0.0577,
+    "projection": 21.79,
+    "moyenneAppel": 0.058,
     "parModele": {
       "claude-opus-5-5": 169,
       "claude-sonnet-5-5": 136,
-      "claude-opus-5-6": 21
+      "claude-opus-5-6": 22
     },
     "serie": [
       [
@@ -1161,7 +1201,7 @@
       ],
       [
         "2026-12-27",
-        0.1943
+        0.3639
       ]
     ],
     "depuis": "2026-09-23"

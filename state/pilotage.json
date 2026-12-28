@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-28T16:21:01.967Z",
+  "genereLe": "2026-12-28T17:00:50.825Z",
   "jour": "2026-12-28",
   "reseaux": {
     "instagram": {
@@ -497,22 +497,40 @@
   ],
   "file": [
     {
+      "channel": "bluesky",
+      "dueAt": "2026-12-28T17:30:37.997Z",
+      "prochainPassage": "2026-12-28T18:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Un câble électrique géant va relier la France à l’Espagne, un second inquiète en Gironde"
+    },
+    {
       "channel": "facebook",
-      "dueAt": "2026-12-28T20:03:39.733Z",
+      "dueAt": "2026-12-28T20:14:54.870Z",
       "prochainPassage": "2026-12-28T20:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Un câble électrique géant va relier la France à l’Espagne, un second inquiète en Gironde"
+    },
+    {
+      "channel": "threads",
+      "dueAt": "2026-12-29T07:23:31.531Z",
+      "prochainPassage": "2026-12-29T08:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Un câble électrique géant va relier la France à l’Espagne, un second inquiète en Gironde"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-29T08:05:14.578Z",
+      "prochainPassage": "2026-12-29T08:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-19T08:06:19.360Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Vos coquilles d’huîtres de Noël peuvent finir… dans les champs ou les poulaillers"
-    },
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-29T08:25:08.765Z",
-      "prochainPassage": "2026-12-29T09:00:00.000Z",
-      "nature": "evergreen",
-      "prevuInitialement": "2026-12-22T08:09:56.607Z",
-      "raison": "un autre post occupait déjà ce créneau",
-      "titre": "Ces séismes de midi dans les Deux-Sèvres sont des tirs de mine"
     },
     {
       "channel": "instagram",
@@ -527,6 +545,15 @@
       "channel": "facebook",
       "dueAt": "2026-12-29T12:23:00.000Z",
       "prochainPassage": "2026-12-29T13:00:00.000Z",
+      "nature": "evergreen",
+      "prevuInitialement": "2026-12-22T08:09:56.607Z",
+      "raison": "un autre post occupait déjà ce créneau",
+      "titre": "Ces séismes de midi dans les Deux-Sèvres sont des tirs de mine"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-29T20:13:05.863Z",
+      "prochainPassage": "2026-12-29T20:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-12T19:11:33.288Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -534,8 +561,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-29T19:27:20.250Z",
-      "prochainPassage": "2026-12-29T20:00:00.000Z",
+      "dueAt": "2026-12-30T07:11:03.493Z",
+      "prochainPassage": "2026-12-30T07:20:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": null,
       "raison": null,
@@ -543,8 +570,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-30T07:26:24.608Z",
-      "prochainPassage": "2026-12-30T08:00:00.000Z",
+      "dueAt": "2026-12-30T12:23:00.000Z",
+      "prochainPassage": "2026-12-30T13:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-16T20:03:25.545Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -552,8 +579,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-30T12:23:00.000Z",
-      "prochainPassage": "2026-12-30T13:00:00.000Z",
+      "dueAt": "2026-12-30T19:31:54.580Z",
+      "prochainPassage": "2026-12-30T20:00:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": "2026-12-12T07:34:46.566Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -561,8 +588,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-30T20:27:52.742Z",
-      "prochainPassage": "2026-12-30T21:00:00.000Z",
+      "dueAt": "2026-12-31T08:07:59.047Z",
+      "prochainPassage": "2026-12-31T08:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-20T07:24:37.538Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -619,6 +646,13 @@
       "note": 3,
       "raison": "La fin de l’ADSL touche le quotidien en Gironde, mais le sujet reste centré sur un petit village et quelques foyers.",
       "quand": "2026-12-26T07:02:22.000Z"
+    },
+    {
+      "statut": "reserve",
+      "titre": "Un câble électrique géant va relier la France à l’Espagne, un second inquiète en Gironde",
+      "note": 3,
+      "raison": "Le débat sur la pinède et le prix des maisons touche la Gironde, mais le sujet reste technique, lointain et centré sur un petit village.",
+      "quand": "2026-12-28T16:28:44.000Z"
     }
   ],
   "mesures": {
@@ -784,7 +818,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-28T16:21:06.363Z",
+    "genereLe": "2026-12-28T17:01:30.595Z",
     "posts": 298,
     "parReseau": {
       "facebook": {
@@ -1040,31 +1074,31 @@
   },
   "couts": {
     "jour": {
-      "appels": 4,
-      "entree": 5739,
-      "sortie": 3918,
-      "cout": 0.183666,
+      "appels": 5,
+      "entree": 5743,
+      "sortie": 7185,
+      "cout": 0.344122,
       "cle": "2026-12-28"
     },
     "semaine": {
-      "appels": 77,
-      "entree": 83988,
-      "sortie": 87287,
-      "cout": 3.8257220000000003
+      "appels": 78,
+      "entree": 83992,
+      "sortie": 90554,
+      "cout": 3.9861780000000007
     },
     "mois": {
-      "appels": 337,
-      "entree": 2631749,
-      "sortie": 338687,
-      "cout": 19.211088999999994,
+      "appels": 338,
+      "entree": 2631753,
+      "sortie": 341954,
+      "cout": 19.371544999999994,
       "cle": "2026-12"
     },
-    "projection": 21.27,
-    "moyenneAppel": 0.057,
+    "projection": 21.45,
+    "moyenneAppel": 0.0573,
     "parModele": {
       "claude-opus-5-5": 169,
       "claude-sonnet-5-5": 144,
-      "claude-opus-5-6": 24
+      "claude-opus-5-6": 25
     },
     "serie": [
       [
@@ -1121,7 +1155,7 @@
       ],
       [
         "2026-12-28",
-        0.1837
+        0.3441
       ]
     ],
     "depuis": "2026-09-23"

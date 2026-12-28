@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-28T10:01:10.686Z",
+  "genereLe": "2026-12-28T10:21:16.148Z",
   "jour": "2026-12-28",
   "reseaux": {
     "instagram": {
@@ -648,7 +648,7 @@
     }
   ],
   "mesures": {
-    "releves": 1372,
+    "releves": 1373,
     "parReseau": {
       "instagram": {
         "posts": 160,
@@ -810,8 +810,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-28T10:01:16.920Z",
-    "posts": 293,
+    "genereLe": "2026-12-28T10:21:22.865Z",
+    "posts": 294,
     "parReseau": {
       "facebook": {
         "posts": 70,
@@ -826,7 +826,7 @@
         "moyenne": 8.6
       },
       "bluesky": {
-        "posts": 78,
+        "posts": 79,
         "moyenne": 0.1
       }
     },
@@ -840,7 +840,7 @@
         "moyenne": 5
       },
       "card": {
-        "posts": 28,
+        "posts": 29,
         "moyenne": 0.1
       },
       "reply": {
@@ -858,8 +858,8 @@
         "moyenne": 59.6
       },
       "matin": {
-        "posts": 134,
-        "moyenne": 35.5
+        "posts": 135,
+        "moyenne": 35.2
       },
       "soir": {
         "posts": 60,
@@ -934,12 +934,12 @@
         }
       },
       "bluesky": {
-        "hors créneau": {
-          "posts": 4,
-          "moyenne": 0.3
-        },
         "15 h 30 – 16 h": {
           "posts": 6,
+          "moyenne": 0.2
+        },
+        "hors créneau": {
+          "posts": 5,
           "moyenne": 0.2
         },
         "18 h – 19 h 30": {
@@ -981,28 +981,28 @@
       "creneauReseau": "8 h – 9 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36984",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36855",
       "channel": "bluesky",
-      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n5n3um2xqg2m",
-      "publieLe": "2026-12-27T07:25:12.018Z",
-      "format": "image",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n5nev5psxh24",
+      "publieLe": "2026-12-27T10:06:34.254Z",
+      "format": "card",
       "jalon": 1,
-      "releveLe": "2026-12-28T07:55:45.227Z",
+      "releveLe": "2026-12-28T10:21:16.148Z",
       "likes": 0,
       "commentairesBruts": 0,
       "partages": 0,
       "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Des passages piétons suspendus pour écureuils installés à Pessac",
-      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n5n3um2xqg2m",
-      "mention": false,
+      "titre": "Ce qui change au 1er janvier 2027 en Nouvelle-Aquitaine, entre hausses et bonnes surprises",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n5nev5psxh24",
+      "mention": true,
       "creneau": "matin",
-      "creneauReseau": "8 h – 9 h 30"
+      "creneauReseau": "hors créneau"
     },
     "mentions": {
       "avec": {
-        "posts": 103,
+        "posts": 104,
         "moyenne": 7.8
       },
       "sans": {

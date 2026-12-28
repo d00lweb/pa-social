@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-28T07:20:49.236Z",
+  "genereLe": "2026-12-28T07:55:45.227Z",
   "jour": "2026-12-28",
   "reseaux": {
     "instagram": {
@@ -25,7 +25,7 @@
       },
       "formats": null,
       "aujourdhui": 1,
-      "semaine": 22,
+      "semaine": 21,
       "total": 181,
       "dernier": "2026-12-28T07:27:25.437Z",
       "lienDernier": "https://www.instagram.com/p/Dhe9uT6lLFL/"
@@ -61,7 +61,7 @@
         "reply"
       ],
       "aujourdhui": 1,
-      "semaine": 22,
+      "semaine": 21,
       "total": 189,
       "dernier": "2026-12-28T07:31:34.023Z",
       "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n5pmovnouh26"
@@ -93,7 +93,7 @@
       },
       "formats": null,
       "aujourdhui": 1,
-      "semaine": 22,
+      "semaine": 21,
       "total": 179,
       "dernier": "2026-12-28T07:36:29.431Z",
       "lienDernier": "https://www.facebook.com/1720946116697936/posts/1844021647723715"
@@ -648,19 +648,19 @@
     }
   ],
   "mesures": {
-    "releves": 1365,
+    "releves": 1369,
     "parReseau": {
       "instagram": {
-        "posts": 159,
-        "interactionsMoyennes": 10.3
+        "posts": 160,
+        "interactionsMoyennes": 10.2
       },
       "bluesky": {
-        "posts": 167,
+        "posts": 168,
         "interactionsMoyennes": 0.1
       },
       "facebook": {
-        "posts": 157,
-        "interactionsMoyennes": 53.7
+        "posts": 158,
+        "interactionsMoyennes": 53.4
       },
       "threads": {
         "posts": 163,
@@ -810,8 +810,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-28T07:36:35.070Z",
-    "posts": 289,
+    "genereLe": "2026-12-28T07:55:50.881Z",
+    "posts": 290,
     "parReseau": {
       "facebook": {
         "posts": 69,
@@ -826,7 +826,7 @@
         "moyenne": 8.7
       },
       "bluesky": {
-        "posts": 77,
+        "posts": 78,
         "moyenne": 0.1
       }
     },
@@ -848,7 +848,7 @@
         "moyenne": 0.1
       },
       "image": {
-        "posts": 27,
+        "posts": 28,
         "moyenne": 0
       }
     },
@@ -858,8 +858,8 @@
         "moyenne": 59.6
       },
       "matin": {
-        "posts": 130,
-        "moyenne": 35.1
+        "posts": 131,
+        "moyenne": 34.9
       },
       "soir": {
         "posts": 60,
@@ -926,7 +926,7 @@
         },
         "8 h – 9 h 30": {
           "posts": 25,
-          "moyenne": 122.2
+          "moyenne": 122.3
         },
         "20 h – 21 h 30": {
           "posts": 17,
@@ -947,7 +947,7 @@
           "moyenne": 0.1
         },
         "8 h – 9 h 30": {
-          "posts": 26,
+          "posts": 27,
           "moyenne": 0
         },
         "12 h – 13 h 30": {
@@ -956,7 +956,7 @@
         }
       }
     },
-    "interactionsTotal": 12301,
+    "interactionsTotal": 12304,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -981,24 +981,24 @@
       "creneauReseau": "8 h – 9 h 30"
     },
     "moinsBon": {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36952",
-      "channel": "threads",
-      "mediaId": "18051286157824051",
-      "publieLe": "2026-12-26T11:10:55.324Z",
-      "format": "reponse",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36984",
+      "channel": "bluesky",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n5n3um2xqg2m",
+      "publieLe": "2026-12-27T07:25:12.018Z",
+      "format": "image",
       "jalon": 1,
-      "releveLe": "2026-12-27T11:20:57.880Z",
+      "releveLe": "2026-12-28T07:55:45.227Z",
       "likes": 0,
-      "commentairesBruts": 2,
+      "commentairesBruts": 0,
       "partages": 0,
-      "vues": 1729,
+      "vues": null,
       "commentaires": 0,
       "v": 2,
-      "titre": "Ce village girondin perd l’ADSL fin janvier, les voleurs de câbles n’ont pas attendu",
-      "lien": "https://www.threads.com/@lovaquitaine/post/DhaNRhclp8v",
+      "titre": "Des passages piétons suspendus pour écureuils installés à Pessac",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n5n3um2xqg2m",
       "mention": false,
-      "creneau": "après-midi",
-      "creneauReseau": "hors créneau"
+      "creneau": "matin",
+      "creneauReseau": "8 h – 9 h 30"
     },
     "mentions": {
       "avec": {
@@ -1006,8 +1006,8 @@
         "moyenne": 7.9
       },
       "sans": {
-        "posts": 188,
-        "moyenne": 61.2
+        "posts": 189,
+        "moyenne": 60.9
       }
     },
     "publies": {

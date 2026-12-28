@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-28T19:20:41.803Z",
+  "genereLe": "2026-12-28T20:00:43.572Z",
   "jour": "2026-12-28",
   "reseaux": {
     "instagram": {
@@ -92,11 +92,11 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 2,
-      "semaine": 20,
-      "total": 180,
-      "dernier": "2026-12-28T12:24:15.751Z",
-      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1844277981031415"
+      "aujourdhui": 3,
+      "semaine": 21,
+      "total": 181,
+      "dernier": "2026-12-28T20:17:22.094Z",
+      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1844737897652090"
     },
     "threads": {
       "actif": true,
@@ -172,7 +172,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=37007",
       "titre": "Un câble électrique géant va relier la France à l’Espagne, un second inquiète en Gironde",
       "lien": "https://passion-aquitaine.ouest-france.fr/cable-electrique-cubnezais-gironde-espagne/",
-      "at": "2026-12-28T17:30:40.125Z",
+      "at": "2026-12-28T20:17:22.094Z",
       "reseaux": {
         "bluesky": {
           "texte": "⚡ Et si l’avenir d’une pinède de #Gironde se jouait au large d’Oléron ? À #Cubnezais, RTE veut y construire deux stations pour un nouveau câble électrique. Sans les éoliennes attendues en mer, le projet serait à revoir.\n@conseil-etat.fr\n➡️ Lire l’article",
@@ -181,6 +181,14 @@
           "reponse": null,
           "sujet": null,
           "publieLe": "2026-12-28T17:30:40.125Z"
+        },
+        "facebook": {
+          "texte": "Des bâtiments hauts comme un immeuble de six étages pourraient remplacer des pins à Cubnezais 🏗️\nL’article en commentaire 👇🏻",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261228-a20b514d-fb.jpg?v=82625a44",
+          "mode": "photo",
+          "reponse": "📍 L'histoire complète : https://passion-aquitaine.ouest-france.fr/cable-electrique-cubnezais-gironde-espagne/",
+          "sujet": null,
+          "publieLe": "2026-12-28T20:17:22.094Z"
         }
       }
     },
@@ -371,6 +379,16 @@
   ],
   "publications": [
     {
+      "channel": "facebook",
+      "at": "2026-12-28T20:17:22.094Z",
+      "titre": "Un câble électrique géant va relier la France à l’Espagne, un second inquiète en Gironde",
+      "lien": "https://passion-aquitaine.ouest-france.fr/cable-electrique-cubnezais-gironde-espagne/",
+      "lienPost": "https://www.facebook.com/1720946116697936/posts/1844737897652090",
+      "format": "photo",
+      "texte": "Des bâtiments hauts comme un immeuble de six étages pourraient remplacer des pins à Cubnezais 🏗️\nL’article en commentaire 👇🏻",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261228-a20b514d-fb.jpg?v=82625a44"
+    },
+    {
       "channel": "bluesky",
       "at": "2026-12-28T17:30:40.125Z",
       "titre": "Un câble électrique géant va relier la France à l’Espagne, un second inquiète en Gironde",
@@ -459,28 +477,9 @@
       "format": null,
       "texte": "De grands ventilateurs suspendus au plafond des classes, dès l’été 2027 à Poitiers 🌀\n⠀\nAprès la canicule de juin, la Ville prévoit climatiseurs et brasseurs d’air dans ses écoles, et 28 cours de récréation à transformer en îlots de fraîcheur. Les impôts, eux, ne bougeront pas en 2027.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Poitiers #Canicule #Ecoles",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261209-b2db7611-1.jpg"
-    },
-    {
-      "channel": "threads",
-      "at": "2026-12-27T13:08:20.827Z",
-      "titre": "Des passages piétons suspendus pour écureuils installés à Pessac",
-      "lien": "https://passion-aquitaine.ouest-france.fr/pessac-ecuroducs-ecureuils-bourgailh/",
-      "lienPost": "https://www.threads.com/@lovaquitaine/post/Dhc_rNNFT6O",
-      "format": "reponse",
-      "texte": "🌰 Les crapauds ont leurs crapauducs, creusés sous les routes. Les écureuils, eux, ont leurs écuroducs : de simples cordes tendues d’un arbre à l’autre. Pessac vient d’en installer deux, sur une idée de l’association Écosite du Bourgailh. Le projet prévoyait même une caméra pour filmer les passages. Vous avez déjà croisé un écureuil roux au Bourgailh ?",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261227-c701e5fa-th.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-28T20:14:54.870Z",
-      "prochainPassage": "2026-12-28T20:20:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Un câble électrique géant va relier la France à l’Espagne, un second inquiète en Gironde"
-    },
     {
       "channel": "threads",
       "dueAt": "2026-12-29T07:23:31.531Z",
@@ -746,7 +745,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2026-12-28T18:51:39.756Z"
+    "derniere": "2026-12-28T20:00:43.572Z"
   },
   "abonnes": {
     "instagram": {
@@ -785,7 +784,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-28T19:20:48.810Z",
+    "genereLe": "2026-12-28T20:17:26.822Z",
     "posts": 299,
     "parReseau": {
       "facebook": {
@@ -989,7 +988,7 @@
       "threads": 80,
       "x": 7,
       "instagram": 73,
-      "facebook": 74,
+      "facebook": 75,
       "bluesky": 82
     },
     "abonnes": {

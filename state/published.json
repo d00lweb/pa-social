@@ -18010,5 +18010,107 @@
       "reponse": "📰 À lire ici : https://passion-aquitaine.ouest-france.fr/fuligule-milouin-moratoire-chasse-conseil-etat/",
       "sujet": null
     }
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36437",
+    "channel": "instagram",
+    "at": "2026-12-28T11:07:20.841Z",
+    "mediaId": "18110131859368744",
+    "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais",
+    "lien": "https://passion-aquitaine.ouest-france.fr/le-chocolat-de-bayonne-est-ne-dans-un-quartier-longtemps-landais/",
+    "lienPost": "https://www.instagram.com/p/DhfW3vyHmup/",
+    "format": null,
+    "mention": true,
+    "tags": {
+      "poses": [
+        {
+          "handle": "bayonnemaville",
+          "nom": "Ville de Bayonne",
+          "echelon": "sujet",
+          "role": "sujet",
+          "preuve": 3,
+          "abonnes": 60069,
+          "recherche": true
+        },
+        {
+          "handle": "maison_paries",
+          "nom": "Maison Pariès",
+          "echelon": "sujet",
+          "role": "acteur",
+          "preuve": 3,
+          "abonnes": 33585,
+          "recherche": true
+        },
+        {
+          "handle": "atelierduchocolat_",
+          "nom": "L'Atelier Du Chocolat",
+          "echelon": "sujet",
+          "role": "acteur",
+          "preuve": 3,
+          "abonnes": 21344,
+          "recherche": true
+        },
+        {
+          "handle": "daranatz",
+          "nom": "Daranatz",
+          "echelon": "sujet",
+          "role": "acteur",
+          "preuve": 3,
+          "abonnes": 1776,
+          "recherche": true
+        },
+        {
+          "handle": "monsieur_txokola",
+          "nom": "Monsieur Txokola",
+          "echelon": "sujet",
+          "role": "acteur",
+          "preuve": 3,
+          "abonnes": 10285,
+          "recherche": true
+        },
+        {
+          "handle": "explorefrance",
+          "nom": "Atout France",
+          "echelon": "sujet",
+          "role": "source",
+          "preuve": 3,
+          "abonnes": 319333
+        },
+        {
+          "handle": "visitbayonne",
+          "nom": "Visit Bayonne",
+          "echelon": "commune",
+          "role": "commune",
+          "preuve": 2,
+          "abonnes": 34596
+        }
+      ],
+      "refuses": [],
+      "incertains": []
+    },
+    "collaborateurs": [
+      "bayonnemaville",
+      "maison_paries",
+      "atelierduchocolat_",
+      "monsieur_txokola",
+      "daranatz"
+    ],
+    "apercu": {
+      "texte": "Une tasse de chocolat mousseux sous les arceaux, des toasts beurrés et une histoire venue de l’autre rive de l’Adour 🍫\n⠀\nÀ Bayonne, ce savoir-faire est né à Saint-Esprit, chez des familles séfarades venues d’Espagne et du Portugal. Six maisons de l’Académie du chocolat le perpétuent, dont Cazenave, fondée en 1854.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Bayonne #ChocolatDeBayonne #PaysBasque",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261207-ede3c896-1.jpg",
+      "mode": null,
+      "reponse": null,
+      "sujet": null
+    },
+    "invitations": {
+      "le": "2026-12-28T11:00:51.603Z",
+      "etats": {
+        "bayonnemaville": "attente",
+        "maison_paries": "attente",
+        "atelierduchocolat_": "attente",
+        "monsieur_txokola": "attente",
+        "daranatz": "attente"
+      }
+    }
   }
 ]

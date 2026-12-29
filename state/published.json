@@ -18354,5 +18354,90 @@
       "reponse": "👉 Tous les détails : https://passion-aquitaine.ouest-france.fr/cable-electrique-cubnezais-gironde-espagne/",
       "sujet": "Cubnezais"
     }
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36905",
+    "channel": "instagram",
+    "at": "2026-12-29T17:25:37.516Z",
+    "mediaId": "18171253177553167",
+    "titre": "En Gironde, cette basilique a passé plus d’un siècle sous la dune",
+    "lien": "https://passion-aquitaine.ouest-france.fr/basilique-soulac-engloutie-dune/",
+    "lienPost": "https://www.instagram.com/p/Dhim-H1kf5C/",
+    "format": null,
+    "potentiel": 4,
+    "mention": true,
+    "tags": {
+      "poses": [
+        {
+          "handle": "ville_de_soulac",
+          "nom": "Ville de Soulac sur Mer",
+          "echelon": "sujet",
+          "role": "acteur",
+          "preuve": 3,
+          "abonnes": 7749,
+          "recherche": true
+        },
+        {
+          "handle": "culture_gouv",
+          "nom": "ministère de la Culture",
+          "echelon": "sujet",
+          "role": "source",
+          "preuve": 3,
+          "abonnes": 251363
+        },
+        {
+          "handle": "medocatlantique",
+          "nom": "Médoc Atlantique Tourisme",
+          "echelon": "commune",
+          "role": "commune",
+          "preuve": 3,
+          "abonnes": 16011,
+          "recherche": true
+        },
+        {
+          "handle": "cheminscompostelle",
+          "nom": "Agence chemins Compostelle",
+          "echelon": "theme",
+          "role": "theme",
+          "preuve": 3,
+          "abonnes": 13104,
+          "recherche": true
+        },
+        {
+          "handle": "fondationdupatrimoine",
+          "nom": "Fondation du patrimoine",
+          "echelon": "theme",
+          "role": "theme",
+          "preuve": 3,
+          "abonnes": null
+        }
+      ],
+      "refuses": [],
+      "incertains": []
+    },
+    "collaborateurs": [
+      "ville_de_soulac",
+      "culture_gouv",
+      "medocatlantique",
+      "cheminscompostelle",
+      "fondationdupatrimoine"
+    ],
+    "apercu": {
+      "texte": "3,60 mètres : c’est la hauteur dont il a fallu rehausser le sol de cette église du Médoc, cernée par le sable.\n⠀\nÀ Soulac-sur-Mer, la dune a fini par recouvrir presque toute la nef de Notre-Dame-de-la-Fin-des-Terres. Le cardinal Donnet la fait dégager vers 1860 ⛪ À retenir pour une balade : cette étape des chemins de Saint-Jacques-de-Compostelle se trouve au cœur de la station, entre les villas Belle Époque et la plage.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#SoulacSurMer #Médoc #Patrimoine",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261229-efc7f6be-1.jpg",
+      "mode": null,
+      "reponse": null,
+      "sujet": null
+    },
+    "invitations": {
+      "le": "2026-12-29T17:20:51.041Z",
+      "etats": {
+        "ville_de_soulac": "attente",
+        "culture_gouv": "attente",
+        "medocatlantique": "attente",
+        "cheminscompostelle": "attente",
+        "fondationdupatrimoine": "attente"
+      }
+    }
   }
 ]

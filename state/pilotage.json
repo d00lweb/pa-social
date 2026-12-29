@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-29T07:00:49.734Z",
+  "genereLe": "2026-12-29T07:20:50.417Z",
   "jour": "2026-12-29",
   "reseaux": {
     "instagram": {
@@ -25,7 +25,7 @@
       },
       "formats": null,
       "aujourdhui": 0,
-      "semaine": 20,
+      "semaine": 19,
       "total": 182,
       "dernier": "2026-12-28T11:07:20.841Z",
       "lienDernier": "https://www.instagram.com/p/DhfW3vyHmup/"
@@ -92,11 +92,11 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 0,
-      "semaine": 21,
-      "total": 181,
-      "dernier": "2026-12-28T20:17:22.094Z",
-      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1844737897652090"
+      "aujourdhui": 1,
+      "semaine": 22,
+      "total": 182,
+      "dernier": "2026-12-29T07:26:20.880Z",
+      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1845276924264854"
     },
     "threads": {
       "actif": true,
@@ -126,11 +126,11 @@
       "formats": [
         "reponse"
       ],
-      "aujourdhui": 0,
-      "semaine": 20,
-      "total": 185,
-      "dernier": "2026-12-28T07:26:36.453Z",
-      "lienDernier": "https://www.threads.com/@lovaquitaine/post/Dhe9QT2FeeE"
+      "aujourdhui": 1,
+      "semaine": 21,
+      "total": 186,
+      "dernier": "2026-12-29T07:32:00.849Z",
+      "lienDernier": "https://www.threads.com/@lovaquitaine/post/Dhhiw93kcIG"
     },
     "x": {
       "actif": false,
@@ -168,6 +168,30 @@
     }
   },
   "articles": [
+    {
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36974",
+      "titre": "Bébés phoques échoués à Biarritz : des gestes à ne pas faire",
+      "lien": "https://passion-aquitaine.ouest-france.fr/bebe-phoque-plage-que-faire-atlantique/",
+      "at": "2026-12-29T07:32:00.849Z",
+      "reseaux": {
+        "facebook": {
+          "texte": "7 phoques dans un état critique ont été recueillis l’hiver dernier par l’Aquarium de Biarritz 🩹\nL’article en commentaire 👇🏻",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261229-4268a54f-fb.jpg?v=13bc3b50",
+          "mode": "photo",
+          "reponse": "📖 L'article complet : https://passion-aquitaine.ouest-france.fr/bebe-phoque-plage-que-faire-atlantique/",
+          "sujet": null,
+          "publieLe": "2026-12-29T07:26:20.880Z"
+        },
+        "threads": {
+          "texte": "On croit sauver un bébé phoque en le poussant vers les vagues, et on l’épuise davantage. Sur la côte basque et landaise, beaucoup de ces jeunes se posent simplement pour se reposer 🐕 L’autre danger, ce sont les chiens : certains phoques soignés à Biarritz portaient de graves morsures, probablement de leur fait. Au moindre phoque en vue, la laisse s’impose.",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261229-4268a54f-th.jpg",
+          "mode": "reponse",
+          "reponse": "📖 L'article complet : https://passion-aquitaine.ouest-france.fr/bebe-phoque-plage-que-faire-atlantique/",
+          "sujet": "Biarritz",
+          "publieLe": "2026-12-29T07:32:00.849Z"
+        }
+      }
+    },
     {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=37007",
       "titre": "Un câble électrique géant va relier la France à l’Espagne, un second inquiète en Gironde",
@@ -343,41 +367,29 @@
           "publieLe": "2026-12-27T20:26:58.868Z"
         }
       }
-    },
-    {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36591",
-      "titre": "Poitiers va climatiser ses écoles dès l’été, sans hausse d’impôts",
-      "lien": "https://passion-aquitaine.ouest-france.fr/poitiers-climatisation-ecoles-canicule-2027/",
-      "at": "2026-12-27T17:31:55.941Z",
-      "reseaux": {
-        "threads": {
-          "texte": "🏫 Poitiers veut épargner aux écoliers une nouvelle canicule comme celle de juin. Climatiseurs et brasseurs d’air arriveront dans les écoles dès l’été 2027, et 28 cours doivent devenir des îlots de fraîcheur. Le tout sans hausse des taux d’imposition, alors que la dette de la Ville a bondi de 35 % en six ans. Reste une inconnue : quelles classes seront équipées en premier.",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261209-b2db7611-th.jpg",
-          "mode": "reponse",
-          "reponse": "📍 L'histoire complète : https://passion-aquitaine.ouest-france.fr/poitiers-climatisation-ecoles-canicule-2027/",
-          "sujet": "Poitiers",
-          "publieLe": "2026-12-11T13:27:06.545Z"
-        },
-        "bluesky": {
-          "texte": "3,4 millions d’euros hors taxes pour les brasseurs d’air, 2 millions pour la clim : à #Poitiers, l’appel d’offres pour rafraîchir les écoles avant l’été 2027 est lancé, malgré une dette de 123 millions 🌡️\n➡️ Lire l’article",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261209-b2db7611-bsky.jpg",
-          "mode": "image",
-          "reponse": null,
-          "sujet": null,
-          "publieLe": "2026-12-11T17:28:59.084Z"
-        },
-        "instagram": {
-          "texte": "De grands ventilateurs suspendus au plafond des classes, dès l’été 2027 à Poitiers 🌀\n⠀\nAprès la canicule de juin, la Ville prévoit climatiseurs et brasseurs d’air dans ses écoles, et 28 cours de récréation à transformer en îlots de fraîcheur. Les impôts, eux, ne bougeront pas en 2027.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Poitiers #Canicule #Ecoles",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261209-b2db7611-1.jpg",
-          "mode": null,
-          "reponse": null,
-          "sujet": null,
-          "publieLe": "2026-12-27T17:31:55.941Z"
-        }
-      }
     }
   ],
   "publications": [
+    {
+      "channel": "threads",
+      "at": "2026-12-29T07:32:00.849Z",
+      "titre": "Bébés phoques échoués à Biarritz : des gestes à ne pas faire",
+      "lien": "https://passion-aquitaine.ouest-france.fr/bebe-phoque-plage-que-faire-atlantique/",
+      "lienPost": "https://www.threads.com/@lovaquitaine/post/Dhhiw93kcIG",
+      "format": "reponse",
+      "texte": "On croit sauver un bébé phoque en le poussant vers les vagues, et on l’épuise davantage. Sur la côte basque et landaise, beaucoup de ces jeunes se posent simplement pour se reposer 🐕 L’autre danger, ce sont les chiens : certains phoques soignés à Biarritz portaient de graves morsures, probablement de leur fait. Au moindre phoque en vue, la laisse s’impose.",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261229-4268a54f-th.jpg"
+    },
+    {
+      "channel": "facebook",
+      "at": "2026-12-29T07:26:20.880Z",
+      "titre": "Bébés phoques échoués à Biarritz : des gestes à ne pas faire",
+      "lien": "https://passion-aquitaine.ouest-france.fr/bebe-phoque-plage-que-faire-atlantique/",
+      "lienPost": "https://www.facebook.com/1720946116697936/posts/1845276924264854",
+      "format": "photo",
+      "texte": "7 phoques dans un état critique ont été recueillis l’hiver dernier par l’Aquarium de Biarritz 🩹\nL’article en commentaire 👇🏻",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261229-4268a54f-fb.jpg?v=13bc3b50"
+    },
     {
       "channel": "facebook",
       "at": "2026-12-28T20:17:22.094Z",
@@ -457,47 +469,9 @@
       "format": "reponse",
       "texte": "Le même oiseau est jugé « vulnérable » en Europe, mais en « préoccupation mineure » l’hiver en France. Pour le fuligule milouin, le @conseildetat_fr a tranché : ⏳ cinq ans sans chasse, une fois l’arrêté publié. Côté chasseurs, la fédération nationale dit son incompréhension. Un quota de 5 000 oiseaux suffisait-il, selon vous ?",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261228-a57cd028-th.jpg"
-    },
-    {
-      "channel": "facebook",
-      "at": "2026-12-27T20:26:58.868Z",
-      "titre": "Cloné en 2003, le bouquetin des Pyrénées a disparu deux fois",
-      "lien": "https://passion-aquitaine.ouest-france.fr/bouquetin-pyrenees-clone-disparu-deux-fois-2/",
-      "lienPost": "https://www.facebook.com/1720946116697936/posts/1843548004437746",
-      "format": "photo",
-      "texte": "Au-dessus d’Accous, des cabris naissent là où le bouquetin manquait depuis plus d’un siècle ⛰️\nL’article en commentaire 👇🏻",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261226-5966c61a-fb.jpg?v=c0fd8fdc"
-    },
-    {
-      "channel": "instagram",
-      "at": "2026-12-27T17:31:55.941Z",
-      "titre": "Poitiers va climatiser ses écoles dès l’été, sans hausse d’impôts",
-      "lien": "https://passion-aquitaine.ouest-france.fr/poitiers-climatisation-ecoles-canicule-2027/",
-      "lienPost": "https://www.instagram.com/p/DhdeGveCdjx/",
-      "format": null,
-      "texte": "De grands ventilateurs suspendus au plafond des classes, dès l’été 2027 à Poitiers 🌀\n⠀\nAprès la canicule de juin, la Ville prévoit climatiseurs et brasseurs d’air dans ses écoles, et 28 cours de récréation à transformer en îlots de fraîcheur. Les impôts, eux, ne bougeront pas en 2027.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Poitiers #Canicule #Ecoles",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261209-b2db7611-1.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-29T07:24:18.758Z",
-      "prochainPassage": "2026-12-29T08:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Bébés phoques échoués à Biarritz : des gestes à ne pas faire"
-    },
-    {
-      "channel": "threads",
-      "dueAt": "2026-12-29T07:29:18.534Z",
-      "prochainPassage": "2026-12-29T08:00:00.000Z",
-      "nature": "actu",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Bébés phoques échoués à Biarritz : des gestes à ne pas faire"
-    },
     {
       "channel": "bluesky",
       "dueAt": "2026-12-29T08:27:27.339Z",
@@ -679,7 +653,7 @@
       "quand": "2026-12-25T09:39:08.000Z"
     },
     {
-      "statut": "reserve",
+      "statut": "ecarte",
       "titre": "Ce village girondin perd l’ADSL fin janvier, les voleurs de câbles n’ont pas attendu",
       "note": 3,
       "raison": "La fin de l’ADSL touche le quotidien en Gironde, mais le sujet reste centré sur un petit village et quelques foyers.",
@@ -694,11 +668,11 @@
     }
   ],
   "mesures": {
-    "releves": 1386,
+    "releves": 1387,
     "parReseau": {
       "instagram": {
-        "posts": 162,
-        "interactionsMoyennes": 10.2
+        "posts": 163,
+        "interactionsMoyennes": 10.1
       },
       "bluesky": {
         "posts": 169,
@@ -856,7 +830,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-29T07:02:13.074Z",
+    "genereLe": "2026-12-29T07:32:05.408Z",
     "posts": 300,
     "parReseau": {
       "facebook": {
@@ -1057,10 +1031,10 @@
       }
     },
     "publies": {
-      "threads": 80,
+      "threads": 81,
       "x": 7,
       "instagram": 73,
-      "facebook": 75,
+      "facebook": 76,
       "bluesky": 82
     },
     "abonnes": {
@@ -1112,30 +1086,30 @@
   },
   "couts": {
     "jour": {
-      "appels": 4,
-      "entree": 98,
-      "sortie": 8411,
-      "cout": 0.315757,
+      "appels": 5,
+      "entree": 2011,
+      "sortie": 8510,
+      "cout": 0.320573,
       "cle": "2026-12-29"
     },
     "semaine": {
-      "appels": 71,
-      "entree": 74342,
-      "sortie": 88147,
-      "cout": 3.8120990000000003
+      "appels": 72,
+      "entree": 76255,
+      "sortie": 88246,
+      "cout": 3.8169150000000003
     },
     "mois": {
-      "appels": 343,
-      "entree": 2633769,
-      "sortie": 350488,
-      "cout": 19.692368,
+      "appels": 344,
+      "entree": 2635682,
+      "sortie": 350587,
+      "cout": 19.697183999999996,
       "cle": "2026-12"
     },
-    "projection": 21.05,
-    "moyenneAppel": 0.0574,
+    "projection": 21.06,
+    "moyenneAppel": 0.0573,
     "parModele": {
       "claude-opus-5-5": 169,
-      "claude-sonnet-5-5": 145,
+      "claude-sonnet-5-5": 146,
       "claude-opus-5-6": 29
     },
     "serie": [
@@ -1193,7 +1167,7 @@
       ],
       [
         "2026-12-29",
-        0.3158
+        0.3206
       ]
     ],
     "depuis": "2026-09-23"

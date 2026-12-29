@@ -1,0 +1,30 @@
+{
+  "v": 1,
+  "guid": "https://passion-aquitaine.ouest-france.fr/?p=37007",
+  "lien": "https://passion-aquitaine.ouest-france.fr/cable-electrique-cubnezais-gironde-espagne/",
+  "faitLe": "2026-12-29T11:18:15.852Z",
+  "origine": "dashboard",
+  "comptes": [
+    {
+      "pseudo": "rte_france",
+      "nom": "RTE (Réseau de transport d'électricité)",
+      "role": "principal",
+      "type": "organisation",
+      "page": "https://www.instagram.com/rte_france/"
+    },
+    {
+      "pseudo": "seignossemaville",
+      "nom": "Ville de Seignosse",
+      "role": "acteur",
+      "type": "commune",
+      "page": "https://www.instagram.com/seignossemaville/"
+    },
+    {
+      "pseudo": "conseildetat_fr",
+      "nom": "Conseil d'État",
+      "role": "acteur",
+      "type": "organisation",
+      "page": "https://www.wikidata.org/wiki/Q769657"
+    }
+  ]
+}

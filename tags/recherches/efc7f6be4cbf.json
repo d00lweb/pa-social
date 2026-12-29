@@ -1,0 +1,30 @@
+{
+  "v": 1,
+  "guid": "https://passion-aquitaine.ouest-france.fr/?p=36905",
+  "lien": "https://passion-aquitaine.ouest-france.fr/basilique-soulac-engloutie-dune/",
+  "faitLe": "2026-12-29T11:17:16.147Z",
+  "origine": "dashboard",
+  "comptes": [
+    {
+      "pseudo": "ville_de_soulac",
+      "nom": "Ville de Soulac-sur-Mer",
+      "role": "acteur",
+      "type": "commune",
+      "page": "https://www.instagram.com/ville_de_soulac/"
+    },
+    {
+      "pseudo": "medocatlantique",
+      "nom": "Médoc Atlantique Tourisme",
+      "role": "satellite",
+      "type": "tourisme",
+      "page": "https://www.instagram.com/medocatlantique/"
+    },
+    {
+      "pseudo": "cheminscompostelle",
+      "nom": "Agence des chemins de Compostelle",
+      "role": "satellite",
+      "type": "association",
+      "page": "https://www.chemins-compostelle.com/"
+    }
+  ]
+}

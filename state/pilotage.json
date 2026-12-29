@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-29T12:20:46.263Z",
+  "genereLe": "2026-12-29T13:00:45.841Z",
   "jour": "2026-12-29",
   "reseaux": {
     "instagram": {
@@ -25,7 +25,7 @@
       },
       "formats": null,
       "aujourdhui": 1,
-      "semaine": 20,
+      "semaine": 19,
       "total": 183,
       "dernier": "2026-12-29T12:03:51.403Z",
       "lienDernier": "https://www.instagram.com/p/DhiCJpqj1wT/"
@@ -127,7 +127,7 @@
         "reponse"
       ],
       "aujourdhui": 3,
-      "semaine": 21,
+      "semaine": 20,
       "total": 188,
       "dernier": "2026-12-29T12:15:08.748Z",
       "lienDernier": "https://www.threads.com/@lovaquitaine/post/DhiDECTkQ3w"
@@ -630,10 +630,10 @@
     }
   ],
   "mesures": {
-    "releves": 1398,
+    "releves": 1401,
     "parReseau": {
       "instagram": {
-        "posts": 163,
+        "posts": 164,
         "interactionsMoyennes": 10.1
       },
       "bluesky": {
@@ -645,8 +645,8 @@
         "interactionsMoyennes": 61.6
       },
       "threads": {
-        "posts": 167,
-        "interactionsMoyennes": 13.6
+        "posts": 168,
+        "interactionsMoyennes": 13.5
       }
     }
   },
@@ -702,9 +702,9 @@
     },
     "facebook": {
       "publications": 5,
-      "vues": 505671,
+      "vues": 184886,
       "invisible": false,
-      "depuis": "2026-12-26T20:08:06.719Z"
+      "depuis": "2026-12-27T08:31:46.927Z"
     },
     "alertes": {
       "threads": "2026-11-S3",
@@ -792,12 +792,12 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-29T12:20:56.598Z",
-    "posts": 305,
+    "genereLe": "2026-12-29T13:00:54.914Z",
+    "posts": 306,
     "parReseau": {
       "facebook": {
-        "posts": 73,
-        "moyenne": 164.9
+        "posts": 74,
+        "moyenne": 162.7
       },
       "threads": {
         "posts": 80,
@@ -836,8 +836,8 @@
     },
     "parCreneau": {
       "après-midi": {
-        "posts": 104,
-        "moyenne": 68
+        "posts": 105,
+        "moyenne": 67.4
       },
       "matin": {
         "posts": 139,
@@ -874,7 +874,7 @@
       "instagram": {
         "12 h – 13 h 30": {
           "posts": 25,
-          "moyenne": 12.2
+          "moyenne": 12.3
         },
         "21 h 30 – 22 h 30": {
           "posts": 5,
@@ -895,8 +895,8 @@
       },
       "facebook": {
         "12 h 30 – 13 h 20": {
-          "posts": 14,
-          "moyenne": 347.1
+          "posts": 15,
+          "moyenne": 324.3
         },
         "hors créneau": {
           "posts": 8,
@@ -938,7 +938,7 @@
         }
       }
     },
-    "interactionsTotal": 13777,
+    "interactionsTotal": 13786,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -988,8 +988,8 @@
         "moyenne": 7.7
       },
       "sans": {
-        "posts": 195,
-        "moyenne": 66.3
+        "posts": 196,
+        "moyenne": 66
       }
     },
     "publies": {
@@ -1041,8 +1041,8 @@
     },
     "conseils": [
       "Threads : le créneau 16 h – 17 h fait 3,7 fois mieux que 10 h – 11 h 30 (29 contre 7.9 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Instagram : le créneau 12 h – 13 h 30 fait 1,8 fois mieux que 7 h 20 – 8 h 30 (12.2 contre 6.8 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Facebook : le créneau 12 h 30 – 13 h 20 fait 5,7 fois mieux que 20 h – 21 h 30 (347.1 contre 61.3 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Instagram : le créneau 12 h – 13 h 30 fait 1,8 fois mieux que 7 h 20 – 8 h 30 (12.3 contre 6.8 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+      "Facebook : le créneau 12 h 30 – 13 h 20 fait 5,3 fois mieux que 20 h – 21 h 30 (324.3 contre 61.3 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Le format « reponse » fait 141 fois mieux que « image » (14.1 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
     ]
   },

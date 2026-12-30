@@ -3076,9 +3076,9 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36996",
     "channel": "instagram",
-    "dueAt": 1798651716508,
+    "dueAt": 1798652040906,
     "status": "pending",
-    "attempts": 0,
+    "attempts": 1,
     "article": {
       "title": "Une nouvelle espèce de taupe creuse sous les jardins d’Aquitaine",
       "link": "https://passion-aquitaine.ouest-france.fr/taupe-aquitaine-nouvelle-espece-jardin/",
@@ -3238,6 +3238,7 @@
       "comptesV": 5
     },
     "previewSent": false,
-    "tri": "garde"
+    "tri": "garde",
+    "lastError": "connect ECONNREFUSED 109.234.162.68:21 (control socket)"
   }
 ]

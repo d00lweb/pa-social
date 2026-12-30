@@ -1968,24 +1968,24 @@
     }
   },
   "2026-12-30": {
-    "appels": 3,
-    "entree": 1924,
-    "sortie": 6933,
+    "appels": 4,
+    "entree": 3831,
+    "sortie": 7057,
     "cacheLu": 0,
     "cacheEcrit": 38187,
-    "cout": 0.332319,
+    "cout": 0.337373,
     "parModele": {
       "claude-opus-5-6": 2,
-      "claude-sonnet-5-5": 1
+      "claude-sonnet-5-5": 2
     },
     "parUsage": {
       "dossier": 2,
-      "cadrage": 1
+      "cadrage": 2
     },
     "parOrigine": {
       "robot": {
-        "appels": 3,
-        "cout": 0.332319
+        "appels": 4,
+        "cout": 0.337373
       }
     }
   }

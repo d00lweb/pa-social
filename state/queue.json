@@ -3076,7 +3076,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36996",
     "channel": "instagram",
-    "dueAt": 1798652040906,
+    "dueAt": 1798655190390,
     "status": "pending",
     "attempts": 1,
     "article": {
@@ -3239,6 +3239,8 @@
     },
     "previewSent": false,
     "tri": "garde",
-    "lastError": "connect ECONNREFUSED 109.234.162.68:21 (control socket)"
+    "lastError": "connect ECONNREFUSED 109.234.162.68:21 (control socket)",
+    "prevuInitialement": 1798652040906,
+    "raison": "son créneau était passé"
   }
 ]

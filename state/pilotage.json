@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-30T07:29:12.354Z",
+  "genereLe": "2026-12-30T08:00:57.838Z",
   "jour": "2026-12-30",
   "reseaux": {
     "instagram": {
@@ -61,7 +61,7 @@
         "reply"
       ],
       "aujourdhui": 1,
-      "semaine": 21,
+      "semaine": 20,
       "total": 193,
       "dernier": "2026-12-30T07:34:13.777Z",
       "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n5unriyz6b23"
@@ -92,11 +92,11 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 0,
+      "aujourdhui": 1,
       "semaine": 21,
-      "total": 184,
-      "dernier": "2026-12-29T20:13:05.203Z",
-      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1846005370858676"
+      "total": 185,
+      "dernier": "2026-12-30T08:07:01.456Z",
+      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1846541367471743"
     },
     "threads": {
       "actif": true,
@@ -172,7 +172,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36940",
       "titre": "Ce village béarnais a interdit à ses habitants de mourir",
       "lien": "https://passion-aquitaine.ouest-france.fr/village-bearnais-interdit-mourir-sarpourenx/",
-      "at": "2026-12-30T07:34:13.777Z",
+      "at": "2026-12-30T08:07:01.456Z",
       "reseaux": {
         "bluesky": {
           "texte": "Avant ce village du #Béarn, Le Lavandou puis Cugnaux avaient déjà interdit de mourir. À #Sarpourenx, l’arrêté de 2008 cachait un bras de fer : 📜 la justice administrative empêchait la commune d’exproprier un terrain agricole de 5 000 m².\n➡️ Lire l’article",
@@ -181,6 +181,14 @@
           "reponse": null,
           "sujet": null,
           "publieLe": "2026-12-30T07:34:13.777Z"
+        },
+        "facebook": {
+          "texte": "Un seul décès en un an : Sarpourenx, près d’Orthez, manquait pourtant de place dans son cimetière ⚰️\nL’article en commentaire 👇🏻",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261230-55ce1213-fb.jpg?v=23e26c69",
+          "mode": "photo",
+          "reponse": "📍 L'histoire complète : https://passion-aquitaine.ouest-france.fr/village-bearnais-interdit-mourir-sarpourenx/",
+          "sujet": null,
+          "publieLe": "2026-12-30T08:07:01.456Z"
         }
       }
     },
@@ -355,6 +363,16 @@
   ],
   "publications": [
     {
+      "channel": "facebook",
+      "at": "2026-12-30T08:07:01.456Z",
+      "titre": "Ce village béarnais a interdit à ses habitants de mourir",
+      "lien": "https://passion-aquitaine.ouest-france.fr/village-bearnais-interdit-mourir-sarpourenx/",
+      "lienPost": "https://www.facebook.com/1720946116697936/posts/1846541367471743",
+      "format": "photo",
+      "texte": "Un seul décès en un an : Sarpourenx, près d’Orthez, manquait pourtant de place dans son cimetière ⚰️\nL’article en commentaire 👇🏻",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261230-55ce1213-fb.jpg?v=23e26c69"
+    },
+    {
       "channel": "bluesky",
       "at": "2026-12-30T07:34:13.777Z",
       "titre": "Ce village béarnais a interdit à ses habitants de mourir",
@@ -443,28 +461,9 @@
       "format": "reponse",
       "texte": "Si vous passez par la pointe du Médoc, poussez la porte de la basilique de Soulac-sur-Mer 🚪\nVous entrerez dans une nef romane que le sable avait presque entièrement avalée. Regardez aussi ses chapiteaux historiés, puis pensez aux pèlerins de Compostelle qui faisaient halte ici. La plage et les villas Belle Époque sont juste à côté.",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261229-efc7f6be-th.jpg"
-    },
-    {
-      "channel": "bluesky",
-      "at": "2026-12-29T08:27:29.638Z",
-      "titre": "Bébés phoques échoués à Biarritz : des gestes à ne pas faire",
-      "lien": "https://passion-aquitaine.ouest-france.fr/bebe-phoque-plage-que-faire-atlantique/",
-      "lienPost": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n5sabte6uz23",
-      "format": "card",
-      "texte": "Sur la Grande Plage de #Biarritz, un jeune phoque gris est arrivé épuisé, poussé par la houle 🌊 Vouloir l’aider en le ramenant à l’eau l’affaiblirait encore. L’espèce est protégée en France, et la perturber intentionnellement est interdit.",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261229-4268a54f-bsky.jpg"
     }
   ],
   "file": [
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-30T08:03:49.744Z",
-      "prochainPassage": "2026-12-30T08:20:00.000Z",
-      "nature": "evergreen",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Ce village béarnais a interdit à ses habitants de mourir"
-    },
     {
       "channel": "threads",
       "dueAt": "2026-12-30T09:33:28.295Z",
@@ -634,19 +633,19 @@
     }
   ],
   "mesures": {
-    "releves": 1409,
+    "releves": 1412,
     "parReseau": {
       "instagram": {
         "posts": 166,
         "interactionsMoyennes": 10.1
       },
       "bluesky": {
-        "posts": 172,
+        "posts": 173,
         "interactionsMoyennes": 0.1
       },
       "facebook": {
-        "posts": 163,
-        "interactionsMoyennes": 61.8
+        "posts": 164,
+        "interactionsMoyennes": 61.5
       },
       "threads": {
         "posts": 169,
@@ -796,16 +795,16 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-30T07:34:31.437Z",
-    "posts": 309,
+    "genereLe": "2026-12-30T08:07:07.198Z",
+    "posts": 310,
     "parReseau": {
       "facebook": {
         "posts": 76,
-        "moyenne": 162.3
+        "moyenne": 162.4
       },
       "threads": {
-        "posts": 80,
-        "moyenne": 14.1
+        "posts": 81,
+        "moyenne": 14
       },
       "instagram": {
         "posts": 71,
@@ -818,8 +817,8 @@
     },
     "parFormat": {
       "reponse": {
-        "posts": 80,
-        "moyenne": 14.1
+        "posts": 81,
+        "moyenne": 14
       },
       "reel": {
         "posts": 3,
@@ -844,8 +843,8 @@
         "moyenne": 67.4
       },
       "matin": {
-        "posts": 140,
-        "moyenne": 35
+        "posts": 141,
+        "moyenne": 34.8
       },
       "soir": {
         "posts": 64,
@@ -863,8 +862,8 @@
           "moyenne": 24.8
         },
         "7 h – 8 h 30": {
-          "posts": 27,
-          "moyenne": 12.6
+          "posts": 28,
+          "moyenne": 12.4
         },
         "10 h – 11 h 30": {
           "posts": 24,
@@ -912,7 +911,7 @@
         },
         "8 h – 9 h 30": {
           "posts": 28,
-          "moyenne": 120.3
+          "moyenne": 120.5
         },
         "20 h – 21 h 30": {
           "posts": 19,
@@ -942,7 +941,7 @@
         }
       }
     },
-    "interactionsTotal": 14086,
+    "interactionsTotal": 14098,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -992,15 +991,15 @@
         "moyenne": 7.7
       },
       "sans": {
-        "posts": 198,
-        "moyenne": 66.8
+        "posts": 199,
+        "moyenne": 66.6
       }
     },
     "publies": {
       "threads": 84,
       "x": 7,
       "instagram": 75,
-      "facebook": 78,
+      "facebook": 79,
       "bluesky": 85
     },
     "abonnes": {
@@ -1040,14 +1039,14 @@
     },
     "engagement": {
       "facebook": 0.38,
-      "threads": 1.18,
+      "threads": 1.17,
       "instagram": 0.08
     },
     "conseils": [
       "Threads : le créneau 16 h – 17 h fait 3,7 fois mieux que 10 h – 11 h 30 (29 contre 7.9 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Instagram : le créneau 12 h – 13 h 30 fait 1,8 fois mieux que 7 h 20 – 8 h 30 (12.3 contre 6.9 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Facebook : le créneau 12 h 30 – 13 h 20 fait 4,5 fois mieux que 20 h – 21 h 30 (324.3 contre 71.7 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Le format « reponse » fait 141 fois mieux que « image » (14.1 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
+      "Le format « reponse » fait 140 fois mieux que « image » (14 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
     ]
   },
   "couts": {

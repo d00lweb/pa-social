@@ -1966,5 +1966,25 @@
         "cout": 0.462388
       }
     }
+  },
+  "2026-12-30": {
+    "appels": 1,
+    "entree": 4,
+    "sortie": 3439,
+    "cacheLu": 0,
+    "cacheEcrit": 19183,
+    "cout": 0.164711,
+    "parModele": {
+      "claude-opus-5-6": 1
+    },
+    "parUsage": {
+      "dossier": 1
+    },
+    "parOrigine": {
+      "robot": {
+        "appels": 1,
+        "cout": 0.164711
+      }
+    }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-30T11:00:52.067Z",
+  "genereLe": "2026-12-30T11:10:13.369Z",
   "jour": "2026-12-30",
   "reseaux": {
     "instagram": {
@@ -631,7 +631,7 @@
     }
   ],
   "mesures": {
-    "releves": 1415,
+    "releves": 1416,
     "parReseau": {
       "instagram": {
         "posts": 166,
@@ -793,8 +793,8 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-30T11:06:07.586Z",
-    "posts": 312,
+    "genereLe": "2026-12-30T11:10:18.307Z",
+    "posts": 313,
     "parReseau": {
       "facebook": {
         "posts": 76,
@@ -809,7 +809,7 @@
         "moyenne": 8.6
       },
       "bluesky": {
-        "posts": 83,
+        "posts": 84,
         "moyenne": 0.1
       }
     },
@@ -831,14 +831,14 @@
         "moyenne": 0.1
       },
       "image": {
-        "posts": 30,
-        "moyenne": 0
+        "posts": 31,
+        "moyenne": 0.1
       }
     },
     "parCreneau": {
       "après-midi": {
-        "posts": 105,
-        "moyenne": 67.4
+        "posts": 106,
+        "moyenne": 66.8
       },
       "matin": {
         "posts": 143,
@@ -925,6 +925,10 @@
           "posts": 5,
           "moyenne": 0.2
         },
+        "12 h – 13 h 30": {
+          "posts": 23,
+          "moyenne": 0.1
+        },
         "18 h – 19 h 30": {
           "posts": 21,
           "moyenne": 0.1
@@ -932,14 +936,10 @@
         "8 h – 9 h 30": {
           "posts": 29,
           "moyenne": 0
-        },
-        "12 h – 13 h 30": {
-          "posts": 22,
-          "moyenne": 0
         }
       }
     },
-    "interactionsTotal": 14107,
+    "interactionsTotal": 14108,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -989,8 +989,8 @@
         "moyenne": 7.7
       },
       "sans": {
-        "posts": 201,
-        "moyenne": 66
+        "posts": 202,
+        "moyenne": 65.6
       }
     },
     "publies": {
@@ -1044,7 +1044,7 @@
       "Threads : le créneau 16 h – 17 h fait 3,6 fois mieux que 10 h – 11 h 30 (29 contre 8 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Instagram : le créneau 12 h – 13 h 30 fait 1,8 fois mieux que 7 h 20 – 8 h 30 (12.3 contre 6.9 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Facebook : le créneau 12 h 30 – 13 h 20 fait 4,5 fois mieux que 20 h – 21 h 30 (324.3 contre 71.7 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Le format « reponse » fait 140 fois mieux que « image » (14 contre 0 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
+      "Le format « reponse » fait 140 fois mieux que « image » (14 contre 0.1 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
     ]
   },
   "couts": {

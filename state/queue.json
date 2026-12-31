@@ -2,7 +2,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36536",
     "channel": "facebook",
-    "dueAt": 1798806180000,
+    "dueAt": 1798831518361,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -158,7 +158,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36591",
     "channel": "facebook",
-    "dueAt": 1798877656406,
+    "dueAt": 1798892092797,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -338,7 +338,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
     "channel": "instagram",
-    "dueAt": 1798823617796,
+    "dueAt": 1798806389092,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -610,7 +610,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
     "channel": "facebook",
-    "dueAt": 1798892580000,
+    "dueAt": 1798917150540,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -881,7 +881,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36647",
     "channel": "facebook",
-    "dueAt": 1798791876858,
+    "dueAt": 1798806180000,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1929,7 +1929,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36859",
     "channel": "facebook",
-    "dueAt": 1798831672918,
+    "dueAt": 1798878449943,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2644,7 +2644,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36976",
     "channel": "instagram",
-    "dueAt": 1798802065088,
+    "dueAt": 1798788207422,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2826,7 +2826,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36976",
     "channel": "bluesky",
-    "dueAt": 1798736626357,
+    "dueAt": 1798791981786,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -3000,12 +3000,14 @@
       },
       "comptesV": 5
     },
-    "previewSent": false
+    "previewSent": false,
+    "prevuInitialement": 1798736626357,
+    "raison": "le nombre de posts du jour était atteint"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36976",
     "channel": "facebook",
-    "dueAt": 1798748944740,
+    "dueAt": 1798792190058,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -3173,6 +3175,653 @@
             "type": "organisation"
           }
         ],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false,
+    "prevuInitialement": 1798748944740,
+    "raison": "le nombre de posts du jour était atteint"
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=37052",
+    "channel": "instagram",
+    "dueAt": 1798727277691,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Payés pour passer le réveillon dehors, ils veulent éviter les voitures brûlées à La Rochelle",
+      "link": "https://passion-aquitaine.ouest-france.fr/la-rochelle-habitants-payes-reveillon/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=37052",
+      "pubDate": "Thu, 31 Dec 2026 13:35:03 +0000",
+      "date": 1798724103000,
+      "categories": [
+        "Actus",
+        "Charente-Maritime",
+        "La Rochelle"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/port-nuit-rochelle.jpg",
+      "description": "Pour un réveillon plus calme, La Rochelle mise sur trente habitants. Payés environ 200 euros, ils parleront aux jeunes jusqu’à 4 heures du matin."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": true,
+      "perime": "2026-12-31",
+      "rubrique": "La Rochelle",
+      "visuel": {
+        "titre": "Payés pour passer le réveillon dehors, ils veulent éviter les voitures brûlées",
+        "surlignage": "voitures brûlées",
+        "description": "À La Rochelle, trente habitants formés et payés vont à la rencontre des jeunes le soir du 31 décembre. Leur consigne : écouter, observer et prévenir des éducateurs de rue au moindre doute.",
+        "texte_alternatif": "La Rochelle, où trente habitants passent le réveillon dehors, dans trois quartiers de la ville, pour parler aux jeunes et prévenir les débordements.",
+        "essentiel": [
+          {
+            "gros": "Quatorze",
+            "texte": "voitures avaient brûlé à La Rochelle au réveillon de l’an dernier"
+          },
+          {
+            "gros": "200 euros",
+            "texte": "environ, payés à chaque habitant pour la soirée et un jour de formation"
+          },
+          {
+            "gros": "Interdits",
+            "texte": "pétards, fusées et mortiers pour les particuliers à La Rochelle"
+          }
+        ],
+        "sujet": "Réveillon : des habitants pour apaiser la nuit",
+        "accroche": "Même Daniel Proust, l’élu chargé de la délinquance à l’Agglomération, ignore si ces rondes d’habitants vont fonctionner."
+      },
+      "entites": [
+        {
+          "nom": "Agglomération de La Rochelle",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "La Rochelle",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Agence locale de prévention et de médiation sociale",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Préfecture de la Charente-Maritime",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Daniel Proust",
+          "role": "acteur",
+          "type": "elu"
+        }
+      ],
+      "domaines": [
+        "médiation",
+        "prévention",
+        "jeunesse"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "larochelleensemble"
+      ],
+      "lieu": {
+        "id": "109370652426488",
+        "nom": "La Rochelle",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "Un bonnet pour être reconnus, environ 200 euros : trente habitants peuvent-ils apaiser le réveillon à La Rochelle ?\nDe 20 heures à 4 heures, ils iront à la rencontre des jeunes à Mireuil, Villeneuve-les-Salines et Port-Neuf. À retenir pour les fêtes : pétards, fusées et mortiers sont interdits aux particuliers à La Rochelle, Rochefort et Saintes jusqu’au 1er janvier à midi 📍",
+        "hashtags": [
+          "#LaRochelle",
+          "#Réveillon",
+          "#Prévention"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 4,
+        "raison": "Payer des habitants pour apaiser le réveillon dans une ville connue de tous : une idée simple qui touche au quotidien et fait débat."
+      },
+      "facebook": {
+        "texte": "Trente Rochelais, dont des coiffeurs et des cuisiniers, arpenteront trois quartiers jusqu’à 4 heures 📰"
+      },
+      "bluesky": {
+        "texte": "À Mireuil, quartier de La Rochelle, un tag donne « rendez-vous le 31 » 🗞️ Des habitants formés aux premiers secours y passeront la soirée, avec une consigne : écouter, observer et alerter des éducateurs de rue au moindre doute.",
+        "hashtag": "#LaRochelle"
+      },
+      "threads": {
+        "texte": "Pour calmer un réveillon tendu, on pense d’abord à la police. À La Rochelle, il y aura aussi une éducatrice de 23 ans, des cuisiniers et des coiffeurs ℹ️ Ces trente habitants ont été formés et sont payés environ 200 euros. Si la nuit est calme, l’Agglomération pourrait rappeler des habitants pour la Saint-Jean ou le 14 juillet.",
+        "sujet": "La Rochelle"
+      },
+      "x": {
+        "texte": "Pas de pétards, de fusées ni de mortiers pour les particuliers à La Rochelle jusqu’au 1er janvier à midi. Transporter un bidon d’essence dans la rue est aussi défendu. Trente habitants iront parler aux jeunes 🗞️"
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 4,
+        "output": 4326
+      },
+      "angles": {
+        "instagram": "question intrigante",
+        "facebook": "chiffre ou fait marquant en tête",
+        "bluesky": "lieu en tête",
+        "threads": "effet de surprise",
+        "x": "bénéfice pour le lecteur"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "La Rochelle",
+        "departement": "Charente-Maritime"
+      },
+      "lieuNom": "La Rochelle",
+      "commune": "La Rochelle",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "La Rochelle",
+            "handle": "larochelleensemble",
+            "abonnes": 28451,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false,
+    "tri": "garde"
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=37052",
+    "channel": "bluesky",
+    "dueAt": 1798727545719,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Payés pour passer le réveillon dehors, ils veulent éviter les voitures brûlées à La Rochelle",
+      "link": "https://passion-aquitaine.ouest-france.fr/la-rochelle-habitants-payes-reveillon/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=37052",
+      "pubDate": "Thu, 31 Dec 2026 13:35:03 +0000",
+      "date": 1798724103000,
+      "categories": [
+        "Actus",
+        "Charente-Maritime",
+        "La Rochelle"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/port-nuit-rochelle.jpg",
+      "description": "Pour un réveillon plus calme, La Rochelle mise sur trente habitants. Payés environ 200 euros, ils parleront aux jeunes jusqu’à 4 heures du matin."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": true,
+      "perime": "2026-12-31",
+      "rubrique": "La Rochelle",
+      "visuel": {
+        "titre": "Payés pour passer le réveillon dehors, ils veulent éviter les voitures brûlées",
+        "surlignage": "voitures brûlées",
+        "description": "À La Rochelle, trente habitants formés et payés vont à la rencontre des jeunes le soir du 31 décembre. Leur consigne : écouter, observer et prévenir des éducateurs de rue au moindre doute.",
+        "texte_alternatif": "La Rochelle, où trente habitants passent le réveillon dehors, dans trois quartiers de la ville, pour parler aux jeunes et prévenir les débordements.",
+        "essentiel": [
+          {
+            "gros": "Quatorze",
+            "texte": "voitures avaient brûlé à La Rochelle au réveillon de l’an dernier"
+          },
+          {
+            "gros": "200 euros",
+            "texte": "environ, payés à chaque habitant pour la soirée et un jour de formation"
+          },
+          {
+            "gros": "Interdits",
+            "texte": "pétards, fusées et mortiers pour les particuliers à La Rochelle"
+          }
+        ],
+        "sujet": "Réveillon : des habitants pour apaiser la nuit",
+        "accroche": "Même Daniel Proust, l’élu chargé de la délinquance à l’Agglomération, ignore si ces rondes d’habitants vont fonctionner."
+      },
+      "entites": [
+        {
+          "nom": "Agglomération de La Rochelle",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "La Rochelle",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Agence locale de prévention et de médiation sociale",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Préfecture de la Charente-Maritime",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Daniel Proust",
+          "role": "acteur",
+          "type": "elu"
+        }
+      ],
+      "domaines": [
+        "médiation",
+        "prévention",
+        "jeunesse"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "larochelleensemble"
+      ],
+      "lieu": {
+        "id": "109370652426488",
+        "nom": "La Rochelle",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "Un bonnet pour être reconnus, environ 200 euros : trente habitants peuvent-ils apaiser le réveillon à La Rochelle ?\nDe 20 heures à 4 heures, ils iront à la rencontre des jeunes à Mireuil, Villeneuve-les-Salines et Port-Neuf. À retenir pour les fêtes : pétards, fusées et mortiers sont interdits aux particuliers à La Rochelle, Rochefort et Saintes jusqu’au 1er janvier à midi 📍",
+        "hashtags": [
+          "#LaRochelle",
+          "#Réveillon",
+          "#Prévention"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 4,
+        "raison": "Payer des habitants pour apaiser le réveillon dans une ville connue de tous : une idée simple qui touche au quotidien et fait débat."
+      },
+      "facebook": {
+        "texte": "Trente Rochelais, dont des coiffeurs et des cuisiniers, arpenteront trois quartiers jusqu’à 4 heures 📰"
+      },
+      "bluesky": {
+        "texte": "À Mireuil, quartier de La Rochelle, un tag donne « rendez-vous le 31 » 🗞️ Des habitants formés aux premiers secours y passeront la soirée, avec une consigne : écouter, observer et alerter des éducateurs de rue au moindre doute.",
+        "hashtag": "#LaRochelle"
+      },
+      "threads": {
+        "texte": "Pour calmer un réveillon tendu, on pense d’abord à la police. À La Rochelle, il y aura aussi une éducatrice de 23 ans, des cuisiniers et des coiffeurs ℹ️ Ces trente habitants ont été formés et sont payés environ 200 euros. Si la nuit est calme, l’Agglomération pourrait rappeler des habitants pour la Saint-Jean ou le 14 juillet.",
+        "sujet": "La Rochelle"
+      },
+      "x": {
+        "texte": "Pas de pétards, de fusées ni de mortiers pour les particuliers à La Rochelle jusqu’au 1er janvier à midi. Transporter un bidon d’essence dans la rue est aussi défendu. Trente habitants iront parler aux jeunes 🗞️"
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 4,
+        "output": 4326
+      },
+      "angles": {
+        "instagram": "question intrigante",
+        "facebook": "chiffre ou fait marquant en tête",
+        "bluesky": "lieu en tête",
+        "threads": "effet de surprise",
+        "x": "bénéfice pour le lecteur"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "La Rochelle",
+        "departement": "Charente-Maritime"
+      },
+      "lieuNom": "La Rochelle",
+      "commune": "La Rochelle",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "La Rochelle",
+            "handle": "larochelleensemble",
+            "abonnes": 28451,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=37052",
+    "channel": "facebook",
+    "dueAt": 1798729863732,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Payés pour passer le réveillon dehors, ils veulent éviter les voitures brûlées à La Rochelle",
+      "link": "https://passion-aquitaine.ouest-france.fr/la-rochelle-habitants-payes-reveillon/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=37052",
+      "pubDate": "Thu, 31 Dec 2026 13:35:03 +0000",
+      "date": 1798724103000,
+      "categories": [
+        "Actus",
+        "Charente-Maritime",
+        "La Rochelle"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/port-nuit-rochelle.jpg",
+      "description": "Pour un réveillon plus calme, La Rochelle mise sur trente habitants. Payés environ 200 euros, ils parleront aux jeunes jusqu’à 4 heures du matin."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": true,
+      "perime": "2026-12-31",
+      "rubrique": "La Rochelle",
+      "visuel": {
+        "titre": "Payés pour passer le réveillon dehors, ils veulent éviter les voitures brûlées",
+        "surlignage": "voitures brûlées",
+        "description": "À La Rochelle, trente habitants formés et payés vont à la rencontre des jeunes le soir du 31 décembre. Leur consigne : écouter, observer et prévenir des éducateurs de rue au moindre doute.",
+        "texte_alternatif": "La Rochelle, où trente habitants passent le réveillon dehors, dans trois quartiers de la ville, pour parler aux jeunes et prévenir les débordements.",
+        "essentiel": [
+          {
+            "gros": "Quatorze",
+            "texte": "voitures avaient brûlé à La Rochelle au réveillon de l’an dernier"
+          },
+          {
+            "gros": "200 euros",
+            "texte": "environ, payés à chaque habitant pour la soirée et un jour de formation"
+          },
+          {
+            "gros": "Interdits",
+            "texte": "pétards, fusées et mortiers pour les particuliers à La Rochelle"
+          }
+        ],
+        "sujet": "Réveillon : des habitants pour apaiser la nuit",
+        "accroche": "Même Daniel Proust, l’élu chargé de la délinquance à l’Agglomération, ignore si ces rondes d’habitants vont fonctionner."
+      },
+      "entites": [
+        {
+          "nom": "Agglomération de La Rochelle",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "La Rochelle",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Agence locale de prévention et de médiation sociale",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Préfecture de la Charente-Maritime",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Daniel Proust",
+          "role": "acteur",
+          "type": "elu"
+        }
+      ],
+      "domaines": [
+        "médiation",
+        "prévention",
+        "jeunesse"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "larochelleensemble"
+      ],
+      "lieu": {
+        "id": "109370652426488",
+        "nom": "La Rochelle",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "Un bonnet pour être reconnus, environ 200 euros : trente habitants peuvent-ils apaiser le réveillon à La Rochelle ?\nDe 20 heures à 4 heures, ils iront à la rencontre des jeunes à Mireuil, Villeneuve-les-Salines et Port-Neuf. À retenir pour les fêtes : pétards, fusées et mortiers sont interdits aux particuliers à La Rochelle, Rochefort et Saintes jusqu’au 1er janvier à midi 📍",
+        "hashtags": [
+          "#LaRochelle",
+          "#Réveillon",
+          "#Prévention"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 4,
+        "raison": "Payer des habitants pour apaiser le réveillon dans une ville connue de tous : une idée simple qui touche au quotidien et fait débat."
+      },
+      "facebook": {
+        "texte": "Trente Rochelais, dont des coiffeurs et des cuisiniers, arpenteront trois quartiers jusqu’à 4 heures 📰"
+      },
+      "bluesky": {
+        "texte": "À Mireuil, quartier de La Rochelle, un tag donne « rendez-vous le 31 » 🗞️ Des habitants formés aux premiers secours y passeront la soirée, avec une consigne : écouter, observer et alerter des éducateurs de rue au moindre doute.",
+        "hashtag": "#LaRochelle"
+      },
+      "threads": {
+        "texte": "Pour calmer un réveillon tendu, on pense d’abord à la police. À La Rochelle, il y aura aussi une éducatrice de 23 ans, des cuisiniers et des coiffeurs ℹ️ Ces trente habitants ont été formés et sont payés environ 200 euros. Si la nuit est calme, l’Agglomération pourrait rappeler des habitants pour la Saint-Jean ou le 14 juillet.",
+        "sujet": "La Rochelle"
+      },
+      "x": {
+        "texte": "Pas de pétards, de fusées ni de mortiers pour les particuliers à La Rochelle jusqu’au 1er janvier à midi. Transporter un bidon d’essence dans la rue est aussi défendu. Trente habitants iront parler aux jeunes 🗞️"
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 4,
+        "output": 4326
+      },
+      "angles": {
+        "instagram": "question intrigante",
+        "facebook": "chiffre ou fait marquant en tête",
+        "bluesky": "lieu en tête",
+        "threads": "effet de surprise",
+        "x": "bénéfice pour le lecteur"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "La Rochelle",
+        "departement": "Charente-Maritime"
+      },
+      "lieuNom": "La Rochelle",
+      "commune": "La Rochelle",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "La Rochelle",
+            "handle": "larochelleensemble",
+            "abonnes": 28451,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=37052",
+    "channel": "threads",
+    "dueAt": 1798727005682,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Payés pour passer le réveillon dehors, ils veulent éviter les voitures brûlées à La Rochelle",
+      "link": "https://passion-aquitaine.ouest-france.fr/la-rochelle-habitants-payes-reveillon/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=37052",
+      "pubDate": "Thu, 31 Dec 2026 13:35:03 +0000",
+      "date": 1798724103000,
+      "categories": [
+        "Actus",
+        "Charente-Maritime",
+        "La Rochelle"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/port-nuit-rochelle.jpg",
+      "description": "Pour un réveillon plus calme, La Rochelle mise sur trente habitants. Payés environ 200 euros, ils parleront aux jeunes jusqu’à 4 heures du matin."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": true,
+      "perime": "2026-12-31",
+      "rubrique": "La Rochelle",
+      "visuel": {
+        "titre": "Payés pour passer le réveillon dehors, ils veulent éviter les voitures brûlées",
+        "surlignage": "voitures brûlées",
+        "description": "À La Rochelle, trente habitants formés et payés vont à la rencontre des jeunes le soir du 31 décembre. Leur consigne : écouter, observer et prévenir des éducateurs de rue au moindre doute.",
+        "texte_alternatif": "La Rochelle, où trente habitants passent le réveillon dehors, dans trois quartiers de la ville, pour parler aux jeunes et prévenir les débordements.",
+        "essentiel": [
+          {
+            "gros": "Quatorze",
+            "texte": "voitures avaient brûlé à La Rochelle au réveillon de l’an dernier"
+          },
+          {
+            "gros": "200 euros",
+            "texte": "environ, payés à chaque habitant pour la soirée et un jour de formation"
+          },
+          {
+            "gros": "Interdits",
+            "texte": "pétards, fusées et mortiers pour les particuliers à La Rochelle"
+          }
+        ],
+        "sujet": "Réveillon : des habitants pour apaiser la nuit",
+        "accroche": "Même Daniel Proust, l’élu chargé de la délinquance à l’Agglomération, ignore si ces rondes d’habitants vont fonctionner."
+      },
+      "entites": [
+        {
+          "nom": "Agglomération de La Rochelle",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "La Rochelle",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Agence locale de prévention et de médiation sociale",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Préfecture de la Charente-Maritime",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Daniel Proust",
+          "role": "acteur",
+          "type": "elu"
+        }
+      ],
+      "domaines": [
+        "médiation",
+        "prévention",
+        "jeunesse"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "larochelleensemble"
+      ],
+      "lieu": {
+        "id": "109370652426488",
+        "nom": "La Rochelle",
+        "niveau": "ville"
+      },
+      "instagram": {
+        "texte": "Un bonnet pour être reconnus, environ 200 euros : trente habitants peuvent-ils apaiser le réveillon à La Rochelle ?\nDe 20 heures à 4 heures, ils iront à la rencontre des jeunes à Mireuil, Villeneuve-les-Salines et Port-Neuf. À retenir pour les fêtes : pétards, fusées et mortiers sont interdits aux particuliers à La Rochelle, Rochefort et Saintes jusqu’au 1er janvier à midi 📍",
+        "hashtags": [
+          "#LaRochelle",
+          "#Réveillon",
+          "#Prévention"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 4,
+        "raison": "Payer des habitants pour apaiser le réveillon dans une ville connue de tous : une idée simple qui touche au quotidien et fait débat."
+      },
+      "facebook": {
+        "texte": "Trente Rochelais, dont des coiffeurs et des cuisiniers, arpenteront trois quartiers jusqu’à 4 heures 📰"
+      },
+      "bluesky": {
+        "texte": "À Mireuil, quartier de La Rochelle, un tag donne « rendez-vous le 31 » 🗞️ Des habitants formés aux premiers secours y passeront la soirée, avec une consigne : écouter, observer et alerter des éducateurs de rue au moindre doute.",
+        "hashtag": "#LaRochelle"
+      },
+      "threads": {
+        "texte": "Pour calmer un réveillon tendu, on pense d’abord à la police. À La Rochelle, il y aura aussi une éducatrice de 23 ans, des cuisiniers et des coiffeurs ℹ️ Ces trente habitants ont été formés et sont payés environ 200 euros. Si la nuit est calme, l’Agglomération pourrait rappeler des habitants pour la Saint-Jean ou le 14 juillet.",
+        "sujet": "La Rochelle"
+      },
+      "x": {
+        "texte": "Pas de pétards, de fusées ni de mortiers pour les particuliers à La Rochelle jusqu’au 1er janvier à midi. Transporter un bidon d’essence dans la rue est aussi défendu. Trente habitants iront parler aux jeunes 🗞️"
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 4,
+        "output": 4326
+      },
+      "angles": {
+        "instagram": "question intrigante",
+        "facebook": "chiffre ou fait marquant en tête",
+        "bluesky": "lieu en tête",
+        "threads": "effet de surprise",
+        "x": "bénéfice pour le lecteur"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "La Rochelle",
+        "departement": "Charente-Maritime"
+      },
+      "lieuNom": "La Rochelle",
+      "commune": "La Rochelle",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "La Rochelle",
+            "handle": "larochelleensemble",
+            "abonnes": 28451,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          }
+        ],
+        "x": [],
         "bluesky": [],
         "threads": [],
         "facebook": []

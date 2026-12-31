@@ -1,0 +1,260 @@
+{
+  "mois": "2026-12",
+  "genereLe": "2026-12-31T23:00:45.055Z",
+  "posts": 327,
+  "parReseau": {
+    "facebook": {
+      "posts": 81,
+      "moyenne": 159
+    },
+    "threads": {
+      "posts": 85,
+      "moyenne": 14
+    },
+    "instagram": {
+      "posts": 75,
+      "moyenne": 9.7
+    },
+    "bluesky": {
+      "posts": 86,
+      "moyenne": 0.1
+    }
+  },
+  "parFormat": {
+    "reponse": {
+      "posts": 85,
+      "moyenne": 14
+    },
+    "reel": {
+      "posts": 3,
+      "moyenne": 5
+    },
+    "card": {
+      "posts": 31,
+      "moyenne": 0.1
+    },
+    "reply": {
+      "posts": 22,
+      "moyenne": 0.1
+    },
+    "image": {
+      "posts": 33,
+      "moyenne": 0.1
+    }
+  },
+  "parCreneau": {
+    "après-midi": {
+      "posts": 112,
+      "moyenne": 68.2
+    },
+    "matin": {
+      "posts": 147,
+      "moyenne": 33.7
+    },
+    "soir": {
+      "posts": 68,
+      "moyenne": 32.4
+    }
+  },
+  "parCreneauReseau": {
+    "threads": {
+      "16 h – 17 h": {
+        "posts": 3,
+        "moyenne": 29
+      },
+      "13 h – 14 h 30": {
+        "posts": 21,
+        "moyenne": 24.2
+      },
+      "7 h – 8 h 30": {
+        "posts": 29,
+        "moyenne": 12.5
+      },
+      "10 h – 11 h 30": {
+        "posts": 26,
+        "moyenne": 8
+      },
+      "hors créneau": {
+        "posts": 6,
+        "moyenne": 3.2
+      }
+    },
+    "instagram": {
+      "12 h – 13 h 30": {
+        "posts": 27,
+        "moyenne": 14.4
+      },
+      "21 h 30 – 22 h 30": {
+        "posts": 5,
+        "moyenne": 9.4
+      },
+      "18 h – 19 h 30": {
+        "posts": 20,
+        "moyenne": 7.8
+      },
+      "7 h 20 – 8 h 30": {
+        "posts": 14,
+        "moyenne": 7.1
+      },
+      "hors créneau": {
+        "posts": 9,
+        "moyenne": 3.9
+      }
+    },
+    "facebook": {
+      "12 h 30 – 13 h 20": {
+        "posts": 17,
+        "moyenne": 309.6
+      },
+      "16 h 20 – 17 h": {
+        "posts": 6,
+        "moyenne": 203
+      },
+      "hors créneau": {
+        "posts": 8,
+        "moyenne": 198.4
+      },
+      "8 h – 9 h 30": {
+        "posts": 29,
+        "moyenne": 116.6
+      },
+      "20 h – 21 h 30": {
+        "posts": 21,
+        "moyenne": 68.2
+      }
+    },
+    "bluesky": {
+      "15 h 30 – 16 h": {
+        "posts": 6,
+        "moyenne": 0.2
+      },
+      "hors créneau": {
+        "posts": 5,
+        "moyenne": 0.2
+      },
+      "12 h – 13 h 30": {
+        "posts": 24,
+        "moyenne": 0.1
+      },
+      "18 h – 19 h 30": {
+        "posts": 21,
+        "moyenne": 0.1
+      },
+      "8 h – 9 h 30": {
+        "posts": 30,
+        "moyenne": 0
+      }
+    }
+  },
+  "interactionsTotal": 14799,
+  "meilleur": {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
+    "channel": "facebook",
+    "mediaId": "227437307428711_1821687136623833",
+    "publieLe": "2026-12-10T08:12:30.781Z",
+    "format": null,
+    "jalon": 7,
+    "releveLe": "2026-12-17T08:20:38.544Z",
+    "likes": 1485,
+    "commentairesBruts": 56,
+    "partages": 327,
+    "vues": 137034,
+    "reactions": 1808,
+    "portee": 0,
+    "clics": 2810,
+    "commentaires": 94,
+    "v": 2,
+    "titre": "Toulouse détrôné par Bordeaux qui redevient le premier hôpital public de France",
+    "lien": "https://www.facebook.com/1720946116697936/posts/1821687136623833",
+    "mention": false,
+    "creneau": "matin",
+    "creneauReseau": "8 h – 9 h 30"
+  },
+  "moinsBon": {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36940",
+    "channel": "instagram",
+    "mediaId": "18126962936057884",
+    "publieLe": "2026-12-30T12:28:28.111Z",
+    "jalon": 1,
+    "releveLe": "2026-12-31T13:21:06.453Z",
+    "likes": 0,
+    "commentairesBruts": 0,
+    "partages": null,
+    "vues": 982,
+    "portee": 518,
+    "enregistrements": 0,
+    "envois": 1,
+    "commentaires": 0,
+    "v": 2,
+    "titre": "Ce village béarnais a interdit à ses habitants de mourir",
+    "lien": "https://www.instagram.com/p/DhkpxLyDfqw/",
+    "format": null,
+    "mention": false,
+    "creneau": "après-midi",
+    "creneauReseau": "12 h – 13 h 30"
+  },
+  "mentions": {
+    "avec": {
+      "posts": 115,
+      "moyenne": 8.5
+    },
+    "sans": {
+      "posts": 212,
+      "moyenne": 65.2
+    }
+  },
+  "publies": {
+    "threads": 89,
+    "x": 7,
+    "instagram": 80,
+    "facebook": 84,
+    "bluesky": 89
+  },
+  "abonnes": {
+    "instagram": {
+      "debut": 10127,
+      "fin": 10148,
+      "gain": 21,
+      "pct": 0.2,
+      "depuis": "2026-12-01",
+      "au": "2026-12-31"
+    },
+    "facebook": {
+      "debut": 42542,
+      "fin": 43049,
+      "gain": 507,
+      "pct": 1.2,
+      "depuis": "2026-12-01",
+      "au": "2026-12-31"
+    },
+    "bluesky": {
+      "debut": 16,
+      "fin": 20,
+      "gain": 4,
+      "pct": 25,
+      "depuis": "2026-12-01",
+      "au": "2026-12-31"
+    },
+    "threads": {
+      "debut": 1179,
+      "fin": 1196,
+      "gain": 17,
+      "pct": 1.4,
+      "depuis": "2026-12-01",
+      "au": "2026-12-31"
+    },
+    "x": null
+  },
+  "engagement": {
+    "facebook": 0.37,
+    "threads": 1.17,
+    "instagram": 0.1
+  },
+  "conseils": [
+    "Threads : le créneau 16 h – 17 h fait 3,6 fois mieux que 10 h – 11 h 30 (29 contre 8 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+    "Instagram : le créneau 12 h – 13 h 30 fait 2 fois mieux que 7 h 20 – 8 h 30 (14.4 contre 7.1 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+    "Facebook : le créneau 12 h 30 – 13 h 20 fait 4,5 fois mieux que 20 h – 21 h 30 (309.6 contre 68.2 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
+    "Le format « reponse » fait 140 fois mieux que « image » (14 contre 0.1 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
+  ],
+  "comptage": 2
+}

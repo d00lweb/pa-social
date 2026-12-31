@@ -1990,24 +1990,24 @@
     }
   },
   "2026-12-31": {
-    "appels": 5,
-    "entree": 4039,
-    "sortie": 10615,
+    "appels": 6,
+    "entree": 4043,
+    "sortie": 13813,
     "cacheLu": 19795,
-    "cacheEcrit": 39110,
-    "cout": 0.417789,
+    "cacheEcrit": 57511,
+    "cout": 0.57377,
     "parModele": {
-      "claude-opus-5-6": 3,
+      "claude-opus-5-6": 4,
       "claude-sonnet-5-5": 2
     },
     "parUsage": {
-      "dossier": 3,
+      "dossier": 4,
       "cadrage": 2
     },
     "parOrigine": {
       "robot": {
-        "appels": 5,
-        "cout": 0.417789
+        "appels": 6,
+        "cout": 0.57377
       }
     }
   }

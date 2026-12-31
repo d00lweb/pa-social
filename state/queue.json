@@ -2,7 +2,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36536",
     "channel": "facebook",
-    "dueAt": 1798791785029,
+    "dueAt": 1798806180000,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -158,7 +158,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36591",
     "channel": "facebook",
-    "dueAt": 1798831511518,
+    "dueAt": 1798877656406,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -338,7 +338,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
     "channel": "instagram",
-    "dueAt": 1798806410356,
+    "dueAt": 1798823617796,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -610,7 +610,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
     "channel": "facebook",
-    "dueAt": 1798877073971,
+    "dueAt": 1798892580000,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -881,7 +881,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36647",
     "channel": "facebook",
-    "dueAt": 1798745531756,
+    "dueAt": 1798791876858,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1929,7 +1929,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36859",
     "channel": "facebook",
-    "dueAt": 1798805244906,
+    "dueAt": 1798831672918,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2644,7 +2644,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36976",
     "channel": "instagram",
-    "dueAt": 1798720000105,
+    "dueAt": 1798802065088,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2819,12 +2819,14 @@
       "comptesV": 5
     },
     "previewSent": false,
-    "tri": "garde"
+    "tri": "garde",
+    "prevuInitialement": 1798720000105,
+    "raison": "le nombre de posts du jour était atteint"
   },
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36976",
     "channel": "bluesky",
-    "dueAt": 1798716514887,
+    "dueAt": 1798736626357,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -3003,7 +3005,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36976",
     "channel": "facebook",
-    "dueAt": 1798718722824,
+    "dueAt": 1798748944740,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -3182,7 +3184,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36976",
     "channel": "threads",
-    "dueAt": 1798712677880,
+    "dueAt": 1798718846591,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -3348,6 +3350,955 @@
             "role": "acteur",
             "echelon": "sujet",
             "type": "organisation"
+          }
+        ],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=37037",
+    "channel": "instagram",
+    "dueAt": 1798713018350,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Belharra, la vague géante du Pays basque, pourrait surgir pour le réveillon",
+      "link": "https://passion-aquitaine.ouest-france.fr/vague-belharra-nouvel-an-tempete-eric/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=37037",
+      "pubDate": "Thu, 31 Dec 2026 08:42:44 +0000",
+      "date": 1798706564000,
+      "categories": [
+        "Actus",
+        "Nature",
+        "Océan & plages",
+        "Pays basque",
+        "Pyrénées-Atlantiques"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/vague-belharra.jpg",
+      "description": "La vague géante Belharra, jusqu’à 15 mètres, pourrait surgir du réveillon au 1er janvier en pleine tempête Éric."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "perime": "2027-01-01",
+      "rubrique": "Pays basque",
+      "visuel": {
+        "titre": "Belharra, la vague géante, pourrait surgir pour le réveillon",
+        "surlignage": "vague géante",
+        "description": "Au large d’Urrugne, Belharra pourrait se lever en pleine tempête Éric, selon la préfecture. Mais le sentier d’où des générations de curieux l’ont admirée est fermé : ses falaises s’érodent.",
+        "texte_alternatif": "La vague géante Belharra, au large d’Urrugne, au Pays basque, peut atteindre 15 mètres quand la très grosse houle d’automne ou d’hiver se dresse sur un plateau rocheux sous-marin.",
+        "essentiel": [
+          {
+            "gros": "15 mètres",
+            "texte": "la hauteur que peut atteindre la vague Belharra par très grosse houle"
+          },
+          {
+            "gros": "Interdit",
+            "texte": "le sentier de la Corniche, d’où l’on observait Belharra, fermé par arrêté"
+          },
+          {
+            "gros": "3 km",
+            "texte": "la distance entre le rivage d’Urrugne et l’endroit où casse Belharra"
+          }
+        ],
+        "sujet": "Vague Belharra : la Corniche reste interdite",
+        "accroche": "Personne n’avait surfé Belharra avant 2002 : la rame n’y suffit pas, il faut un jet-ski et une équipe de secours."
+      },
+      "entites": [
+        {
+          "nom": "Belharra",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Préfecture des Pyrénées-Atlantiques",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Urrugne",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Saint-Jean-de-Luz",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Météo-France",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Peyo Lizarazu",
+          "role": "acteur",
+          "type": "personne"
+        },
+        {
+          "nom": "Sentier de la Corniche",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Agence départementale du tourisme",
+          "role": "source",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "surf",
+        "océan",
+        "météo"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "enpaysbasque_euskalherrian",
+        "observatoire_cote_aquitaine",
+        "surfing_aquitaine",
+        "meteofrance"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Un mur d’eau pouvant atteindre 15 mètres pourrait se dresser au large du Pays basque pour le réveillon 🌊\nBelharra, la vague géante d’Urrugne, est possible de jeudi après-midi à vendredi 1er janvier, en pleine tempête Éric. À savoir avant de prendre la route : le sentier de la Corniche est fermé, le stationnement le long des falaises interdit, tout comme l’accès au littoral d’Anglet à Hendaye.",
+        "hashtags": [
+          "#Belharra",
+          "#PaysBasque",
+          "#Surf"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 5,
+        "raison": "Un spectacle naturel rare et mythique sur la côte basque, le soir du réveillon, qui se raconte en une phrase."
+      },
+      "facebook": {
+        "texte": "Certaines années, Belharra ne casse pas une seule fois : avez-vous déjà vu cette vague d’Urrugne ? 🏄"
+      },
+      "bluesky": {
+        "texte": "15 mètres : voilà ce que peut atteindre Belharra, au large d’Urrugne. La préfecture juge son réveil possible entre jeudi après-midi et vendredi, mais le sentier de la Corniche, longtemps poste d’observation favori, est interdit au public 🚫",
+        "hashtag": "#Urrugne"
+      },
+      "threads": {
+        "texte": "🪨 Entre Socoa et Hendaye, un plateau rocheux caché sous l’océan peut transformer la houle en géante. C’est là que naît Belharra, et elle pourrait se montrer pour le passage à 2027.\n\nLe hic : les falaises d’où on l’admirait s’érodent, et les fortes pluies aggravent le risque d’effondrement. Un éboulement y a déjà eu lieu en octobre 2020. Cette fois, le spectacle se savoure de loin, à l’abri.",
+        "sujet": "Pays basque"
+      },
+      "x": {
+        "texte": "Au Pays basque, le feu d’artifice du réveillon pourrait venir de l’océan 🎆 La vague géante Belharra est annoncée comme possible en pleine tempête Éric, mais l’accès au littoral est interdit d’Anglet à Hendaye."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 4,
+        "output": 3198
+      },
+      "angles": {
+        "instagram": "image évocatrice",
+        "facebook": "question intrigante",
+        "bluesky": "chiffre ou fait marquant en tête",
+        "threads": "lieu en tête",
+        "x": "effet de surprise"
+      },
+      "lieuSource": {
+        "precis": "Belharra Perdun",
+        "ville": "Urrugne",
+        "departement": "Pyrénées-Atlantiques"
+      },
+      "lieuNom": "Belharra Perdun",
+      "commune": "Urrugne",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Urrugne",
+            "handle": "urrugne_urruna",
+            "abonnes": 1117,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 1
+          },
+          {
+            "nom": "Météo-France",
+            "handle": "meteofrance",
+            "abonnes": 68468,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "handle": "observatoire_cote_aquitaine",
+            "nom": "Observatoire de la côte de Nouvelle-Aquitaine",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "ocean-littoral-et-peche"
+          },
+          {
+            "handle": "enpaysbasque_euskalherrian",
+            "nom": "Office de tourisme Pays basque",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "pays-basque",
+            "inviter": 3
+          },
+          {
+            "handle": "surfing_aquitaine",
+            "nom": "Ligue de surf Nouvelle-Aquitaine",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "surf"
+          }
+        ],
+        "x": [
+          {
+            "nom": "Saint-Jean-de-Luz",
+            "handle": "saintjeandeluz",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Peyo Lizarazu",
+            "handle": "lizarazu_peyo",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "personne"
+          }
+        ],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false,
+    "tri": "garde"
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=37037",
+    "channel": "bluesky",
+    "dueAt": 1798713291443,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Belharra, la vague géante du Pays basque, pourrait surgir pour le réveillon",
+      "link": "https://passion-aquitaine.ouest-france.fr/vague-belharra-nouvel-an-tempete-eric/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=37037",
+      "pubDate": "Thu, 31 Dec 2026 08:42:44 +0000",
+      "date": 1798706564000,
+      "categories": [
+        "Actus",
+        "Nature",
+        "Océan & plages",
+        "Pays basque",
+        "Pyrénées-Atlantiques"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/vague-belharra.jpg",
+      "description": "La vague géante Belharra, jusqu’à 15 mètres, pourrait surgir du réveillon au 1er janvier en pleine tempête Éric."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "perime": "2027-01-01",
+      "rubrique": "Pays basque",
+      "visuel": {
+        "titre": "Belharra, la vague géante, pourrait surgir pour le réveillon",
+        "surlignage": "vague géante",
+        "description": "Au large d’Urrugne, Belharra pourrait se lever en pleine tempête Éric, selon la préfecture. Mais le sentier d’où des générations de curieux l’ont admirée est fermé : ses falaises s’érodent.",
+        "texte_alternatif": "La vague géante Belharra, au large d’Urrugne, au Pays basque, peut atteindre 15 mètres quand la très grosse houle d’automne ou d’hiver se dresse sur un plateau rocheux sous-marin.",
+        "essentiel": [
+          {
+            "gros": "15 mètres",
+            "texte": "la hauteur que peut atteindre la vague Belharra par très grosse houle"
+          },
+          {
+            "gros": "Interdit",
+            "texte": "le sentier de la Corniche, d’où l’on observait Belharra, fermé par arrêté"
+          },
+          {
+            "gros": "3 km",
+            "texte": "la distance entre le rivage d’Urrugne et l’endroit où casse Belharra"
+          }
+        ],
+        "sujet": "Vague Belharra : la Corniche reste interdite",
+        "accroche": "Personne n’avait surfé Belharra avant 2002 : la rame n’y suffit pas, il faut un jet-ski et une équipe de secours."
+      },
+      "entites": [
+        {
+          "nom": "Belharra",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Préfecture des Pyrénées-Atlantiques",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Urrugne",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Saint-Jean-de-Luz",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Météo-France",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Peyo Lizarazu",
+          "role": "acteur",
+          "type": "personne"
+        },
+        {
+          "nom": "Sentier de la Corniche",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Agence départementale du tourisme",
+          "role": "source",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "surf",
+        "océan",
+        "météo"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "enpaysbasque_euskalherrian",
+        "observatoire_cote_aquitaine",
+        "surfing_aquitaine",
+        "meteofrance"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Un mur d’eau pouvant atteindre 15 mètres pourrait se dresser au large du Pays basque pour le réveillon 🌊\nBelharra, la vague géante d’Urrugne, est possible de jeudi après-midi à vendredi 1er janvier, en pleine tempête Éric. À savoir avant de prendre la route : le sentier de la Corniche est fermé, le stationnement le long des falaises interdit, tout comme l’accès au littoral d’Anglet à Hendaye.",
+        "hashtags": [
+          "#Belharra",
+          "#PaysBasque",
+          "#Surf"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 5,
+        "raison": "Un spectacle naturel rare et mythique sur la côte basque, le soir du réveillon, qui se raconte en une phrase."
+      },
+      "facebook": {
+        "texte": "Certaines années, Belharra ne casse pas une seule fois : avez-vous déjà vu cette vague d’Urrugne ? 🏄"
+      },
+      "bluesky": {
+        "texte": "15 mètres : voilà ce que peut atteindre Belharra, au large d’Urrugne. La préfecture juge son réveil possible entre jeudi après-midi et vendredi, mais le sentier de la Corniche, longtemps poste d’observation favori, est interdit au public 🚫",
+        "hashtag": "#Urrugne"
+      },
+      "threads": {
+        "texte": "🪨 Entre Socoa et Hendaye, un plateau rocheux caché sous l’océan peut transformer la houle en géante. C’est là que naît Belharra, et elle pourrait se montrer pour le passage à 2027.\n\nLe hic : les falaises d’où on l’admirait s’érodent, et les fortes pluies aggravent le risque d’effondrement. Un éboulement y a déjà eu lieu en octobre 2020. Cette fois, le spectacle se savoure de loin, à l’abri.",
+        "sujet": "Pays basque"
+      },
+      "x": {
+        "texte": "Au Pays basque, le feu d’artifice du réveillon pourrait venir de l’océan 🎆 La vague géante Belharra est annoncée comme possible en pleine tempête Éric, mais l’accès au littoral est interdit d’Anglet à Hendaye."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 4,
+        "output": 3198
+      },
+      "angles": {
+        "instagram": "image évocatrice",
+        "facebook": "question intrigante",
+        "bluesky": "chiffre ou fait marquant en tête",
+        "threads": "lieu en tête",
+        "x": "effet de surprise"
+      },
+      "lieuSource": {
+        "precis": "Belharra Perdun",
+        "ville": "Urrugne",
+        "departement": "Pyrénées-Atlantiques"
+      },
+      "lieuNom": "Belharra Perdun",
+      "commune": "Urrugne",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Urrugne",
+            "handle": "urrugne_urruna",
+            "abonnes": 1117,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 1
+          },
+          {
+            "nom": "Météo-France",
+            "handle": "meteofrance",
+            "abonnes": 68468,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "handle": "observatoire_cote_aquitaine",
+            "nom": "Observatoire de la côte de Nouvelle-Aquitaine",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "ocean-littoral-et-peche"
+          },
+          {
+            "handle": "enpaysbasque_euskalherrian",
+            "nom": "Office de tourisme Pays basque",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "pays-basque",
+            "inviter": 3
+          },
+          {
+            "handle": "surfing_aquitaine",
+            "nom": "Ligue de surf Nouvelle-Aquitaine",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "surf"
+          }
+        ],
+        "x": [
+          {
+            "nom": "Saint-Jean-de-Luz",
+            "handle": "saintjeandeluz",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Peyo Lizarazu",
+            "handle": "lizarazu_peyo",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "personne"
+          }
+        ],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=37037",
+    "channel": "facebook",
+    "dueAt": 1798716771602,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Belharra, la vague géante du Pays basque, pourrait surgir pour le réveillon",
+      "link": "https://passion-aquitaine.ouest-france.fr/vague-belharra-nouvel-an-tempete-eric/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=37037",
+      "pubDate": "Thu, 31 Dec 2026 08:42:44 +0000",
+      "date": 1798706564000,
+      "categories": [
+        "Actus",
+        "Nature",
+        "Océan & plages",
+        "Pays basque",
+        "Pyrénées-Atlantiques"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/vague-belharra.jpg",
+      "description": "La vague géante Belharra, jusqu’à 15 mètres, pourrait surgir du réveillon au 1er janvier en pleine tempête Éric."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "perime": "2027-01-01",
+      "rubrique": "Pays basque",
+      "visuel": {
+        "titre": "Belharra, la vague géante, pourrait surgir pour le réveillon",
+        "surlignage": "vague géante",
+        "description": "Au large d’Urrugne, Belharra pourrait se lever en pleine tempête Éric, selon la préfecture. Mais le sentier d’où des générations de curieux l’ont admirée est fermé : ses falaises s’érodent.",
+        "texte_alternatif": "La vague géante Belharra, au large d’Urrugne, au Pays basque, peut atteindre 15 mètres quand la très grosse houle d’automne ou d’hiver se dresse sur un plateau rocheux sous-marin.",
+        "essentiel": [
+          {
+            "gros": "15 mètres",
+            "texte": "la hauteur que peut atteindre la vague Belharra par très grosse houle"
+          },
+          {
+            "gros": "Interdit",
+            "texte": "le sentier de la Corniche, d’où l’on observait Belharra, fermé par arrêté"
+          },
+          {
+            "gros": "3 km",
+            "texte": "la distance entre le rivage d’Urrugne et l’endroit où casse Belharra"
+          }
+        ],
+        "sujet": "Vague Belharra : la Corniche reste interdite",
+        "accroche": "Personne n’avait surfé Belharra avant 2002 : la rame n’y suffit pas, il faut un jet-ski et une équipe de secours."
+      },
+      "entites": [
+        {
+          "nom": "Belharra",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Préfecture des Pyrénées-Atlantiques",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Urrugne",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Saint-Jean-de-Luz",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Météo-France",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Peyo Lizarazu",
+          "role": "acteur",
+          "type": "personne"
+        },
+        {
+          "nom": "Sentier de la Corniche",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Agence départementale du tourisme",
+          "role": "source",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "surf",
+        "océan",
+        "météo"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "enpaysbasque_euskalherrian",
+        "observatoire_cote_aquitaine",
+        "surfing_aquitaine",
+        "meteofrance"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Un mur d’eau pouvant atteindre 15 mètres pourrait se dresser au large du Pays basque pour le réveillon 🌊\nBelharra, la vague géante d’Urrugne, est possible de jeudi après-midi à vendredi 1er janvier, en pleine tempête Éric. À savoir avant de prendre la route : le sentier de la Corniche est fermé, le stationnement le long des falaises interdit, tout comme l’accès au littoral d’Anglet à Hendaye.",
+        "hashtags": [
+          "#Belharra",
+          "#PaysBasque",
+          "#Surf"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 5,
+        "raison": "Un spectacle naturel rare et mythique sur la côte basque, le soir du réveillon, qui se raconte en une phrase."
+      },
+      "facebook": {
+        "texte": "Certaines années, Belharra ne casse pas une seule fois : avez-vous déjà vu cette vague d’Urrugne ? 🏄"
+      },
+      "bluesky": {
+        "texte": "15 mètres : voilà ce que peut atteindre Belharra, au large d’Urrugne. La préfecture juge son réveil possible entre jeudi après-midi et vendredi, mais le sentier de la Corniche, longtemps poste d’observation favori, est interdit au public 🚫",
+        "hashtag": "#Urrugne"
+      },
+      "threads": {
+        "texte": "🪨 Entre Socoa et Hendaye, un plateau rocheux caché sous l’océan peut transformer la houle en géante. C’est là que naît Belharra, et elle pourrait se montrer pour le passage à 2027.\n\nLe hic : les falaises d’où on l’admirait s’érodent, et les fortes pluies aggravent le risque d’effondrement. Un éboulement y a déjà eu lieu en octobre 2020. Cette fois, le spectacle se savoure de loin, à l’abri.",
+        "sujet": "Pays basque"
+      },
+      "x": {
+        "texte": "Au Pays basque, le feu d’artifice du réveillon pourrait venir de l’océan 🎆 La vague géante Belharra est annoncée comme possible en pleine tempête Éric, mais l’accès au littoral est interdit d’Anglet à Hendaye."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 4,
+        "output": 3198
+      },
+      "angles": {
+        "instagram": "image évocatrice",
+        "facebook": "question intrigante",
+        "bluesky": "chiffre ou fait marquant en tête",
+        "threads": "lieu en tête",
+        "x": "effet de surprise"
+      },
+      "lieuSource": {
+        "precis": "Belharra Perdun",
+        "ville": "Urrugne",
+        "departement": "Pyrénées-Atlantiques"
+      },
+      "lieuNom": "Belharra Perdun",
+      "commune": "Urrugne",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Urrugne",
+            "handle": "urrugne_urruna",
+            "abonnes": 1117,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 1
+          },
+          {
+            "nom": "Météo-France",
+            "handle": "meteofrance",
+            "abonnes": 68468,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "handle": "observatoire_cote_aquitaine",
+            "nom": "Observatoire de la côte de Nouvelle-Aquitaine",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "ocean-littoral-et-peche"
+          },
+          {
+            "handle": "enpaysbasque_euskalherrian",
+            "nom": "Office de tourisme Pays basque",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "pays-basque",
+            "inviter": 3
+          },
+          {
+            "handle": "surfing_aquitaine",
+            "nom": "Ligue de surf Nouvelle-Aquitaine",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "surf"
+          }
+        ],
+        "x": [
+          {
+            "nom": "Saint-Jean-de-Luz",
+            "handle": "saintjeandeluz",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Peyo Lizarazu",
+            "handle": "lizarazu_peyo",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "personne"
+          }
+        ],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=37037",
+    "channel": "threads",
+    "dueAt": 1798712024995,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Belharra, la vague géante du Pays basque, pourrait surgir pour le réveillon",
+      "link": "https://passion-aquitaine.ouest-france.fr/vague-belharra-nouvel-an-tempete-eric/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=37037",
+      "pubDate": "Thu, 31 Dec 2026 08:42:44 +0000",
+      "date": 1798706564000,
+      "categories": [
+        "Actus",
+        "Nature",
+        "Océan & plages",
+        "Pays basque",
+        "Pyrénées-Atlantiques"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/vague-belharra.jpg",
+      "description": "La vague géante Belharra, jusqu’à 15 mètres, pourrait surgir du réveillon au 1er janvier en pleine tempête Éric."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "perime": "2027-01-01",
+      "rubrique": "Pays basque",
+      "visuel": {
+        "titre": "Belharra, la vague géante, pourrait surgir pour le réveillon",
+        "surlignage": "vague géante",
+        "description": "Au large d’Urrugne, Belharra pourrait se lever en pleine tempête Éric, selon la préfecture. Mais le sentier d’où des générations de curieux l’ont admirée est fermé : ses falaises s’érodent.",
+        "texte_alternatif": "La vague géante Belharra, au large d’Urrugne, au Pays basque, peut atteindre 15 mètres quand la très grosse houle d’automne ou d’hiver se dresse sur un plateau rocheux sous-marin.",
+        "essentiel": [
+          {
+            "gros": "15 mètres",
+            "texte": "la hauteur que peut atteindre la vague Belharra par très grosse houle"
+          },
+          {
+            "gros": "Interdit",
+            "texte": "le sentier de la Corniche, d’où l’on observait Belharra, fermé par arrêté"
+          },
+          {
+            "gros": "3 km",
+            "texte": "la distance entre le rivage d’Urrugne et l’endroit où casse Belharra"
+          }
+        ],
+        "sujet": "Vague Belharra : la Corniche reste interdite",
+        "accroche": "Personne n’avait surfé Belharra avant 2002 : la rame n’y suffit pas, il faut un jet-ski et une équipe de secours."
+      },
+      "entites": [
+        {
+          "nom": "Belharra",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Préfecture des Pyrénées-Atlantiques",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Urrugne",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Saint-Jean-de-Luz",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Météo-France",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Peyo Lizarazu",
+          "role": "acteur",
+          "type": "personne"
+        },
+        {
+          "nom": "Sentier de la Corniche",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Agence départementale du tourisme",
+          "role": "source",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "surf",
+        "océan",
+        "météo"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "enpaysbasque_euskalherrian",
+        "observatoire_cote_aquitaine",
+        "surfing_aquitaine",
+        "meteofrance"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Un mur d’eau pouvant atteindre 15 mètres pourrait se dresser au large du Pays basque pour le réveillon 🌊\nBelharra, la vague géante d’Urrugne, est possible de jeudi après-midi à vendredi 1er janvier, en pleine tempête Éric. À savoir avant de prendre la route : le sentier de la Corniche est fermé, le stationnement le long des falaises interdit, tout comme l’accès au littoral d’Anglet à Hendaye.",
+        "hashtags": [
+          "#Belharra",
+          "#PaysBasque",
+          "#Surf"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 5,
+        "raison": "Un spectacle naturel rare et mythique sur la côte basque, le soir du réveillon, qui se raconte en une phrase."
+      },
+      "facebook": {
+        "texte": "Certaines années, Belharra ne casse pas une seule fois : avez-vous déjà vu cette vague d’Urrugne ? 🏄"
+      },
+      "bluesky": {
+        "texte": "15 mètres : voilà ce que peut atteindre Belharra, au large d’Urrugne. La préfecture juge son réveil possible entre jeudi après-midi et vendredi, mais le sentier de la Corniche, longtemps poste d’observation favori, est interdit au public 🚫",
+        "hashtag": "#Urrugne"
+      },
+      "threads": {
+        "texte": "🪨 Entre Socoa et Hendaye, un plateau rocheux caché sous l’océan peut transformer la houle en géante. C’est là que naît Belharra, et elle pourrait se montrer pour le passage à 2027.\n\nLe hic : les falaises d’où on l’admirait s’érodent, et les fortes pluies aggravent le risque d’effondrement. Un éboulement y a déjà eu lieu en octobre 2020. Cette fois, le spectacle se savoure de loin, à l’abri.",
+        "sujet": "Pays basque"
+      },
+      "x": {
+        "texte": "Au Pays basque, le feu d’artifice du réveillon pourrait venir de l’océan 🎆 La vague géante Belharra est annoncée comme possible en pleine tempête Éric, mais l’accès au littoral est interdit d’Anglet à Hendaye."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 4,
+        "output": 3198
+      },
+      "angles": {
+        "instagram": "image évocatrice",
+        "facebook": "question intrigante",
+        "bluesky": "chiffre ou fait marquant en tête",
+        "threads": "lieu en tête",
+        "x": "effet de surprise"
+      },
+      "lieuSource": {
+        "precis": "Belharra Perdun",
+        "ville": "Urrugne",
+        "departement": "Pyrénées-Atlantiques"
+      },
+      "lieuNom": "Belharra Perdun",
+      "commune": "Urrugne",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Urrugne",
+            "handle": "urrugne_urruna",
+            "abonnes": 1117,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "lieu",
+            "inviter": 1
+          },
+          {
+            "nom": "Météo-France",
+            "handle": "meteofrance",
+            "abonnes": 68468,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "handle": "observatoire_cote_aquitaine",
+            "nom": "Observatoire de la côte de Nouvelle-Aquitaine",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "ocean-littoral-et-peche"
+          },
+          {
+            "handle": "enpaysbasque_euskalherrian",
+            "nom": "Office de tourisme Pays basque",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "pays-basque",
+            "inviter": 3
+          },
+          {
+            "handle": "surfing_aquitaine",
+            "nom": "Ligue de surf Nouvelle-Aquitaine",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "surf"
+          }
+        ],
+        "x": [
+          {
+            "nom": "Saint-Jean-de-Luz",
+            "handle": "saintjeandeluz",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          },
+          {
+            "nom": "Peyo Lizarazu",
+            "handle": "lizarazu_peyo",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "personne"
           }
         ],
         "bluesky": [],

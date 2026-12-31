@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-31T06:20:52.743Z",
+  "genereLe": "2026-12-31T07:00:52.646Z",
   "jour": "2026-12-31",
   "reseaux": {
     "instagram": {
@@ -505,9 +505,36 @@
   ],
   "file": [
     {
-      "channel": "facebook",
-      "dueAt": "2026-12-31T07:23:54.125Z",
+      "channel": "threads",
+      "dueAt": "2026-12-31T07:27:23.008Z",
       "prochainPassage": "2026-12-31T08:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Jusqu’à six mois sans permis pour un téléphone en main, l’idée venue des Landes"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-31T08:07:09.130Z",
+      "prochainPassage": "2026-12-31T08:20:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Jusqu’à six mois sans permis pour un téléphone en main, l’idée venue des Landes"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2026-12-31T08:25:54.116Z",
+      "prochainPassage": "2026-12-31T09:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Jusqu’à six mois sans permis pour un téléphone en main, l’idée venue des Landes"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2026-12-31T12:23:00.000Z",
+      "prochainPassage": "2026-12-31T13:00:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": "2026-12-22T08:09:56.607Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -515,8 +542,17 @@
     },
     {
       "channel": "instagram",
-      "dueAt": "2026-12-31T12:03:26.263Z",
-      "prochainPassage": "2026-12-31T12:20:00.000Z",
+      "dueAt": "2026-12-31T12:26:40.105Z",
+      "prochainPassage": "2026-12-31T13:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Jusqu’à six mois sans permis pour un téléphone en main, l’idée venue des Landes"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2026-12-31T17:25:33.435Z",
+      "prochainPassage": "2026-12-31T18:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-21T12:13:45.470Z",
       "raison": "le nombre de posts du jour était atteint",
@@ -524,8 +560,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-31T12:09:59.742Z",
-      "prochainPassage": "2026-12-31T12:20:00.000Z",
+      "dueAt": "2026-12-31T19:03:40.259Z",
+      "prochainPassage": "2026-12-31T19:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-12T19:11:33.288Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -533,8 +569,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2026-12-31T19:14:09.365Z",
-      "prochainPassage": "2026-12-31T19:20:00.000Z",
+      "dueAt": "2027-01-01T08:08:49.532Z",
+      "prochainPassage": "2027-01-01T08:20:00.000Z",
       "nature": "evergreen",
       "prevuInitialement": null,
       "raison": null,
@@ -542,8 +578,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2027-01-01T07:03:22.101Z",
-      "prochainPassage": "2027-01-01T07:20:00.000Z",
+      "dueAt": "2027-01-01T12:11:01.696Z",
+      "prochainPassage": "2027-01-01T12:20:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-16T20:03:25.545Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -551,8 +587,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2027-01-01T12:23:00.000Z",
-      "prochainPassage": "2027-01-01T13:00:00.000Z",
+      "dueAt": "2027-01-01T19:29:41.603Z",
+      "prochainPassage": "2027-01-01T20:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-20T07:24:37.538Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -619,7 +655,7 @@
     }
   ],
   "mesures": {
-    "releves": 1428,
+    "releves": 1429,
     "parReseau": {
       "instagram": {
         "posts": 168,
@@ -781,16 +817,16 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-31T06:20:57.402Z",
-    "posts": 318,
+    "genereLe": "2026-12-31T07:01:30.529Z",
+    "posts": 319,
     "parReseau": {
       "facebook": {
         "posts": 78,
         "moyenne": 163.7
       },
       "threads": {
-        "posts": 83,
-        "moyenne": 14
+        "posts": 84,
+        "moyenne": 13.9
       },
       "instagram": {
         "posts": 73,
@@ -803,8 +839,8 @@
     },
     "parFormat": {
       "reponse": {
-        "posts": 83,
-        "moyenne": 14
+        "posts": 84,
+        "moyenne": 13.9
       },
       "reel": {
         "posts": 3,
@@ -829,8 +865,8 @@
         "moyenne": 69.2
       },
       "matin": {
-        "posts": 143,
-        "moyenne": 34.4
+        "posts": 144,
+        "moyenne": 34.2
       },
       "soir": {
         "posts": 66,
@@ -848,8 +884,8 @@
           "moyenne": 24.2
         },
         "7 h – 8 h 30": {
-          "posts": 28,
-          "moyenne": 12.4
+          "posts": 29,
+          "moyenne": 12.3
         },
         "10 h – 11 h 30": {
           "posts": 25,
@@ -927,7 +963,7 @@
         }
       }
     },
-    "interactionsTotal": 14653,
+    "interactionsTotal": 14662,
     "meilleur": {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36485",
       "channel": "facebook",
@@ -977,8 +1013,8 @@
         "moyenne": 8.4
       },
       "sans": {
-        "posts": 204,
-        "moyenne": 67.1
+        "posts": 205,
+        "moyenne": 66.8
       }
     },
     "publies": {
@@ -1025,43 +1061,43 @@
     },
     "engagement": {
       "facebook": 0.38,
-      "threads": 1.17,
+      "threads": 1.16,
       "instagram": 0.1
     },
     "conseils": [
       "Threads : le créneau 16 h – 17 h fait 3,6 fois mieux que 10 h – 11 h 30 (29 contre 8 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Instagram : le créneau 12 h – 13 h 30 fait 2,1 fois mieux que 7 h 20 – 8 h 30 (14.8 contre 6.9 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
       "Facebook : le créneau 12 h 30 – 13 h 20 fait 4,6 fois mieux que 20 h – 21 h 30 (327.2 contre 71.1 interactions par post). Si ça se confirme, on peut y renforcer la présence dans config/channels.json.",
-      "Le format « reponse » fait 140 fois mieux que « image » (14 contre 0.1 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
+      "Le format « reponse » fait 139 fois mieux que « image » (13.9 contre 0.1 interactions). Si ça se confirme le mois prochain, on peut retirer « image » de la rotation dans config/channels.json."
     ]
   },
   "couts": {
     "jour": {
-      "appels": 0,
-      "entree": 0,
-      "sortie": 0,
-      "cout": 0,
+      "appels": 1,
+      "entree": 4,
+      "sortie": 3701,
+      "cout": 0.170611,
       "cle": "2026-12-31"
     },
     "semaine": {
-      "appels": 57,
-      "entree": 62213,
-      "sortie": 67725,
-      "cout": 2.9783850000000003
+      "appels": 58,
+      "entree": 62217,
+      "sortie": 71426,
+      "cout": 3.1489960000000004
     },
     "mois": {
-      "appels": 354,
-      "entree": 2649077,
-      "sortie": 359851,
-      "cout": 20.186428,
+      "appels": 355,
+      "entree": 2649081,
+      "sortie": 363552,
+      "cout": 20.357039,
       "cle": "2026-12"
     },
-    "projection": 20.19,
-    "moyenneAppel": 0.057,
+    "projection": 20.36,
+    "moyenneAppel": 0.0573,
     "parModele": {
       "claude-opus-5-5": 169,
       "claude-sonnet-5-5": 153,
-      "claude-opus-5-6": 32
+      "claude-opus-5-6": 33
     },
     "serie": [
       [
@@ -1118,7 +1154,7 @@
       ],
       [
         "2026-12-31",
-        0
+        0.1706
       ]
     ],
     "depuis": "2026-09-23"

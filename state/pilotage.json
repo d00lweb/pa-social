@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-31T14:00:45.647Z",
+  "genereLe": "2026-12-31T14:20:48.313Z",
   "jour": "2026-12-31",
   "reseaux": {
     "instagram": {
@@ -28,11 +28,11 @@
         "end": 7
       },
       "formats": null,
-      "aujourdhui": 2,
-      "semaine": 18,
-      "total": 188,
-      "dernier": "2026-12-31T10:30:54.212Z",
-      "lienDernier": "https://www.instagram.com/p/DhnBGmDDRyE/"
+      "aujourdhui": 3,
+      "semaine": 19,
+      "total": 189,
+      "dernier": "2026-12-31T14:28:34.147Z",
+      "lienDernier": "https://www.instagram.com/p/DhncTFsm91s/"
     },
     "bluesky": {
       "actif": true,
@@ -64,11 +64,11 @@
         "image",
         "reply"
       ],
-      "aujourdhui": 2,
-      "semaine": 19,
-      "total": 196,
-      "dernier": "2026-12-31T10:34:52.949Z",
-      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n5xidhluzv2m"
+      "aujourdhui": 3,
+      "semaine": 20,
+      "total": 197,
+      "dernier": "2026-12-31T14:32:27.949Z",
+      "lienDernier": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n5xvmc2m2g26"
     },
     "facebook": {
       "actif": true,
@@ -106,7 +106,7 @@
       "actif": true,
       "pause": false,
       "manuel": false,
-      "maxParJour": 4,
+      "maxParJour": 3,
       "creneaux": [
         [
           "07:00",
@@ -119,10 +119,6 @@
         [
           "13:00",
           "14:30"
-        ],
-        [
-          "16:00",
-          "17:00"
         ]
       ],
       "ecart": null,
@@ -134,11 +130,11 @@
       "formats": [
         "reponse"
       ],
-      "aujourdhui": 3,
-      "semaine": 19,
-      "total": 193,
-      "dernier": "2026-12-31T12:10:32.562Z",
-      "lienDernier": "https://www.threads.com/@lovaquitaine/post/DhnMMAbkaa4"
+      "aujourdhui": 4,
+      "semaine": 20,
+      "total": 194,
+      "dernier": "2026-12-31T14:25:58.770Z",
+      "lienDernier": "https://www.threads.com/@lovaquitaine/post/Dhnbv8lm0pT"
     },
     "x": {
       "actif": false,
@@ -176,6 +172,38 @@
     }
   },
   "articles": [
+    {
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=37052",
+      "titre": "Payés pour passer le réveillon dehors, ils veulent éviter les voitures brûlées à La Rochelle",
+      "lien": "https://passion-aquitaine.ouest-france.fr/la-rochelle-habitants-payes-reveillon/",
+      "at": "2026-12-31T14:32:27.949Z",
+      "reseaux": {
+        "threads": {
+          "texte": "Pour calmer un réveillon tendu, on pense d’abord à la police. À La Rochelle, il y aura aussi une éducatrice de 23 ans, des cuisiniers et des coiffeurs ℹ️ Ces trente habitants ont été formés et sont payés environ 200 euros. Si la nuit est calme, l’Agglomération pourrait rappeler des habitants pour la Saint-Jean ou le 14 juillet.",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261231-47525f94-th.jpg",
+          "mode": "reponse",
+          "reponse": "📖 L'article complet : https://passion-aquitaine.ouest-france.fr/la-rochelle-habitants-payes-reveillon/",
+          "sujet": "La Rochelle",
+          "publieLe": "2026-12-31T14:25:58.770Z"
+        },
+        "instagram": {
+          "texte": "Un bonnet pour être reconnus, environ 200 euros : trente habitants peuvent-ils apaiser le réveillon à La Rochelle ?\n⠀\nDe 20 heures à 4 heures, ils iront à la rencontre des jeunes à Mireuil, Villeneuve-les-Salines et Port-Neuf. À retenir pour les fêtes : pétards, fusées et mortiers sont interdits aux particuliers à La Rochelle, Rochefort et Saintes jusqu’au 1er janvier à midi 📍\n⠀\n➡️ Article complet : lien en bio\n⠀\n#LaRochelle #Réveillon #Prévention",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261231-47525f94-1.jpg",
+          "mode": null,
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-12-31T14:28:34.147Z"
+        },
+        "bluesky": {
+          "texte": "À Mireuil, quartier de #LaRochelle, un tag donne « rendez-vous le 31 » 🗞️ Des habitants formés aux premiers secours y passeront la soirée, avec une consigne : écouter, observer et alerter des éducateurs de rue au moindre doute.",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261231-47525f94-bsky.jpg",
+          "mode": "card",
+          "reponse": null,
+          "sujet": null,
+          "publieLe": "2026-12-31T14:32:27.949Z"
+        }
+      }
+    },
     {
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=36976",
       "titre": "Jusqu’à six mois sans permis pour un téléphone en main, l’idée venue des Landes",
@@ -351,49 +379,39 @@
           "publieLe": "2026-12-30T18:27:07.169Z"
         }
       }
-    },
-    {
-      "guid": "https://passion-aquitaine.ouest-france.fr/?p=36940",
-      "titre": "Ce village béarnais a interdit à ses habitants de mourir",
-      "lien": "https://passion-aquitaine.ouest-france.fr/village-bearnais-interdit-mourir-sarpourenx/",
-      "at": "2026-12-30T12:28:28.111Z",
-      "reseaux": {
-        "bluesky": {
-          "texte": "Avant ce village du #Béarn, Le Lavandou puis Cugnaux avaient déjà interdit de mourir. À #Sarpourenx, l’arrêté de 2008 cachait un bras de fer : 📜 la justice administrative empêchait la commune d’exproprier un terrain agricole de 5 000 m².\n➡️ Lire l’article",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261230-55ce1213-bsky.jpg",
-          "mode": "image",
-          "reponse": null,
-          "sujet": null,
-          "publieLe": "2026-12-30T07:34:13.777Z"
-        },
-        "facebook": {
-          "texte": "Un seul décès en un an : Sarpourenx, près d’Orthez, manquait pourtant de place dans son cimetière ⚰️\nL’article en commentaire 👇🏻",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261230-55ce1213-fb.jpg?v=23e26c69",
-          "mode": "photo",
-          "reponse": "📍 L'histoire complète : https://passion-aquitaine.ouest-france.fr/village-bearnais-interdit-mourir-sarpourenx/",
-          "sujet": null,
-          "publieLe": "2026-12-30T08:07:01.456Z"
-        },
-        "threads": {
-          "texte": "Un petit cimetière serré autour de l’église, plus de place pour de nouvelles tombes, et un maire qui se bat depuis des années pour l’agrandir. À Sarpourenx, Gérard Lalanne finit par interdire à ses administrés de mourir. Il disparaît dix mois après, au terme de 37 ans à la tête de sa commune natale. Le chantier, lui, ne démarre que fin 2011 ⛪",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261230-55ce1213-th.jpg",
-          "mode": "reponse",
-          "reponse": "📖 L'article complet : https://passion-aquitaine.ouest-france.fr/village-bearnais-interdit-mourir-sarpourenx/",
-          "sujet": "Sarpourenx",
-          "publieLe": "2026-12-30T09:36:46.911Z"
-        },
-        "instagram": {
-          "texte": "🪦 « Sévèrement sanctionnés » : la menace visait ceux qui mourraient sans place au cimetière.\n⠀\nCet arrêté bien réel date du 13 février 2008, à Sarpourenx, petit village du Béarn proche d’Orthez. Son maire, Gérard Lalanne, voulait alerter sur un cimetière saturé, impossible à agrandir. Dix mois plus tard, il s’éteignait à son tour.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Sarpourenx #Béarn #HistoireLocale",
-          "image": "https://passion-aquitaine.ouest-france.fr/social/20261230-55ce1213-1.jpg",
-          "mode": null,
-          "reponse": null,
-          "sujet": null,
-          "publieLe": "2026-12-30T12:28:28.111Z"
-        }
-      }
     }
   ],
   "publications": [
+    {
+      "channel": "bluesky",
+      "at": "2026-12-31T14:32:27.949Z",
+      "titre": "Payés pour passer le réveillon dehors, ils veulent éviter les voitures brûlées à La Rochelle",
+      "lien": "https://passion-aquitaine.ouest-france.fr/la-rochelle-habitants-payes-reveillon/",
+      "lienPost": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n5xvmc2m2g26",
+      "format": "card",
+      "texte": "À Mireuil, quartier de #LaRochelle, un tag donne « rendez-vous le 31 » 🗞️ Des habitants formés aux premiers secours y passeront la soirée, avec une consigne : écouter, observer et alerter des éducateurs de rue au moindre doute.",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261231-47525f94-bsky.jpg"
+    },
+    {
+      "channel": "instagram",
+      "at": "2026-12-31T14:28:34.147Z",
+      "titre": "Payés pour passer le réveillon dehors, ils veulent éviter les voitures brûlées à La Rochelle",
+      "lien": "https://passion-aquitaine.ouest-france.fr/la-rochelle-habitants-payes-reveillon/",
+      "lienPost": "https://www.instagram.com/p/DhncTFsm91s/",
+      "format": null,
+      "texte": "Un bonnet pour être reconnus, environ 200 euros : trente habitants peuvent-ils apaiser le réveillon à La Rochelle ?\n⠀\nDe 20 heures à 4 heures, ils iront à la rencontre des jeunes à Mireuil, Villeneuve-les-Salines et Port-Neuf. À retenir pour les fêtes : pétards, fusées et mortiers sont interdits aux particuliers à La Rochelle, Rochefort et Saintes jusqu’au 1er janvier à midi 📍\n⠀\n➡️ Article complet : lien en bio\n⠀\n#LaRochelle #Réveillon #Prévention",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261231-47525f94-1.jpg"
+    },
+    {
+      "channel": "threads",
+      "at": "2026-12-31T14:25:58.770Z",
+      "titre": "Payés pour passer le réveillon dehors, ils veulent éviter les voitures brûlées à La Rochelle",
+      "lien": "https://passion-aquitaine.ouest-france.fr/la-rochelle-habitants-payes-reveillon/",
+      "lienPost": "https://www.threads.com/@lovaquitaine/post/Dhnbv8lm0pT",
+      "format": "reponse",
+      "texte": "Pour calmer un réveillon tendu, on pense d’abord à la police. À La Rochelle, il y aura aussi une éducatrice de 23 ans, des cuisiniers et des coiffeurs ℹ️ Ces trente habitants ont été formés et sont payés environ 200 euros. Si la nuit est calme, l’Agglomération pourrait rappeler des habitants pour la Saint-Jean ou le 14 juillet.",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261231-47525f94-th.jpg"
+    },
     {
       "channel": "threads",
       "at": "2026-12-31T12:10:32.562Z",
@@ -463,66 +481,9 @@
       "format": "photo",
       "texte": "Un trajet en train jusqu’à Poitiers peut coûter le permis à un consommateur de drogue déjà condamné 🗞️\nL’article en commentaire 👇🏻",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261231-29a03878-fb.jpg?v=0655ded0"
-    },
-    {
-      "channel": "instagram",
-      "at": "2026-12-31T08:08:32.599Z",
-      "titre": "Repéré par un chien antidrogue à la descente du train, il risque son permis de conduire",
-      "lien": "https://passion-aquitaine.ouest-france.fr/permis-conduire-stupefiants-gare-poitiers/",
-      "lienPost": "https://www.instagram.com/p/Dhmw0NPjd8C/",
-      "format": null,
-      "texte": "Ni volant ni voiture : un voyageur descendu du train à Poitiers risque trois mois sans permis de conduire.\n⠀\nUn chien antidrogue l’a signalé en gare, puis une ancienne condamnation pour usage de stupéfiants a été retrouvée 📰 À retenir : le préfet compétent est celui du lieu de l’infraction, pas celui du domicile. La procédure de suspension reste à engager.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Poitiers #PermisDeConduire #Stupéfiants",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261231-29a03878-1.jpg"
-    },
-    {
-      "channel": "bluesky",
-      "at": "2026-12-31T08:04:15.472Z",
-      "titre": "Repéré par un chien antidrogue à la descente du train, il risque son permis de conduire",
-      "lien": "https://passion-aquitaine.ouest-france.fr/permis-conduire-stupefiants-gare-poitiers/",
-      "lienPost": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n5x7w4dnik2k",
-      "format": "reply",
-      "texte": "ℹ️ Peut-on perdre son permis sans avoir conduit ? Depuis le 20 août, tous les préfets peuvent suspendre celui d’un consommateur de drogue déjà connu de la #justice. À #Poitiers, un homme contrôlé en gare attend d’être fixé.\n@conseil-constitutionnel.fr",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261231-29a03878-bsky.jpg"
-    },
-    {
-      "channel": "facebook",
-      "at": "2026-12-30T19:29:47.692Z",
-      "titre": "Le chocolat de Bayonne est né dans un quartier longtemps landais",
-      "lien": "https://passion-aquitaine.ouest-france.fr/le-chocolat-de-bayonne-est-ne-dans-un-quartier-longtemps-landais/",
-      "lienPost": "https://www.facebook.com/1720946116697936/posts/1847207927405087",
-      "format": "photo",
-      "texte": "Un faubourg longtemps rattaché aux Landes serait-il le vrai berceau du chocolat de Bayonne ? ☕\nL’article en commentaire 👇🏻",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261207-ede3c896-fb.jpg?v=9a44ab43"
     }
   ],
   "file": [
-    {
-      "channel": "threads",
-      "dueAt": "2026-12-31T14:23:25.682Z",
-      "prochainPassage": "2026-12-31T15:00:00.000Z",
-      "nature": "actu_chaude",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Payés pour passer le réveillon dehors, ils veulent éviter les voitures brûlées à La Rochelle"
-    },
-    {
-      "channel": "instagram",
-      "dueAt": "2026-12-31T14:27:57.691Z",
-      "prochainPassage": "2026-12-31T15:00:00.000Z",
-      "nature": "actu_chaude",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Payés pour passer le réveillon dehors, ils veulent éviter les voitures brûlées à La Rochelle"
-    },
-    {
-      "channel": "bluesky",
-      "dueAt": "2026-12-31T14:32:25.719Z",
-      "prochainPassage": "2026-12-31T15:00:00.000Z",
-      "nature": "actu_chaude",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Payés pour passer le réveillon dehors, ils veulent éviter les voitures brûlées à La Rochelle"
-    },
     {
       "channel": "facebook",
       "dueAt": "2026-12-31T15:11:03.732Z",
@@ -829,7 +790,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-31T14:01:29.342Z",
+    "genereLe": "2026-12-31T14:32:37.583Z",
     "posts": 325,
     "parReseau": {
       "facebook": {
@@ -1033,11 +994,11 @@
       }
     },
     "publies": {
-      "threads": 88,
+      "threads": 89,
       "x": 7,
-      "instagram": 79,
+      "instagram": 80,
       "facebook": 83,
-      "bluesky": 88
+      "bluesky": 89
     },
     "abonnes": {
       "instagram": {
@@ -1088,30 +1049,30 @@
   },
   "couts": {
     "jour": {
-      "appels": 10,
-      "entree": 9798,
-      "sortie": 18470,
-      "cout": 0.770823,
+      "appels": 12,
+      "entree": 13794,
+      "sortie": 18719,
+      "cout": 0.781305,
       "cle": "2026-12-31"
     },
     "semaine": {
-      "appels": 67,
-      "entree": 72011,
-      "sortie": 86195,
-      "cout": 3.7492080000000003
+      "appels": 69,
+      "entree": 76007,
+      "sortie": 86444,
+      "cout": 3.7596900000000004
     },
     "mois": {
-      "appels": 364,
-      "entree": 2658875,
-      "sortie": 378321,
-      "cout": 20.957251,
+      "appels": 366,
+      "entree": 2662871,
+      "sortie": 378570,
+      "cout": 20.967733,
       "cle": "2026-12"
     },
-    "projection": 20.96,
-    "moyenneAppel": 0.0576,
+    "projection": 20.97,
+    "moyenneAppel": 0.0573,
     "parModele": {
       "claude-opus-5-5": 169,
-      "claude-sonnet-5-5": 158,
+      "claude-sonnet-5-5": 160,
       "claude-opus-5-6": 37
     },
     "serie": [
@@ -1169,7 +1130,7 @@
       ],
       [
         "2026-12-31",
-        0.7708
+        0.7813
       ]
     ],
     "depuis": "2026-09-23"

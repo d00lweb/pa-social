@@ -18746,5 +18746,113 @@
       "reponse": "👉 Tous les détails : https://passion-aquitaine.ouest-france.fr/vague-belharra-nouvel-an-tempete-eric/",
       "sujet": "Urrugne"
     }
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=37037",
+    "channel": "instagram",
+    "at": "2026-12-31T10:30:54.212Z",
+    "mediaId": "18163292047471964",
+    "titre": "Belharra, la vague géante du Pays basque, pourrait surgir pour le réveillon",
+    "lien": "https://passion-aquitaine.ouest-france.fr/vague-belharra-nouvel-an-tempete-eric/",
+    "lienPost": "https://www.instagram.com/p/DhnBGmDDRyE/",
+    "format": null,
+    "potentiel": 5,
+    "mention": true,
+    "tags": {
+      "poses": [
+        {
+          "handle": "urrugne_urruna",
+          "nom": "Mairie d'Urrugne",
+          "echelon": "sujet",
+          "role": "sujet",
+          "preuve": 3,
+          "abonnes": 1117,
+          "recherche": true
+        },
+        {
+          "handle": "paysbasque_tourisme",
+          "nom": "Pays basque Tourisme",
+          "echelon": "sujet",
+          "role": "acteur",
+          "preuve": 3,
+          "abonnes": 95599,
+          "recherche": true
+        },
+        {
+          "handle": "meteofrance",
+          "nom": "Météo-France",
+          "echelon": "sujet",
+          "role": "source",
+          "preuve": 3,
+          "abonnes": 68468
+        },
+        {
+          "handle": "observatoire_cote_aquitaine",
+          "nom": "Observatoire de la côte de Nouvelle-Aquitaine",
+          "echelon": "theme",
+          "role": "theme",
+          "preuve": 3,
+          "abonnes": null
+        },
+        {
+          "handle": "enpaysbasque_euskalherrian",
+          "nom": "Office de tourisme Pays basque",
+          "echelon": "theme",
+          "role": "theme",
+          "preuve": 3,
+          "abonnes": null
+        },
+        {
+          "handle": "surfing_aquitaine",
+          "nom": "Ligue de surf Nouvelle-Aquitaine",
+          "echelon": "theme",
+          "role": "theme",
+          "preuve": 3,
+          "abonnes": null
+        }
+      ],
+      "refuses": [],
+      "incertains": []
+    },
+    "collaborateurs": [
+      "urrugne_urruna",
+      "paysbasque_tourisme",
+      "meteofrance",
+      "enpaysbasque_euskalherrian"
+    ],
+    "apercu": {
+      "texte": "Un mur d’eau pouvant atteindre 15 mètres pourrait se dresser au large du Pays basque pour le réveillon 🌊\n⠀\nBelharra, la vague géante d’Urrugne, est possible de jeudi après-midi à vendredi 1er janvier, en pleine tempête Éric. À savoir avant de prendre la route : le sentier de la Corniche est fermé, le stationnement le long des falaises interdit, tout comme l’accès au littoral d’Anglet à Hendaye.\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Belharra #PaysBasque #Surf",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261231-da59675c-1.jpg",
+      "mode": null,
+      "reponse": null,
+      "sujet": null
+    },
+    "invitations": {
+      "le": "2026-12-31T10:20:48.437Z",
+      "etats": {
+        "urrugne_urruna": "attente",
+        "paysbasque_tourisme": "attente",
+        "meteofrance": "attente",
+        "enpaysbasque_euskalherrian": "attente"
+      }
+    }
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=37037",
+    "channel": "bluesky",
+    "at": "2026-12-31T10:34:52.949Z",
+    "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n5xidhluzv2m",
+    "titre": "Belharra, la vague géante du Pays basque, pourrait surgir pour le réveillon",
+    "lien": "https://passion-aquitaine.ouest-france.fr/vague-belharra-nouvel-an-tempete-eric/",
+    "lienPost": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n5xidhluzv2m",
+    "format": "image",
+    "mention": false,
+    "apercu": {
+      "texte": "15 mètres : voilà ce que peut atteindre Belharra, au large d’Urrugne. La préfecture juge son réveil possible entre jeudi après-midi et vendredi, mais le sentier de la Corniche, longtemps poste d’observation favori, est interdit au public 🚫 #Urrugne\n➡️ Lire l’article",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261231-da59675c-bsky.jpg",
+      "mode": "image",
+      "reponse": null,
+      "sujet": null
+    }
   }
 ]

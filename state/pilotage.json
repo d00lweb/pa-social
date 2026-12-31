@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-31T14:33:35.861Z",
+  "genereLe": "2026-12-31T15:01:03.683Z",
   "jour": "2026-12-31",
   "reseaux": {
     "instagram": {
@@ -96,11 +96,11 @@
         "end": 8
       },
       "formats": null,
-      "aujourdhui": 2,
-      "semaine": 21,
-      "total": 189,
-      "dernier": "2026-12-31T11:35:46.430Z",
-      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1848031580656055"
+      "aujourdhui": 3,
+      "semaine": 22,
+      "total": 190,
+      "dernier": "2026-12-31T15:13:26.688Z",
+      "lienDernier": "https://www.facebook.com/1720946116697936/posts/1848316427294237"
     },
     "threads": {
       "actif": true,
@@ -176,7 +176,7 @@
       "guid": "https://passion-aquitaine.ouest-france.fr/?p=37052",
       "titre": "Payés pour passer le réveillon dehors, ils veulent éviter les voitures brûlées à La Rochelle",
       "lien": "https://passion-aquitaine.ouest-france.fr/la-rochelle-habitants-payes-reveillon/",
-      "at": "2026-12-31T14:32:27.949Z",
+      "at": "2026-12-31T15:13:26.688Z",
       "reseaux": {
         "threads": {
           "texte": "Pour calmer un réveillon tendu, on pense d’abord à la police. À La Rochelle, il y aura aussi une éducatrice de 23 ans, des cuisiniers et des coiffeurs ℹ️ Ces trente habitants ont été formés et sont payés environ 200 euros. Si la nuit est calme, l’Agglomération pourrait rappeler des habitants pour la Saint-Jean ou le 14 juillet.",
@@ -201,6 +201,14 @@
           "reponse": null,
           "sujet": null,
           "publieLe": "2026-12-31T14:32:27.949Z"
+        },
+        "facebook": {
+          "texte": "Trente Rochelais, dont des coiffeurs et des cuisiniers, arpenteront trois quartiers jusqu’à 4 heures 📰\nL’article en commentaire 👇🏻",
+          "image": "https://passion-aquitaine.ouest-france.fr/social/20261231-47525f94-fb.jpg?v=025a1b8d",
+          "mode": "photo",
+          "reponse": "🔎 Pour tout savoir : https://passion-aquitaine.ouest-france.fr/la-rochelle-habitants-payes-reveillon/",
+          "sujet": null,
+          "publieLe": "2026-12-31T15:13:26.688Z"
         }
       }
     },
@@ -383,6 +391,16 @@
   ],
   "publications": [
     {
+      "channel": "facebook",
+      "at": "2026-12-31T15:13:26.688Z",
+      "titre": "Payés pour passer le réveillon dehors, ils veulent éviter les voitures brûlées à La Rochelle",
+      "lien": "https://passion-aquitaine.ouest-france.fr/la-rochelle-habitants-payes-reveillon/",
+      "lienPost": "https://www.facebook.com/1720946116697936/posts/1848316427294237",
+      "format": "photo",
+      "texte": "Trente Rochelais, dont des coiffeurs et des cuisiniers, arpenteront trois quartiers jusqu’à 4 heures 📰\nL’article en commentaire 👇🏻",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261231-47525f94-fb.jpg?v=025a1b8d"
+    },
+    {
       "channel": "bluesky",
       "at": "2026-12-31T14:32:27.949Z",
       "titre": "Payés pour passer le réveillon dehors, ils veulent éviter les voitures brûlées à La Rochelle",
@@ -471,28 +489,9 @@
       "format": "reponse",
       "texte": "19 accidents liés aux stupéfiants, dont trois mortels, ont été recensés dans la Vienne entre janvier et novembre 📍\nLa préfecture veut agir avant le drame, y compris auprès de voyageurs contrôlés à la gare. Emma, 19 ans, comprend que l’on cherche de la drogue, mais juge la sanction un peu déplacée quand on prend le train. Le Conseil constitutionnel, lui, a validé la mesure le 14 août.",
       "image": "https://passion-aquitaine.ouest-france.fr/social/20261231-29a03878-th.jpg"
-    },
-    {
-      "channel": "facebook",
-      "at": "2026-12-31T08:15:37.095Z",
-      "titre": "Repéré par un chien antidrogue à la descente du train, il risque son permis de conduire",
-      "lien": "https://passion-aquitaine.ouest-france.fr/permis-conduire-stupefiants-gare-poitiers/",
-      "lienPost": "https://www.facebook.com/1720946116697936/posts/1847853150673898",
-      "format": "photo",
-      "texte": "Un trajet en train jusqu’à Poitiers peut coûter le permis à un consommateur de drogue déjà condamné 🗞️\nL’article en commentaire 👇🏻",
-      "image": "https://passion-aquitaine.ouest-france.fr/social/20261231-29a03878-fb.jpg?v=0655ded0"
     }
   ],
   "file": [
-    {
-      "channel": "facebook",
-      "dueAt": "2026-12-31T15:11:03.732Z",
-      "prochainPassage": "2026-12-31T15:20:00.000Z",
-      "nature": "actu_chaude",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Payés pour passer le réveillon dehors, ils veulent éviter les voitures brûlées à La Rochelle"
-    },
     {
       "channel": "instagram",
       "dueAt": "2027-01-01T07:23:27.422Z",
@@ -597,13 +596,6 @@
       "note": 3,
       "raison": "Un produit du Sud-Ouest concurrencé par la Chine et un conseil utile au réveillon, mais le sujet reste l’économie d’une entreprise de Dordogne.",
       "quand": "2026-12-24T10:45:58.000Z"
-    },
-    {
-      "statut": "ecarte",
-      "titre": "Paris-Limoges, le train neuf déraille avant son premier passager",
-      "note": 2,
-      "raison": "Fait marquant, mais la ligne concerne surtout le Limousin, loin de Bordeaux, de la côte et de Pau.",
-      "quand": "2026-12-24T13:19:30.000Z"
     },
     {
       "statut": "ecarte",
@@ -790,7 +782,7 @@
   },
   "rapportEnCours": {
     "mois": "2026-12",
-    "genereLe": "2026-12-31T14:33:42.628Z",
+    "genereLe": "2026-12-31T15:13:29.596Z",
     "posts": 325,
     "parReseau": {
       "facebook": {
@@ -997,7 +989,7 @@
       "threads": 89,
       "x": 7,
       "instagram": 80,
-      "facebook": 83,
+      "facebook": 84,
       "bluesky": 89
     },
     "abonnes": {

@@ -1,15 +1,15 @@
 {
   "2027-01": {
     "cle": "2027-01",
-    "publications": 5,
+    "publications": 7,
     "articles": 2,
     "interactions": 0,
     "parReseau": {
-      "facebook": 1,
+      "facebook": 2,
       "instagram": 2,
       "x": 0,
       "threads": 1,
-      "bluesky": 1
+      "bluesky": 2
     },
     "gains": {
       "facebook": null,
@@ -24,7 +24,7 @@
     "cle": "2026-12",
     "publications": 349,
     "articles": 91,
-    "interactions": 14870,
+    "interactions": 15980,
     "parReseau": {
       "facebook": 84,
       "instagram": 80,
@@ -56,6 +56,13 @@
       },
       {
         "reseau": "facebook",
+        "titre": "Belharra, la vague géante du Pays basque, pourrait surgir pour le réveillon",
+        "lien": "https://www.facebook.com/1720946116697936/posts/1848031580656055",
+        "image": "https://passion-aquitaine.ouest-france.fr/social/20261231-da59675c-1-vignette.jpg",
+        "interactions": 1109
+      },
+      {
+        "reseau": "facebook",
         "titre": "Le CHU de Limoges impose le masque à tous, même sans symptômes",
         "lien": "https://www.facebook.com/1720946116697936/posts/1824403933018820",
         "image": "https://passion-aquitaine.ouest-france.fr/social/20261212-b2454b1f-1-vignette.jpg",
@@ -67,13 +74,6 @@
         "lien": "https://www.facebook.com/1720946116697936/posts/1832173228908557",
         "image": "https://passion-aquitaine.ouest-france.fr/social/20261212-82ff827a-1-vignette.jpg",
         "interactions": 840
-      },
-      {
-        "reseau": "facebook",
-        "titre": "L’État voulait euthanasier son cheval porteur d’un virus, mais la justice le sauve",
-        "lien": "https://www.facebook.com/1720946116697936/posts/1827321799393700",
-        "image": "https://passion-aquitaine.ouest-france.fr/social/20261214-e2d10472-1-vignette.jpg",
-        "interactions": 828
       }
     ]
   },

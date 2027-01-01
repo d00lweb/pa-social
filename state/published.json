@@ -19100,5 +19100,81 @@
       "reponse": "📖 L'article complet : https://passion-aquitaine.ouest-france.fr/lanton-zone-rouge-reconstruction-incendie-saumos/",
       "sujet": null
     }
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=36976",
+    "channel": "instagram",
+    "at": "2027-01-01T11:06:40.967Z",
+    "mediaId": "18104858381407047",
+    "titre": "Jusqu’à six mois sans permis pour un téléphone en main, l’idée venue des Landes",
+    "lien": "https://passion-aquitaine.ouest-france.fr/telephone-volant-suspension-permis-landes/",
+    "lienPost": "https://www.instagram.com/p/Dhpp_rDANgw/",
+    "format": null,
+    "potentiel": 4,
+    "mention": true,
+    "tags": {
+      "poses": [
+        {
+          "handle": "prefet40",
+          "nom": "Préfet des Landes",
+          "echelon": "sujet",
+          "role": "sujet",
+          "preuve": 3,
+          "abonnes": 8199,
+          "recherche": true
+        },
+        {
+          "handle": "interieur_gouv",
+          "nom": "Ministère de l'Intérieur",
+          "echelon": "sujet",
+          "role": "acteur",
+          "preuve": 3,
+          "abonnes": 143019,
+          "recherche": true
+        },
+        {
+          "handle": "prefecture17",
+          "nom": "Prefet17",
+          "echelon": "sujet",
+          "role": "acteur",
+          "preuve": 3,
+          "abonnes": 4283,
+          "recherche": true
+        },
+        {
+          "handle": "prefet47",
+          "nom": "Préfet de Lot-et-Garonne",
+          "echelon": "sujet",
+          "role": "acteur",
+          "preuve": 3,
+          "abonnes": 2580,
+          "recherche": true
+        }
+      ],
+      "refuses": [],
+      "incertains": []
+    },
+    "collaborateurs": [
+      "prefet40",
+      "interieur_gouv",
+      "prefecture17",
+      "prefet47"
+    ],
+    "apercu": {
+      "texte": "Un téléphone tenu en main au volant, sans autre faute, et le permis peut être suspendu jusqu’à six mois.\n⠀\nLa règle, testée dans les Landes dès novembre 2025, vaut partout en France depuis le 5 octobre 2026. À garder en tête avant de prendre la route : 135 euros d’amende, 3 points en moins, et les écouteurs, oreillettes et casques restent interdits. Le permis n’est pas retiré sur place, et le conducteur peut présenter ses observations avant la décision 📱\n⠀\n➡️ Article complet : lien en bio\n⠀\n#Landes #SécuritéRoutière #PermisDeConduire",
+      "image": "https://passion-aquitaine.ouest-france.fr/social/20261231-6116a7ea-1.jpg",
+      "mode": null,
+      "reponse": null,
+      "sujet": null
+    },
+    "invitations": {
+      "le": "2027-01-01T11:00:42.066Z",
+      "etats": {
+        "prefet40": "attente",
+        "interieur_gouv": "attente",
+        "prefecture17": "attente",
+        "prefet47": "attente"
+      }
+    }
   }
 ]

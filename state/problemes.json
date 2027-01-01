@@ -1,23 +1,6 @@
 {
   "v": 1,
-  "ouverts": {
-    "budget": {
-      "type": "budget",
-      "depuis": "2026-12-15T07:00:45.195Z",
-      "annonceDes": "2026-12-15T07:00:45.195Z",
-      "message": {
-        "text": "⚠️ <b>Budget du rédacteur dépassé</b> · 18,91 € sur 10,01 € ce mois-ci\nLe rédacteur continue d’écrire. Pour relever ou tenir le plafond, règle-le dans l’onglet Réseaux sociaux du dashboard."
-      },
-      "rappel": true,
-      "editable": false,
-      "finLe": null,
-      "donnees": null,
-      "envoye": "2026-12-15T07:10:08.547Z",
-      "rappele": "2026-12-29T07:32:12.612Z",
-      "messageId": 1702,
-      "texteEnvoye": "⚠️ <b>Budget du rédacteur dépassé</b> · 10,23 € sur 10,01 € ce mois-ci\nLe rédacteur continue d’écrire. Pour relever ou tenir le plafond, règle-le dans l’onglet Réseaux sociaux du dashboard."
-    }
-  },
+  "ouverts": {},
   "attente": [],
   "envoyes": {
     "kit-x:https://passion-aquitaine.ouest-france.fr/?p=36411": "2026-12-02T09:24:41.186Z",

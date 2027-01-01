@@ -2,7 +2,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36536",
     "channel": "facebook",
-    "dueAt": 1798831518361,
+    "dueAt": 1798875256139,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -158,7 +158,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36591",
     "channel": "facebook",
-    "dueAt": 1798892092797,
+    "dueAt": 1798917983882,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -338,7 +338,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
     "channel": "instagram",
-    "dueAt": 1798827052946,
+    "dueAt": 1798891796150,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -610,7 +610,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
     "channel": "facebook",
-    "dueAt": 1798917150540,
+    "dueAt": 1798960381077,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -881,7 +881,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36647",
     "channel": "facebook",
-    "dueAt": 1798806180000,
+    "dueAt": 1798834319200,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1426,7 +1426,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36859",
     "channel": "facebook",
-    "dueAt": 1798878449943,
+    "dueAt": 1798892003739,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2323,7 +2323,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36976",
     "channel": "bluesky",
-    "dueAt": 1798791981786,
+    "dueAt": 1798805681032,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2504,7 +2504,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36976",
     "channel": "facebook",
-    "dueAt": 1798792190058,
+    "dueAt": 1798805327167,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -2681,5 +2681,794 @@
     "previewSent": false,
     "prevuInitialement": 1798748944740,
     "raison": "le nombre de posts du jour était atteint"
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=37043",
+    "channel": "instagram",
+    "dueAt": 1798788366161,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Bassin d’Arcachon : leur maison a brûlé et ils ne pourront pas la rebâtir sur place",
+      "link": "https://passion-aquitaine.ouest-france.fr/lanton-zone-rouge-reconstruction-incendie-saumos/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=37043",
+      "pubDate": "Fri, 01 Jan 2027 06:30:22 +0000",
+      "date": 1798785022000,
+      "categories": [
+        "Actus",
+        "Gironde"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/maison-brulee-incendie.jpg",
+      "description": "À Lanton, 10 parcelles brûlées par le feu de Saumos passent en zone rouge, sans reconstruction sur place, malgré un plan anti-incendie."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": true,
+      "perime": "",
+      "rubrique": "Bassin d’Arcachon",
+      "visuel": {
+        "titre": "Leur maison a brûlé et ils ne pourront pas la rebâtir sur place",
+        "surlignage": "maison a brûlé",
+        "description": "À Lanton, 10 parcelles touchées par le feu de Saumos passent en zone rouge. La mairie demande à l’État d’étudier une relocalisation sur des terrains communaux moins exposés.",
+        "texte_alternatif": "À Lanton, sur le bassin d’Arcachon, une vingtaine d’habitations détruites par le feu de Saumos ne pourront pas être reconstruites sur leur terrain, désormais classé en zone rouge.",
+        "essentiel": [
+          {
+            "gros": "10 parcelles",
+            "texte": "classées en zone rouge à Lanton, soit une vingtaine d’habitations"
+          },
+          {
+            "gros": "252",
+            "texte": "maisons et bâtiments détruits par le feu de Saumos, du Médoc au Bassin"
+          },
+          {
+            "gros": "42 000 hectares",
+            "texte": "c’est la surface approximative parcourue par le feu de Saumos en Gironde"
+          }
+        ],
+        "sujet": "Lanton : l’après-feu et les terrains en zone rouge",
+        "accroche": "Le maire de Lanton demande déjà si les maisons reconstruites resteront assurables, et ce qu’elles vaudront à la revente."
+      },
+      "entites": [
+        {
+          "nom": "Lanton",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Préfecture de la Gironde",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "COBAN",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "France Services",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Loïc Ballongue",
+          "role": "acteur",
+          "type": "elu"
+        },
+        {
+          "nom": "Sophie Brocas",
+          "role": "acteur",
+          "type": "elu"
+        },
+        {
+          "nom": "Le Porge",
+          "role": "theme",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "incendie",
+        "forêt",
+        "logement"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "sapeurspompiers33"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Une vingtaine d’habitations détruites par le feu ne renaîtront pas sur leur terrain, à Lanton.\nSur le bassin d’Arcachon, ℹ️ 10 parcelles passent en zone rouge après l’incendie de Saumos. L’État écarte la reconstruction des maisons isolées que les pompiers ne pourraient pas défendre efficacement lors d’un prochain feu. Pour les sinistrés, la mairie a ouvert une ligne téléphonique unique et une conseillère France Services tient des permanences jusqu’à Lanton.",
+        "hashtags": [
+          "#BassinDArcachon",
+          "#Lanton",
+          "#Incendie"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 4,
+        "raison": "Une décision qui touche le logement et le porte-monnaie sur le Bassin d’Arcachon, et qui concerne bien des maisons proches des pins."
+      },
+      "facebook": {
+        "texte": "À Lanton, la mairie voudrait faire rebâtir sur des terrains communaux des maisons perdues dans le mégafeu 📍"
+      },
+      "bluesky": {
+        "texte": "📰 Lanton avait un plan de prévention du risque incendie depuis plus de dix ans. Cela n’empêche pas 10 parcelles brûlées de passer en zone rouge : deux cartes de l’État coexistent désormais, l’une pour bâtir, l’autre pour rebâtir après le feu.",
+        "hashtag": "#Lanton"
+      },
+      "threads": {
+        "texte": "Habiter en lisière de pins, c’est aussi devoir penser à l’assurance et à la revente de sa maison 🗞️ Sur le bassin d’Arcachon, le maire de Lanton soulève ces deux questions pour les biens reconstruits après le mégafeu. Aux propriétaires des parcelles classées en zone rouge, la municipalité promet de viser un « reste à charge le plus proche de zéro possible ».",
+        "sujet": "Bassin d’Arcachon"
+      },
+      "x": {
+        "texte": "Au Porge, la carte de l’après-feu n’a plus que deux couleurs : vert, on peut reconstruire ; rouge, c’est exclu. À Lanton, autre commune sinistrée de Gironde, 📍 10 parcelles sont en rouge, soit une vingtaine d’habitations."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 4,
+        "output": 3998
+      },
+      "angles": {
+        "instagram": "chiffre ou fait marquant en tête",
+        "facebook": "lieu en tête",
+        "bluesky": "effet de surprise",
+        "threads": "bénéfice pour le lecteur",
+        "x": "détail méconnu"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Lanton",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Lanton",
+      "commune": "Lanton",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Lanton",
+            "handle": "villedelanton",
+            "abonnes": 3159,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Préfecture de la Gironde",
+            "handle": "prefet33",
+            "abonnes": 17398,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "handle": "sapeurspompiers33",
+            "nom": "Pompiers : Gironde, Landes, Pyrénées-Atlantiques, Charente-Maritime, Dordogne, L",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "meteo-incendies-et-foret",
+            "nonInvite": true
+          }
+        ],
+        "x": [
+          {
+            "nom": "Préfecture de la Gironde",
+            "handle": "PrefAquitaine33",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false,
+    "tri": "garde"
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=37043",
+    "channel": "bluesky",
+    "dueAt": 1798788697894,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Bassin d’Arcachon : leur maison a brûlé et ils ne pourront pas la rebâtir sur place",
+      "link": "https://passion-aquitaine.ouest-france.fr/lanton-zone-rouge-reconstruction-incendie-saumos/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=37043",
+      "pubDate": "Fri, 01 Jan 2027 06:30:22 +0000",
+      "date": 1798785022000,
+      "categories": [
+        "Actus",
+        "Gironde"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/maison-brulee-incendie.jpg",
+      "description": "À Lanton, 10 parcelles brûlées par le feu de Saumos passent en zone rouge, sans reconstruction sur place, malgré un plan anti-incendie."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": true,
+      "perime": "",
+      "rubrique": "Bassin d’Arcachon",
+      "visuel": {
+        "titre": "Leur maison a brûlé et ils ne pourront pas la rebâtir sur place",
+        "surlignage": "maison a brûlé",
+        "description": "À Lanton, 10 parcelles touchées par le feu de Saumos passent en zone rouge. La mairie demande à l’État d’étudier une relocalisation sur des terrains communaux moins exposés.",
+        "texte_alternatif": "À Lanton, sur le bassin d’Arcachon, une vingtaine d’habitations détruites par le feu de Saumos ne pourront pas être reconstruites sur leur terrain, désormais classé en zone rouge.",
+        "essentiel": [
+          {
+            "gros": "10 parcelles",
+            "texte": "classées en zone rouge à Lanton, soit une vingtaine d’habitations"
+          },
+          {
+            "gros": "252",
+            "texte": "maisons et bâtiments détruits par le feu de Saumos, du Médoc au Bassin"
+          },
+          {
+            "gros": "42 000 hectares",
+            "texte": "c’est la surface approximative parcourue par le feu de Saumos en Gironde"
+          }
+        ],
+        "sujet": "Lanton : l’après-feu et les terrains en zone rouge",
+        "accroche": "Le maire de Lanton demande déjà si les maisons reconstruites resteront assurables, et ce qu’elles vaudront à la revente."
+      },
+      "entites": [
+        {
+          "nom": "Lanton",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Préfecture de la Gironde",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "COBAN",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "France Services",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Loïc Ballongue",
+          "role": "acteur",
+          "type": "elu"
+        },
+        {
+          "nom": "Sophie Brocas",
+          "role": "acteur",
+          "type": "elu"
+        },
+        {
+          "nom": "Le Porge",
+          "role": "theme",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "incendie",
+        "forêt",
+        "logement"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "sapeurspompiers33"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Une vingtaine d’habitations détruites par le feu ne renaîtront pas sur leur terrain, à Lanton.\nSur le bassin d’Arcachon, ℹ️ 10 parcelles passent en zone rouge après l’incendie de Saumos. L’État écarte la reconstruction des maisons isolées que les pompiers ne pourraient pas défendre efficacement lors d’un prochain feu. Pour les sinistrés, la mairie a ouvert une ligne téléphonique unique et une conseillère France Services tient des permanences jusqu’à Lanton.",
+        "hashtags": [
+          "#BassinDArcachon",
+          "#Lanton",
+          "#Incendie"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 4,
+        "raison": "Une décision qui touche le logement et le porte-monnaie sur le Bassin d’Arcachon, et qui concerne bien des maisons proches des pins."
+      },
+      "facebook": {
+        "texte": "À Lanton, la mairie voudrait faire rebâtir sur des terrains communaux des maisons perdues dans le mégafeu 📍"
+      },
+      "bluesky": {
+        "texte": "📰 Lanton avait un plan de prévention du risque incendie depuis plus de dix ans. Cela n’empêche pas 10 parcelles brûlées de passer en zone rouge : deux cartes de l’État coexistent désormais, l’une pour bâtir, l’autre pour rebâtir après le feu.",
+        "hashtag": "#Lanton"
+      },
+      "threads": {
+        "texte": "Habiter en lisière de pins, c’est aussi devoir penser à l’assurance et à la revente de sa maison 🗞️ Sur le bassin d’Arcachon, le maire de Lanton soulève ces deux questions pour les biens reconstruits après le mégafeu. Aux propriétaires des parcelles classées en zone rouge, la municipalité promet de viser un « reste à charge le plus proche de zéro possible ».",
+        "sujet": "Bassin d’Arcachon"
+      },
+      "x": {
+        "texte": "Au Porge, la carte de l’après-feu n’a plus que deux couleurs : vert, on peut reconstruire ; rouge, c’est exclu. À Lanton, autre commune sinistrée de Gironde, 📍 10 parcelles sont en rouge, soit une vingtaine d’habitations."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 4,
+        "output": 3998
+      },
+      "angles": {
+        "instagram": "chiffre ou fait marquant en tête",
+        "facebook": "lieu en tête",
+        "bluesky": "effet de surprise",
+        "threads": "bénéfice pour le lecteur",
+        "x": "détail méconnu"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Lanton",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Lanton",
+      "commune": "Lanton",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Lanton",
+            "handle": "villedelanton",
+            "abonnes": 3159,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Préfecture de la Gironde",
+            "handle": "prefet33",
+            "abonnes": 17398,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "handle": "sapeurspompiers33",
+            "nom": "Pompiers : Gironde, Landes, Pyrénées-Atlantiques, Charente-Maritime, Dordogne, L",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "meteo-incendies-et-foret",
+            "nonInvite": true
+          }
+        ],
+        "x": [
+          {
+            "nom": "Préfecture de la Gironde",
+            "handle": "PrefAquitaine33",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=37043",
+    "channel": "facebook",
+    "dueAt": 1798788879465,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Bassin d’Arcachon : leur maison a brûlé et ils ne pourront pas la rebâtir sur place",
+      "link": "https://passion-aquitaine.ouest-france.fr/lanton-zone-rouge-reconstruction-incendie-saumos/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=37043",
+      "pubDate": "Fri, 01 Jan 2027 06:30:22 +0000",
+      "date": 1798785022000,
+      "categories": [
+        "Actus",
+        "Gironde"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/maison-brulee-incendie.jpg",
+      "description": "À Lanton, 10 parcelles brûlées par le feu de Saumos passent en zone rouge, sans reconstruction sur place, malgré un plan anti-incendie."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": true,
+      "perime": "",
+      "rubrique": "Bassin d’Arcachon",
+      "visuel": {
+        "titre": "Leur maison a brûlé et ils ne pourront pas la rebâtir sur place",
+        "surlignage": "maison a brûlé",
+        "description": "À Lanton, 10 parcelles touchées par le feu de Saumos passent en zone rouge. La mairie demande à l’État d’étudier une relocalisation sur des terrains communaux moins exposés.",
+        "texte_alternatif": "À Lanton, sur le bassin d’Arcachon, une vingtaine d’habitations détruites par le feu de Saumos ne pourront pas être reconstruites sur leur terrain, désormais classé en zone rouge.",
+        "essentiel": [
+          {
+            "gros": "10 parcelles",
+            "texte": "classées en zone rouge à Lanton, soit une vingtaine d’habitations"
+          },
+          {
+            "gros": "252",
+            "texte": "maisons et bâtiments détruits par le feu de Saumos, du Médoc au Bassin"
+          },
+          {
+            "gros": "42 000 hectares",
+            "texte": "c’est la surface approximative parcourue par le feu de Saumos en Gironde"
+          }
+        ],
+        "sujet": "Lanton : l’après-feu et les terrains en zone rouge",
+        "accroche": "Le maire de Lanton demande déjà si les maisons reconstruites resteront assurables, et ce qu’elles vaudront à la revente."
+      },
+      "entites": [
+        {
+          "nom": "Lanton",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Préfecture de la Gironde",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "COBAN",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "France Services",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Loïc Ballongue",
+          "role": "acteur",
+          "type": "elu"
+        },
+        {
+          "nom": "Sophie Brocas",
+          "role": "acteur",
+          "type": "elu"
+        },
+        {
+          "nom": "Le Porge",
+          "role": "theme",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "incendie",
+        "forêt",
+        "logement"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "sapeurspompiers33"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Une vingtaine d’habitations détruites par le feu ne renaîtront pas sur leur terrain, à Lanton.\nSur le bassin d’Arcachon, ℹ️ 10 parcelles passent en zone rouge après l’incendie de Saumos. L’État écarte la reconstruction des maisons isolées que les pompiers ne pourraient pas défendre efficacement lors d’un prochain feu. Pour les sinistrés, la mairie a ouvert une ligne téléphonique unique et une conseillère France Services tient des permanences jusqu’à Lanton.",
+        "hashtags": [
+          "#BassinDArcachon",
+          "#Lanton",
+          "#Incendie"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 4,
+        "raison": "Une décision qui touche le logement et le porte-monnaie sur le Bassin d’Arcachon, et qui concerne bien des maisons proches des pins."
+      },
+      "facebook": {
+        "texte": "À Lanton, la mairie voudrait faire rebâtir sur des terrains communaux des maisons perdues dans le mégafeu 📍"
+      },
+      "bluesky": {
+        "texte": "📰 Lanton avait un plan de prévention du risque incendie depuis plus de dix ans. Cela n’empêche pas 10 parcelles brûlées de passer en zone rouge : deux cartes de l’État coexistent désormais, l’une pour bâtir, l’autre pour rebâtir après le feu.",
+        "hashtag": "#Lanton"
+      },
+      "threads": {
+        "texte": "Habiter en lisière de pins, c’est aussi devoir penser à l’assurance et à la revente de sa maison 🗞️ Sur le bassin d’Arcachon, le maire de Lanton soulève ces deux questions pour les biens reconstruits après le mégafeu. Aux propriétaires des parcelles classées en zone rouge, la municipalité promet de viser un « reste à charge le plus proche de zéro possible ».",
+        "sujet": "Bassin d’Arcachon"
+      },
+      "x": {
+        "texte": "Au Porge, la carte de l’après-feu n’a plus que deux couleurs : vert, on peut reconstruire ; rouge, c’est exclu. À Lanton, autre commune sinistrée de Gironde, 📍 10 parcelles sont en rouge, soit une vingtaine d’habitations."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 4,
+        "output": 3998
+      },
+      "angles": {
+        "instagram": "chiffre ou fait marquant en tête",
+        "facebook": "lieu en tête",
+        "bluesky": "effet de surprise",
+        "threads": "bénéfice pour le lecteur",
+        "x": "détail méconnu"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Lanton",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Lanton",
+      "commune": "Lanton",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Lanton",
+            "handle": "villedelanton",
+            "abonnes": 3159,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Préfecture de la Gironde",
+            "handle": "prefet33",
+            "abonnes": 17398,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "handle": "sapeurspompiers33",
+            "nom": "Pompiers : Gironde, Landes, Pyrénées-Atlantiques, Charente-Maritime, Dordogne, L",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "meteo-incendies-et-foret",
+            "nonInvite": true
+          }
+        ],
+        "x": [
+          {
+            "nom": "Préfecture de la Gironde",
+            "handle": "PrefAquitaine33",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=37043",
+    "channel": "threads",
+    "dueAt": 1798788184014,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Bassin d’Arcachon : leur maison a brûlé et ils ne pourront pas la rebâtir sur place",
+      "link": "https://passion-aquitaine.ouest-france.fr/lanton-zone-rouge-reconstruction-incendie-saumos/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=37043",
+      "pubDate": "Fri, 01 Jan 2027 06:30:22 +0000",
+      "date": 1798785022000,
+      "categories": [
+        "Actus",
+        "Gironde"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/maison-brulee-incendie.jpg",
+      "description": "À Lanton, 10 parcelles brûlées par le feu de Saumos passent en zone rouge, sans reconstruction sur place, malgré un plan anti-incendie."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": true,
+      "perime": "",
+      "rubrique": "Bassin d’Arcachon",
+      "visuel": {
+        "titre": "Leur maison a brûlé et ils ne pourront pas la rebâtir sur place",
+        "surlignage": "maison a brûlé",
+        "description": "À Lanton, 10 parcelles touchées par le feu de Saumos passent en zone rouge. La mairie demande à l’État d’étudier une relocalisation sur des terrains communaux moins exposés.",
+        "texte_alternatif": "À Lanton, sur le bassin d’Arcachon, une vingtaine d’habitations détruites par le feu de Saumos ne pourront pas être reconstruites sur leur terrain, désormais classé en zone rouge.",
+        "essentiel": [
+          {
+            "gros": "10 parcelles",
+            "texte": "classées en zone rouge à Lanton, soit une vingtaine d’habitations"
+          },
+          {
+            "gros": "252",
+            "texte": "maisons et bâtiments détruits par le feu de Saumos, du Médoc au Bassin"
+          },
+          {
+            "gros": "42 000 hectares",
+            "texte": "c’est la surface approximative parcourue par le feu de Saumos en Gironde"
+          }
+        ],
+        "sujet": "Lanton : l’après-feu et les terrains en zone rouge",
+        "accroche": "Le maire de Lanton demande déjà si les maisons reconstruites resteront assurables, et ce qu’elles vaudront à la revente."
+      },
+      "entites": [
+        {
+          "nom": "Lanton",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Préfecture de la Gironde",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "COBAN",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "France Services",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Loïc Ballongue",
+          "role": "acteur",
+          "type": "elu"
+        },
+        {
+          "nom": "Sophie Brocas",
+          "role": "acteur",
+          "type": "elu"
+        },
+        {
+          "nom": "Le Porge",
+          "role": "theme",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "incendie",
+        "forêt",
+        "logement"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": false
+      },
+      "comptes_theme": [
+        "sapeurspompiers33"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Une vingtaine d’habitations détruites par le feu ne renaîtront pas sur leur terrain, à Lanton.\nSur le bassin d’Arcachon, ℹ️ 10 parcelles passent en zone rouge après l’incendie de Saumos. L’État écarte la reconstruction des maisons isolées que les pompiers ne pourraient pas défendre efficacement lors d’un prochain feu. Pour les sinistrés, la mairie a ouvert une ligne téléphonique unique et une conseillère France Services tient des permanences jusqu’à Lanton.",
+        "hashtags": [
+          "#BassinDArcachon",
+          "#Lanton",
+          "#Incendie"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 4,
+        "raison": "Une décision qui touche le logement et le porte-monnaie sur le Bassin d’Arcachon, et qui concerne bien des maisons proches des pins."
+      },
+      "facebook": {
+        "texte": "À Lanton, la mairie voudrait faire rebâtir sur des terrains communaux des maisons perdues dans le mégafeu 📍"
+      },
+      "bluesky": {
+        "texte": "📰 Lanton avait un plan de prévention du risque incendie depuis plus de dix ans. Cela n’empêche pas 10 parcelles brûlées de passer en zone rouge : deux cartes de l’État coexistent désormais, l’une pour bâtir, l’autre pour rebâtir après le feu.",
+        "hashtag": "#Lanton"
+      },
+      "threads": {
+        "texte": "Habiter en lisière de pins, c’est aussi devoir penser à l’assurance et à la revente de sa maison 🗞️ Sur le bassin d’Arcachon, le maire de Lanton soulève ces deux questions pour les biens reconstruits après le mégafeu. Aux propriétaires des parcelles classées en zone rouge, la municipalité promet de viser un « reste à charge le plus proche de zéro possible ».",
+        "sujet": "Bassin d’Arcachon"
+      },
+      "x": {
+        "texte": "Au Porge, la carte de l’après-feu n’a plus que deux couleurs : vert, on peut reconstruire ; rouge, c’est exclu. À Lanton, autre commune sinistrée de Gironde, 📍 10 parcelles sont en rouge, soit une vingtaine d’habitations."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 4,
+        "output": 3998
+      },
+      "angles": {
+        "instagram": "chiffre ou fait marquant en tête",
+        "facebook": "lieu en tête",
+        "bluesky": "effet de surprise",
+        "threads": "bénéfice pour le lecteur",
+        "x": "détail méconnu"
+      },
+      "lieuSource": {
+        "precis": "",
+        "ville": "Lanton",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Lanton",
+      "commune": "Lanton",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Lanton",
+            "handle": "villedelanton",
+            "abonnes": 3159,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Préfecture de la Gironde",
+            "handle": "prefet33",
+            "abonnes": 17398,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "handle": "sapeurspompiers33",
+            "nom": "Pompiers : Gironde, Landes, Pyrénées-Atlantiques, Charente-Maritime, Dordogne, L",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "meteo-incendies-et-foret",
+            "nonInvite": true
+          }
+        ],
+        "x": [
+          {
+            "nom": "Préfecture de la Gironde",
+            "handle": "PrefAquitaine33",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
   }
 ]

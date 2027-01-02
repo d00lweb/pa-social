@@ -1,5 +1,5 @@
 {
-  "genereLe": "2027-01-02T07:20:52.966Z",
+  "genereLe": "2027-01-02T08:00:53.329Z",
   "jour": "2027-01-02",
   "reseaux": {
     "instagram": {
@@ -612,13 +612,6 @@
     },
     {
       "statut": "ecarte",
-      "titre": "Ce village girondin perd l’ADSL fin janvier, les voleurs de câbles n’ont pas attendu",
-      "note": 3,
-      "raison": "La fin de l’ADSL touche le quotidien en Gironde, mais le sujet reste centré sur un petit village et quelques foyers.",
-      "quand": "2026-12-26T07:02:22.000Z"
-    },
-    {
-      "statut": "ecarte",
       "titre": "Un câble électrique géant va relier la France à l’Espagne, un second inquiète en Gironde",
       "note": 3,
       "raison": "Le débat sur la pinède et le prix des maisons touche la Gironde, mais le sujet reste technique, lointain et centré sur un petit village.",
@@ -626,7 +619,7 @@
     }
   ],
   "mesures": {
-    "releves": 1475,
+    "releves": 1479,
     "parReseau": {
       "instagram": {
         "posts": 174,
@@ -699,9 +692,9 @@
     },
     "facebook": {
       "publications": 5,
-      "vues": 276258,
+      "vues": 308209,
       "invisible": false,
-      "depuis": "2026-12-30T12:25:58.151Z"
+      "depuis": "2026-12-30T19:29:47.692Z"
     },
     "alertes": {
       "threads": "2026-11-S3",
@@ -750,7 +743,7 @@
       "Ville de Dax"
     ],
     "refuses": 3,
-    "derniere": "2027-01-02T06:21:02.974Z"
+    "derniere": "2027-01-02T08:00:53.329Z"
   },
   "abonnes": {
     "instagram": {
@@ -789,23 +782,120 @@
   },
   "rapportEnCours": {
     "mois": "2027-01",
-    "genereLe": "2027-01-02T07:34:53.108Z",
-    "posts": 0,
-    "parReseau": {},
-    "parFormat": {},
-    "parCreneau": {},
-    "parCreneauReseau": {},
-    "interactionsTotal": 0,
-    "meilleur": null,
-    "moinsBon": null,
-    "mentions": {
-      "avec": {
-        "posts": 0,
+    "genereLe": "2027-01-02T08:01:01.624Z",
+    "posts": 4,
+    "parReseau": {
+      "facebook": {
+        "posts": 1,
+        "moyenne": 74
+      },
+      "instagram": {
+        "posts": 1,
+        "moyenne": 5
+      },
+      "threads": {
+        "posts": 1,
         "moyenne": 0
       },
-      "sans": {
-        "posts": 0,
+      "bluesky": {
+        "posts": 1,
         "moyenne": 0
+      }
+    },
+    "parFormat": {
+      "reponse": {
+        "posts": 1,
+        "moyenne": 0
+      },
+      "image": {
+        "posts": 1,
+        "moyenne": 0
+      }
+    },
+    "parCreneau": {
+      "matin": {
+        "posts": 4,
+        "moyenne": 19.8
+      }
+    },
+    "parCreneauReseau": {
+      "threads": {
+        "7 h – 8 h 30": {
+          "posts": 1,
+          "moyenne": 0
+        }
+      },
+      "instagram": {
+        "7 h 20 – 8 h 30": {
+          "posts": 1,
+          "moyenne": 5
+        }
+      },
+      "bluesky": {
+        "8 h – 9 h 30": {
+          "posts": 1,
+          "moyenne": 0
+        }
+      },
+      "facebook": {
+        "8 h – 9 h 30": {
+          "posts": 1,
+          "moyenne": 74
+        }
+      }
+    },
+    "interactionsTotal": 79,
+    "meilleur": {
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=37043",
+      "channel": "facebook",
+      "mediaId": "227437307428711_1849312420527971",
+      "publieLe": "2027-01-01T07:37:25.054Z",
+      "format": null,
+      "jalon": 1,
+      "releveLe": "2027-01-02T08:00:53.329Z",
+      "likes": 32,
+      "commentairesBruts": 14,
+      "partages": 9,
+      "vues": 42823,
+      "reactions": 82,
+      "portee": 0,
+      "clics": 2053,
+      "commentaires": 33,
+      "v": 2,
+      "titre": "Bassin d’Arcachon : leur maison a brûlé et ils ne pourront pas la rebâtir sur place",
+      "lien": "https://www.facebook.com/1720946116697936/posts/1849312420527971",
+      "mention": false,
+      "creneau": "matin",
+      "creneauReseau": "8 h – 9 h 30"
+    },
+    "moinsBon": {
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=37043",
+      "channel": "bluesky",
+      "mediaId": "at://did:plc:ypqeiof554p2x7wxn5syoq7o/app.bsky.feed.post/3n5zokqv7nx23",
+      "publieLe": "2027-01-01T07:31:39.527Z",
+      "format": "image",
+      "jalon": 1,
+      "releveLe": "2027-01-02T08:00:53.329Z",
+      "likes": 0,
+      "commentairesBruts": 0,
+      "partages": 0,
+      "vues": null,
+      "commentaires": 0,
+      "v": 2,
+      "titre": "Bassin d’Arcachon : leur maison a brûlé et ils ne pourront pas la rebâtir sur place",
+      "lien": "https://bsky.app/profile/passion-aquitaine.ouest-france.fr/post/3n5zokqv7nx23",
+      "mention": false,
+      "creneau": "matin",
+      "creneauReseau": "8 h – 9 h 30"
+    },
+    "mentions": {
+      "avec": {
+        "posts": 1,
+        "moyenne": 5
+      },
+      "sans": {
+        "posts": 3,
+        "moyenne": 24.7
       }
     },
     "publies": {
@@ -849,7 +939,11 @@
       },
       "x": null
     },
-    "engagement": {},
+    "engagement": {
+      "facebook": 0.17,
+      "instagram": 0.05,
+      "threads": 0
+    },
     "conseils": [
       "Abonnés : Threads progresse le plus (+2, +0,2 %)."
     ]

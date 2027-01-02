@@ -1,5 +1,5 @@
 {
-  "genereLe": "2027-01-02T06:21:02.974Z",
+  "genereLe": "2027-01-02T07:00:40.095Z",
   "jour": "2027-01-02",
   "reseaux": {
     "instagram": {
@@ -70,11 +70,15 @@
       "actif": true,
       "pause": false,
       "manuel": false,
-      "maxParJour": 2,
+      "maxParJour": 3,
       "creneaux": [
         [
           "08:00",
           "09:30"
+        ],
+        [
+          "12:30",
+          "13:20"
         ],
         [
           "20:00",
@@ -509,18 +513,99 @@
   ],
   "file": [
     {
-      "channel": "facebook",
-      "dueAt": "2027-01-02T07:34:16.139Z",
+      "channel": "bluesky",
+      "dueAt": "2027-01-02T07:23:15.529Z",
       "prochainPassage": "2027-01-02T08:00:00.000Z",
+      "nature": "actu_chaude",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Étoiles filantes lundi, les Bordelais ont rendez-vous sous les pins"
+    },
+    {
+      "channel": "threads",
+      "dueAt": "2027-01-02T07:26:22.614Z",
+      "prochainPassage": "2027-01-02T08:00:00.000Z",
+      "nature": "actu_chaude",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Étoiles filantes lundi, les Bordelais ont rendez-vous sous les pins"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2027-01-02T07:31:08.835Z",
+      "prochainPassage": "2027-01-02T08:00:00.000Z",
+      "nature": "actu_chaude",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Étoiles filantes lundi, les Bordelais ont rendez-vous sous les pins"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2027-01-02T07:34:10.949Z",
+      "prochainPassage": "2027-01-02T08:00:00.000Z",
+      "nature": "actu_chaude",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Étoiles filantes lundi, les Bordelais ont rendez-vous sous les pins"
+    },
+    {
+      "channel": "threads",
+      "dueAt": "2027-01-02T10:29:29.596Z",
+      "prochainPassage": "2027-01-02T11:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Ce vautour qui se maquille couve en ce moment dans le Béarn"
+    },
+    {
+      "channel": "bluesky",
+      "dueAt": "2027-01-02T11:28:36.577Z",
+      "prochainPassage": "2027-01-02T12:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Ce vautour qui se maquille couve en ce moment dans le Béarn"
+    },
+    {
+      "channel": "instagram",
+      "dueAt": "2027-01-02T11:31:46.115Z",
+      "prochainPassage": "2027-01-02T12:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Ce vautour qui se maquille couve en ce moment dans le Béarn"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2027-01-02T12:23:00.000Z",
+      "prochainPassage": "2027-01-02T13:00:00.000Z",
+      "nature": "actu",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Ce vautour qui se maquille couve en ce moment dans le Béarn"
+    },
+    {
+      "channel": "facebook",
+      "dueAt": "2027-01-02T20:28:45.519Z",
+      "prochainPassage": "2027-01-02T21:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-12T19:11:33.288Z",
       "raison": "un autre post occupait déjà ce créneau",
       "titre": "Près de 1000 logements menacés pour finir la Sagrada Família, les riverains résistent"
     },
     {
+      "channel": "facebook",
+      "dueAt": "2027-01-03T07:34:47.027Z",
+      "prochainPassage": "2027-01-03T08:00:00.000Z",
+      "nature": "evergreen",
+      "prevuInitialement": null,
+      "raison": null,
+      "titre": "Forêt des Landes : l’énigme de ces 6 000 points d’eau cachés"
+    },
+    {
       "channel": "instagram",
-      "dueAt": "2027-01-02T12:09:56.150Z",
-      "prochainPassage": "2027-01-02T12:20:00.000Z",
+      "dueAt": "2027-01-03T11:30:02.735Z",
+      "prochainPassage": "2027-01-03T12:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-21T12:13:45.470Z",
       "raison": "le nombre de posts du jour était atteint",
@@ -528,17 +613,8 @@
     },
     {
       "channel": "facebook",
-      "dueAt": "2027-01-02T19:07:47.805Z",
-      "prochainPassage": "2027-01-02T19:20:00.000Z",
-      "nature": "evergreen",
-      "prevuInitialement": null,
-      "raison": null,
-      "titre": "Forêt des Landes : l’énigme de ces 6 000 points d’eau cachés"
-    },
-    {
-      "channel": "facebook",
-      "dueAt": "2027-01-03T08:10:36.562Z",
-      "prochainPassage": "2027-01-03T08:20:00.000Z",
+      "dueAt": "2027-01-03T12:23:00.000Z",
+      "prochainPassage": "2027-01-03T13:00:00.000Z",
       "nature": "actu",
       "prevuInitialement": "2026-12-16T20:03:25.545Z",
       "raison": "un autre post occupait déjà ce créneau",
@@ -749,7 +825,7 @@
   },
   "rapportEnCours": {
     "mois": "2027-01",
-    "genereLe": "2027-01-02T06:21:09.311Z",
+    "genereLe": "2027-01-02T07:02:25.443Z",
     "posts": 0,
     "parReseau": {},
     "parFormat": {},
@@ -816,29 +892,29 @@
   },
   "couts": {
     "jour": {
-      "appels": 0,
-      "entree": 0,
-      "sortie": 0,
-      "cout": 0,
+      "appels": 4,
+      "entree": 117,
+      "sortie": 10552,
+      "cout": 0.356612,
       "cle": "2027-01-02"
     },
     "semaine": {
-      "appels": 47,
-      "entree": 54303,
-      "sortie": 57246,
-      "cout": 2.544679
+      "appels": 51,
+      "entree": 54420,
+      "sortie": 67798,
+      "cout": 2.901291
     },
     "mois": {
-      "appels": 4,
-      "entree": 5773,
-      "sortie": 4338,
-      "cout": 0.191444,
+      "appels": 8,
+      "entree": 5890,
+      "sortie": 14890,
+      "cout": 0.548056,
       "cle": "2027-01"
     },
-    "projection": 2.97,
-    "moyenneAppel": 0.0479,
+    "projection": 8.49,
+    "moyenneAppel": 0.0685,
     "parModele": {
-      "claude-opus-5-6": 1,
+      "claude-opus-5-6": 5,
       "claude-sonnet-5-5": 3
     },
     "serie": [
@@ -896,7 +972,7 @@
       ],
       [
         "2027-01-02",
-        0
+        0.3566
       ]
     ],
     "depuis": "2026-09-23"

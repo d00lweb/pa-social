@@ -2,7 +2,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36536",
     "channel": "facebook",
-    "dueAt": 1798875256139,
+    "dueAt": 1798921725519,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -158,7 +158,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36591",
     "channel": "facebook",
-    "dueAt": 1798963836562,
+    "dueAt": 1798978980000,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -338,7 +338,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36588",
     "channel": "instagram",
-    "dueAt": 1798891796150,
+    "dueAt": 1798975802735,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1054,7 +1054,7 @@
   {
     "guid": "https://passion-aquitaine.ouest-france.fr/?p=36859",
     "channel": "facebook",
-    "dueAt": 1798916867805,
+    "dueAt": 1798961687027,
     "status": "pending",
     "attempts": 0,
     "article": {
@@ -1765,5 +1765,1595 @@
     "nouveau": true,
     "tri": "reserve",
     "raison": "potentiel Instagram 3/5 : resté en réserve"
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=37014",
+    "channel": "instagram",
+    "dueAt": 1798875250949,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Étoiles filantes lundi, les Bordelais ont rendez-vous sous les pins",
+      "link": "https://passion-aquitaine.ouest-france.fr/quadrantides-2027-etoiles-filantes-bordeaux/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=37014",
+      "pubDate": "Sat, 02 Jan 2027 06:30:13 +0000",
+      "date": 1798871413000,
+      "categories": [
+        "Actus",
+        "Landes",
+        "Nature",
+        "Paysages"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/etoile-filante.jpg",
+      "description": "Lundi 4 janvier, les Quadrantides culminent. Loin du halo de Bordeaux, un ciel labellisé attend les curieux sous les pins des Landes."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "perime": "2027-01-04",
+      "rubrique": "Bordeaux",
+      "visuel": {
+        "titre": "Étoiles filantes lundi, les Bordelais ont rendez-vous sous les pins",
+        "surlignage": "Étoiles filantes",
+        "description": "Les Quadrantides culminent avant l’aube, sous une Lune presque absente. Pour en profiter, mieux vaut quitter le halo de Bordeaux et gagner la réserve de ciel étoilé des Landes de Gascogne.",
+        "texte_alternatif": "Les étoiles filantes des Quadrantides se guettent loin des lumières de Bordeaux, sous le ciel étoilé labellisé du Parc naturel régional des Landes de Gascogne, du côté d’Hostens.",
+        "essentiel": [
+          {
+            "gros": "80 météores",
+            "texte": "par heure au plus fort des Quadrantides, si le ciel est parfait"
+          },
+          {
+            "gros": "4 h 25",
+            "texte": "l’heure du pic des Quadrantides, dans la nuit du 3 au 4 janvier"
+          },
+          {
+            "gros": "82 communes",
+            "texte": "réduisent leur pollution lumineuse dans la réserve des Landes de Gascogne"
+          }
+        ],
+        "sujet": "Les Quadrantides à observer près de Bordeaux",
+        "accroche": "La constellation qui a donné son nom aux Quadrantides a disparu des cartes : elle s’appelait le Quadrant mural."
+      },
+      "entites": [
+        {
+          "nom": "Parc naturel régional des Landes de Gascogne",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Hostens",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Bordeaux",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Association nationale pour la protection du ciel et de l’environnement nocturnes",
+          "role": "theme",
+          "type": "organisation"
+        },
+        {
+          "nom": "Société astronomique de France",
+          "role": "theme",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "astronomie",
+        "nature"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "capsciences"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Hostens, à une quarantaine de km de Bordeaux : ici commence un ciel labellisé où guetter les étoiles filantes 🌠\nDans la nuit de dimanche 3 à lundi 4 janvier, les Quadrantides culminent vers 4 h 25. Partez de Bordeaux aux alentours de 3 h, le temps d’habituer vos yeux au noir, puis regardez vers le nord-est. Prévoyez une couverture, un bonnet et une boisson chaude : l’œil nu suffit.",
+        "hashtags": [
+          "#Bordeaux",
+          "#LandesDeGascogne",
+          "#EtoilesFilantes"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 5,
+        "raison": "Un spectacle naturel gratuit et imminent, accessible depuis Bordeaux, avec des conseils pratiques à envoyer à un proche."
+      },
+      "facebook": {
+        "texte": "Les étoiles filantes attendues près de Bordeaux proviendraient d’un astéroïde plutôt que d’une comète 🌌"
+      },
+      "bluesky": {
+        "texte": "Pas besoin de télescope pour profiter des Quadrantides. En quittant Bordeaux vers 3 h lundi, vous aurez le temps de rejoindre la réserve de ciel étoilé, au sud, et d’habituer vos yeux au noir avant le pic de 4 h 25 🌲",
+        "hashtag": "#Bordeaux"
+      },
+      "threads": {
+        "texte": "🗺️ Le Quadrant mural ne figure plus sur les cartes du ciel, mais cette constellation disparue donne encore son nom aux Quadrantides. Leur pic tombe lundi avant l’aube, et la réserve de ciel étoilé des Landes de Gascogne commence dès Hostens, au sud de Bordeaux. Vous iriez jusque sous les pins en pleine nuit pour les voir ?",
+        "sujet": "Astronomie"
+      },
+      "x": {
+        "texte": "Bordeaux dormira sous ses lampadaires pendant que des traînées fines et brèves fileront au-dessus des pins 🌃 Lundi vers 4 h 25, les Quadrantides culminent : jusqu’à 80 météores par heure si le ciel est parfait."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 4,
+        "output": 4081
+      },
+      "angles": {
+        "instagram": "lieu en tête",
+        "facebook": "effet de surprise",
+        "bluesky": "bénéfice pour le lecteur",
+        "threads": "détail méconnu",
+        "x": "image évocatrice"
+      },
+      "lieuSource": {
+        "precis": "Parc naturel régional des Landes de Gascogne",
+        "ville": "Hostens",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Parc naturel régional des Landes de Gascogne",
+      "commune": "Hostens",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Parc naturel régional des Landes de Gascogne",
+            "handle": "pnr_landes_de_gascogne",
+            "abonnes": 4678,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Société astronomique de France",
+            "handle": "saf_astronomie",
+            "abonnes": 5415,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "nom": "Gironde Tourisme",
+            "handle": "girondetourisme",
+            "abonnes": 25794,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true,
+            "tourisme": true,
+            "inviter": 2
+          },
+          {
+            "handle": "capsciences",
+            "nom": "Cap Sciences",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "science-espace-et-recherche",
+            "inviter": 4
+          }
+        ],
+        "x": [
+          {
+            "nom": "Parc naturel régional des Landes de Gascogne",
+            "handle": "Ecotourisme40",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false,
+    "tri": "garde"
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=37014",
+    "channel": "bluesky",
+    "dueAt": 1798874595529,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Étoiles filantes lundi, les Bordelais ont rendez-vous sous les pins",
+      "link": "https://passion-aquitaine.ouest-france.fr/quadrantides-2027-etoiles-filantes-bordeaux/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=37014",
+      "pubDate": "Sat, 02 Jan 2027 06:30:13 +0000",
+      "date": 1798871413000,
+      "categories": [
+        "Actus",
+        "Landes",
+        "Nature",
+        "Paysages"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/etoile-filante.jpg",
+      "description": "Lundi 4 janvier, les Quadrantides culminent. Loin du halo de Bordeaux, un ciel labellisé attend les curieux sous les pins des Landes."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "perime": "2027-01-04",
+      "rubrique": "Bordeaux",
+      "visuel": {
+        "titre": "Étoiles filantes lundi, les Bordelais ont rendez-vous sous les pins",
+        "surlignage": "Étoiles filantes",
+        "description": "Les Quadrantides culminent avant l’aube, sous une Lune presque absente. Pour en profiter, mieux vaut quitter le halo de Bordeaux et gagner la réserve de ciel étoilé des Landes de Gascogne.",
+        "texte_alternatif": "Les étoiles filantes des Quadrantides se guettent loin des lumières de Bordeaux, sous le ciel étoilé labellisé du Parc naturel régional des Landes de Gascogne, du côté d’Hostens.",
+        "essentiel": [
+          {
+            "gros": "80 météores",
+            "texte": "par heure au plus fort des Quadrantides, si le ciel est parfait"
+          },
+          {
+            "gros": "4 h 25",
+            "texte": "l’heure du pic des Quadrantides, dans la nuit du 3 au 4 janvier"
+          },
+          {
+            "gros": "82 communes",
+            "texte": "réduisent leur pollution lumineuse dans la réserve des Landes de Gascogne"
+          }
+        ],
+        "sujet": "Les Quadrantides à observer près de Bordeaux",
+        "accroche": "La constellation qui a donné son nom aux Quadrantides a disparu des cartes : elle s’appelait le Quadrant mural."
+      },
+      "entites": [
+        {
+          "nom": "Parc naturel régional des Landes de Gascogne",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Hostens",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Bordeaux",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Association nationale pour la protection du ciel et de l’environnement nocturnes",
+          "role": "theme",
+          "type": "organisation"
+        },
+        {
+          "nom": "Société astronomique de France",
+          "role": "theme",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "astronomie",
+        "nature"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "capsciences"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Hostens, à une quarantaine de km de Bordeaux : ici commence un ciel labellisé où guetter les étoiles filantes 🌠\nDans la nuit de dimanche 3 à lundi 4 janvier, les Quadrantides culminent vers 4 h 25. Partez de Bordeaux aux alentours de 3 h, le temps d’habituer vos yeux au noir, puis regardez vers le nord-est. Prévoyez une couverture, un bonnet et une boisson chaude : l’œil nu suffit.",
+        "hashtags": [
+          "#Bordeaux",
+          "#LandesDeGascogne",
+          "#EtoilesFilantes"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 5,
+        "raison": "Un spectacle naturel gratuit et imminent, accessible depuis Bordeaux, avec des conseils pratiques à envoyer à un proche."
+      },
+      "facebook": {
+        "texte": "Les étoiles filantes attendues près de Bordeaux proviendraient d’un astéroïde plutôt que d’une comète 🌌"
+      },
+      "bluesky": {
+        "texte": "Pas besoin de télescope pour profiter des Quadrantides. En quittant Bordeaux vers 3 h lundi, vous aurez le temps de rejoindre la réserve de ciel étoilé, au sud, et d’habituer vos yeux au noir avant le pic de 4 h 25 🌲",
+        "hashtag": "#Bordeaux"
+      },
+      "threads": {
+        "texte": "🗺️ Le Quadrant mural ne figure plus sur les cartes du ciel, mais cette constellation disparue donne encore son nom aux Quadrantides. Leur pic tombe lundi avant l’aube, et la réserve de ciel étoilé des Landes de Gascogne commence dès Hostens, au sud de Bordeaux. Vous iriez jusque sous les pins en pleine nuit pour les voir ?",
+        "sujet": "Astronomie"
+      },
+      "x": {
+        "texte": "Bordeaux dormira sous ses lampadaires pendant que des traînées fines et brèves fileront au-dessus des pins 🌃 Lundi vers 4 h 25, les Quadrantides culminent : jusqu’à 80 météores par heure si le ciel est parfait."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 4,
+        "output": 4081
+      },
+      "angles": {
+        "instagram": "lieu en tête",
+        "facebook": "effet de surprise",
+        "bluesky": "bénéfice pour le lecteur",
+        "threads": "détail méconnu",
+        "x": "image évocatrice"
+      },
+      "lieuSource": {
+        "precis": "Parc naturel régional des Landes de Gascogne",
+        "ville": "Hostens",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Parc naturel régional des Landes de Gascogne",
+      "commune": "Hostens",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Parc naturel régional des Landes de Gascogne",
+            "handle": "pnr_landes_de_gascogne",
+            "abonnes": 4678,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Société astronomique de France",
+            "handle": "saf_astronomie",
+            "abonnes": 5415,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "nom": "Gironde Tourisme",
+            "handle": "girondetourisme",
+            "abonnes": 25794,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true,
+            "tourisme": true,
+            "inviter": 2
+          },
+          {
+            "handle": "capsciences",
+            "nom": "Cap Sciences",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "science-espace-et-recherche",
+            "inviter": 4
+          }
+        ],
+        "x": [
+          {
+            "nom": "Parc naturel régional des Landes de Gascogne",
+            "handle": "Ecotourisme40",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=37014",
+    "channel": "facebook",
+    "dueAt": 1798875068835,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Étoiles filantes lundi, les Bordelais ont rendez-vous sous les pins",
+      "link": "https://passion-aquitaine.ouest-france.fr/quadrantides-2027-etoiles-filantes-bordeaux/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=37014",
+      "pubDate": "Sat, 02 Jan 2027 06:30:13 +0000",
+      "date": 1798871413000,
+      "categories": [
+        "Actus",
+        "Landes",
+        "Nature",
+        "Paysages"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/etoile-filante.jpg",
+      "description": "Lundi 4 janvier, les Quadrantides culminent. Loin du halo de Bordeaux, un ciel labellisé attend les curieux sous les pins des Landes."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "perime": "2027-01-04",
+      "rubrique": "Bordeaux",
+      "visuel": {
+        "titre": "Étoiles filantes lundi, les Bordelais ont rendez-vous sous les pins",
+        "surlignage": "Étoiles filantes",
+        "description": "Les Quadrantides culminent avant l’aube, sous une Lune presque absente. Pour en profiter, mieux vaut quitter le halo de Bordeaux et gagner la réserve de ciel étoilé des Landes de Gascogne.",
+        "texte_alternatif": "Les étoiles filantes des Quadrantides se guettent loin des lumières de Bordeaux, sous le ciel étoilé labellisé du Parc naturel régional des Landes de Gascogne, du côté d’Hostens.",
+        "essentiel": [
+          {
+            "gros": "80 météores",
+            "texte": "par heure au plus fort des Quadrantides, si le ciel est parfait"
+          },
+          {
+            "gros": "4 h 25",
+            "texte": "l’heure du pic des Quadrantides, dans la nuit du 3 au 4 janvier"
+          },
+          {
+            "gros": "82 communes",
+            "texte": "réduisent leur pollution lumineuse dans la réserve des Landes de Gascogne"
+          }
+        ],
+        "sujet": "Les Quadrantides à observer près de Bordeaux",
+        "accroche": "La constellation qui a donné son nom aux Quadrantides a disparu des cartes : elle s’appelait le Quadrant mural."
+      },
+      "entites": [
+        {
+          "nom": "Parc naturel régional des Landes de Gascogne",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Hostens",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Bordeaux",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Association nationale pour la protection du ciel et de l’environnement nocturnes",
+          "role": "theme",
+          "type": "organisation"
+        },
+        {
+          "nom": "Société astronomique de France",
+          "role": "theme",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "astronomie",
+        "nature"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "capsciences"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Hostens, à une quarantaine de km de Bordeaux : ici commence un ciel labellisé où guetter les étoiles filantes 🌠\nDans la nuit de dimanche 3 à lundi 4 janvier, les Quadrantides culminent vers 4 h 25. Partez de Bordeaux aux alentours de 3 h, le temps d’habituer vos yeux au noir, puis regardez vers le nord-est. Prévoyez une couverture, un bonnet et une boisson chaude : l’œil nu suffit.",
+        "hashtags": [
+          "#Bordeaux",
+          "#LandesDeGascogne",
+          "#EtoilesFilantes"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 5,
+        "raison": "Un spectacle naturel gratuit et imminent, accessible depuis Bordeaux, avec des conseils pratiques à envoyer à un proche."
+      },
+      "facebook": {
+        "texte": "Les étoiles filantes attendues près de Bordeaux proviendraient d’un astéroïde plutôt que d’une comète 🌌"
+      },
+      "bluesky": {
+        "texte": "Pas besoin de télescope pour profiter des Quadrantides. En quittant Bordeaux vers 3 h lundi, vous aurez le temps de rejoindre la réserve de ciel étoilé, au sud, et d’habituer vos yeux au noir avant le pic de 4 h 25 🌲",
+        "hashtag": "#Bordeaux"
+      },
+      "threads": {
+        "texte": "🗺️ Le Quadrant mural ne figure plus sur les cartes du ciel, mais cette constellation disparue donne encore son nom aux Quadrantides. Leur pic tombe lundi avant l’aube, et la réserve de ciel étoilé des Landes de Gascogne commence dès Hostens, au sud de Bordeaux. Vous iriez jusque sous les pins en pleine nuit pour les voir ?",
+        "sujet": "Astronomie"
+      },
+      "x": {
+        "texte": "Bordeaux dormira sous ses lampadaires pendant que des traînées fines et brèves fileront au-dessus des pins 🌃 Lundi vers 4 h 25, les Quadrantides culminent : jusqu’à 80 météores par heure si le ciel est parfait."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 4,
+        "output": 4081
+      },
+      "angles": {
+        "instagram": "lieu en tête",
+        "facebook": "effet de surprise",
+        "bluesky": "bénéfice pour le lecteur",
+        "threads": "détail méconnu",
+        "x": "image évocatrice"
+      },
+      "lieuSource": {
+        "precis": "Parc naturel régional des Landes de Gascogne",
+        "ville": "Hostens",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Parc naturel régional des Landes de Gascogne",
+      "commune": "Hostens",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Parc naturel régional des Landes de Gascogne",
+            "handle": "pnr_landes_de_gascogne",
+            "abonnes": 4678,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Société astronomique de France",
+            "handle": "saf_astronomie",
+            "abonnes": 5415,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "nom": "Gironde Tourisme",
+            "handle": "girondetourisme",
+            "abonnes": 25794,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true,
+            "tourisme": true,
+            "inviter": 2
+          },
+          {
+            "handle": "capsciences",
+            "nom": "Cap Sciences",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "science-espace-et-recherche",
+            "inviter": 4
+          }
+        ],
+        "x": [
+          {
+            "nom": "Parc naturel régional des Landes de Gascogne",
+            "handle": "Ecotourisme40",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=37014",
+    "channel": "threads",
+    "dueAt": 1798874782614,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Étoiles filantes lundi, les Bordelais ont rendez-vous sous les pins",
+      "link": "https://passion-aquitaine.ouest-france.fr/quadrantides-2027-etoiles-filantes-bordeaux/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=37014",
+      "pubDate": "Sat, 02 Jan 2027 06:30:13 +0000",
+      "date": 1798871413000,
+      "categories": [
+        "Actus",
+        "Landes",
+        "Nature",
+        "Paysages"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/etoile-filante.jpg",
+      "description": "Lundi 4 janvier, les Quadrantides culminent. Loin du halo de Bordeaux, un ciel labellisé attend les curieux sous les pins des Landes."
+    },
+    "dossier": {
+      "nature": "actu_chaude",
+      "sensible": false,
+      "perime": "2027-01-04",
+      "rubrique": "Bordeaux",
+      "visuel": {
+        "titre": "Étoiles filantes lundi, les Bordelais ont rendez-vous sous les pins",
+        "surlignage": "Étoiles filantes",
+        "description": "Les Quadrantides culminent avant l’aube, sous une Lune presque absente. Pour en profiter, mieux vaut quitter le halo de Bordeaux et gagner la réserve de ciel étoilé des Landes de Gascogne.",
+        "texte_alternatif": "Les étoiles filantes des Quadrantides se guettent loin des lumières de Bordeaux, sous le ciel étoilé labellisé du Parc naturel régional des Landes de Gascogne, du côté d’Hostens.",
+        "essentiel": [
+          {
+            "gros": "80 météores",
+            "texte": "par heure au plus fort des Quadrantides, si le ciel est parfait"
+          },
+          {
+            "gros": "4 h 25",
+            "texte": "l’heure du pic des Quadrantides, dans la nuit du 3 au 4 janvier"
+          },
+          {
+            "gros": "82 communes",
+            "texte": "réduisent leur pollution lumineuse dans la réserve des Landes de Gascogne"
+          }
+        ],
+        "sujet": "Les Quadrantides à observer près de Bordeaux",
+        "accroche": "La constellation qui a donné son nom aux Quadrantides a disparu des cartes : elle s’appelait le Quadrant mural."
+      },
+      "entites": [
+        {
+          "nom": "Parc naturel régional des Landes de Gascogne",
+          "role": "sujet",
+          "type": "organisation"
+        },
+        {
+          "nom": "Hostens",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Bordeaux",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Association nationale pour la protection du ciel et de l’environnement nocturnes",
+          "role": "theme",
+          "type": "organisation"
+        },
+        {
+          "nom": "Société astronomique de France",
+          "role": "theme",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "astronomie",
+        "nature"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": true,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "capsciences"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "Hostens, à une quarantaine de km de Bordeaux : ici commence un ciel labellisé où guetter les étoiles filantes 🌠\nDans la nuit de dimanche 3 à lundi 4 janvier, les Quadrantides culminent vers 4 h 25. Partez de Bordeaux aux alentours de 3 h, le temps d’habituer vos yeux au noir, puis regardez vers le nord-est. Prévoyez une couverture, un bonnet et une boisson chaude : l’œil nu suffit.",
+        "hashtags": [
+          "#Bordeaux",
+          "#LandesDeGascogne",
+          "#EtoilesFilantes"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 5,
+        "raison": "Un spectacle naturel gratuit et imminent, accessible depuis Bordeaux, avec des conseils pratiques à envoyer à un proche."
+      },
+      "facebook": {
+        "texte": "Les étoiles filantes attendues près de Bordeaux proviendraient d’un astéroïde plutôt que d’une comète 🌌"
+      },
+      "bluesky": {
+        "texte": "Pas besoin de télescope pour profiter des Quadrantides. En quittant Bordeaux vers 3 h lundi, vous aurez le temps de rejoindre la réserve de ciel étoilé, au sud, et d’habituer vos yeux au noir avant le pic de 4 h 25 🌲",
+        "hashtag": "#Bordeaux"
+      },
+      "threads": {
+        "texte": "🗺️ Le Quadrant mural ne figure plus sur les cartes du ciel, mais cette constellation disparue donne encore son nom aux Quadrantides. Leur pic tombe lundi avant l’aube, et la réserve de ciel étoilé des Landes de Gascogne commence dès Hostens, au sud de Bordeaux. Vous iriez jusque sous les pins en pleine nuit pour les voir ?",
+        "sujet": "Astronomie"
+      },
+      "x": {
+        "texte": "Bordeaux dormira sous ses lampadaires pendant que des traînées fines et brèves fileront au-dessus des pins 🌃 Lundi vers 4 h 25, les Quadrantides culminent : jusqu’à 80 météores par heure si le ciel est parfait."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 4,
+        "output": 4081
+      },
+      "angles": {
+        "instagram": "lieu en tête",
+        "facebook": "effet de surprise",
+        "bluesky": "bénéfice pour le lecteur",
+        "threads": "détail méconnu",
+        "x": "image évocatrice"
+      },
+      "lieuSource": {
+        "precis": "Parc naturel régional des Landes de Gascogne",
+        "ville": "Hostens",
+        "departement": "Gironde"
+      },
+      "lieuNom": "Parc naturel régional des Landes de Gascogne",
+      "commune": "Hostens",
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Parc naturel régional des Landes de Gascogne",
+            "handle": "pnr_landes_de_gascogne",
+            "abonnes": 4678,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Société astronomique de France",
+            "handle": "saf_astronomie",
+            "abonnes": 5415,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "nom": "Gironde Tourisme",
+            "handle": "girondetourisme",
+            "abonnes": 25794,
+            "preuve": 3,
+            "role": "territoire",
+            "echelon": "territoire",
+            "thematique": true,
+            "tourisme": true,
+            "inviter": 2
+          },
+          {
+            "handle": "capsciences",
+            "nom": "Cap Sciences",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "science-espace-et-recherche",
+            "inviter": 4
+          }
+        ],
+        "x": [
+          {
+            "nom": "Parc naturel régional des Landes de Gascogne",
+            "handle": "Ecotourisme40",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "sujet",
+            "echelon": "sujet",
+            "type": "organisation"
+          }
+        ],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=37029",
+    "channel": "instagram",
+    "dueAt": 1798889506115,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Ce vautour qui se maquille couve en ce moment dans le Béarn",
+      "link": "https://passion-aquitaine.ouest-france.fr/gypaete-barbu-ponte-hiver-bearn/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=37029",
+      "pubDate": "Sat, 02 Jan 2027 06:30:24 +0000",
+      "date": 1798871424000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Béarn",
+        "Nature",
+        "Pyrénées-Atlantiques"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/gypaete-vautour-bearn-1.jpg",
+      "description": "Le gypaète barbu couve en ce moment sur les falaises du Béarn. Dans le département, 16 couples n’ont fait envoler que 3 jeunes en 2025."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "perime": "",
+      "rubrique": "Béarn",
+      "visuel": {
+        "titre": "Ce vautour qui se maquille couve en ce moment sur les falaises",
+        "surlignage": "vautour",
+        "description": "Le gypaète barbu se teint les plumes dans des boues riches en fer. Dans les Pyrénées-Atlantiques, ce rapace menacé élève peu de jeunes, et un simple dérangement peut lui faire abandonner son nid.",
+        "texte_alternatif": "Le gypaète barbu, un grand vautour au plumage orangé, couve en plein hiver dans les falaises de la vallée d’Ossau, en Béarn.",
+        "essentiel": [
+          {
+            "gros": "3 jeunes",
+            "texte": "gypaètes envolés en 2025 pour 16 couples dans les Pyrénées-Atlantiques"
+          },
+          {
+            "gros": "53 à 55 jours",
+            "texte": "à couver l’œuf du gypaète, les deux parents se relayant sous la neige"
+          },
+          {
+            "gros": "2,60 à 2,90 m",
+            "texte": "d’envergure pour le gypaète barbu adulte, qui pèse de 5 à 7 kg"
+          }
+        ],
+        "sujet": "Le gypaète barbu, casseur d’os des Pyrénées",
+        "accroche": "Pour manger, le gypaète lâche des os en plein vol : les pierriers les brisent, ses sucs digestifs font le reste."
+      },
+      "entites": [
+        {
+          "nom": "Parc national des Pyrénées",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "LPO",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Casseur d’os",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Muséum national d’histoire naturelle",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "vallée d’Ossau",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Parc national de la Vanoise",
+          "role": "source",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "ornithologie",
+        "biodiversité",
+        "montagne"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "parc_national_pyrenees",
+        "lpo.aquitaine",
+        "lpo_officiel",
+        "valleedossaupyrenees"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "🦴 Un vautour qui mange des os et se teint les plumes à la boue : il vit sur les falaises du Béarn.\nLe gypaète barbu prend des bains riches en fer, d’où son plumage orangé. En ce moment, il couve dans les Pyrénées, et les éclosions sont surtout attendues en mars. Pour le reconnaître en vol, cherchez une queue en losange et des ailes étroites, de loin et aux jumelles.",
+        "hashtags": [
+          "#Béarn",
+          "#GypaèteBarbu",
+          "#Pyrénées"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 4,
+        "raison": "Un animal sauvage spectaculaire du Béarn et un fait étonnant qui se raconte en une phrase."
+      },
+      "facebook": {
+        "texte": "Jumelles, distance, ni drone ni chien : le gypaète du Béarn s’observe sans risquer l’abandon du nid 🔭"
+      },
+      "bluesky": {
+        "texte": "Quand deux œufs de gypaète éclosent, un seul poussin survit. Ce rapace niche en Béarn et son cycle de reproduction s’étire sur dix mois. Résultat : 🐣 un couple mène en moyenne un jeune à l’envol tous les trois ans.",
+        "hashtag": "#Béarn"
+      },
+      "threads": {
+        "texte": "Il neige sur la vallée d’Ossau. Au creux d’une falaise, un oiseau de près de trois mètres d’envergure ne bouge pas : il couve.\n\nLes parents gypaètes se relaient ainsi pendant près de deux mois, dans les rafales. Si tout va bien, leur petit quittera la paroi en juillet. En attendant, ce qu’on peut leur offrir de mieux, c’est du silence ❄️",
+        "sujet": "Béarn"
+      },
+      "x": {
+        "texte": "🪶 Seize couples de gypaètes, mais combien de jeunes envolés en 2025 ? Trois seulement dans les Pyrénées-Atlantiques, quand l’Ariège en a vu partir sept avec douze couples."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 44,
+        "output": 3290
+      },
+      "angles": {
+        "instagram": "effet de surprise",
+        "facebook": "bénéfice pour le lecteur",
+        "bluesky": "détail méconnu",
+        "threads": "image évocatrice",
+        "x": "question intrigante"
+      },
+      "lieuSource": {
+        "precis": "Vallée d’Ossau",
+        "ville": "",
+        "departement": "Pyrénées-Atlantiques"
+      },
+      "lieuNom": "Vallée d’Ossau",
+      "commune": null,
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Parc national des Pyrénées",
+            "handle": "parc_national_pyrenees",
+            "abonnes": 28566,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Muséum national d’histoire naturelle",
+            "handle": "le_museum",
+            "abonnes": 109382,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Parc national de la Vanoise",
+            "handle": "parcnationaldelavanoise",
+            "abonnes": 29310,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "handle": "valleedossaupyrenees",
+            "nom": "Vallée d'Ossau (tourisme)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "bearn",
+            "inviter": 4
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false,
+    "tri": "garde"
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=37029",
+    "channel": "bluesky",
+    "dueAt": 1798889316577,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Ce vautour qui se maquille couve en ce moment dans le Béarn",
+      "link": "https://passion-aquitaine.ouest-france.fr/gypaete-barbu-ponte-hiver-bearn/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=37029",
+      "pubDate": "Sat, 02 Jan 2027 06:30:24 +0000",
+      "date": 1798871424000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Béarn",
+        "Nature",
+        "Pyrénées-Atlantiques"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/gypaete-vautour-bearn-1.jpg",
+      "description": "Le gypaète barbu couve en ce moment sur les falaises du Béarn. Dans le département, 16 couples n’ont fait envoler que 3 jeunes en 2025."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "perime": "",
+      "rubrique": "Béarn",
+      "visuel": {
+        "titre": "Ce vautour qui se maquille couve en ce moment sur les falaises",
+        "surlignage": "vautour",
+        "description": "Le gypaète barbu se teint les plumes dans des boues riches en fer. Dans les Pyrénées-Atlantiques, ce rapace menacé élève peu de jeunes, et un simple dérangement peut lui faire abandonner son nid.",
+        "texte_alternatif": "Le gypaète barbu, un grand vautour au plumage orangé, couve en plein hiver dans les falaises de la vallée d’Ossau, en Béarn.",
+        "essentiel": [
+          {
+            "gros": "3 jeunes",
+            "texte": "gypaètes envolés en 2025 pour 16 couples dans les Pyrénées-Atlantiques"
+          },
+          {
+            "gros": "53 à 55 jours",
+            "texte": "à couver l’œuf du gypaète, les deux parents se relayant sous la neige"
+          },
+          {
+            "gros": "2,60 à 2,90 m",
+            "texte": "d’envergure pour le gypaète barbu adulte, qui pèse de 5 à 7 kg"
+          }
+        ],
+        "sujet": "Le gypaète barbu, casseur d’os des Pyrénées",
+        "accroche": "Pour manger, le gypaète lâche des os en plein vol : les pierriers les brisent, ses sucs digestifs font le reste."
+      },
+      "entites": [
+        {
+          "nom": "Parc national des Pyrénées",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "LPO",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Casseur d’os",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Muséum national d’histoire naturelle",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "vallée d’Ossau",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Parc national de la Vanoise",
+          "role": "source",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "ornithologie",
+        "biodiversité",
+        "montagne"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "parc_national_pyrenees",
+        "lpo.aquitaine",
+        "lpo_officiel",
+        "valleedossaupyrenees"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "🦴 Un vautour qui mange des os et se teint les plumes à la boue : il vit sur les falaises du Béarn.\nLe gypaète barbu prend des bains riches en fer, d’où son plumage orangé. En ce moment, il couve dans les Pyrénées, et les éclosions sont surtout attendues en mars. Pour le reconnaître en vol, cherchez une queue en losange et des ailes étroites, de loin et aux jumelles.",
+        "hashtags": [
+          "#Béarn",
+          "#GypaèteBarbu",
+          "#Pyrénées"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 4,
+        "raison": "Un animal sauvage spectaculaire du Béarn et un fait étonnant qui se raconte en une phrase."
+      },
+      "facebook": {
+        "texte": "Jumelles, distance, ni drone ni chien : le gypaète du Béarn s’observe sans risquer l’abandon du nid 🔭"
+      },
+      "bluesky": {
+        "texte": "Quand deux œufs de gypaète éclosent, un seul poussin survit. Ce rapace niche en Béarn et son cycle de reproduction s’étire sur dix mois. Résultat : 🐣 un couple mène en moyenne un jeune à l’envol tous les trois ans.",
+        "hashtag": "#Béarn"
+      },
+      "threads": {
+        "texte": "Il neige sur la vallée d’Ossau. Au creux d’une falaise, un oiseau de près de trois mètres d’envergure ne bouge pas : il couve.\n\nLes parents gypaètes se relaient ainsi pendant près de deux mois, dans les rafales. Si tout va bien, leur petit quittera la paroi en juillet. En attendant, ce qu’on peut leur offrir de mieux, c’est du silence ❄️",
+        "sujet": "Béarn"
+      },
+      "x": {
+        "texte": "🪶 Seize couples de gypaètes, mais combien de jeunes envolés en 2025 ? Trois seulement dans les Pyrénées-Atlantiques, quand l’Ariège en a vu partir sept avec douze couples."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 44,
+        "output": 3290
+      },
+      "angles": {
+        "instagram": "effet de surprise",
+        "facebook": "bénéfice pour le lecteur",
+        "bluesky": "détail méconnu",
+        "threads": "image évocatrice",
+        "x": "question intrigante"
+      },
+      "lieuSource": {
+        "precis": "Vallée d’Ossau",
+        "ville": "",
+        "departement": "Pyrénées-Atlantiques"
+      },
+      "lieuNom": "Vallée d’Ossau",
+      "commune": null,
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Parc national des Pyrénées",
+            "handle": "parc_national_pyrenees",
+            "abonnes": 28566,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Muséum national d’histoire naturelle",
+            "handle": "le_museum",
+            "abonnes": 109382,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Parc national de la Vanoise",
+            "handle": "parcnationaldelavanoise",
+            "abonnes": 29310,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "handle": "valleedossaupyrenees",
+            "nom": "Vallée d'Ossau (tourisme)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "bearn",
+            "inviter": 4
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=37029",
+    "channel": "facebook",
+    "dueAt": 1798892580000,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Ce vautour qui se maquille couve en ce moment dans le Béarn",
+      "link": "https://passion-aquitaine.ouest-france.fr/gypaete-barbu-ponte-hiver-bearn/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=37029",
+      "pubDate": "Sat, 02 Jan 2027 06:30:24 +0000",
+      "date": 1798871424000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Béarn",
+        "Nature",
+        "Pyrénées-Atlantiques"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/gypaete-vautour-bearn-1.jpg",
+      "description": "Le gypaète barbu couve en ce moment sur les falaises du Béarn. Dans le département, 16 couples n’ont fait envoler que 3 jeunes en 2025."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "perime": "",
+      "rubrique": "Béarn",
+      "visuel": {
+        "titre": "Ce vautour qui se maquille couve en ce moment sur les falaises",
+        "surlignage": "vautour",
+        "description": "Le gypaète barbu se teint les plumes dans des boues riches en fer. Dans les Pyrénées-Atlantiques, ce rapace menacé élève peu de jeunes, et un simple dérangement peut lui faire abandonner son nid.",
+        "texte_alternatif": "Le gypaète barbu, un grand vautour au plumage orangé, couve en plein hiver dans les falaises de la vallée d’Ossau, en Béarn.",
+        "essentiel": [
+          {
+            "gros": "3 jeunes",
+            "texte": "gypaètes envolés en 2025 pour 16 couples dans les Pyrénées-Atlantiques"
+          },
+          {
+            "gros": "53 à 55 jours",
+            "texte": "à couver l’œuf du gypaète, les deux parents se relayant sous la neige"
+          },
+          {
+            "gros": "2,60 à 2,90 m",
+            "texte": "d’envergure pour le gypaète barbu adulte, qui pèse de 5 à 7 kg"
+          }
+        ],
+        "sujet": "Le gypaète barbu, casseur d’os des Pyrénées",
+        "accroche": "Pour manger, le gypaète lâche des os en plein vol : les pierriers les brisent, ses sucs digestifs font le reste."
+      },
+      "entites": [
+        {
+          "nom": "Parc national des Pyrénées",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "LPO",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Casseur d’os",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Muséum national d’histoire naturelle",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "vallée d’Ossau",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Parc national de la Vanoise",
+          "role": "source",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "ornithologie",
+        "biodiversité",
+        "montagne"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "parc_national_pyrenees",
+        "lpo.aquitaine",
+        "lpo_officiel",
+        "valleedossaupyrenees"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "🦴 Un vautour qui mange des os et se teint les plumes à la boue : il vit sur les falaises du Béarn.\nLe gypaète barbu prend des bains riches en fer, d’où son plumage orangé. En ce moment, il couve dans les Pyrénées, et les éclosions sont surtout attendues en mars. Pour le reconnaître en vol, cherchez une queue en losange et des ailes étroites, de loin et aux jumelles.",
+        "hashtags": [
+          "#Béarn",
+          "#GypaèteBarbu",
+          "#Pyrénées"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 4,
+        "raison": "Un animal sauvage spectaculaire du Béarn et un fait étonnant qui se raconte en une phrase."
+      },
+      "facebook": {
+        "texte": "Jumelles, distance, ni drone ni chien : le gypaète du Béarn s’observe sans risquer l’abandon du nid 🔭"
+      },
+      "bluesky": {
+        "texte": "Quand deux œufs de gypaète éclosent, un seul poussin survit. Ce rapace niche en Béarn et son cycle de reproduction s’étire sur dix mois. Résultat : 🐣 un couple mène en moyenne un jeune à l’envol tous les trois ans.",
+        "hashtag": "#Béarn"
+      },
+      "threads": {
+        "texte": "Il neige sur la vallée d’Ossau. Au creux d’une falaise, un oiseau de près de trois mètres d’envergure ne bouge pas : il couve.\n\nLes parents gypaètes se relaient ainsi pendant près de deux mois, dans les rafales. Si tout va bien, leur petit quittera la paroi en juillet. En attendant, ce qu’on peut leur offrir de mieux, c’est du silence ❄️",
+        "sujet": "Béarn"
+      },
+      "x": {
+        "texte": "🪶 Seize couples de gypaètes, mais combien de jeunes envolés en 2025 ? Trois seulement dans les Pyrénées-Atlantiques, quand l’Ariège en a vu partir sept avec douze couples."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 44,
+        "output": 3290
+      },
+      "angles": {
+        "instagram": "effet de surprise",
+        "facebook": "bénéfice pour le lecteur",
+        "bluesky": "détail méconnu",
+        "threads": "image évocatrice",
+        "x": "question intrigante"
+      },
+      "lieuSource": {
+        "precis": "Vallée d’Ossau",
+        "ville": "",
+        "departement": "Pyrénées-Atlantiques"
+      },
+      "lieuNom": "Vallée d’Ossau",
+      "commune": null,
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Parc national des Pyrénées",
+            "handle": "parc_national_pyrenees",
+            "abonnes": 28566,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Muséum national d’histoire naturelle",
+            "handle": "le_museum",
+            "abonnes": 109382,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Parc national de la Vanoise",
+            "handle": "parcnationaldelavanoise",
+            "abonnes": 29310,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "handle": "valleedossaupyrenees",
+            "nom": "Vallée d'Ossau (tourisme)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "bearn",
+            "inviter": 4
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
+  },
+  {
+    "guid": "https://passion-aquitaine.ouest-france.fr/?p=37029",
+    "channel": "threads",
+    "dueAt": 1798885769596,
+    "status": "pending",
+    "attempts": 0,
+    "article": {
+      "title": "Ce vautour qui se maquille couve en ce moment dans le Béarn",
+      "link": "https://passion-aquitaine.ouest-france.fr/gypaete-barbu-ponte-hiver-bearn/",
+      "guid": "https://passion-aquitaine.ouest-france.fr/?p=37029",
+      "pubDate": "Sat, 02 Jan 2027 06:30:24 +0000",
+      "date": 1798871424000,
+      "categories": [
+        "Actus",
+        "Animaux",
+        "Béarn",
+        "Nature",
+        "Pyrénées-Atlantiques"
+      ],
+      "image": "https://passion-aquitaine.ouest-france.fr/wp-content/uploads/2026/12/gypaete-vautour-bearn-1.jpg",
+      "description": "Le gypaète barbu couve en ce moment sur les falaises du Béarn. Dans le département, 16 couples n’ont fait envoler que 3 jeunes en 2025."
+    },
+    "dossier": {
+      "nature": "actu",
+      "sensible": false,
+      "perime": "",
+      "rubrique": "Béarn",
+      "visuel": {
+        "titre": "Ce vautour qui se maquille couve en ce moment sur les falaises",
+        "surlignage": "vautour",
+        "description": "Le gypaète barbu se teint les plumes dans des boues riches en fer. Dans les Pyrénées-Atlantiques, ce rapace menacé élève peu de jeunes, et un simple dérangement peut lui faire abandonner son nid.",
+        "texte_alternatif": "Le gypaète barbu, un grand vautour au plumage orangé, couve en plein hiver dans les falaises de la vallée d’Ossau, en Béarn.",
+        "essentiel": [
+          {
+            "gros": "3 jeunes",
+            "texte": "gypaètes envolés en 2025 pour 16 couples dans les Pyrénées-Atlantiques"
+          },
+          {
+            "gros": "53 à 55 jours",
+            "texte": "à couver l’œuf du gypaète, les deux parents se relayant sous la neige"
+          },
+          {
+            "gros": "2,60 à 2,90 m",
+            "texte": "d’envergure pour le gypaète barbu adulte, qui pèse de 5 à 7 kg"
+          }
+        ],
+        "sujet": "Le gypaète barbu, casseur d’os des Pyrénées",
+        "accroche": "Pour manger, le gypaète lâche des os en plein vol : les pierriers les brisent, ses sucs digestifs font le reste."
+      },
+      "entites": [
+        {
+          "nom": "Parc national des Pyrénées",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "LPO",
+          "role": "acteur",
+          "type": "organisation"
+        },
+        {
+          "nom": "Casseur d’os",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "Muséum national d’histoire naturelle",
+          "role": "source",
+          "type": "organisation"
+        },
+        {
+          "nom": "vallée d’Ossau",
+          "role": "sujet",
+          "type": "lieu"
+        },
+        {
+          "nom": "Parc national de la Vanoise",
+          "role": "source",
+          "type": "organisation"
+        }
+      ],
+      "domaines": [
+        "ornithologie",
+        "biodiversité",
+        "montagne"
+      ],
+      "tags": {
+        "ton": "normal",
+        "commune": false,
+        "tourisme": true
+      },
+      "comptes_theme": [
+        "parc_national_pyrenees",
+        "lpo.aquitaine",
+        "lpo_officiel",
+        "valleedossaupyrenees"
+      ],
+      "lieu": null,
+      "instagram": {
+        "texte": "🦴 Un vautour qui mange des os et se teint les plumes à la boue : il vit sur les falaises du Béarn.\nLe gypaète barbu prend des bains riches en fer, d’où son plumage orangé. En ce moment, il couve dans les Pyrénées, et les éclosions sont surtout attendues en mars. Pour le reconnaître en vol, cherchez une queue en losange et des ailes étroites, de loin et aux jumelles.",
+        "hashtags": [
+          "#Béarn",
+          "#GypaèteBarbu",
+          "#Pyrénées"
+        ]
+      },
+      "instagram_potentiel": {
+        "note": 4,
+        "raison": "Un animal sauvage spectaculaire du Béarn et un fait étonnant qui se raconte en une phrase."
+      },
+      "facebook": {
+        "texte": "Jumelles, distance, ni drone ni chien : le gypaète du Béarn s’observe sans risquer l’abandon du nid 🔭"
+      },
+      "bluesky": {
+        "texte": "Quand deux œufs de gypaète éclosent, un seul poussin survit. Ce rapace niche en Béarn et son cycle de reproduction s’étire sur dix mois. Résultat : 🐣 un couple mène en moyenne un jeune à l’envol tous les trois ans.",
+        "hashtag": "#Béarn"
+      },
+      "threads": {
+        "texte": "Il neige sur la vallée d’Ossau. Au creux d’une falaise, un oiseau de près de trois mètres d’envergure ne bouge pas : il couve.\n\nLes parents gypaètes se relaient ainsi pendant près de deux mois, dans les rafales. Si tout va bien, leur petit quittera la paroi en juillet. En attendant, ce qu’on peut leur offrir de mieux, c’est du silence ❄️",
+        "sujet": "Béarn"
+      },
+      "x": {
+        "texte": "🪶 Seize couples de gypaètes, mais combien de jeunes envolés en 2025 ? Trois seulement dans les Pyrénées-Atlantiques, quand l’Ariège en a vu partir sept avec douze couples."
+      },
+      "source": "ia",
+      "promptVersion": 21,
+      "model": "claude-opus-5-6",
+      "usage": {
+        "input": 44,
+        "output": 3290
+      },
+      "angles": {
+        "instagram": "effet de surprise",
+        "facebook": "bénéfice pour le lecteur",
+        "bluesky": "détail méconnu",
+        "threads": "image évocatrice",
+        "x": "question intrigante"
+      },
+      "lieuSource": {
+        "precis": "Vallée d’Ossau",
+        "ville": "",
+        "departement": "Pyrénées-Atlantiques"
+      },
+      "lieuNom": "Vallée d’Ossau",
+      "commune": null,
+      "comptes": {
+        "instagram": [
+          {
+            "nom": "Parc national des Pyrénées",
+            "handle": "parc_national_pyrenees",
+            "abonnes": 28566,
+            "preuve": 3,
+            "role": "acteur",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 1
+          },
+          {
+            "nom": "Muséum national d’histoire naturelle",
+            "handle": "le_museum",
+            "abonnes": 109382,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 2
+          },
+          {
+            "nom": "Parc national de la Vanoise",
+            "handle": "parcnationaldelavanoise",
+            "abonnes": 29310,
+            "preuve": 3,
+            "role": "source",
+            "echelon": "sujet",
+            "type": "organisation",
+            "inviter": 3
+          },
+          {
+            "handle": "valleedossaupyrenees",
+            "nom": "Vallée d'Ossau (tourisme)",
+            "abonnes": null,
+            "preuve": 3,
+            "role": "theme",
+            "echelon": "theme",
+            "thematique": true,
+            "theme": "bearn",
+            "inviter": 4
+          }
+        ],
+        "x": [],
+        "bluesky": [],
+        "threads": [],
+        "facebook": []
+      },
+      "comptesV": 5
+    },
+    "previewSent": false
   }
 ]
